@@ -1,10 +1,11 @@
 ; es: textos reubicados/traducidos (banco $80+)
 
 MainMenuNewGameDialogText:
-	text "¿Empiezas una partida nueva?"
-	line "Ñandú, pingüino, «canción», ¡olé!"
+	text "Empezarás la partida desde el"
+	line "principio."
 	done
 
 ChoosePlayerGenderText:
-	text "¿Eres chico o chica? ÁÉÍÓÚ 1º 2ª"
+	text "¿Eres chico o chica?"
+	line "Elige una opción."
 	done
