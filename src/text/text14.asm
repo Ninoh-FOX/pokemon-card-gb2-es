@@ -499,9 +499,6 @@ BattleCenter100WinsRewardsText:
 	linefw "きねんのコインを さしあげます!"
 	done
 
-GrassEnergyName:
-	textfw "草エネルギー"
-	done
 
 GrassEnergyDescription:
 	textfw "【基本エネルギーカード】"
@@ -509,9 +506,6 @@ GrassEnergyDescription:
 	linefw "としてあつかう。"
 	done
 
-FireEnergyName:
-	textfw "炎エネルギー"
-	done
 
 FireEnergyDescription:
 	textfw "【基本エネルギーカード】"
@@ -519,9 +513,6 @@ FireEnergyDescription:
 	linefw "としてあつかう。"
 	done
 
-WaterEnergyName:
-	textfw "水エネルギー"
-	done
 
 WaterEnergyDescription:
 	textfw "【基本エネルギーカード】"
@@ -529,9 +520,6 @@ WaterEnergyDescription:
 	linefw "としてあつかう。"
 	done
 
-LightningEnergyName:
-	textfw "雷エネルギー"
-	done
 
 LightningEnergyDescription:
 	textfw "【基本エネルギーカード】"
@@ -539,9 +527,6 @@ LightningEnergyDescription:
 	linefw "としてあつかう。"
 	done
 
-FightingEnergyName:
-	textfw "闘エネルギー"
-	done
 
 FightingEnergyDescription:
 	textfw "【基本エネルギーカード】"
@@ -549,9 +534,6 @@ FightingEnergyDescription:
 	linefw "としてあつかう。"
 	done
 
-PsychicEnergyName:
-	textfw "超エネルギー"
-	done
 
 PsychicEnergyDescription:
 	textfw "【基本エネルギーカード】"
@@ -559,9 +541,6 @@ PsychicEnergyDescription:
 	linefw "としてあつかう。"
 	done
 
-DoubleColorlessEnergyName:
-	textfw "無色2個エネルギー"
-	done
 
 DoubleColorlessEnergyDescription:
 	textfw "【特殊エネルギーカード】"
@@ -573,9 +552,6 @@ DoubleColorlessEnergyDescription:
 	linefw "なる)"
 	done
 
-PotionEnergyName:
-	textfw "きずぐすり配合エネルギー"
-	done
 
 PotionEnergyDescription:
 	textfw "【特殊エネルギーカード】"
@@ -593,9 +569,6 @@ PotionEnergyDescriptionCont:
 	linefw "わりになる。"
 	done
 
-FullHealEnergyName:
-	textfw "なんでもなおし配合E"
-	done
 
 FullHealEnergyDescription:
 	textfw "【特殊エネルギーカード】"
@@ -606,9 +579,6 @@ FullHealEnergyDescription:
 	linefw "らん」状態をすべて回復させる。"
 	done
 
-RainbowEnergyName:
-	textfw "レインボーエネルギー"
-	done
 
 RainbowEnergyDescription:
 	textfw "【特殊エネルギーカード】"
@@ -620,9 +590,6 @@ RainbowEnergyDescription:
 	linefw "ダメージ。"
 	done
 
-RecycleEnergyName:
-	textfw "リサイクルエネルギー"
-	done
 
 RecycleEnergyDescription:
 	textfw "【特殊エネルギーカード】"
@@ -632,9 +599,6 @@ RecycleEnergyDescription:
 	linefw "このカードを持ち主の手札に戻す。"
 	done
 
-BulbasaurName:
-	textfw "フシギダネ"
-	done
 
 TackleName:
 	textfw "たいあたり"
@@ -691,9 +655,6 @@ BulbasaurLv15Description:
 	linefw "植えてあって、身体とともに育つという"
 	done
 
-IvysaurName:
-	textfw "フシギソウ"
-	done
 
 VineWhipName:
 	textfw "つるのむち"
@@ -728,9 +689,6 @@ IvysaurLv26Description:
 	linefw "ひらくしょうこだよ。"
 	done
 
-DarkIvysaurName:
-	textfw "わるいフシギソウ"
-	done
 
 VinePullName:
 	textfw "つるでひっぱる"
@@ -761,9 +719,6 @@ DarkIvysaurDescription:
 	linefw "ひっぱったりすることがある。"
 	done
 
-VenusaurName:
-	textfw "フシギバナ"
-	done
 
 SolarPowerName:
 	textfw "ソーラーパワー"
@@ -816,9 +771,6 @@ VenusaurLv67Description:
 	linefw "戦う者の気持ちをなだめてしまう。"
 	done
 
-DarkVenusaurName:
-	textfw "わるいフシギバナ"
-	done
 
 HorridPollenName:
 	textfw "いやなかふん"
@@ -837,9 +789,6 @@ DarkVenusaurDescription:
 	linefw "特殊状態にする。"
 	done
 
-CaterpieName:
-	textfw "キャタピー"
-	done
 
 StringShotName:
 	textfw "いとをはく"
@@ -860,9 +809,6 @@ CaterpieDescription:
 	linefw "サナギにかわる。"
 	done
 
-MetapodName:
-	textfw "トランセル"
-	done
 
 GreenShieldName:
 	textfw "グリーンシールド"
@@ -915,9 +861,6 @@ MetapodLv21Description:
 	linefw "強い攻擊には耐えられない。"
 	done
 
-ButterfreeName:
-	textfw "バタフリー"
-	done
 
 WhirlwindName:
 	textfw "ふきとばし"
@@ -939,9 +882,6 @@ ButterfreeDescription:
 	linefw "雨の日でも空を飛ぶことができる。"
 	done
 
-WeedleName:
-	textfw "ビードル"
-	done
 
 PoisonStingName:
 	textfw "どくばり"
@@ -976,9 +916,6 @@ WeedleLv15Description:
 	linefw "注意が必要。"
 	done
 
-KakunaName:
-	textfw "コクーン"
-	done
 
 PoisonFluidName:
 	textfw "どくのたいえき"
@@ -1009,9 +946,6 @@ KakunaLv23Description:
 	linefw "自分ではほとんど動けない。"
 	done
 
-BeedrillName:
-	textfw "スピアー"
-	done
 
 TwineedleName:
 	textfw "ダブルニードル"
@@ -1032,9 +966,6 @@ BeedrillDescription:
 	linefw "毒バリで刺しまくる。"
 	done
 
-EkansName:
-	textfw "アーボ"
-	done
 
 SpitPoisonName:
 	textfw "どくえき"
@@ -1069,9 +1000,6 @@ EkansLv15Description:
 	linefw "大好物。"
 	done
 
-ArbokName:
-	textfw "アーボック"
-	done
 
 TerrorStrikeName:
 	textfw "いかくこうげき"
@@ -1120,9 +1048,6 @@ ArbokLv30Description:
 	linefw "何種類かパターンがあるといううわさだ"
 	done
 
-DarkArbokName:
-	textfw "わるいアーボック"
-	done
 
 StareName:
 	textfw "ショックアイ"
@@ -1153,9 +1078,6 @@ DarkArbokDescription:
 	linefw "方がよい。"
 	done
 
-NidoranFName:
-	textfw "ニドラン♀"
-	done
 
 TailWhipName:
 	textfw "しっぽをふる"
@@ -1200,9 +1122,6 @@ NidoranFLv13Description:
 	linefw "メスのほうが角が小さい。"
 	done
 
-NidorinaName:
-	textfw "ニドリーナ"
-	done
 
 StrengthInNumbersName:
 	textfw "なかまのちから"
@@ -1245,9 +1164,6 @@ NidorinaLv24Description:
 	linefw "ある。"
 	done
 
-NidoqueenName:
-	textfw "ニドクイン"
-	done
 
 BoyfriendsName:
 	textfw "ラブラブアタック"
@@ -1272,9 +1188,6 @@ NidoqueenDescription:
 	linefw "興奮すると針が逆立つ。"
 	done
 
-NidoranMName:
-	textfw "ニドラン♂"
-	done
 
 HornHazardName:
 	textfw "つのでつつく"
@@ -1315,9 +1228,6 @@ NidoranMLv22Description:
 	linefw "トゲが大きいほど強い毒をだす。"
 	done
 
-NidorinoName:
-	textfw "ニドリーノ"
-	done
 
 SwiftLungeName:
 	textfw "こうそくづき"
@@ -1345,9 +1255,6 @@ NidorinoLv25Description:
 	linefw "ダイヤモンドも串刺しにする。"
 	done
 
-NidokingName:
-	textfw "ニドキング"
-	done
 
 ThrashName:
 	textfw "あばれる"
@@ -1376,9 +1283,6 @@ NidokingDescription:
 	linefw "角には毒もあるので注意が必要だ。"
 	done
 
-ZubatName:
-	textfw "ズバット"
-	done
 
 RamName:
 	textfw "ぶつかる"
@@ -1418,9 +1322,6 @@ ZubatLv12Description:
 	linefw "出して、ターゲットに近づいていく。"
 	done
 
-GolbatName:
-	textfw "ゴルバット"
-	done
 
 LeechLifeAltDescription:
 	textfw "[相手]にダメージを与えたら、"
@@ -1453,9 +1354,6 @@ GolbatLv29Description:
 	linefw "しまう。"
 	done
 
-DarkGolbatName:
-	textfw "わるいゴルバット"
-	done
 
 SneakAttackName:
 	textfw "こっそりかみつく"
@@ -1485,9 +1383,6 @@ DarkGolbatDescription:
 	linefw "ない。"
 	done
 
-OddishName:
-	textfw "ナゾノクサ"
-	done
 
 SproutName:
 	textfw "ふえる"
@@ -1525,9 +1420,6 @@ OddishLv21Description:
 	linefw "という。"
 	done
 
-GloomName:
-	textfw "クサイハナ"
-	done
 
 FoulOdorName:
 	textfw "くさいにおい"
@@ -1543,9 +1435,6 @@ GloomDescription:
 	linefw "2キロ先までとどき、気を失わせる。"
 	done
 
-DarkGloomName:
-	textfw "わるいクサイハナ"
-	done
 
 PollenStenchName:
 	textfw "くさいかふん"
@@ -1567,9 +1456,6 @@ DarkGloomDescription:
 	linefw "という。"
 	done
 
-VileplumeName:
-	textfw "ラフレシア"
-	done
 
 HealName:
 	textfw "ヒーリング"
@@ -1604,9 +1490,6 @@ VileplumeDescription:
 	linefw "ばらまく。"
 	done
 
-DarkVileplumeName:
-	textfw "わるいラフレシア"
-	done
 
 HayFeverName:
 	textfw "アレルギーかふん"
@@ -1638,9 +1521,6 @@ DarkVileplumeDescription:
 	linefw "できない。"
 	done
 
-ParasName:
-	textfw "パラス"
-	done
 
 ScratchName:
 	textfw "ひっかく"
@@ -1677,9 +1557,6 @@ ParasLv15Description:
 	linefw "成長する。"
 	done
 
-ParasectName:
-	textfw "パラセクト"
-	done
 
 SlashName:
 	textfw "きりさく"
@@ -1700,9 +1577,6 @@ ParasectLv29Description:
 	linefw "という。"
 	done
 
-VenonatName:
-	textfw "コンパン"
-	done
 
 InsectName:
 	textfw "こんちゅう"
@@ -1735,9 +1609,6 @@ VenonatLv15Description:
 	linefw "やって来る。"
 	done
 
-VenomothName:
-	textfw "モルフォン"
-	done
 
 StirUpTwisterName:
 	textfw "たつまきおこし"
@@ -1808,9 +1679,6 @@ VenomothLv28Description:
 	linefw "猛毒の粉をばらまく。"
 	done
 
-BellsproutName:
-	textfw "マダツボミ"
-	done
 
 SwayName:
 	textfw "ゆれる"
@@ -1836,9 +1704,6 @@ BellsproutLv11Description:
 	linefw "ささやかれている。"
 	done
 
-WeepinbellName:
-	textfw "ウツドン"
-	done
 
 RegenerationName:
 	textfw "さいせい"
@@ -1878,9 +1743,6 @@ WeepinbellLv28Description:
 	linefw "口からはなんでもとかす液体をはく。"
 	done
 
-VictreebelName:
-	textfw "ウツボット"
-	done
 
 LureName:
 	textfw "さそうかおり"
@@ -1909,9 +1771,6 @@ VictreebelDescription:
 	linefw "溶解液で溶かされてしまう。"
 	done
 
-GrimerName:
-	textfw "ベトベター"
-	done
 
 PoisonGasName:
 	textfw "どくガス"
@@ -1957,9 +1816,6 @@ GrimerLv17Description:
 	linefw "汚いモノが大好物。"
 	done
 
-MukName:
-	textfw "ベトベトン"
-	done
 
 ToxicGasName:
 	textfw "かがくへんかガス"
@@ -1982,9 +1838,6 @@ MukDescription:
 	linefw "体にさわると猛毒におかされる。"
 	done
 
-DarkMukName:
-	textfw "わるいベトベトン"
-	done
 
 StickyGooName:
 	textfw "ねんちゃくえき"
@@ -2009,9 +1862,6 @@ DarkMukDescription:
 	linefw "なる。"
 	done
 
-ExeggcuteName:
-	textfw "タマタマ"
-	done
 
 HypnosisMoveName:
 	textfw "さいみんじゅつ"
@@ -2026,9 +1876,6 @@ ExeggcuteDescription:
 	linefw "近い生き物であることがわかった。"
 	done
 
-ExeggutorName:
-	textfw "ナッシー"
-	done
 
 TeleportName:
 	textfw "テレポート"
@@ -2059,9 +1906,6 @@ ExeggutorDescription:
 	linefw "それぞれ意志を持っている。"
 	done
 
-KoffingName:
-	textfw "ドガース"
-	done
 
 KoffingLv12Description:
 	textfw "第一発見場所は兵器工場であったが、"
@@ -2094,9 +1938,6 @@ KoffingLv14Description:
 	linefw "注意だ。"
 	done
 
-WeezingName:
-	textfw "マタドガス"
-	done
 
 PoisonMistName:
 	textfw "ポイズンミスト"
@@ -2155,9 +1996,6 @@ WeezingLv27Description:
 	linefw "出ることがある。"
 	done
 
-DarkWeezingName:
-	textfw "わるいマタドガス"
-	done
 
 MassExplosionName:
 	textfw "みんなでばくはつ"
@@ -2187,9 +2025,6 @@ DarkWeezingDescription:
 	linefw "ところを目擊された。"
 	done
 
-TangelaName:
-	textfw "モンジャラ"
-	done
 
 BindName:
 	textfw "しめつける"
@@ -2214,9 +2049,6 @@ TangelaLv12Description:
 	linefw "歩くたびにゆらゆら揺れる。"
 	done
 
-ScytherName:
-	textfw "ストライク"
-	done
 
 SlashingStrikeName:
 	textfw "スラッシュダウン"
@@ -2253,9 +2085,6 @@ ScytherLv25Description:
 	linefw "ごくまれに羽を使って飛ぶ。"
 	done
 
-PinsirName:
-	textfw "カイロス"
-	done
 
 SlicingThrowName:
 	textfw "はさんでなげる"
@@ -2290,9 +2119,6 @@ PinsirLv24Description:
 	linefw "離さない。"
 	done
 
-CharmanderName:
-	textfw "ヒトカゲ"
-	done
 
 GatherFireName:
 	textfw "ほのおをもらう"

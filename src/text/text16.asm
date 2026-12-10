@@ -19,9 +19,6 @@ DiglettLv16Description:
 	linefw "わかる。"
 	done
 
-DugtrioName:
-	textfw "ダグトリオ"
-	done
 
 EarthquakeName:
 	textfw "じしん"
@@ -63,9 +60,6 @@ DugtrioLv40Description:
 	linefw "ところを、別の場所から攻擊する。"
 	done
 
-DarkDugtrioName:
-	textfw "わるいダグトリオ"
-	done
 
 SinkholeName:
 	textfw "おとしあな"
@@ -96,9 +90,6 @@ DarkDugtrioDescription:
 	linefw "ある。"
 	done
 
-MankeyName:
-	textfw "マンキー"
-	done
 
 PeekName:
 	textfw "スパイ"
@@ -141,9 +132,6 @@ MankeyLv14Description:
 	linefw "狂暴化する。"
 	done
 
-PrimeapeName:
-	textfw "オコリザル"
-	done
 
 TantrumName:
 	textfw "あばれまわる"
@@ -160,9 +148,6 @@ PrimeapeDescription:
 	linefw "追いかけてくる。"
 	done
 
-DarkPrimeapeName:
-	textfw "わるいオコリザル"
-	done
 
 FrenzyName:
 	textfw "きょうぼう"
@@ -189,9 +174,6 @@ DarkPrimeapeDescription:
 	linefw "あるようだ。"
 	done
 
-MachopName:
-	textfw "ワンリキー"
-	done
 
 FocusedOneShotName:
 	textfw "きあいいっぱつ"
@@ -242,9 +224,6 @@ MachopLv24Description:
 	linefw "できる人間はいないと言われている。"
 	done
 
-MachokeName:
-	textfw "ゴーリキー"
-	done
 
 WickedJabName:
 	textfw "じごくづき"
@@ -301,9 +280,6 @@ MachokeLv40Description:
 	linefw "重い荷物の運搬などの仕事を手伝う。"
 	done
 
-DarkMachokeName:
-	textfw "わるいゴーリキー"
-	done
 
 DragOffName:
 	textfw "ひきずりだす"
@@ -327,9 +303,6 @@ DarkMachokeDescription:
 	linefw "突然暴れ始めた。"
 	done
 
-MachampName:
-	textfw "カイリキー"
-	done
 
 SeethingAngerName:
 	textfw "いかりばくはつ"
@@ -379,9 +352,6 @@ MachampLv67Description:
 	linefw "くりだすことができる。"
 	done
 
-DarkMachampName:
-	textfw "わるいカイリキー"
-	done
 
 FlingAltName:
 	textfw "つまみだす"
@@ -399,9 +369,6 @@ DarkMachampDescription:
 	linefw "防ぐことは、不可能に近い。"
 	done
 
-GeodudeName:
-	textfw "イシツブテ"
-	done
 
 HardenName:
 	textfw "かたくなる"
@@ -438,9 +405,6 @@ GeodudeLv16Description:
 	linefw "イシツブテ合戦ができる。"
 	done
 
-GravelerName:
-	textfw "ゴローン"
-	done
 
 BoulderSmashName:
 	textfw "がんせきくだき"
@@ -498,9 +462,6 @@ GravelerLv29Description:
 	linefw "ゴローンが転がってくることがある。"
 	done
 
-GolemName:
-	textfw "ゴローニャ"
-	done
 
 AvalancheName:
 	textfw "いわころがり"
@@ -539,9 +500,6 @@ GolemLv37Description:
 	linefw "受けない。"
 	done
 
-OnixName:
-	textfw "イワーク"
-	done
 
 Harden30DamageAltDescription:
 	textfw "次の相手の番、このカードがダメージを"
@@ -575,9 +533,6 @@ OnixLv25Description:
 	linefw "黑いダイヤモンドのようになる。"
 	done
 
-CuboneName:
-	textfw "カラカラ"
-	done
 
 SnivelName:
 	textfw "なきつく"
@@ -615,9 +570,6 @@ CuboneLv14Description:
 	linefw "本当の顏を見たものはいない。"
 	done
 
-MarowakName:
-	textfw "ガラガラ"
-	done
 
 BonemerangName:
 	textfw "ほねブーメラン"
@@ -672,9 +624,6 @@ MarowakLv32Description:
 	linefw "気絶させる。"
 	done
 
-DarkMarowakName:
-	textfw "わるいガラガラ"
-	done
 
 BoneHeadbuttName:
 	textfw "ほねずつき"
@@ -694,9 +643,6 @@ DarkMarowakDescription:
 	linefw "あり、ベンチまでとばされてしまう。"
 	done
 
-HitmonleeName:
-	textfw "サワムラー"
-	done
 
 RollingKickName:
 	textfw "まわしげり"
@@ -729,9 +675,6 @@ HitmonleeLv30Description:
 	linefw "相手を蹴りあげることができる。"
 	done
 
-HitmonchanName:
-	textfw "エビワラー"
-	done
 
 MatchPunchName:
 	textfw "マッハパンチ"
@@ -763,9 +706,6 @@ HitmonchanLv33Description:
 	linefw "パンチのスピードは新幹線よりも速い。"
 	done
 
-RhyhornName:
-	textfw "サイホーン"
-	done
 
 LeerName:
 	textfw "にらみつける"
@@ -788,9 +728,6 @@ RhyhornDescription:
 	linefw "粉砕する。"
 	done
 
-RhydonName:
-	textfw "サイドン"
-	done
 
 MountainBreakName:
 	textfw "やまくずし"
@@ -832,9 +769,6 @@ RhydonLv48Description:
 	linefw "穴が開いてしまう。"
 	done
 
-KabutoName:
-	textfw "カブト"
-	done
 
 KabutoArmorName:
 	textfw "カブトアーマー"
@@ -881,9 +815,6 @@ KabutoLv22Description:
 	linefw "発見され、復活させたポケモンである。"
 	done
 
-KabutopsName:
-	textfw "カブトプス"
-	done
 
 SharpSickleName:
 	textfw "するどいかま"
@@ -899,9 +830,6 @@ KabutopsDescription:
 	linefw "体液をすいとってしまう。"
 	done
 
-AerodactylName:
-	textfw "プテラ"
-	done
 
 PrehistoricPowerName:
 	textfw "げんしのちから"
@@ -941,9 +869,6 @@ AerodactylLv30Description:
 	linefw "ポケモンだ。"
 	done
 
-AbraName:
-	textfw "ケーシィ"
-	done
 
 PsychicBeamName:
 	textfw "サイキックビーム"
@@ -984,9 +909,6 @@ AbraLv14Description:
 	linefw "見つけても捕獲できない場合が多い。"
 	done
 
-KadabraName:
-	textfw "ユンゲラー"
-	done
 
 RecoverPsychicDescription:
 	textfw "[自分]についている「超」エネルギー"
@@ -1030,9 +952,6 @@ KadabraLv39Description:
 	linefw "そばに近よるだけで頭が痛くなってくる"
 	done
 
-DarkKadabraName:
-	textfw "わるいユンゲラー"
-	done
 
 MatterExchangeName:
 	textfw "ぶっしつこうかん"
@@ -1061,9 +980,6 @@ DarkKadabraDescription:
 	linefw "る。"
 	done
 
-AlakazamName:
-	textfw "フーディン"
-	done
 
 DamageSwapName:
 	textfw "ダメージスワップ"
@@ -1101,9 +1017,6 @@ AlakazamLv45Description:
 	linefw "だいたい5000。"
 	done
 
-DarkAlakazamName:
-	textfw "わるいフーディン"
-	done
 
 TeleportBlastName:
 	textfw "テレポートブラスト"
@@ -1121,9 +1034,6 @@ DarkAlakazamDescription:
 	linefw "という。"
 	done
 
-SlowpokeName:
-	textfw "ヤドン"
-	done
 
 DopeyName:
 	textfw "まぬけ"
@@ -1180,9 +1090,6 @@ SlowpokeLv18Description:
 	linefw "尻尾でエサをつるのが得意。"
 	done
 
-SlowbroName:
-	textfw "ヤドラン"
-	done
 
 StrangeBehaviorName:
 	textfw "へんなこうどう"
@@ -1232,9 +1139,6 @@ SlowbroLv35Description:
 	linefw "という。"
 	done
 
-DarkSlowbroName:
-	textfw "わるいヤドラン"
-	done
 
 ReelInName:
 	textfw "つりあげる"
@@ -1258,9 +1162,6 @@ DarkSlowbroDescription:
 	linefw "人間に利用されてしまうことがある。"
 	done
 
-GastlyName:
-	textfw "ゴース"
-	done
 
 SleepingGasName:
 	textfw "さいみんガス"
@@ -1334,9 +1235,6 @@ GastlyLv17Description:
 	linefw "超次元の生命体だという説がある。"
 	done
 
-HaunterName:
-	textfw "ゴースト"
-	done
 
 TransparencyName:
 	textfw "とうめい"
@@ -1410,9 +1308,6 @@ BadDreamsDescription:
 	linefw "なら「こんらん」状態にする。"
 	done
 
-DarkHaunterName:
-	textfw "わるいゴースト"
-	done
 
 BotherName:
 	textfw "いやがらせ"
@@ -1431,9 +1326,6 @@ DarkHaunterDescription:
 	linefw "脅かすこともあるという。"
 	done
 
-GengarName:
-	textfw "ゲンガー"
-	done
 
 CurseName:
 	textfw "のろい"
@@ -1484,9 +1376,6 @@ GengarLv40Description:
 	linefw "のは、ゲンガーのしわざにちがいない。"
 	done
 
-DarkGengarName:
-	textfw "わるいゲンガー"
-	done
 
 PlayTricksName:
 	textfw "もてあそぶ"
@@ -1517,9 +1406,6 @@ DarkGengarDescription:
 	linefw "それはゲンガーの仕業にまちがいない。"
 	done
 
-DrowzeeName:
-	textfw "スリープ"
-	done
 
 LongDistanceHypnosisName:
 	textfw "えんかくさいみん"
@@ -1549,9 +1435,6 @@ DrowzeeLv12Description:
 	linefw "バクの子孫。催眠術が得意だ。"
 	done
 
-HypnoName:
-	textfw "スリーパー"
-	done
 
 PuppetMasterName:
 	textfw "にんぎょうつかい"
@@ -1589,9 +1472,6 @@ HypnoLv36Description:
 	linefw "どこかへ連れ去る事件があった。"
 	done
 
-DarkHypnoName:
-	textfw "わるいスリーパー"
-	done
 
 PsypunchName:
 	textfw "サイコパンチ"
@@ -1615,9 +1495,6 @@ DarkHypnoDescription:
 	linefw "現れるらしい。"
 	done
 
-MrMimeName:
-	textfw "バリヤード"
-	done
 
 DampeningShieldName:
 	textfw "ニュートラルダメージ"
@@ -1678,9 +1555,6 @@ MrMimeLv28Description:
 	linefw "本当に現れるという。"
 	done
 
-JynxName:
-	textfw "ルージュラ"
-	done
 
 IcePunchName:
 	textfw "れいとうパンチ"
@@ -1711,9 +1585,6 @@ JynxLv27Description:
 	linefw "かろやかに、腰をふるようにして歩く。"
 	done
 
-MewtwoName:
-	textfw "ミュウツー"
-	done
 
 EnergyControlDescription:
 	textfw "コインを投げて「うら」なら、このワザ"
@@ -1818,9 +1689,6 @@ MewtwoLv67Description:
 	linefw "遺伝子研究を続けた結果、誕生した。"
 	done
 
-GRsMewtwoName:
-	textfw "GR団のミュウツー"
-	done
 
 DarkWaveName:
 	textfw "わるいはどう"
@@ -1852,9 +1720,6 @@ GRsMewtwoDescription:
 	linefw "ことはできない。"
 	done
 
-MewName:
-	textfw "ミュウ"
-	done
 
 NeutralShieldName:
 	textfw "ニュートラルシールド"
@@ -1921,9 +1786,6 @@ MewLv23Description:
 	linefw "全国でもほとんどいない。"
 	done
 
-PidgeyName:
-	textfw "ポッポ"
-	done
 
 TinyBirdName:
 	textfw "ことり"
@@ -1944,9 +1806,6 @@ PidgeyLv10Description:
 	linefw "羽ばたいて砂をかけたりする。"
 	done
 
-PidgeottoName:
-	textfw "ピジョン"
-	done
 
 MirrorMoveName:
 	textfw "オウムがえし"
@@ -1994,9 +1853,6 @@ PidgeottoLv38Description:
 	linefw "しまう。"
 	done
 
-PidgeotName:
-	textfw "ピジョット"
-	done
 
 SlicingWingName:
 	textfw "かまいたち"
@@ -2040,9 +1896,6 @@ PidgeotLv40Description:
 	linefw "マッハ2で空を飛び回る。"
 	done
 
-RattataName:
-	textfw "コラッタ"
-	done
 
 RattataLv9Description:
 	textfw "キバは長くて鋭い。"
@@ -2074,9 +1927,6 @@ RattataLv15Description:
 	linefw "動きがすばやく、いろんな所に出没する"
 	done
 
-RaticateName:
-	textfw "ラッタ"
-	done
 
 SuperFangName:
 	textfw "いかりのまえば"
@@ -2093,9 +1943,6 @@ RaticateDescription:
 	linefw "川を泳いでわたる。"
 	done
 
-DarkRaticateName:
-	textfw "わるいラッタ"
-	done
 
 HyperFangName:
 	textfw "ひっさつまえば"
@@ -2106,9 +1953,6 @@ DarkRaticateDescription:
 	linefw "木造家屋なら5分で倒壊してしまう。"
 	done
 
-SpearowName:
-	textfw "オニスズメ"
-	done
 
 SpearowLv9Description:
 	textfw "高く飛ぶのは苦手。"
@@ -2131,9 +1975,6 @@ SpearowLv13Description:
 	linefw "使うとてごわい。"
 	done
 
-FearowName:
-	textfw "オニドリル"
-	done
 
 DrillDescentName:
 	textfw "ドリルこうか"
@@ -2158,9 +1999,6 @@ FearowLv27Description:
 	linefw "1日降りなくてもだいじょうぶ。"
 	done
 
-DarkFearowName:
-	textfw "わるいオニドリル"
-	done
 
 FlyHighName:
 	textfw "たかくとぶ"
@@ -2186,9 +2024,6 @@ DarkFearowDescription:
 	linefw "くりだすワザをよけるのはむずかしい。"
 	done
 
-ClefairyName:
-	textfw "ピッピ"
-	done
 
 MetronomeName:
 	textfw "ゆびをふる"
@@ -2224,9 +2059,6 @@ ClefairyLv15Description:
 	linefw "見つけるのが大変。"
 	done
 
-ClefableName:
-	textfw "ピクシー"
-	done
 
 MinimizeAltDescription:
 	textfw "次の相手の番、このカードがワザに"
@@ -2240,9 +2072,6 @@ ClefableDescription:
 	linefw "聞きわけられる。"
 	done
 
-DarkClefableName:
-	textfw "わるいピクシー"
-	done
 
 DarknessVeilName:
 	textfw "ダークヴェール"
@@ -2274,9 +2103,6 @@ DarkClefableDescription:
 	linefw "もつ不思議な力で仲間を守る。"
 	done
 
-JigglypuffName:
-	textfw "プリン"
-	done
 
 DoubleEdgeName:
 	textfw "すてみタックル"
@@ -2327,9 +2153,6 @@ JigglypuffLv14Description:
 	linefw "プーッと風船のように膨れる。"
 	done
 
-WigglytuffName:
-	textfw "プクリン"
-	done
 
 DoTheWaveName:
 	textfw "ともだちのわ"
@@ -2369,9 +2192,6 @@ WigglytuffLv40Description:
 	linefw "吸い込んで、どんどん大きくふくらむ。"
 	done
 
-MeowthName:
-	textfw "ニャース"
-	done
 
 CoinHurlName:
 	textfw "こばんなげ"
@@ -2447,9 +2267,6 @@ MeowthLv17Description:
 	linefw "いられない。"
 	done
 
-PersianName:
-	textfw "ペルシアン"
-	done
 
 PounceName:
 	textfw "いきなりかみつく"
@@ -2471,9 +2288,6 @@ PersianDescription:
 	linefw "とびかかって噛みつくまえぶれだ。"
 	done
 
-DarkPersianName:
-	textfw "わるいペルシアン"
-	done
 
 FascinateName:
 	textfw "ゆうわく"
@@ -2497,9 +2311,6 @@ DarkPersianDescription:
 	linefw "でもある。"
 	done
 
-FarfetchdName:
-	textfw "カモネギ"
-	done
 
 LeekSlapName:
 	textfw "ネギでたたく"

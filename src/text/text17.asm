@@ -33,9 +33,6 @@ FarfetchdAltDescription:
 	linefw "ができる。"
 	done
 
-DoduoName:
-	textfw "ドードー"
-	done
 
 GrowlAltDescription2:
 	textfw "次の相手の番、このワザを受けた"
@@ -58,9 +55,6 @@ DoduoLv10Description:
 	linefw "時速100キロで走る。"
 	done
 
-DodrioName:
-	textfw "ドードリオ"
-	done
 
 TriAttackName:
 	textfw "トライアタック"
@@ -92,9 +86,6 @@ DodrioLv28Description:
 	linefw "「怒り」の感情を表わす。"
 	done
 
-LickitungName:
-	textfw "ベロリンガ"
-	done
 
 LickAltName:
 	textfw "なめる"
@@ -120,9 +111,6 @@ LickitungLv26Description:
 	linefw "まるで手のように動かせる。"
 	done
 
-ChanseyName:
-	textfw "ラッキー"
-	done
 
 DoubleSlapAltName:
 	textfw "おうふくビンタ"
@@ -147,9 +135,6 @@ ChanseyLv55Description:
 	linefw "ものすごくおいしいらしい。"
 	done
 
-KangaskhanName:
-	textfw "ガルーラ"
-	done
 
 TailDropName:
 	textfw "テールドロップ"
@@ -194,9 +179,6 @@ KangaskhanLv40Description:
 	linefw "連続パンチ攻擊が得意。"
 	done
 
-TaurosName:
-	textfw "ケンタロス"
-	done
 
 RampageName:
 	textfw "いかりくるう"
@@ -238,9 +220,6 @@ TaurosLv35Description:
 	linefw "くる。"
 	done
 
-DittoName:
-	textfw "メタモン"
-	done
 
 MorphName:
 	textfw "ずっとへんしん"
@@ -297,9 +276,6 @@ EeveeLv12Description:
 	linefw "可能性をもつめずらしいポケモンだ。"
 	done
 
-PorygonName:
-	textfw "ポリゴン"
-	done
 
 Conversion1Name:
 	textfw "テクスチャー1"
@@ -363,9 +339,6 @@ PorygonLv20Description:
 	linefw "スロットに向かう大人が急増している。"
 	done
 
-CoolPorygonName:
-	textfw "かっこいいポリゴン"
-	done
 
 TextureMagicName:
 	textfw "テクスチャーマジック"
@@ -386,9 +359,6 @@ Porygon3DAttack20DamageDescription:
 	linefw "×20のダメージ。"
 	done
 
-SnorlaxName:
-	textfw "カビゴン"
-	done
 
 ThickSkinnedName:
 	textfw "めんえき"
@@ -440,9 +410,6 @@ SnorlaxLv35Description:
 	linefw "眠り込んでしまうことがある。"
 	done
 
-HungrySnorlaxName:
-	textfw "くいしんぼカビゴン"
-	done
 
 EatName:
 	textfw "たべる"
@@ -468,9 +435,6 @@ HungrySnorlaxDescription:
 	linefw "しまうらしい。"
 	done
 
-DratiniName:
-	textfw "ミニリュウ"
-	done
 
 DratiniLv10Description:
 	textfw "子どもでも身長は2メートル以上。"
@@ -482,9 +446,6 @@ DratiniLv12Description:
 	linefw "」探しのきっかけとなった。"
 	done
 
-DragonairName:
-	textfw "ハクリュー"
-	done
 
 SlamName:
 	textfw "たたきつける"
@@ -496,9 +457,6 @@ DragonairDescription:
 	linefw "たまに空を飛ぶ姿が目擊される。"
 	done
 
-DarkDragonairName:
-	textfw "わるいハクリュー"
-	done
 
 EvolutionaryLightName:
 	textfw "しんかのひかり"
@@ -524,9 +482,6 @@ DarkDragonairDescription:
 	linefw "使うことができるという。"
 	done
 
-DragoniteName:
-	textfw "カイリュー"
-	done
 
 HealingWindName:
 	textfw "いやしのかぜ"
@@ -582,9 +537,6 @@ SlamDescription:
 	linefw "×40のダメージ。"
 	done
 
-DarkDragoniteName:
-	textfw "わるいカイリュー"
-	done
 
 SummonMinionsName:
 	textfw "てしたをよぶ"
@@ -608,9 +560,6 @@ DarkDragoniteDescription:
 	linefw "空を飛ぶ。"
 	done
 
-TogepiName:
-	textfw "トゲピー"
-	done
 
 SnivelAltDescription:
 	textfw "次の相手の番、このワザを受けた"
@@ -636,9 +585,6 @@ TogepiDescription:
 	linefw "はらおうとがんばる。"
 	done
 
-LugiaName:
-	textfw "ルギア"
-	done
 
 AeroblastName:
 	textfw "エアロブラスト"
@@ -658,9 +604,6 @@ LugiaDescription:
 	linefw "静かに時を過ごすと伝えられる。"
 	done
 
-SuperPotionName:
-	textfw "いいきずぐすり"
-	done
 
 SuperPotionDescription:
 	textfw "あなたの場にいる、「エネルギーカード"
@@ -671,9 +614,6 @@ SuperPotionDescription:
 	linefw "カウンターを、4個とりのぞく。"
 	done
 
-ImakuniCardName:
-	textfw "イマクニ?"
-	done
 
 ImakuniCardDescription:
 	textfw "あなたの対戦ポケモンは「こんらん」"
@@ -681,9 +621,6 @@ ImakuniCardDescription:
 	linefw "として場に出すことはできない)"
 	done
 
-EnergyRemovalName:
-	textfw "エネルギー・リムーブ"
-	done
 
 EnergyRemovalDescription:
 	textfw "相手の場のポケモンを1匹選び、"
@@ -691,9 +628,6 @@ EnergyRemovalDescription:
 	linefw "カード」を1枚選んで、トラッシュする"
 	done
 
-EnergyRetrievalName:
-	textfw "エネルギー回収"
-	done
 
 EnergyRetrievalDescription:
 	textfw "手札からカードを1枚選んでトラッシュ"
@@ -705,9 +639,6 @@ EnergyRetrievalDescription:
 	linefw "ない。"
 	done
 
-EnergySearchName:
-	textfw "エネルギー転送"
-	done
 
 EnergySearchDescription:
 	textfw "あなたの山札から「基本エネルギーカー"
@@ -716,9 +647,6 @@ EnergySearchDescription:
 	linefw "その後、その山札をよく切る。"
 	done
 
-ProfessorOakName:
-	textfw "オーキドはかせ"
-	done
 
 ProfessorOakDescription:
 	textfw "あなたの手札をすべてトラッシュする。"
@@ -726,9 +654,6 @@ ProfessorOakDescription:
 	linefw "手札にする。"
 	done
 
-FossilExcavationName:
-	textfw "化石の発掘"
-	done
 
 FossilExcavationDescription:
 	textfw "あなたの山札かトラッシュのどちらかを"
@@ -738,9 +663,6 @@ FossilExcavationDescription:
 	linefw "は、その山札をよく切る)"
 	done
 
-PotionName:
-	textfw "きずぐすり"
-	done
 
 PotionDescription:
 	textfw "あなたの場にいるポケモンを1匹選び、"
@@ -748,9 +670,6 @@ PotionDescription:
 	linefw "カウンターを、2個とりのぞく。"
 	done
 
-GamblerName:
-	textfw "ギャンブラー"
-	done
 
 GamblerDescription:
 	textfw "あなたの手札をすべて山札にもどし、"
@@ -760,9 +679,6 @@ GamblerDescription:
 	linefw "手札にする。"
 	done
 
-ReviveName:
-	textfw "元気のかけら"
-	done
 
 ReviveDescription:
 	textfw "あなたのトラッシュから「たねポケモン"
@@ -774,9 +690,6 @@ ReviveDescription:
 	linefw "このカードは使えない)"
 	done
 
-MaxReviveName:
-	textfw "元気のかたまり"
-	done
 
 MaxReviveDescription:
 	textfw "手札からエネルギーカードを2枚選んで"
@@ -793,9 +706,6 @@ MaxReviveDescriptionCont:
 	linefw "い)"
 	done
 
-SuperScoopUpName:
-	textfw "スーパーポケモン回収"
-	done
 
 SuperScoopUpDescription:
 	textfw "コインを投げて「おもて」なら、"
@@ -805,9 +715,6 @@ SuperScoopUpDescription:
 	linefw "もどす。"
 	done
 
-DevolutionSprayName:
-	textfw "退化スプレー"
-	done
 
 DevolutionSprayDescription:
 	textfw "あなたの場にいるポケモンを1匹選ぶ。"
@@ -816,9 +723,6 @@ DevolutionSprayDescription:
 	linefw "そのポケモンを「退化」させる。"
 	done
 
-ItemFinderName:
-	textfw "ダウジングマシーン"
-	done
 
 ItemFinderDescription:
 	textfw "手札からカードを2枚選んでトラッシュ"
@@ -828,9 +732,6 @@ ItemFinderDescription:
 	linefw "に見せてから、手札に加える。"
 	done
 
-ChallengeName:
-	textfw "たたきつけろ!挑戦状"
-	done
 
 ChallengeDescription:
 	textfw "あなたの挑戦を受けるかどうか、相手プ"
@@ -848,9 +749,6 @@ ChallengeDescriptionCont:
 	linefw "ぞれの山札をよく切る。"
 	done
 
-SuperEnergyRetrievalName:
-	textfw "超エネルギー回収"
-	done
 
 SuperEnergyRetrievalDescription:
 	textfw "手札からカードを2枚選んでトラッシュ"
@@ -862,9 +760,6 @@ SuperEnergyRetrievalDescription:
 	linefw "ない。"
 	done
 
-SuperEnergyRemovalName:
-	textfw "超エネルギーリムーブ"
-	done
 
 SuperEnergyRemovalDescription:
 	textfw "あなたの場のポケモンについている「エ"
@@ -875,9 +770,6 @@ SuperEnergyRemovalDescription:
 	linefw "枚選んで、トラッシュする。"
 	done
 
-MoonStoneName:
-	textfw "月の石"
-	done
 
 MoonStoneDescription:
 	textfw "あなたの山札から、「無色」ポケモン"
@@ -887,9 +779,6 @@ MoonStoneDescription:
 	linefw "切る。"
 	done
 
-DefenderName:
-	textfw "ディフェンダー"
-	done
 
 DefenderDescription:
 	textfw "このカードは、あなたの場にいるポケモ"
@@ -900,9 +789,6 @@ DefenderDescription:
 	linefw "れる。"
 	done
 
-GustOfWindName:
-	textfw "突風"
-	done
 
 GustOfWindDescription:
 	textfw "相手の控えポケモンを1匹選び、相手の"
@@ -929,9 +815,6 @@ MysteriousFossilDescriptionCont:
 	linefw "としてあつかわない)"
 	done
 
-FullHealName:
-	textfw "なんでもなおし"
-	done
 
 FullHealDescription:
 	textfw "あなたの対戦ポケモンの「どく・ねむり"
@@ -939,9 +822,6 @@ FullHealDescription:
 	linefw "させる。"
 	done
 
-ImposterOaksRevengeName:
-	textfw "にせオーキドの逆襲"
-	done
 
 ImposterOaksRevengeDescription:
 	textfw "手札からカードを1枚選んでトラッシュ"
@@ -951,9 +831,6 @@ ImposterOaksRevengeDescription:
 	linefw "4枚を引いて手札にする。"
 	done
 
-ImposterProfessorOakName:
-	textfw "にせオーキドはかせ"
-	done
 
 ImposterProfessorOakDescription:
 	textfw "相手の手札をすべて山札にもどし、その"
@@ -962,9 +839,6 @@ ImposterProfessorOakDescription:
 	linefw "手札にする。"
 	done
 
-SleepName:
-	textfw "ねむれ!ねむれ!"
-	done
 
 SleepDescription:
 	textfw "【ロケット団秘密メカ】"
@@ -972,9 +846,6 @@ SleepDescription:
 	linefw "対戦ポケモンを「ねむり」状態にする。"
 	done
 
-ComputerErrorName:
-	textfw "パソコン大暴走!"
-	done
 
 ComputerErrorDescription:
 	textfw "【ロケット団秘密メカ】"
@@ -986,9 +857,6 @@ ComputerErrorDescription:
 	linefw ")"
 	done
 
-ComputerSearchName:
-	textfw "パソコン通信"
-	done
 
 ComputerSearchDescription:
 	textfw "手札からカードを2枚選んでトラッシュ"
@@ -998,9 +866,6 @@ ComputerSearchDescription:
 	linefw "切る。"
 	done
 
-DiggerName:
-	textfw "バトル場は穴だらけ!"
-	done
 
 DiggerDescription:
 	textfw "【ロケット団秘密メカ】"
@@ -1012,9 +877,6 @@ DiggerDescription:
 	linefw "このカードを使ったプレイヤー)"
 	done
 
-ClefairyDollName:
-	textfw "ピッピ人形"
-	done
 
 ClefairyDollDescription:
 	textfw "このカードはポケモンとして場に出すこ"
@@ -1033,9 +895,6 @@ ClefairyDollDescriptionCont:
 	linefw "としてあつかわない)"
 	done
 
-MrFujiName:
-	textfw "フジろうじん"
-	done
 
 MrFujiDescription:
 	textfw "あなたの控えポケモンを1匹選び、その"
@@ -1044,9 +903,6 @@ MrFujiDescription:
 	linefw "その山札をよく切る。"
 	done
 
-PlusPowerName:
-	textfw "プラスパワー"
-	done
 
 PlusPowerDescription:
 	textfw "このカードはあなたの対戦ポケモンに"
@@ -1057,18 +913,12 @@ PlusPowerDescription:
 	linefw "「+10」される。"
 	done
 
-SwitchName:
-	textfw "ポケモンいれかえ"
-	done
 
 SwitchDescription:
 	textfw "あなたの控えポケモンを1匹選び、あな"
 	linefw "たの対戦ポケモンと入れ替える。"
 	done
 
-ScoopUpName:
-	textfw "ポケモン回収"
-	done
 
 ScoopUpDescription:
 	textfw "あなたの場にいるポケモンを1匹選び、"
@@ -1078,9 +928,6 @@ ScoopUpDescription:
 	linefw "カードは、すべてトラッシュする)"
 	done
 
-PokemonTraderName:
-	textfw "ポケモン交換おじさん"
-	done
 
 PokemonTraderDescription:
 	textfw "手札から「たねポケモン」または「進化"
@@ -1097,9 +944,6 @@ PokemonTraderDescriptionCont:
 	linefw "加える。その後、その山札をよく切る。"
 	done
 
-PokemonRecallName:
-	textfw "ポケモン再転送"
-	done
 
 PokemonRecallDescription:
 	textfw "あなたのトラッシュから「進化カード」"
@@ -1107,9 +951,6 @@ PokemonRecallDescription:
 	linefw "見せてから、自分の山札の上に置く。"
 	done
 
-PokedexName:
-	textfw "ポケモン図鑑"
-	done
 
 PokedexDescription:
 	textfw "あなたの山札の上から5枚のカードを"
@@ -1117,9 +958,6 @@ PokedexDescription:
 	linefw "上にもどす。"
 	done
 
-PokemonCenterName:
-	textfw "ポケモンセンター"
-	done
 
 PokemonCenterDescription:
 	textfw "あなたの場の、ダメージカウンターが"
@@ -1129,9 +967,6 @@ PokemonCenterDescription:
 	linefw "カード」はトラッシュする)"
 	done
 
-PokemonBreederName:
-	textfw "ポケモン育て屋さん"
-	done
 
 PokemonBreederDescription:
 	textfw "このカードは、あなたが自分の場のポケ"
@@ -1141,9 +976,6 @@ PokemonBreederDescription:
 	linefw "ケモン」に進化させる。"
 	done
 
-PokemonFluteName:
-	textfw "ポケモンの笛"
-	done
 
 PokemonFluteDescription:
 	textfw "相手のトラッシュから「たねポケモン」"
@@ -1152,9 +984,6 @@ PokemonFluteDescription:
 	linefw "このカードは使えない)"
 	done
 
-TheBosssWayName:
-	textfw "ボスのやりかた"
-	done
 
 TheBosssWayDescription:
 	textfw "あなたの山札から、わるいポケモンへの"
@@ -1163,9 +992,6 @@ TheBosssWayDescription:
 	linefw "その後、その山札をよく切る。"
 	done
 
-GoopGasAttackName:
-	textfw "まきちらせ!ベトベトガス"
-	done
 
 GoopGasAttackDescription:
 	textfw "次の相手の番が終わるまで、すべての"
@@ -1173,18 +999,12 @@ GoopGasAttackDescription:
 	linefw "その力も消える。"
 	done
 
-BillName:
-	textfw "マサキ"
-	done
 
 BillDescription:
 	textfw "山札からカードを2枚引いて、手札に加"
 	linefw "える。"
 	done
 
-BillsTeleporterName:
-	textfw "マサキの転送装置"
-	done
 
 BillsTeleporterDescription:
 	textfw "コインを投げて「おもて」なら、"
@@ -1192,9 +1012,6 @@ BillsTeleporterDescription:
 	linefw "手札に加える。"
 	done
 
-BillsComputerName:
-	textfw "マサキのパソコン"
-	done
 
 BillsComputerDescription:
 	textfw "このカードは、「オムナイト」、「ゴー"
@@ -1212,9 +1029,6 @@ BillsComputerDescriptionCont:
 	linefw "カードは、ゲームでは使えません。)"
 	done
 
-MasterBallName:
-	textfw "マスターボール"
-	done
 
 MasterBallDescription:
 	textfw "あなたの山札の上から7枚を見る。"
@@ -1225,9 +1039,6 @@ MasterBallDescription:
 	linefw "戻し、よく切る。"
 	done
 
-LassName:
-	textfw "ミニスカート"
-	done
 
 LassDescription:
 	textfw "おたがいのプレイヤーは手札を見せ合い"
@@ -1236,9 +1047,6 @@ LassDescription:
 	linefw "す。その後、それぞれの山札をよく切る"
 	done
 
-MaintenanceName:
-	textfw "メンテナンス"
-	done
 
 MaintenanceDescription:
 	textfw "手札からカードを2枚選び、山札にもど"
@@ -1246,9 +1054,6 @@ MaintenanceDescription:
 	linefw "1枚引いて、手札に加える。"
 	done
 
-PokeballName:
-	textfw "モンスターボール"
-	done
 
 PokeballDescription:
 	textfw "コインを投げて「おもて」なら、あなた"
@@ -1258,9 +1063,6 @@ PokeballDescription:
 	linefw "加える。その後、その山札をよく切る。"
 	done
 
-NightlyGarbageRunName:
-	textfw "夜の廃品回収"
-	done
 
 NightlyGarbageRunDescription:
 	textfw "【ロケット団秘密メカ】"
@@ -1271,9 +1073,6 @@ NightlyGarbageRunDescription:
 	linefw "その後、その山札をよく切る。"
 	done
 
-RecycleName:
-	textfw "リサイクル"
-	done
 
 RecycleDescription:
 	textfw "コインを投げて「おもて」なら、あなた"
@@ -1281,9 +1080,6 @@ RecycleDescription:
 	linefw "あなたの山札の上に置く。"
 	done
 
-RocketsSneakAttackName:
-	textfw "ロケット団のおねーさん"
-	done
 
 RocketsSneakAttackDescription:
 	textfw "相手の手札を見る。その中にトレーナー"
@@ -1292,9 +1088,6 @@ RocketsSneakAttackDescription:
 	linefw "その後、その山札をよく切る。"
 	done
 
-HereComesTeamRocketName:
-	textfw "ロケット団参上!"
-	done
 
 HereComesTeamRocketDescription:
 	textfw "おたがいのプレイヤーのサイドカード"
@@ -1304,9 +1097,6 @@ HereComesTeamRocketDescription:
 	linefw "対戦が終わるまでそのまま)"
 	done
 
-TheRocketsTrapName:
-	textfw "ロケット団のワナ"
-	done
 
 TheRocketsTrapDescription:
 	textfw "コインを投げて「おもて」なら、相手の"
