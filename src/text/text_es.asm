@@ -1814,20 +1814,20 @@ JackFinalCupReadyToDuelText:
 	done
 
 JackFinalCupDuelStartText:
-	text "¿Preparado el mazo?"
-	line "Con 6 cartas de Premio."
+	text "¿Todo listo?"
+	line "Jugaremos con 6 cartas de Premio."
 	done
 
 JackFinalCupPlayerWonText:
-	text "Vencer a mi espléndido mazo..."
+	text "¡Has vencido a mi espléndido mazo!"
 	line "Impresionante."
-	line "Tu nivel es, sin duda,"
-	line "auténtico..."
+	line "Veo que, en efecto,"
+	line "tu talento es de verdad..."
 	done
 
 RodFinalCupRound3NextOpponentText:
-	text "¡Magnífico como siempre,"
-	line "<RAMNAME>!"
+	text "¡Como siempre, <RAMNAME>,"
+	line "lo has hecho de maravilla!"
 	line "Ahora seré yo,"
 	line "Ryuudoo, tu rival."
 	done
@@ -1853,17 +1853,17 @@ RodFinalCupDuelStartText:
 
 RodTournamentsPlayerWonText:
 	text "Impresionante, <RAMNAME>."
-	line "¡Eres magnífico, sin duda!"
+	line "¡Sabía que lo harías de maravilla!"
 	done
 
 RodTournamentsPlayerLostText:
 	text "Parece que te ha faltado"
-	line "un poco de fuerza."
+	line "muy poco para ganar."
 	done
 
 RodYouDeserveLegendaryCardsText:
-	text "Sin duda, eres digno"
-	line "de las cartas Pokémon legendarias."
+	text "Te mereces, sin duda,"
+	line "las cartas Pokémon legendarias."
 	line "Te cedo con gusto"
 	line "las cartas Pokémon legendarias..."
 	done
@@ -1871,22 +1871,22 @@ RodYouDeserveLegendaryCardsText:
 RodChallengeBiruritchiText:
 	text "Ahora, <RAMNAME>,"
 	line "ve al Castillo GR."
-	line "Y, cueste lo que cueste,"
-	line "ve a ver a Bill Rich, Rey del GR."
-	line "Haz que el GR corrija"
-	line "su conducta equivocada."
+	line "Y, cueste lo que cueste, habla"
+	line "con Bill Rich, rey del Team GR."
+	line "Haz que el Team GR"
+	line "rectifique su forma de actuar."
 	line "Nosotros, los Grandes Maestros,"
 	line "esperamos ese momento."
 	line "Entonces podremos disfrutar"
-	line "de las cartas también con el GR."
+	line "de las cartas Pokémon con el GR."
 	line "Cuento contigo,"
 	line "<RAMNAME>..."
 	done
 
 RodYouDoNotDeserveLegendaryCardsText:
-	text "Lo siento, pero no te"
-	line "cederé las cartas legendarias."
-	line "Vuelve a intentarlo."
+	text "Lo siento, pero me quedo con"
+	line "las cartas Pokémon legendarias."
+	line "Vuelve cuando hayas mejorado."
 	line "Hasta entonces..."
 	done
 
@@ -1910,7 +1910,7 @@ CupHostGrandMasterCupRound1CallPlayerText:
 	done
 
 CupHostGrandMasterCupRound1CallOpponentText:
-	text "¡y el Maestro del Club <RAMTEXT>!"
+	text "y quien dirige el Club <RAMTEXT>,"
 	line "¡<RAMTEXT>!"
 	done
 
@@ -1920,13 +1920,13 @@ CupHostGrandMasterCupRound1StartingText:
 	done
 
 CupHostGrandMasterCupAreYourDecksReadyText:
-	text "¿Tenéis los dos"
-	line "el mazo preparado?"
+	text "¿Tenéis ya listos"
+	line "vuestros mazos?"
 	done
 
 CupHostGrandMasterCupMakeYourPreparationsText:
-	text "¡Pues id"
-	line "preparándoos!"
+	text "¡Pues preparad"
+	line "vuestros mazos!"
 	done
 
 CupHostGrandMasterCupRound1DuelStartText:
@@ -1947,7 +1947,7 @@ CupHostGrandMasterCupRound2CallPlayerText:
 	done
 
 CupHostGrandMasterCupRound2CallOpponentText:
-	text "¡y el Maestro del Club <RAMTEXT>!"
+	text "y quien dirige el Club <RAMTEXT>,"
 	line "¡<RAMTEXT>!"
 	done
 
@@ -1964,9 +1964,7 @@ CupHostGrandMasterCupRound2DuelStartText:
 
 CupHostGrandMasterCupFinalsText:
 	text "¡Ya tenemos a los finalistas!"
-	line "¡Están decididos!"
-	line "¡Y ahora comienza"
-	line "la final del torneo!"
+	line "¡Que empiece la final del torneo!"
 	done
 
 CupHostGrandMasterCupFinalsCallPlayerText:
@@ -1975,8 +1973,8 @@ CupHostGrandMasterCupFinalsCallPlayerText:
 	done
 
 CupHostGrandMasterCupFinalsCallOpponentClubMasterText:
-	text "¡Y en segundo lugar, el Maestro"
-	line "del Club <RAMTEXT>, <RAMTEXT>!"
+	text "Y del Club <RAMTEXT>,"
+	line "¡quien lo dirige, <RAMTEXT>!"
 	done
 
 CupHostGrandMasterCupFinalsCallOpponentRonaldText:
@@ -1986,11 +1984,11 @@ CupHostGrandMasterCupFinalsCallOpponentRonaldText:
 
 RonaldGrandMasterCupFinalsText:
 	text "Oye, <RAMNAME>,"
-	line "has sobrevivido sin perder."
-	line "Pero"
-	line "a mí, el gran Rand, no me ganarás."
-	line "¡Te enseñaré la fuerza del mazo"
-	line "que hice para derrotarte!"
+	line "¡has llegado a la final sin perder!"
+	line "Pero al gran Rand"
+	line "no le vas a ganar."
+	line "¡Verás lo que puede hacer el mazo"
+	line "que he creado para derrotarte!"
 	done
 
 CupHostGrandMasterCupFinalsDuelStartText:
@@ -2010,8 +2008,8 @@ CupHostGrandMasterCupRoundsPlayerWonText:
 	done
 
 CupHostGrandMasterCupRoundsOpponentEliminatedText:
-	text "Lo sentimos mucho, <RAMTEXT>."
-	line "Vuelva con cuidado."
+	text "Qué lástima, <RAMTEXT>."
+	line "Vuelve con cuidado."
 	done
 
 CupHostGrandMasterCupSeeUpdatedBracketText:
@@ -2036,21 +2034,21 @@ CupHostGrandMasterCupFinalsPlayerWon1Text:
 
 CupHostGrandMasterCupFinalsPlayerWon2Text:
 	text "¡<RAMNAME>!"
-	line "¡Ahora, el reto a un Gran Maestro!"
+	line "¡Ahora, a por un Gran Maestro!"
 	done
 
 CupHostGrandMasterCupFinalsOpponentEliminatedText:
-	text "Lo sentimos mucho, <RAMTEXT>."
-	line "Vuelva con cuidado."
+	text "Qué lástima, <RAMTEXT>."
+	line "Vuelve con cuidado."
 	done
 
 RonaldGrandMasterCupFinalsPlayerWonText:
-	text "¡Maldita sea, <RAMNAME>!"
-	line "¿Otra vez no puedo ganarte?"
-	line "No..."
-	line "¡Es que el mazo no me salía!"
-	line "¡La próxima no perderé!"
-	line "¡Acuérdate de esto, <RAMNAME>!"
+	text "¡Maldita sea!"
+	line "¿Otra vez me gana <RAMNAME>?"
+	line "¡Bah! Es que el mazo"
+	line "no me ha funcionado."
+	line "¡La próxima vez no perderé!"
+	line "¡Ya verás, <RAMNAME>!"
 	done
 
 CupHostGrandMasterCupFinalsPlayerLost1Text:
@@ -2060,14 +2058,14 @@ CupHostGrandMasterCupFinalsPlayerLost1Text:
 
 CupHostGrandMasterCupFinalsPlayerLost2Text:
 	text "¡<RAMTEXT>!"
-	line "¡Ahora, el reto a un Gran Maestro!"
+	line "¡Ahora, a por un Gran Maestro!"
 	done
 
 RonaldGrandMasterCupFinalsPlayerLostText:
-	text "¿Lo has visto, <RAMNAME>?"
-	line "¡Este es mi nivel!"
+	text "¿Has visto de lo que soy"
+	line "capaz, <RAMNAME>?"
 	line "¡Ya decía yo que soy"
-	line "más fuerte que tú!"
+	line "mucho más fuerte que tú!"
 	done
 
 CupHostGrandMasterCupGrandFinalsText:
@@ -2080,12 +2078,12 @@ CupHostGrandMasterCupGrandFinalsText:
 	done
 
 RodGrandMasterCupGrandFinalsBracketReveal1Text:
-	text "El rival en esta Copa"
-	line "de los Grandes Maestros es..."
+	text "Tu rival en el último"
+	line "duelo de la Copa será..."
 	done
 
 RodGrandMasterCupGrandFinalsBracketReveal2Text:
-	text "¡Por los Grandes Maestros:"
+	text "¡De los Grandes Maestros,"
 	line "<RAMTEXT>!"
 	done
 
@@ -2096,7 +2094,7 @@ CupHostGrandMasterCupGrandFinalsCallCourtneyText:
 
 CourtneyGrandMasterCupGrandFinalsText:
 	text "Allá voy, <RAMNAME>."
-	line "Ji, ji... No me contendré."
+	line "Ji, ji... Voy a ir a por todas."
 	done
 
 CupHostGrandMasterCupGrandFinalsDuelStartText:
@@ -2110,10 +2108,10 @@ CourtneyGrandMasterCupGrandFinalsPlayerLostText:
 	done
 
 CupHostGrandMasterCupGrandFinalsPlayerLostText:
-	text "¡Victoria de los Grandes Maestros!"
-	line "¡<RAMTEXT>!"
-	line "¡Oh, increíble!"
-	line "¡<RAMNAME> ha perdido!"
+	text "¡Ganan los Grandes Maestros!"
+	line "¡Victoria para <RAMTEXT>!"
+	line "¡Quién lo iba a decir!"
+	line "¡<RAMNAME> cae en el último duelo!"
 	done
 
 CupHostGrandMasterCupGrandFinalsCallSteveText:
@@ -2137,7 +2135,7 @@ JackGrandMasterCupGrandFinalsText:
 	done
 
 JackGrandMasterCupGrandFinalsPlayerWonText:
-	text "Vencer a mi espléndido mazo..."
+	text "¡Has vencido a mi espléndido mazo!"
 	line "Impresionante."
 	done
 
@@ -2157,8 +2155,8 @@ CupHostGrandMasterCupGrandFinalsPlayerWonText:
 	done
 
 CupHostGrandMasterCupPlayerChampionText:
-	text "¡Copa de los Grandes Maestros!"
-	line "¡Victoria final!"
+	text "¡Has ganado la Copa"
+	line "de los Grandes Maestros!"
 	done
 
 CupHostGrandMasterCupChampionPrizeSelectionText:
@@ -2167,8 +2165,8 @@ CupHostGrandMasterCupChampionPrizeSelectionText:
 	done
 
 CupHostGrandMasterCupChampionPrizesText:
-	text "¡Aquí tienes"
-	line "el premio de la victoria!"
+	text "¡Aquí tienes tu premio"
+	line "por ganar la Copa!"
 	done
 
 CupHostGrandMasterCupFirstChampionRewardsText:
@@ -2196,7 +2194,7 @@ CupHostGrandMasterCupPlayerChampionClosingText:
 	done
 
 CupHostGrandMasterCupPlayerLostEliminatedText:
-	text "Lo sentimos mucho, <RAMNAME>."
+	text "Qué lástima, <RAMNAME>."
 	line "Vuelve con cuidado."
 	done
 
@@ -2214,14 +2212,14 @@ CourtneyWantsToDuelInitialText:
 CourtneyWantsToDuelRepeatText:
 	text "Ji, ji..."
 	line "Si es <RAMNAME>."
-	line "¿Eh? ¿Las cartas legendarias?"
-	line "¡Te las daré!"
+	line "¿Eh? ¿Las cartas Pokémon"
+	line "legendarias? ¡Te las daré!"
 	line "Si ganas a los 4 Grandes"
 	line "Maestros en la Copa Final..."
-	line "Pero"
+	line "Aunque, por ahora,"
 	line "aún no estamos todos."
-	line "Aunque, si es solo conmigo..."
-	line "ji, ji... jugaré un duelo contigo."
+	line "Pero si quieres jugar solo conmigo,"
+	line "ji, ji... te concedo un duelo."
 	done
 
 CourtneyDuelPromptText:
@@ -2229,8 +2227,8 @@ CourtneyDuelPromptText:
 	done
 
 CourtneyDuelStartText:
-	text "Prueba bien"
-	line "mis ataques de fuego."
+	text "¡Vas a probar de lo lindo"
+	line "mis ataques de Fuego!"
 	line "Con 6 cartas de Premio."
 	line "Ji, ji... ¡Allá voy!"
 	done
@@ -2245,10 +2243,10 @@ CourtneyDeclinedDuelText:
 CourtneyReadyForFinalCupText:
 	text "Ji, ji... Ya estamos todos"
 	line "los Grandes Maestros."
-	line "¡Es la Copa Final!"
-	line "¡Consigue las cartas legendarias!"
-	line "Pero, <RAMNAME>,"
-	line "no pienso contenerme."
+	line "¡A por las cartas legendarias"
+	line "en la Copa Final!"
+	line "Y, <RAMNAME>,"
+	line "pienso ir a por todas."
 	done
 
 CourtneyPostgameInitialText:
@@ -2261,12 +2259,12 @@ CourtneyPostgameInitialText:
 	done
 
 CourtneyPostgameRepeatText:
-	text "Los Grandes Maestros también"
-	line "pensamos, para no quedarnos"
-	line "atrás del GR, en disfrutar más"
-	line "de las cartas Pokémon..."
-	line "Ji, ji... ¡con mucha gente"
-	line "y entre todos!"
+	text "Para estar a la altura del Team GR,"
+	line "los Grandes Maestros también"
+	line "buscaremos maneras de disfrutar"
+	line "más de las cartas Pokémon."
+	line "Ji, ji... ¡Cuanta más gente"
+	line "las disfrute, mejor!"
 	done
 
 CourtneyPlayerWon1Text:
@@ -2306,10 +2304,10 @@ SteveWantsToDuelRepeatText:
 	line "¿Condition OK?"
 	line "Sin todos los Grandes Maestros,"
 	line "la Copa Final no open."
-	line "Sin la Copa Final no se"
-	line "consiguen las cartas legendarias."
-	line "Pero solo conmigo,"
-	line "battle de cartas OK."
+	line "Solo en la Copa Final puedes"
+	line "conseguir las cartas legendarias."
+	line "Pero si quieres jugar conmigo,"
+	line "¡battle de cartas OK!"
 	line "¡Hey, <RAMNAME>!"
 	line "¡Battle con Steve!"
 	done
@@ -2319,8 +2317,8 @@ SteveDuelPromptText:
 	done
 
 SteveDuelStartText:
-	text "Cartas de Premio: six."
-	line "En español, «seis»."
+	text "Cartas de Premio, six."
+	line "En español se dice ”seis”."
 	line "¡<RAMNAME>!"
 	line "¡Let's battle, go!"
 	done
@@ -2332,23 +2330,23 @@ SteveDeclinedDuelText:
 	line "suficiente como rival?"
 	done
 
+SECTION "Text ES 3", ROMX, BANK[$83]
 SteveReadyForFinalCupText:
 	text "¡Hey, <RAMNAME>!"
-	line "¡Ryuudoo come back!"
-	line "Ahora la"
-	line "Copa Final está OK."
+	line "¡Ryuudoo is back!"
+	line "Ahora sí que está OK"
+	line "la Copa Final."
 	line "Gánanos y consigue"
 	line "las cartas legendarias."
 	done
 
 SteveReadyForNextFinalCupText:
-	text "Los Grandes Maestros, para"
-	line "hacer crash al GR,"
-	line "aceptan tu challenge"
-	line "las veces que sea. OK."
+	text "Para hacer crash al Team GR,"
+	line "nosotros, los Grandes Maestros,"
+	line "aceptamos tu challenge"
+	line "cuantas veces quieras. ¡OK!"
 	done
 
-SECTION "Text ES 3", ROMX, BANK[$83]
 StevePostgameInitialText:
 	text "¡Hey, <RAMNAME>!"
 	line "Congratulations."
@@ -2423,7 +2421,7 @@ JackWantsToDuelRepeatText:
 	line "¿no eres <RAMNAME>?"
 	line "¿Has venido a jugar"
 	line "un duelo conmigo?"
-	line "Como Ryuudoo no vuelve,"
+	line "Como Ryuudoo aún no ha vuelto,"
 	line "no podemos celebrar la Copa Final."
 	line "Si te basta conmigo,"
 	line "juguemos con mi espléndido mazo."
@@ -2439,10 +2437,10 @@ JackDuelStartText:
 	done
 
 JackDeclinedDuelText:
-	text "Ya veo, es una lástima."
-	line "Quería enfrentar mi espléndido"
-	line "mazo a quien me"
-	line "rescató..."
+	text "Ya veo. Es una lástima."
+	line "Me habría gustado un duelo"
+	line "contra el espléndido mazo"
+	line "con el que me rescataste..."
 	done
 
 JackReadyForFinalCupText:
@@ -2456,7 +2454,7 @@ JackPostgameInitialText:
 	text "Vaya, vaya,"
 	line "si es <RAMNAME>."
 	line "Por fin has convencido"
-	line "al Rey del GR."
+	line "al rey del GR."
 	line "En cualquier caso, así termina"
 	line "la lucha contra el GR."
 	line "Ahora podremos disfrutar de"
@@ -2484,13 +2482,13 @@ JackGrandMasterCupPlayedText:
 	done
 
 JackPlayerWon1Text:
-	text "Vencer a mi espléndido mazo..."
+	text "¡Has vencido a mi espléndido mazo!"
 	line "Impresionante."
 	done
 
 JackPlayerWon2Text:
-	text "Parece que tu nivel"
-	line "es auténtico..."
+	text "Parece que lo tuyo"
+	line "es talento de verdad..."
 	done
 
 JackPlayerLostText:
@@ -2504,7 +2502,7 @@ RodWantsToStartFinalCupInitialText:
 	text "<RAMNAME>,"
 	line "sabía que vendrías."
 	line "Como te dije en la isla GR,"
-	line "ve a ver a Bill Rich, Rey del GR."
+	line "ve a ver a Bill Rich, rey del GR."
 	line "Y haz que el GR corrija"
 	line "su conducta equivocada."
 	line "Lo sé: para ver a Bill Rich"
@@ -2526,7 +2524,7 @@ RodWantsToStartFinalCupRepeatText:
 
 RodWantsToStartNextFinalCupText:
 	text "<RAMNAME>, cueste lo que cueste,"
-	line "ve a ver a Bill Rich, Rey del GR."
+	line "ve a ver a Bill Rich, rey del GR."
 	line "Y haz que el GR corrija"
 	line "su conducta equivocada."
 	line "Nosotros, los Grandes Maestros,"
@@ -2558,23 +2556,23 @@ RodFinalCupEnterDeclinedPrompt:
 RodPostgameInitialText:
 	text "Gracias,"
 	line "<RAMNAME>."
-	line "Tus valientes duelos han"
-	line "conmovido el corazón de Bill Rich."
+	line "El valor que mostraste en el duelo"
+	line "conmovió a Bill Rich."
 	line "Quienes disfrutan de las cartas"
 	line "Pokémon son todos amigos."
-	line "No solo con esta isla o el GR:"
-	line "juega con mucha más gente."
-	line "Así se disfrutan aún más"
-	line "las cartas Pokémon..."
+	line "Juega con gente de esta isla,"
+	line "del Team GR y de otros sitios."
+	line "Así disfrutarás aún más"
+	line "de las cartas Pokémon..."
 	done
 
 RodPostgameRepeatText:
-	text "No solo con esta isla o el GR:"
-	line "juega con gente de todo tipo."
-	line "En el Centro de Batalla y otros"
-	line "sitios puedes jugar con más gente."
-	line "Es el primer paso para ampliar"
-	line "el mundo de las cartas Pokémon."
+	text "Juega con gente de esta isla,"
+	line "del Team GR y de otros sitios."
+	line "Puedes conocer a más gente"
+	line "en el Centro de Batalla."
+	line "Así darás el primer paso para"
+	line "ampliar tu mundo de cartas Pokémon."
 	done
 
 RodGrandMasterCupPlayedText:
@@ -2620,21 +2618,21 @@ GrandMasterCupClerkWelcomeText:
 	done
 
 GrandMasterCupClerkPrizesText:
-	text "”<RAMTEXT>”"
-	line "”<RAMTEXT>”"
+	text "<RAMTEXT>"
+	line "<RAMTEXT>"
 	done
 
 GrandMasterCupClerkInviteText:
 	text "¡Te regalamos 2 de estas"
-	line "4 cartas de promoción!"
-	line "<RAMNAME>, ¿participas en la"
-	line "Copa de los Grandes Maestros?"
+	line "4 cartas promocionales!"
+	line "<RAMNAME>, ¿quieres jugar"
+	line "la Copa de los Grandes Maestros?"
 	done
 
 GrandMasterCupClerkPlayerLostText:
 	text "Qué lástima..."
 	line "<RAMNAME>."
-	line "En la próxima Copa"
+	line "En la próxima Copa,"
 	line "¡mucho ánimo!"
 	done
 
@@ -2646,7 +2644,8 @@ GrandMasterCupClerkPlayerWonGrandFinalText:
 	done
 
 GrandMasterCupClerkEnterPromptText:
-	text "¿Participar en la Copa?"
+	text "¿Jugar la Copa"
+	line "de los Grandes Maestros?"
 	done
 
 GrandMasterCupClerkEnterAcceptedText:
@@ -2673,7 +2672,7 @@ PokemonDomeGRLassAnticipatingText:
 
 PokemonDomeGRLassSpectatedText:
 	text "¡Ha sido un duelo increíble!"
-	line "¡Aún me late el corazón...!"
+	line "¡Aún me late el corazón a mil!"
 	done
 
 PokemonDomeYoungsterSpectatorText:
@@ -2686,12 +2685,11 @@ PokemonDomeYoungsterSpectatorText:
 	done
 
 PokemonDomeYoungsterSpectatedText:
-	text "Oye, oye,"
-	line "has participado en la Copa, ¿no?"
-	line "¿Quién ha ganado"
-	line "esta vez?"
-	line "¿Le ganaron al"
-	line "Gran Maestro?"
+	text "Oye, oye, ¿has jugado la Copa"
+	line "de los Grandes Maestros?"
+	line "¿Quién ha ganado esta vez?"
+	line "¿Ha conseguido vencer"
+	line "al Gran Maestro?"
 	done
 
 PokemonDomeSwimmerSpectatorText:
@@ -2708,10 +2706,10 @@ PokemonDomeSwimmerSpectatorText:
 	done
 
 PokemonDomeSwimmerPlayerWonCupText:
-	text "Me he enterado: has ganado la Copa"
-	line "de los Grandes Maestros."
-	line "Cómo no, <RAMNAME>."
-	line "Tú sí que eres un Gran Maestro."
+	text "¡Me han dicho que has ganado la Copa"
+	line "de los Grandes Maestros!"
+	line "¡<RAMNAME>, estás a la altura"
+	line "de los Grandes Maestros!"
 	done
 
 PokemonDomeSwimmerPlayerLostCupText:
@@ -2799,10 +2797,10 @@ PokemonDomeFatGuyRodIsBackText:
 PokemonDomeFatGuyGrandMasterCupInactiveText:
 	text "¡La Copa de los Grandes Maestros"
 	line "que organizan es alucinante!"
-	line "El premio de la victoria:"
-	line "¡2 cartas de promoción!"
-	line "¡Puedes elegir las 2 que quieras"
-	line "de entre 4 cartas de promoción!"
+	line "¡El premio son 2 cartas"
+	line "promocionales!"
+	line "¡Puedes elegir las que más te"
+	line "gusten de entre 4 cartas!"
 	line "¡Pero nadie sabe"
 	line "cuándo se celebrará!"
 	done
@@ -2810,12 +2808,12 @@ PokemonDomeFatGuyGrandMasterCupInactiveText:
 PokemonDomeFatGuyGrandMasterCupActiveText:
 	text "¡Ya ha empezado en la Cúpula"
 	line "la Copa de los Grandes Maestros!"
-	line "¡La Copa de los Grandes Maestros"
-	line "se juega por torneo!"
-	line "El premio de la victoria:"
-	line "¡2 cartas de promoción!"
-	line "¡Puedes elegir las 2 que quieras"
-	line "de entre 4 cartas de promoción!"
+	line "¡Los duelos se juegan por rondas,"
+	line "como en un torneo!"
+	line "¡El premio son 2 cartas"
+	line "promocionales!"
+	line "¡Puedes elegir las que más te"
+	line "gusten de entre 4 cartas!"
 	done
 
 PokemonDomeFatGuyGrandMasterCupPlayedText:
@@ -2828,20 +2826,20 @@ PokemonDomeFatGuyGrandMasterCupPlayedText:
 
 PlateOfLegendsText:
 	text "”A quienes buscan"
-	line " las cartas Pokémon legendarias:"
-	line " venced a los 4 Grandes Maestros"
-	line " que habitan esta Cúpula Pokémon,"
-	line " Steve, Hiroko, Kanekouji"
-	line " y Ryuudoo,"
-	line " y obtendréis las cartas"
-	line " Pokémon legendarias.”"
+	line "las cartas Pokémon legendarias:"
+	line "venced a los 4 Grandes Maestros"
+	line "que habitan esta Cúpula Pokémon,"
+	line "Steve, Hiroko, Kanekouji"
+	line "y Ryuudoo,"
+	line "y obtendréis las cartas"
+	line "Pokémon legendarias.”"
 	done
 
 Text1034:
-	text "Vaya, vaya,"
-	line "bienhallado, <RAMNAME>."
-	line "Gracias por rescatarme"
-	line "de la isla GR. Te lo agradezco."
+	text "Vaya, vaya."
+	line "Qué gusto verte, <RAMNAME>."
+	line "Muchas gracias por rescatarme"
+	line "de la isla GR."
 	line "¿Qué te parece un duelo para"
 	line "celebrar que he vuelto al club?"
 	done
@@ -2896,8 +2894,8 @@ Text103b:
 	done
 
 Text103c:
-	text "Las cartas de Premio, como"
-	line "siempre, pongamos 6."
+	text "¿Ponemos 6 cartas de Premio,"
+	line "como siempre?"
 	line "Pues disfrutemos del duelo."
 	done
 
@@ -2936,7 +2934,7 @@ Text1042:
 	done
 
 Text1043:
-	text "Esta vez me ha tocado ganar."
+	text "Esta vez he ganado yo."
 	done
 
 Text1044:
@@ -3040,15 +3038,15 @@ Text1053:
 	line "gracias, gracias!"
 	line "¡Así el Club Ciencia podrá"
 	line "volver a investigar!"
-	line "Estoy tan contento"
-	line "que, ¿jugamos un duelo?"
+	line "¡Qué alegría! ¿Lo celebramos"
+	line "con un duelo?"
 	done
 
 Text1054:
 	text "¡Hola, <RAMNAME>!"
-	line "Ahora estoy investigando,"
-	line "pero justo quería descansar,"
-	line "¿jugamos un duelo?"
+	line "Estoy investigando."
+	line "Justo me apetecía un descanso."
+	line "¿Echamos un duelo?"
 	done
 
 Text1055:
@@ -3074,16 +3072,16 @@ Text1058:
 	done
 
 Text1059:
-	text "La mesa no la han revuelto,"
-	line "pero las cartas no están..."
+	text "La mesa sigue en orden,"
+	line "pero faltan las cartas..."
 	line "Qué pena, no puedo jugar."
 	done
 
 Text105a:
 	text "¡Ya tengo cartas como para"
 	line "llenar la mesa entera!"
-	line "¡Así que, claro, jugarás"
-	line "conmigo a las cartas Pokémon!, ¿no?"
+	line "Ahora echarás un duelo conmigo,"
+	line "¿verdad?"
 	done
 
 Text105b:
@@ -3121,23 +3119,23 @@ Text1060:
 	done
 
 Text1061:
-	text "Han ganado los mazos científicos."
-	line "¡La investigación no es en vano!"
-	line "¡He ganado a"
-	line "<RAMNAME>!"
+	text "¡Mi mazo científico ha ganado!"
+	line "¡La investigación da sus frutos!"
+	line "¡Hasta he ganado"
+	line "a <RAMNAME>!"
 	line "Bueno, no te desanimes"
 	line "y vuelve al Club Ciencia."
 	done
 
 Text1062:
-	text "¡Mirad, mirad, miraaad!"
-	line "¡Todo es del GR!"
-	line "¡Y Kurushima, el Maestro"
-	line "del Club Ciencia, también!"
+	text "¡Mira, mira, miraaa!"
+	line "¡Todo es del Team GR!"
+	line "Y nos hemos llevado a Kurushima,"
+	line "el Maestro del Club Ciencia."
 	line "¿Mmm?"
 	line "¿Y tú quién eres?"
-	line "¡Aaah, así que tú eres"
-	line "ese tal <RAMNAME>!"
+	line "¡Aaah! ¡He oído hablar de ti!"
+	line "¡Así que tú eres <RAMNAME>!"
 	line "¡A ver si eres"
 	line "tan fuerte como dicen!"
 	done
@@ -3247,11 +3245,11 @@ Text1071:
 	done
 
 Text1072:
-	text "Pues yo soy Yasuyuki,"
-	line "encargado de máquinas del Club."
-	line "Por desgracia, la máquina de mazos"
-	line "no funciona por culpa del GR."
-	line "De momento, tengo cartas escondidas."
+	text "Pues yo soy Yasuyuki, el encargado"
+	line "de máquinas del Club Ciencia."
+	line "Por culpa del Team GR, ahora no"
+	line "podemos usar la máquina de mazos."
+	line "Pero tenía unas cartas guardadas."
 	line "¿Jugamos un duelo?"
 	done
 
@@ -3281,17 +3279,17 @@ Text1076:
 	done
 
 Text1077:
-	text "Ya se ha ido GR2, ¿eh?"
-	line "Ahora podremos usar la máquina."
-	line "Aprovechando que estoy de buenas,"
-	line "¿jugamos un duelo?"
+	text "Se ha ido GR2, ¿eh?"
+	line "¡Ya podemos usar la máquina!"
+	line "Estoy de tan buen humor que..."
+	line "¿echamos un duelo?"
 	done
 
 Text1078:
-	text "Ya sabía que perdería."
-	line "Y sin máquina de mazos..."
-	line "Pero perder es perder,"
-	line "así que te doy un sobre."
+	text "Ya me olía que iba a perder."
+	line "Y encima no tengo la máquina..."
+	line "Pero perder es perder."
+	line "Toma un sobre de ampliación."
 	done
 
 Text1079:
@@ -3329,9 +3327,9 @@ Text107d:
 	done
 
 Text107e:
-	text "Kurushima ha vuelto, y los demás"
-	line "Maestros parecen estar bien."
-	line "De momento, menos mal, menos mal."
+	text "Kurushima ha vuelto y, al parecer,"
+	line "los demás Maestros están bien."
+	line "Menos mal, de verdad."
 	done
 
 Text107f:
@@ -3353,21 +3351,21 @@ Text1080:
 	done
 
 Text1081:
-	text "¡Dicen que <RAMNAME>...!"
-	line "¿Eh? ¿Que qué?"
+	text "¡Que ha sido <RAMNAME>!"
+	line "¿Cómo que el qué?"
 	line "¡Pues está claro!"
-	line "¡Ha vencido al GR!"
+	line "¡Ha vencido al Team GR!"
 	line "¡Y dicen que hasta ha ido"
 	line "a la isla GR!"
 	line "¡<RAMNAME> es increíble!"
-	line "Aunque nunca le he visto..."
+	line "Y eso que aún no nos conocemos..."
 	done
 
 Text1082:
-	text "¡Ya me he enterado! ¡Así que"
-	line "<RAMNAME> eras tú!"
-	line "¡Gracias, <RAMNAME>!"
-	line "Por recuperar las cartas."
+	text "¡Ya me he enterado! ¡Conque"
+	line "tú eres <RAMNAME>!"
+	line "¡Gracias por recuperar las cartas,"
+	line "<RAMNAME>!"
 	done
 
 Text1083:
@@ -3376,9 +3374,9 @@ Text1083:
 
 Text1084:
 	text "Estoy aquí para investigar"
-	line "la forma de luchar del GR."
-	line "Como tema de investigación"
-	line "es un problema muy interesante."
+	line "cómo lucha el Team GR."
+	line "Es un tema de estudio"
+	line "muy interesante."
 	done
 
 Text1085:
@@ -3392,31 +3390,29 @@ Text1086:
 	line "muchas cosas."
 	line "Tú también habrás aprendido"
 	line "mucho, <RAMNAME>, ¿verdad?"
-	line "Mmm, las cartas Pokémon"
-	line "son muy profundas..."
+	line "Mmm... Cuánto hay por descubrir"
+	line "en las cartas Pokémon..."
 	done
 
 Text1087:
 	text "”Sello el terrible mazo que trae"
-	line " desgracias junto con su dueño."
-	line " Rey del Team Great Rocket,"
-	line "          Bill Rich”"
+	line "desgracias junto con quien lo usa."
+	line "Rey del Team Great Rocket,"
+	line "Bill Rich”"
 	done
 
 TobichanWelcomeText:
-	text "¡Bienvenidos"
+	text "¡Te doy la bienvenida"
 	line "a la Fortaleza Sellada!"
 	done
 
 TobichanGhostMasterIntroductionText:
-	text "Somos los usuarios de"
-	line "unos mazos temidos."
-	line "Por eso nos sellaron"
-	line "en este lugar."
-	line "Si quieres conocer el poder"
-	line "de los mazos, juega con nosotros."
-	line "Si hablas con una estatua,"
-	line "podrás jugar un duelo."
+	text "Manejamos unos mazos muy temidos."
+	line "Por eso nos sellaron aquí."
+	line "Si quieres conocer su poder,"
+	line "rétanos a un duelo."
+	line "Para hacerlo, basta con"
+	line "hablar con una estatua."
 	line "Y ahora, elige"
 	line "a tu rival."
 	done
@@ -3436,20 +3432,21 @@ GhostMasterStatueInscriptionText:
 	text "Hay una estatua."
 	line "En el pedestal hay algo escrito:"
 	line "”Maestro Fantasma <RAMTEXT>"
-	line " <RAMTEXT>”"
+	line "<RAMTEXT>”"
 	done
 
 GhostMasterDuelPromptText:
-	text "¿Jugar un duelo contra <RAMTEXT>?"
+	text "¿Jugar contra <RAMTEXT>?"
 	done
 
 TobichanWantsToDuelText:
-	text "¿De todos los rivales,"
-	line "quieres jugar contra mí?"
-	line "¿Seguro que quieres?"
+	text "¿Quieres un duelo precisamente"
+	line "conmigo?"
+	line "¿De verdad quieres hacerlo?"
 	line "Entonces, a la mesa de duelo."
 	done
 
+SECTION "Text ES 4", ROMX, BANK[$84]
 TobichanDuelStartInitialText:
 	text "Pues juguemos el duelo"
 	line "con 6 cartas de Premio."
@@ -3467,23 +3464,22 @@ TobichanPlayerWon1Text:
 
 TobichanPlayerWon2Text:
 	text "Je, je, je... No está mal."
-	line "Ya espero el próximo duelo."
+	line "Ya tengo ganas del próximo duelo."
 	line "Volveremos a vernos,"
 	line "<RAMNAME>."
 	done
 
-SECTION "Text ES 4", ROMX, BANK[$84]
 TobichanPlayerLostText:
-	text "Por esto temen"
+	text "Por eso se temen tanto"
 	line "nuestros mazos."
-	line "No te preocupes por no"
-	line "poder ganar, <RAMNAME>."
-	line "Aunque es mejor que"
-	line "no vuelvas a jugar. Adiós."
+	line "No te preocupes por haber"
+	line "perdido, <RAMNAME>."
+	line "Aunque yo en tu lugar"
+	line "lo dejaría aquí. Adiós."
 	done
 
 StatueEverybodysFriendDeckName:
-	text "Mazo Todos Amigos"
+	text "Mazo Todos Somos Amigos"
 	done
 
 EijiWantsToDuelText:
@@ -3494,27 +3490,27 @@ EijiWantsToDuelText:
 EijiDuelStartInitialText:
 	text "Me llamo Eiji."
 	line "¡Encantado!"
-	line "¡Al duelo sin más!"
-	line "¡6 cartas de Premio!"
-	line "¡Mira el poder"
-	line "del mazo ”Todos Amigos”!"
+	line "¡Vamos al duelo!"
+	line "¡Con 6 cartas de Premio!"
+	line "¡Mira lo que puede hacer"
+	line "el mazo ”Todos Somos Amigos”!"
 	done
 
 EijiDuelStartRepeatText:
 	text "¿Quieres jugar contra mí?"
 	line "Por mí, vale."
-	line "¡Pues al duelo sin más!"
-	line "¡6 cartas de Premio!"
+	line "¡Pues vamos al duelo!"
+	line "¡Con 6 cartas de Premio!"
 	done
 
 EijiPlayerWon1Text:
-	text "¿Anda? ¿He perdido yo?"
-	line "Je, je. Te doy un sobre."
+	text "Anda, ¿he perdido yo?"
+	line "Je, je. Toma un sobre de ampliación."
 	done
 
 EijiPlayerWon2Text:
-	text "Si el mazo no sale bien,"
-	line "estas cosas pasan."
+	text "Cuando el mazo no funciona,"
+	line "pasan estas cosas."
 	line "Hasta luego."
 	done
 
@@ -3550,8 +3546,8 @@ MagicianDuelStartRepeatText:
 MagicianPlayerWon1Text:
 	text "Vaya, vaya, ganarme a mí..."
 	line "Tiene mérito."
-	line "Pues a quien ha ganado,"
-	line "un bonito regalo..."
+	line "Por su victoria, permítame"
+	line "ofrecerle un obsequio..."
 	done
 
 MagicianPlayerWon2Text:
@@ -3569,7 +3565,7 @@ MagicianPlayerLostText:
 	done
 
 StatueTrainerImprisonDeckName:
-	text "Mazo Sello de Entrenadores"
+	text "Mazo Bloqueo de Entrenador"
 	done
 
 ToshironWantsToDuelText:
@@ -3582,13 +3578,13 @@ ToshironDuelStartInitialText:
 	line "¡No pienso perder tan fácil!"
 	line "¡Venga! ¡6 cartas de Premio!"
 	line "¡Duelo con 6!"
-	line "¡No te arrepientas de enfrentarte"
-	line "al mazo ”Sello de Entrenadores”!"
+	line "¡A ver si luego te arrepientes"
+	line "del mazo ”Bloqueo de Entrenador”!"
 	done
 
 ToshironDuelStartRepeatText:
-	text "¡No te arrepientas de enfrentarte"
-	line "al mazo ”Sello de Entrenadores”!"
+	text "¡A ver si luego te arrepientes"
+	line "del mazo ”Bloqueo de Entrenador”!"
 	done
 
 ToshironPlayerWon1Text:
@@ -3605,9 +3601,9 @@ ToshironPlayerWon2Text:
 	done
 
 ToshironPlayerLostText:
-	text "¡Ja, ja! ¡Te lo dije:"
-	line "no te arrepientas!"
-	line "Bueno, mejor no vuelvas a jugar."
+	text "¡Ja, ja! ¡Ya te avisé de que"
+	line "podías arrepentirte!"
+	line "Bueno, mejor déjalo aquí."
 	line "¡Hala, hasta otra!"
 	done
 
@@ -3628,13 +3624,13 @@ PierrotDuelStartInitialText:
 	done
 
 PierrotDuelStartRepeatText:
-	text "¡Jueeeguemooos contra el mazo"
-	line "”Llamas Ardieeentes”!"
+	text "¡Juguemooos un dueeelooo"
+	line "con ”Llamas Ardieeentes”!"
 	done
 
 PierrotPlayerWon1Text:
 	text "¡Ujajajajajajá!"
-	line "¡Pierdo, pierdo, pierdo, pierdooo!"
+	line "¡Perdí, perdí, perdí, perdí, perdíí!"
 	done
 
 PierrotPlayerWon2Text:
@@ -3661,10 +3657,10 @@ AnnaWantsToDuelText:
 	done
 
 AnnaDuelStartInitialText:
-	text "Le atiende"
-	line "Anna."
-	line "De pedido, un duelo, ¿verdad?"
-	line "Serán 6 cartas de Premio."
+	text "¿Había pedido que le atienda Anna?"
+	line "¡Pues aquí estoooy!"
+	line "Ha pedido un duelo, ¿no?"
+	line "¡Serán 6 cartas de Premiooo!"
 	done
 
 AnnaDuelStartRepeatText:
@@ -3673,8 +3669,8 @@ AnnaDuelStartRepeatText:
 	done
 
 AnnaPlayerWon1Text:
-	text "Su cambio: un sobre de ampliación."
-	line "Aquí tiene."
+	text "De cambio, un sobre de"
+	line "ampliación. ¡Aquí tieneee!"
 	done
 
 AnnaPlayerWon2Text:
@@ -3703,8 +3699,8 @@ DeeDuelStartInitialText:
 	done
 
 DeeDuelStartRepeatText:
-	text "¡Mazo ”Gran Trueno”!"
-	line "¡Toma ya!"
+	text "¡Ahí te va mi mazo"
+	line "”Gran Trueno”!"
 	done
 
 DeePlayerWon1Text:
@@ -3713,9 +3709,9 @@ DeePlayerWon1Text:
 	done
 
 DeePlayerWon2Text:
-	text "¡Qué crack eres!"
+	text "¡Se te da bien!"
 	line "¡Echemos otro duelo algún día!"
-	line "Pues nada, ¡hasta luegui!"
+	line "Pues nada, ¡hasta luegooo!"
 	done
 
 DeePlayerLostText:
@@ -3735,7 +3731,7 @@ MasqueradeWantsToDuelText:
 
 MasqueradeDuelStartInitialText:
 	text "Mi nombre es Mascarada..."
-	line "... Seis serán las cartas de Premio."
+	line "... Seis cartas de Premio."
 	done
 
 MasqueradeDuelStartRepeatText:
@@ -3743,7 +3739,8 @@ MasqueradeDuelStartRepeatText:
 	done
 
 MasqueradePlayerWon1Text:
-	text "Al vencedor, un sobre..."
+	text "Por tu victoria, un sobre"
+	line "de ampliación..."
 	done
 
 MasqueradePlayerWon2Text:
@@ -3751,9 +3748,9 @@ MasqueradePlayerWon2Text:
 	done
 
 MasqueradePlayerLostText:
-	text "Somos los usuarios de"
+	text "Somos quienes manejan"
 	line "los mazos temidos."
-	line "La victoria es lo natural..."
+	line "La victoria era de esperar..."
 	line "Adiós, pues..."
 	done
 
@@ -3777,44 +3774,43 @@ YuiDuelStartInitialText:
 	done
 
 YuiDuelStartRepeatText:
-	text "”Diluvio Torrencial”:"
-	line "ese es el nombre de mi mazo."
-	line "No lo olvides. Y ahora,"
+	text "”Diluvio Torrencial”."
+	line "Así se llama mi mazo."
+	line "Acuérdate. Y ahora,"
 	line "duelo con 6 cartas de Premio."
 	done
 
 YuiPlayerWon1Text:
-	text "¿Será que, como hace tiempo,"
-	line "he perdido práctica?"
+	text "¿Habré perdido el toque"
+	line "de tanto tiempo sin jugar?"
 	done
 
 YuiPlayerWon2Text:
 	text "Gracias por jugar conmigo."
-	line "Volvamos a jugar."
+	line "¡A ver si repetimos!"
 	line "Adiós."
 	done
 
 YuiPlayerLostText:
-	text "Aunque me sellaran, parece"
-	line "que no he perdido nivel."
-	line "Pero nuestros mazos son"
-	line "muy puñeteros, no te preocupes."
-	line "Volvamos a jugar."
+	text "Parece que sigo en forma"
+	line "después de tanto tiempo sellada."
+	line "Nuestros mazos son puñeteros."
+	line "No te preocupes por perder."
+	line "¡A ver si repetimos!"
 	line "Adiós."
 	done
 
 Text10cc:
-	text "¡Qué te parece, Genzou!"
+	text "¿Qué te parece, Genzou?"
 	line "¡Ya no puedes plantarme cara!"
-	line "¡Parece que este club también"
-	line "lo dominaremos los del GR!"
+	line "¡Parece que el Team GR también"
+	line "se hará con este club!"
 	done
 
 Text10cd:
-	text "¡Aún no...!"
-	line "¡Yo, Genzou,"
-	line "no me hago llamar Maestro del"
-	line "Club Piedra por nada!"
+	text "Aún no... ¡Te recuerdo que soy"
+	line "Genzou, Maestro del Club Piedra!"
+	line "¡Y ese título me lo he ganado!"
 	done
 
 Text10ce:
@@ -3824,11 +3820,11 @@ Text10ce:
 
 Text10cf:
 	text "Aún estás muy verde."
-	line "¡Esto está decidido!"
+	line "¡Con esto se acabó!"
 	done
 
 Text10d0:
-	text "¡Ugh!"
+	text "¡Argh!"
 	line "¿Será posible...?"
 	done
 
@@ -3838,10 +3834,10 @@ Text10d1:
 	done
 
 Text10d2:
-	text "¡Tsk! Fracasé en dominar"
+	text "¡Tsk! Se me ha escapado"
 	line "el Club Piedra..."
-	line "Bueno, al menos me quedaré"
-	line "con el Club Batalla..."
+	line "Bah, me conformo con dominar"
+	line "el Club Batalla..."
 	done
 
 Text10d3:
@@ -4715,6 +4711,7 @@ Text1151:
 	line "pienso perder ni de broma!"
 	done
 
+SECTION "Text ES 5", ROMX, BANK[$85]
 Text1152:
 	text "Vaya, no quieres luchar."
 	line "Bueno, normal."
@@ -4739,7 +4736,6 @@ Text1155:
 	line "mil millones de años!"
 	done
 
-SECTION "Text ES 5", ROMX, BANK[$85]
 Text1156:
 	text "¿Por quééé? ¿Por qué?"
 	line "¿Cómo pierdo si soy superfuerte?"
@@ -5905,6 +5901,7 @@ Text11f9:
 	line "A partir de ahora, seré amable."
 	done
 
+SECTION "Text ES 6", ROMX, BANK[$86]
 Text11fa:
 	text "¿Eh? ¡<RAMNAME>! Tú venciste"
 	line "a los Grandes Maestros, ¿verdad?"
@@ -5938,7 +5935,6 @@ Text11fd:
 	line "Juguemos con 4 cartas de Premio."
 	done
 
-SECTION "Text ES 6", ROMX, BANK[$86]
 Text11fe:
 	text "Es una lástima."
 	line ""
@@ -7028,6 +7024,7 @@ Text128a:
 	line "Superrecup. de Energía."
 	done
 
+SECTION "Text ES 7", ROMX, BANK[$87]
 Text128b:
 	text "¡Seguro que tú puedes ganar!"
 	line "¡Lo dejo en tus manos!"
@@ -7071,7 +7068,6 @@ Text128f:
 	line "<RAMNAME>."
 	done
 
-SECTION "Text ES 7", ROMX, BANK[$87]
 GrassEnergyName:
 	text "Energía Planta"
 	done
