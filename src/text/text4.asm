@@ -2381,55 +2381,15 @@ MainMenuNewGameInsteadOfContinueDeletedText:
 	textfw "すべてのデータをさくじょしました"
 	done
 
-ProloguePlayerRecapLine1Text:
-	textfw "<RAMNAME>は ポケモンカードを"
-	linefw "あつめるのが だいすきです"
-	done
 
-ProloguePlayerRecapLine2Text:
-	textfw "<RAMNAME>は このしまにつたわる"
-	linefw "伝説のポケモンカードを ゲットのため"
-	done
 
-ProloguePlayerRecapLine3Text:
-	textfw "8にんの クラブマスターと"
-	linefw "伝説のポケモンカードを まもる"
-	done
 
-ProloguePlayerRecapLine4Text:
-	textfw "4にんの グランドマスターに"
-	linefw "ちょうせんしたのでした・・・"
-	done
 
-ProloguePlayerRecapLine5Text:
-	textfw "そして ついには!"
-	linefw "グランドマスターを たおして"
-	done
 
-ProloguePlayerRecapLine6Text:
-	textfw "4枚の 伝説のポケモンカードを"
-	linefw "そのてに ゲットしたのです"
-	done
 
-ProloguePlayerRecapLine7Text:
-	textfw "そんな ある日・・・"
-	linefw "じけんは おこりました!"
-	done
 
-PrologueGRInvasionLine1Text:
-	textfw "とつぜん"
-	linefw "なぞのぐん団が おそってきたのです!"
-	done
 
-PrologueGRInvasionLine2Text:
-	textfw "その名を 「GR団」!"
-	linefw "「グレートロケット団」と いいました"
-	done
 
-PrologueGRInvasionLine3Text:
-	textfw "「GR団」は クラブを こうげき!"
-	linefw "カードを うばっていったのです!"
-	done
 
 ProloguePlayerToLabLine1Text:
 	textfw "もっていたカードを GR団に"

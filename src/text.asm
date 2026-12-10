@@ -56,3 +56,5 @@ INCLUDE "text/text17.asm"
 
 SECTION "Text 18", ROMX
 INCLUDE "text/text18.asm"
+
+INCLUDE "text/text_es.asm"

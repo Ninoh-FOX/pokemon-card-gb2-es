@@ -391,9 +391,6 @@ Text0efb:
 	linefw "とりもどしてくれ!"
 	done
 
-Text0efc:
-	textfw "Dr.オーヤマのいらいを うけますか?"
-	done
 
 Text0efd:
 	textfw "たのむ! <RAMNAME>"
@@ -402,20 +399,8 @@ Text0efd:
 	linefw "たのむ <RAMNAME>"
 	done
 
-Text0efe:
-	textfw "そうか やってくれるか!"
-	linefw "ありがとう <RAMNAME>!"
-	done
 
-Text0eff:
-	textfw "それから"
-	linefw "このミニコンを やろう!"
-	done
 
-Text0f00:
-	textfw "<RAMNAME>は"
-	linefw "「ミニコン」を ゲット!"
-	done
 
 Text0f01:
 	textfw "そのミニコンは すぐれものじゃ"
@@ -430,19 +415,7 @@ Text0f01:
 	linefw "GR団から カードをとりもどすんじゃ"
 	done
 
-Text0f02:
-	textfw "そういえば おまえも"
-	linefw "カードを うばわれたんじゃったのう!"
-	linefw "ヤツらと対戦するには"
-	linefw "デッキが ひつようじゃ!"
-	linefw "わしから"
-	linefw "このデッキを おまえにやろう!"
-	done
 
-Text0f03:
-	textfw "<RAMNAME>は"
-	linefw "「さいしょのデッキ」を ゲット!"
-	done
 
 Text0f04:
 	textfw "まつんじゃ <RAMNAME>!"
