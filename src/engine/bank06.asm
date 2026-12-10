@@ -5677,7 +5677,7 @@ InputName:
 	jr z, .remove_last_char
 	call SelectKeyboardItem
 	jr nc, .loop
-	call FinalizeInputName
+	call FinalizeInputName_ES
 	ret
 
 .remove_last_char
@@ -5719,25 +5719,79 @@ InitializeInputName:
 	ld hl, wNamingScreenBuffer
 	farcall ClearNBytesFromHL
 
+	; es: solo se edita un nombre [TX_HALFWIDTH, glifos de un byte..., TX_END] con el
+	; terminador en el índice máximo o antes. [TX_END] y [TX_HALFWIDTH, TX_END] = vacío.
+	; cualquier otro nombre no vacío (ancho completo, mixto) se abre vacío y se conserva
+	; si se pulsa «Fin» sin escribir (wNamingScreenKeepOriginal_ES).
+	xor a
+	ld [wNamingScreenBufferLength], a
+	ld [wNamingScreenKeepOriginal_ES], a
 	ld a, [de]
-	cp TX_HALFWIDTH ; es: solo se conserva un nombre ya en medio ancho
-	jr nz, .get_length
+	or a ; TX_END
+	ret z
+	cp TX_HALFWIDTH
+	jr nz, .invalid
 	ld hl, wNamingScreenBuffer
-	ld a, [wNamingScreenBufferMaxLength]
-	ld b, a
-	inc b
-.loop
-	ld a, [de]
-	inc de
 	ld [hli], a
-	dec b
-	jr nz, .loop
-.get_length
-	ld hl, wNamingScreenBuffer
-	call GetTextLengthInTiles
+	inc de
+	ld c, 1 ; bytes copiados, con la marca
+.copy_loop
+	ld a, [de]
+	or a ; TX_END
+	jr z, .got_length
+	cp ' '
+	jr c, .invalid ; código de control: nombre mixto
+	ld b, a
+	ld a, [wNamingScreenBufferMaxLength]
+	cp c
+	jr z, .invalid ; no cabe el terminador
+	ld [hl], b
+	inc hl
+	inc de
+	inc c
+	jr .copy_loop
+.got_length
 	ld a, c
+	cp 2
+	jr c, .empty ; solo la marca
 	ld [wNamingScreenBufferLength], a
 	ret
+.invalid
+	ld a, TRUE
+	ld [wNamingScreenKeepOriginal_ES], a
+.empty
+	; el búfer estaba a cero; basta con borrar lo copiado
+	ld hl, wNamingScreenBuffer
+	ld b, NAMING_SCREEN_BUFFER_LENGTH
+	xor a
+.clear_loop
+	ld [hli], a
+	dec b
+	jr nz, .clear_loop
+	ret
+
+; es: confirmación de la entrada de una línea. Si se conserva el nombre previo no se
+; escribe nada; si no, se rellena con TX_END hasta el índice máximo (bytes deterministas
+; para Card Pop) y se copian máximo + 1 bytes al destino.
+FinalizeInputName_ES:
+	ld a, [wNamingScreenKeepOriginal_ES]
+	or a
+	ret nz
+	ld a, [wNamingScreenBufferLength]
+	ld c, a
+	ld b, $00
+	ld hl, wNamingScreenBuffer
+	add hl, bc
+	ld a, [wNamingScreenBufferMaxLength]
+	sub c
+	inc a
+	ld b, a
+	xor a ; TX_END
+.pad_loop
+	ld [hli], a
+	dec b
+	jr nz, .pad_loop
+;	fallthrough
 
 FinalizeInputName:
 	ld hl, wNamingScreenDestPointer
@@ -5750,7 +5804,13 @@ FinalizeInputName:
 	ld a, [wNamingScreenBufferMaxLength]
 	ld b, a
 	inc b
-	jr InitializeInputName.loop
+.loop
+	ld a, [de]
+	inc de
+	ld [hli], a
+	dec b
+	jr nz, .loop
+	ret
 
 ; draws textbox around keyboard,
 ; the naming question and the actual
@@ -5787,37 +5847,13 @@ UpdateNamingScreenUI:
 	ret
 
 .end_text
-	textitem 16, 16, EndText
+	textitem 16, 16, EndOptionText_ES
 	textitems_end
 
 .es_options
 	textitem  2, 16, UppercaseOptionText
 	textitem  7, 16, LowercaseOptionText
-	textitem 12, 16, HiraganaOptionText ; es: «Borrar»
-	textitems_end
-
-.switches_from_hiragana
-	textitem  2, 16, KatakanaOptionText
-	textitem  7, 16, UppercaseOptionText
-	textitem 12, 16, LowercaseOptionText
-	textitems_end
-
-.switches_from_katakana
-	textitem  2, 16, HiraganaOptionText
-	textitem  7, 16, UppercaseOptionText
-	textitem 12, 16, LowercaseOptionText
-	textitems_end
-
-.switches_from_uppercase
-	textitem  2, 16, HiraganaOptionText
-	textitem  7, 16, KatakanaOptionText
-	textitem 12, 16, LowercaseOptionText
-	textitems_end
-
-.switches_from_lowercase
-	textitem  2, 16, HiraganaOptionText
-	textitem  7, 16, KatakanaOptionText
-	textitem 12, 16, UppercaseOptionText
+	textitem 12, 16, DeleteOptionText_ES
 	textitems_end
 
 DrawTextboxForKeyboard:
@@ -5826,35 +5862,50 @@ DrawTextboxForKeyboard:
 	call DrawRegularTextBox
 	ret
 
+; es: dibuja [TX_HALFWIDTH, letras..., "_"..., TX_END] con máximo - 1 posiciones
+; (11 para el jugador, 19 para la baraja) en una sola pasada de medio ancho.
 ProcessTextWithUnderbar:
 	ld hl, wNamingScreenNamePosition
 	ld d, [hl]
 	inc hl
 	ld e, [hl]
-	push de
 	call InitTextPrinting
+	ld de, wNamingScreenUnderbarBuffer_ES
+	ld a, TX_HALFWIDTH
+	ld [de], a
+	inc de
 	ld a, [wNamingScreenBufferMaxLength]
-	ld e, a
-	ld a, $14
-	sub e
-	inc a
-	ld e, a ; = $14 - wNamingScreenBufferMaxLength + 1
-	ld d, $00
-	ld hl, .underbar_chars
-	add hl, de
-	call ProcessText
-	pop de
-	call InitTextPrinting
-	ld hl, wNamingScreenBuffer
+	dec a
+	ld b, a ; posiciones
+	ld a, [wNamingScreenBufferLength]
+	or a
+	jr z, .underbars
+	dec a
+	ld c, a ; letras
+	ld hl, wNamingScreenBuffer + 1
+.copy_letters
+	ld a, [hli]
+	ld [de], a
+	inc de
+	dec b
+	dec c
+	jr nz, .copy_letters
+.underbars
+	ld a, b
+	or a
+	jr z, .terminate
+	ld a, '_'
+.underbar_loop
+	ld [de], a
+	inc de
+	dec b
+	jr nz, .underbar_loop
+.terminate
+	xor a ; TX_END
+	ld [de], a
+	ld hl, wNamingScreenUnderbarBuffer_ES
 	call ProcessText
 	ret
-
-.underbar_chars
-PUSHC fullwidth
-	db CHARVAL("_", 1)
-POPC
-	textfw "__________"
-	done
 
 HandleNamingScreenInput:
 .start
@@ -6239,6 +6290,8 @@ SelectKeyboardItem:
 	jr z, .got_char
 	ld e, [hl]
 .got_char
+	xor a
+	ld [wNamingScreenKeepOriginal_ES], a
 	ld hl, wNamingScreenBufferLength
 	ld a, [hl]
 	or a

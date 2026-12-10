@@ -1623,8 +1623,16 @@ DeckText:
 	done
 
 
+HiraganaOptionText:
+	textfw "ひらがな"
+	done
+
 KatakanaOptionText:
 	textfw "カタカナ"
+	done
+
+EndText:
+	textfw "おわる"
 	done
 
 

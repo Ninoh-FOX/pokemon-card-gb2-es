@@ -1525,10 +1525,4 @@ DryUpCheckText:
 	linefw "「水」エネルギーを はがす"
 	done
 
-FossilizeCheckText:
-	textfw "「おもて」なら 「なにかの化石」から"
-	linefw "進化した進化カードを 手札にもどせる"
-	linefw ""
-	done
-
 	ds $e

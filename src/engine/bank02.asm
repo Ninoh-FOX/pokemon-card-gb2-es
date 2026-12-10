@@ -2725,47 +2725,45 @@ InputCurDeckName:
 	ret
 
 ; handles the naming of unnamed decks
-; inputs as the deck name "<player name> no XXX"
-; where XXX is the current unnamed deck counter
+; es: nombre íntegramente en medio ancho, "<nombre del jugador> NNN"
+; (o "Baraja NNN" si el nombre del jugador no es de medio ancho válido),
+; donde NNN es el contador de barajas sin nombre
 .UnnamedDeck
-	ld hl, sUnnamedDeckCounter
 	call EnableSRAM
-	ld e, [hl]
-	inc hl
-	ld d, [hl]
-	push de
 	ld de, wCurDeckName
-	call CopyPlayerName
-	ld h, d
-	ld l, e
-	pop de
-
-	ld [hl], TX_HIRAGANA
-	inc hl
-	ldfw [hl], "の"
-	inc hl
-
-	push hl
-	ld h, d
-	ld l, e
+	call CopyHalfWidthPlayerName_ES
+	jr nc, .got_prefix
+	ld hl, UnnamedDeckDefaultPrefix_ES
+	ld de, wCurDeckName
+.copy_default_prefix
+	ld a, [hli]
+	or a ; TX_END
+	jr z, .got_prefix
+	ld [de], a
+	inc de
+	jr .copy_default_prefix
+.got_prefix
+	ld a, ' '
+	ld [de], a
+	inc de
+	push de
+	ld hl, sUnnamedDeckCounter
+	ld a, [hli]
+	ld h, [hl]
+	ld l, a
 	call UnnamedDeckCounterToTxSymbol
 	call DisableSRAM
-	pop hl
-
-	ld a, [wTempUnnamedDeckCounter]
-	ld [hl], TX_SYMBOL
-	inc hl
-	ld [hli], a
-	ld a, [wTempUnnamedDeckCounter + 1]
-	ld [hl], TX_SYMBOL
-	inc hl
-	ld [hli], a
-	ld a, [wTempUnnamedDeckCounter + 2]
-	ld [hl], TX_SYMBOL
-	inc hl
-	ld [hli], a
-	xor a
-	ld [hl], a
+	pop de
+	ld hl, wTempUnnamedDeckCounter
+	ld b, 3
+.copy_digits
+	ld a, [hli]
+	ld [de], a
+	inc de
+	dec b
+	jr nz, .copy_digits
+	xor a ; TX_END
+	ld [de], a
 
 ; increment the unnamed deck counter
 	ld hl, sUnnamedDeckCounter
@@ -2872,7 +2870,7 @@ UnnamedDeckCounterToTxSymbol:
 	ret
 
 .get_digit
-	ld a, SYM_0 - 1
+	ld a, '0' - 1 ; es: dígitos de medio ancho
 .subtract_loop
 	inc a
 	add hl, bc
@@ -2889,6 +2887,41 @@ UnnamedDeckCounterToTxSymbol:
 
 CancelDeckSelectionSubMenu:
 	ret
+
+; es: copia sPlayerName a de si es [TX_HALFWIDTH, 1-11 glifos de un byte, TX_END];
+; si no, devuelve carry. SRAM ya habilitada. Avanza de hasta el final de lo copiado.
+CopyHalfWidthPlayerName_ES:
+	ld hl, sPlayerName
+	ld a, [hli]
+	cp TX_HALFWIDTH
+	jr nz, .invalid
+	ld [de], a
+	inc de
+	ld c, 0 ; letras
+.loop
+	ld a, [hli]
+	or a ; TX_END
+	jr z, .end
+	cp ' '
+	jr c, .invalid ; código de control
+	ld [de], a
+	inc de
+	inc c
+	ld a, c
+	cp MAX_PLAYER_NAME_LENGTH
+	jr nz, .loop
+.invalid
+	scf
+	ret
+.end
+	ld a, c
+	or a
+	jr z, .invalid
+	ret ; nc
+
+UnnamedDeckDefaultPrefix_ES:
+	text "Baraja"
+	done
 
 DeckSelectScreenTextItems:
 	textitem  2, 14, ModifyDeckText
@@ -3414,19 +3447,43 @@ AppendDeckName:
 
 	push de
 	; append the text from hl
+	; es: copia acotada a los DECK_NAME_SIZE bytes del campo, con terminador
 	ld de, wDefaultText
-	call CopyListFromHLToDEInSRAM
+	ld b, DECK_NAME_SIZE
+	call EnableSRAM
+	call CopyBBytesFromHLToDE_Bank02
+	call DisableSRAM
+	xor a ; TX_END
+	ld [de], a
 
 	; get string length (up to DECK_NAME_SIZE_WO_SUFFIX)
 	ld hl, wDefaultText
 	ld a, [hl]
 	cp TX_HALFWIDTH
 	jr z, .halfwidth
-	call GetTextLengthInTiles
+	; es: c = bytes del nombre, como mucho DECK_NAME_SIZE_WO_SUFFIX, cortando entre
+	; caracteres completos ($01-$05 = TX_FULLWIDTH1-4 / TX_SYMBOL + dato: 2 bytes)
+	ld c, 0
+.fw_len_loop
+	ld a, [hl]
+	or a ; TX_END
+	jr z, .got_len
+	ld b, 1
+	cp TX_SYMBOL + 1
+	jr nc, .fw_got_char_size
+	inc b
+.fw_got_char_size
 	ld a, c
-	cp DECK_NAME_SIZE_WO_SUFFIX
-	jr c, .got_len
-	ld c, DECK_NAME_SIZE_WO_SUFFIX
+	add b
+	cp DECK_NAME_SIZE_WO_SUFFIX + 1
+	jr nc, .got_len
+	ld c, a
+	ld a, l
+	add b
+	ld l, a
+	jr nc, .fw_len_loop
+	inc h
+	jr .fw_len_loop
 .got_len
 	ld b, $0
 	ld hl, wDefaultText
@@ -3434,11 +3491,24 @@ AppendDeckName:
 	ld d, h
 	ld e, l
 	; append "deck" starting from the given length
+	push bc
 	ld hl, .text_start
-	ld b, .text_end - .text_start
+	ld b, .suffix_end - .text_start
 	call CopyBBytesFromHLToDE_Bank02
+	pop bc
+	; es: pares <SPACE> completos hasta el primer límite de carácter desde el
+	; índice 26 (como el TX_END fijo original): (21 - c) / 2 pares
+	ld a, DECK_NAME_SIZE_WO_SUFFIX + 1
+	sub c
+	srl a
+	add a
+	jr z, .fw_terminate
+	ld b, a
+	ld hl, .suffix_end
+	call CopyBBytesFromHLToDE_Bank02
+.fw_terminate
 	xor a ; TX_END
-	ld [wDefaultText + DECK_NAME_SIZE + 2], a
+	ld [de], a
 	pop de
 	ld hl, wDefaultText
 	call InitTextPrinting
@@ -3447,28 +3517,41 @@ AppendDeckName:
 	ret
 
 .halfwidth
-	call GetTextLengthInTiles
+	; es: [TX_HALFWIDTH, letras..., TX_END] (hasta 19 letras = 10 casillas desde x=5);
+	; se rellena con espacios hasta 20 medias casillas, se añade el sufijo (3 casillas,
+	; hasta x=17) y se termina tras lo copiado.
+	; c = bytes hasta el primer TX_END o código de control (un nombre mixto de una
+	; compilación de prueba se corta ahí y sigue en medio ancho), como mucho 20
+	ld hl, wDefaultText + 1
+	ld c, 1
+.hw_len_loop
+	ld a, [hli]
+	cp ' '
+	jr c, .hw_got_len ; TX_END o código de control
+	inc c
 	ld a, c
-	cp DECK_NAME_SIZE_WO_SUFFIX + 1
-	jr c, .asm_955d
-	ld c, DECK_NAME_SIZE_WO_SUFFIX + 1
-.asm_955d
+	cp DECK_NAME_SIZE_WO_SUFFIX
+	jr nz, .hw_len_loop
+.hw_got_len
 	ld b, $00
 	ld hl, wDefaultText
 	add hl, bc
 	ld d, h
 	ld e, l
+	ld a, DECK_NAME_SIZE_WO_SUFFIX + 1
+	sub c
+	ld b, a ; espacios hasta 20 medias casillas
+	ld a, ' '
+.hw_pad_loop
+	ld [de], a
+	inc de
+	dec b
+	jr nz, .hw_pad_loop
 	ld hl, .text_start
-	ld b, .text_end - .text_start + 1
+	ld b, .suffix_end - .text_start
 	call CopyBBytesFromHLToDE_Bank02
-	ld hl, wDefaultText + (.text_end - .text_start + 1)
-	ld a, [hl]
-	or a
-	jr nz, .asm_9575
-	dec hl
-.asm_9575
-	xor a
-	ld [hl], a
+	xor a ; TX_END
+	ld [de], a
 	pop de
 	ld hl, wDefaultText
 	call InitTextPrinting
@@ -3480,6 +3563,7 @@ AppendDeckName:
 	katakana "デ"
 	katakana "ッ"
 	katakana "キ"
+.suffix_end
 REPT 10
 	db "<SPACE>"
 ENDR

@@ -2294,7 +2294,19 @@ wNumCardListEntries:: ; d396
 	ds $1
 
 wNamingScreenBuffer:: ; d397
+UNION
 	ds MULTILINE_INPUT_SCREEN_BUFFER_LENGTH
+NEXTU
+	; es: la entrada de una línea usa como mucho NAMING_SCREEN_BUFFER_LENGTH bytes;
+	; el resto del búfer multilínea se aprovecha para el editor de medio ancho.
+	ds 32
+; nombre + guiones bajos que se imprimen de una vez (marca + 19 posiciones + TX_END)
+wNamingScreenUnderbarBuffer_ES::
+	ds 24
+; TRUE si el nombre previo no se puede editar en medio ancho y se conserva al pulsar «Fin» sin escribir
+wNamingScreenKeepOriginal_ES::
+	ds 1
+ENDU
 
 wNamingScreenBufferLength:: ; d3e1
 	ds $1

@@ -23,11 +23,11 @@ LowercaseOptionText:
 	text "minús"
 	done
 
-HiraganaOptionText: ; es: reutilizado como «Borrar»
+DeleteOptionText_ES:
 	text "Borrar"
 	done
 
-EndText:
+EndOptionText_ES:
 	text "Fin"
 	done
 
@@ -47,4 +47,11 @@ LowercaseKeyboardText:
 	line "á   é   í   ó   ú   ü   .   ,   -"
 	line "0   1   2   3   4   5   6   7   8"
 	line "9   !   ?   ¡   ¿   &   '   /    "
+	done
+
+; es: movido desde text1.asm para dejar sitio a la tabla de textos
+FossilizeCheckText:
+	textfw "「おもて」なら 「なにかの化石」から"
+	linefw "進化した進化カードを 手札にもどせる"
+	linefw ""
 	done

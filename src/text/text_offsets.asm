@@ -6460,3 +6460,5 @@ SECTION "Text Offsets 2", ROMX
 	textpointer HereComesTeamRocketDescription                        ; 0x1929
 	textpointer TheRocketsTrapName                                    ; 0x192a
 	textpointer TheRocketsTrapDescription                             ; 0x192b
+	textpointer DeleteOptionText_ES                                   ; 0x192c
+	textpointer EndOptionText_ES                                      ; 0x192d
