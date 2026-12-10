@@ -51,19 +51,1919 @@ PrologueGRInvasionLine3Text:
 	line "y les robó las cartas!"
 	done
 
-IshiharaWantsToTrade6InitialText:
+Text0dc8:
+	text "¡Te doy un Venusaur <Lv>67 raro,"
+	line "con otra ilustración!"
+	line "¿Me lo cambias por tu"
+	line "Venusaur Oscuro <Lv>37?"
+	done
+
+Text0dc9:
+	text "Y eso que es una carta rara..."
+	line "Qué desperdicio."
+	done
+
+Text0dca:
+	text "¡Anda! Si no tienes ningún"
+	line "Venusaur Oscuro <Lv>37."
+	line "¡Consigue la carta primero"
+	line "y luego la cambiamos!"
+	done
+
+Text0dcb:
+	text "¡No! Tus Venusaur Oscuro <Lv>37"
+	line "están todos en tus mazos."
+	line "¡Los del GR cuidamos los mazos!"
+	line "¡No te dejaré deshacerlo!"
+	line "Si no estuviera en un mazo,"
+	line "sí que lo querría."
+	done
+
+Text0dcc:
+	text "¡Venga! Hagamos el cambio."
+	done
+
+Text0dcd:
+	text "¡Eh!"
+	line "¡La ilustración es diferente!"
+	done
+
+Text0dce:
+	text "¡Ah, eres tú! Gracias por"
+	line "cambiarme la carta."
+	line "Por cierto, ¿te has enterado?"
+	line "Te lo cuento solo a ti..."
+	line "Dicen que alguien llamado"
+	line "<RAMNAME> ha venido a la isla."
+	line "Dicen que roba cartas,"
+	line "así que ten cuidado tú también."
+	done
+
+Text0dcf:
+	text "Así que <RAMNAME>"
+	line "eras tú."
+	line "Y encima venías a recuperar"
+	line "cartas para tus amigos..."
+	line "<RAMNAME>... ¡eres"
+	line "lo más! ¡Qué guay!"
+	line "¡Me enorgullece haber"
+	line "cambiado cartas contigo!"
+	done
+
+Text0dd0:
+	text "¡La gente de la otra isla"
+	line "no tiene ni idea!"
+	line "¡Se limitan a venerar cartas"
+	line "como si fueran leyendas!"
+	line "¡Las cartas hay que meterlas"
+	line "en el mazo y usarlas!"
+	done
+
+Text0dd1:
+	text "Aún hoy no creo"
+	line "que yo estuviera equivocado."
+	line "¡Lo único malo fue"
+	line "robar las cartas!"
+	done
+
+Text0dd2:
+	text "He venido a ver a Midori,"
+	line "pero dice que está ocupada."
+	line "Dice que tiene que luchar"
+	line "contra alguien llamado <RAMNAME>."
+	line "Qué aburrimiento..."
+	done
+
+Text0dd3:
+	text "Como tiene trabajo del GR,"
+	line "no puedo jugar con Midori."
+	line "Qué aburrimiento..."
+	done
+
+Text0dd4:
+	text "¡Escucha, escucha!"
+	line "¿Conoces la Fortaleza Sellada?"
+	line "¡Es horrible! ¡Juegan con mazos"
+	line "que son una barbaridad!"
+	line "¡No pienso volver nunca más!"
+	done
+
+Text0dd5:
+	text "Por fin has llegado hasta aquí."
+	line "¡Te esperaba, <RAMNAME>!"
+	line "¡Soy Yuta!"
+	line "Pero mi otro nombre es..."
+	done
+
+Text0dd6:
+	text "¡GR1!"
+	line "¡Esta vez no pienso perder!"
+	line "Si pierdo aquí, quedaré fatal"
+	line "ante el Rey del GR."
+	done
+
+Text0dd7:
+	text "¡Venga, en guardia,"
+	line "<RAMNAME>!"
+	done
+
+Text0dd8:
+	text "¡Por el honor del GR Planta,"
+	line "esta vez no perderé!"
+	line "¡Venga, en guardia,"
+	line "<RAMNAME>!"
+	done
+
+Text0dd9:
+	text "¿Jugar un duelo contra Yuta?"
+	done
+
+Text0dda:
+	text "¡Con 4 cartas de Premio!"
+	line ""
+	line "¡Te demostraré lo fuerte"
+	line "que es mi verdadero mazo!"
+	done
+
+Text0ddb:
+	text "¿Qué? ¿Que no quieres jugar"
+	line "conmigo, <RAMNAME>?"
+	line "¡No pienso renunciar"
+	line "a un duelo contigo!"
+	done
+
+Text0ddc:
+	text "<RAMNAME>..."
+	line "¡Ahora sí que me apetece jugar!"
+	done
+
+Text0ddd:
+	text "¡Con 4 cartas de Premio!"
+	line "¡Allá voy, <RAMNAME>!"
+	done
+
+Text0dde:
+	text "En realidad yo tampoco"
+	line "quiero jugar."
+	line "Si ninguno de los dos quiere,"
+	line "mejor lo dejamos."
+	line "Hasta otra, <RAMNAME>."
+	done
+
+Text0ddf:
+	text "¡Maldita sea! ¡Otra derrota!"
+	line "¡Tsk! Toma, llévate esto."
+	done
+
+Text0de0:
+	text "Uf... Ya solo me salen"
+	line "suspiros..."
+	done
+
+Text0de1:
+	text "Je, je, je... ¡He ganado yo!"
+	line ""
+	line "¡Ven cuando quieras, <RAMNAME>!"
+	line "¡Te daré la revancha!"
+	done
+
+Text0de2:
+	text "¡Ay! ¿He vuelto a perder?"
+	line "El sobre es tuyo."
+	done
+
+Text0de3:
+	text "Si manejas tan bien el mazo,"
+	line "quizá podrías entrar en el GR."
+	line "Pero no creas que vas a ganar"
+	line "siempre, <RAMNAME>."
+	done
+
+Text0de4:
+	text "Je... He ganado yo."
+	line "Bueno, es lo que hay."
+	line "Seré tu rival cuando quieras,"
+	line "así que vuelve."
+	done
+
+Text0de5:
+	text "¿Qué haces?"
+	line "Eso no se abre."
+	line "Tienes que ganarme a mí primero."
+	done
+
+Text0de6:
+	text "En fin, suspirar"
+	line "no sirve de nada."
+	line "Una derrota es una derrota."
+	line "Te abriré la puerta."
+	done
+
+Text0de7:
+	text "¡Ábrete!"
+	done
+
+Text0de8:
+	text "¡Venga, largo de aquí!"
+	line ""
+	line "En la sala siguiente"
+	line "te espera Miyuki."
+	line "¡Miyuki es mucho más"
+	line "fuerte que yo!"
+	line "¡Ve y que te machaque!"
+	done
+
+GRChallengeMachineStaff50WinStreakRewards1Text:
+	text "¡Enhorabuena!"
+	line "¡Has logrado 50 victorias seguidas!"
+	line "Te doy una moneda de recuerdo."
+	line ""
+	line "Es la mía, así que"
+	line "cuídala bien."
+	done
+
+GRChallengeMachineStaff50WinStreakRewards2Text:
+	text "¡Enhorabuena por las 50 seguidas!"
+	line ""
+	line "¡Sigue alargando"
+	line "tu racha de victorias!"
+	done
+
+GRCupClerkCup1ActiveText:
+	text "Ahora mismo se celebra"
+	line "la Copa GR."
+	line "Si ganas a tres rivales,"
+	line "¡te regalamos una carta genial!"
+	line "La carta es..."
+	line "¡Persian Oscuro <Lv>28!"
+	line "¡Duelos de 4 cartas de Premio!"
+	line "¡A una sola partida!"
+	line "¿Te atreves con"
+	line "este duelo tan emocionante?"
+	done
+
+GRCupClerkCup2ActiveText:
+	text "¡Ahora mismo se celebra"
+	line "la Copa GR!"
+	line "¡Gana a tres miembros del GR"
+	line "y llévate Ordenador de Masaki!"
+	line "¡Duelos de 4 cartas de Premio!"
+	line "¡A una sola partida!"
+	line "¡Duelos llenos de emoción!"
+	line "La inscripción es aquí."
+	line "¿Quieres ser"
+	line "aspirante tú también?"
+	done
+
+GRCupClerkCup3ActiveText:
+	text "Ahora mismo se celebra"
+	line "el torneo oficial del Rey del GR,"
+	line "el señor Bill Rich:"
+	line "la Copa del Rey del GR."
+	line "Si ganas, te regalamos"
+	line "una carta estupenda."
+	line "Esta vez, la carta de premio es..."
+	line "¡<RAMTEXT>!"
+	line "Si no ganas 3 veces seguidas,"
+	line "no te llevas la carta."
+	line "La inscripción de"
+	line "aspirantes es aquí."
+	line "¿Quieres ser"
+	line "aspirante tú también?"
+	done
+
+GRCupClerkCup1PlayerWonText:
+	text "Quien ya ha superado el reto"
+	line "no puede volver a participar."
+	line "Espera hasta la próxima"
+	line "Copa GR para participar."
+	done
+
+GRCupClerkCup2PlayerWonText:
+	text "Quien ya ha superado el reto"
+	line "no puede volver a participar."
+	done
+
+GRCupClerkCup3PlayerWonText:
+	text "Quien ya ha superado el reto"
+	line "no puede participar: es la ley."
+	line "Espera hasta la próxima"
+	line "Copa del Rey para participar."
+	done
+
+GRCupClerkPlayerLostText:
+	text "Quien ya ha participado"
+	line "no puede volver por un tiempo."
+	line "Dentro de un rato,"
+	line "vuelve por aquí."
+	done
+
+GRCupClerkEnterPromptText:
+	text "¿Quieres participar?"
+	done
+
+GRCupClerkEnterAcceptedText:
+	text "Pues adelante,"
+	line "sube al escenario."
+	done
+
+GRCupClerkEnterDeclinedText:
+	text "Vaya, qué pena."
+	line "Vuelve cuando quieras."
+	done
+
+GRCupClerkRightNoEntryText:
+	text "Aquí no inscribimos"
+	line "aspirantes."
+	line "Habla con la persona"
+	line "de tu izquierda."
+	done
+
+GRChallengeMachineStaffUnderConstructionInitialText:
+	text "¿Eh? ¿Que qué hago"
+	line "yo aquí?"
+	line "Un trabajo que me han encargado."
+	line "Así que no me mo-les-tes."
+	done
+
+GRChallengeMachineStaffUnderConstructionRepeatText:
+	text "Aquí voy a instalar"
+	line "una máquina estupenda."
+	line "Ahora estoy pensando"
+	line "dónde ponerla."
+	done
+
+GRChallengeMachineStaffWelcomeText:
+	text "Es la Challenge Machine del GR."
+	line "No es como la otra: pruébala."
+	line "Si ganas 50 seguidas,"
+	line "te doy una moneda rara."
+	done
+
+GRChallengeMachineStaffWelcome50WinStreakDoneText:
+	text "¡Holaaa!"
+	line "¿Qué tal te va?"
+	line "Tengo ganas de ver hasta dónde"
+	line "llega tu racha de victorias."
+	line "¡Ánimo con el reto!"
+	done
+
+CupHostGRCup1IntroText:
+	text "¡La cosa se calienta en"
+	line "la emocionante Copa GR!"
+	line "Ahora mismo sigue invicto"
+	line "<RAMTEXT>."
+	line "¡Recibimos al siguiente aspirante!"
+	line "El rival es..."
+	done
+
+CupHostGRCup1Round1ChallengerText:
+	text "¡Sube al escenario <RAMNAME>,"
+	line "quien lucha contra el GR!"
+	done
+
+CupHostGRCup1Round1DuelStartText:
+	text "¿Todo listo?"
+	line "¡4 cartas de Premio!"
+	line "¡Venga!"
+	line "¡Empieza el duelo!"
+	done
+
+CupHostGRCup2IntroText:
+	text "¡La Copa GR, escenario"
+	line "de duelos feroces!"
+	line "Ahora mismo sigue invicto"
+	line "<RAMTEXT>."
+	line "¡Recibimos al siguiente aspirante!"
+	line "El rival es..."
+	done
+
+CupHostGRCup2Round1ChallengerText:
+	text "¡Sube al escenario <RAMNAME>,"
+	line "quien lucha contra el GR!"
+	done
+
+CupHostGRCup3IntroText:
+	text "¡El torneo del Rey del GR,"
+	line "el señor Bill Rich: la Copa del Rey!"
+	line "¡El ambiente está"
+	line "que arde!"
+	line "Y en medio de todo, sigue invicto"
+	line "<RAMTEXT>."
+	done
+
+CupHostGRCup3Round1ChallengerText:
+	text "¡El aspirante que recibimos"
+	line "participa como invitado especial!"
+	line "¡Maestro de Cartas Pokémon:"
+	line "<RAMNAME>!"
+	done
+
+CupHostGRCup3Round1DuelStartText:
+	text "¿Todo preparado?"
+	line "¡Primero, 4 cartas de Premio!"
+	line "¡Venga!"
+	line "¡Que empiece el duelo!"
+	done
+
+CupHostGRCup1Or2Round1PlayerWonText:
+	text "La victoria es para..."
+	line "¡<RAMNAME>!"
+	line "¡<RAMNAME>"
+	line "supera la primera ronda!"
+	done
+
+CupHostGRCup1Or2Round1PlayerWonOpponentEliminatedText:
+	text "<RAMTEXT> ha perdido."
+	line "Qué pena."
+	line "Vuelve con cuidado."
+	done
+
+CupHostGRCup1Or2Round1NextChallengerText:
+	text "¡Vamos con"
+	line "el siguiente duelo!"
+	line "¡Siguiente aspirante,"
+	line "sube al escenario!"
+	done
+
+CupHostGRCup3Round1PlayerWonText:
+	text "¡Gana <RAMNAME>!"
+	line "¡Digno de un Maestro de Cartas!"
+	line "¡Increíble!"
+	line "¡Un combate magnífico!"
+	line "¡<RAMNAME>"
+	line "supera la primera ronda!"
+	done
+
+CupHostGRCup3Round1PlayerWonOpponentEliminatedText:
+	text "Qué pena por <RAMTEXT>."
+	line "Puedes retirarte."
+	done
+
+CupHostGRCup3Round1NextChallengerText:
+	text "¡Siguiente miembro del GR!"
+	line "¡Sube al escenario!"
+	done
+
+CupHostGRCup1Or2Round1PlayerLostText:
+	text "La victoria es para..."
+	line "¡<RAMTEXT>!"
+	line "¡<RAMTEXT> lleva dos victorias!"
+	line "¡Una más y gana la carta!"
+	done
+
+CupHostGRCup1Or2Round1PlayerLostEliminatedText:
+	text "<RAMNAME> ha perdido."
+	line "¡Qué pena!"
+	line "Baja por la escalera"
+	line "y vuelve a casa."
+	done
+
+CupHostGRCup3Round1PlayerLostText:
+	text "¡Increíble! ¡<RAMNAME>, Maestro"
+	line "de Cartas Pokémon, ha caído!"
+	line "¡La victoria es"
+	line "para <RAMTEXT>!"
+	line "¡<RAMTEXT> lleva dos victorias!"
+	line "¡Una más y gana la carta!"
+	done
+
+CupHostGRCup3Round1PlayerLostEliminatedText:
+	text "<RAMNAME> ha perdido."
+	line "Puedes retirarte."
+	done
+
+CupHostGRCupRound2ChallengerText:
+	text "¡El nuevo aspirante"
+	line "es <RAMTEXT>!"
+	done
+
+CupHostGRCupRound2The4PrizesMatchText:
+	text "Este duelo también es"
+	line "a 4 cartas de Premio."
+	done
+
+CupHostGRCupAreYourDecksReadyText:
+	text "¿Tenéis los dos"
+	line "el mazo preparado?"
+	done
+
+CupHostGRCupMakeYourPreparationsText:
+	text "¡Pues id"
+	line "preparándoos!"
+	done
+
+CupHostGRCupRound2DuelStartText:
+	text "¡Vamos, <RAMNAME>!"
+	line "¡Segundo duelo! ¡Empezad!"
+	done
+
+CupHostGRCup1Round2PlayerWonText:
+	text "¡Lo consiguió <RAMNAME>!"
+	line "¡Dos victorias magníficas!"
+	line "¡Solo falta una para ganar!"
+	done
+
+CupHostGRCupRound2Or3PlayerWonOpponentEliminatedText:
+	text "Qué pena por <RAMTEXT>."
+	line "Vuelve con cuidado."
+	done
+
+CupHostGRCup1Or2Round2NextChallengerText:
+	text "¿Será el último duelo de"
+	line "<RAMNAME>... o el siguiente"
+	line "aspirante le cortará"
+	line "el paso a la victoria?"
+	line "¡Aspirante,"
+	line "sube, por favor!"
+	done
+
+CupHostGRCup2Round2PlayerWonText:
+	text "¡Lo consiguió <RAMNAME>!"
+	line "¡Dos victorias magníficas!"
+	line "Solo falta una"
+	line "para ganar."
+	done
+
+CupHostGRCup3Round2PlayerWonText:
+	text "¡Lo consiguió <RAMNAME>!"
+	line "¡Dos victorias seguidas!"
+	line "Si gana el siguiente duelo,"
+	line "¡se lleva la Copa!"
+	done
+
+CupHostGRCup3Round2NextChallengerText:
+	text "¡Los próximos duelos son"
+	line "a 6 cartas de Premio!"
+	line "¿Quién del GR"
+	line "será el rival?"
+	done
+
+CupHostGRCup1Or2Round2PlayerLostText:
+	text "¡Gana <RAMTEXT>!"
+	line ""
+	line "¡<RAMTEXT> supera una ronda!"
+	line "¡Le faltan dos para ganar!"
+	done
+
+CupHostGRCup1Or2Round2PlayerLostEliminatedText:
+	text "Qué pena por <RAMNAME>."
+	line "Vuelve con cuidado."
+	done
+
+CupHostGRCup3Round2PlayerLostText:
+	text "¡Gana <RAMTEXT>!"
+	line ""
+	line "¡Ha vencido al Maestro"
+	line "de Cartas Pokémon!"
+	line "¡<RAMTEXT> supera una ronda!"
+	line "¡Le faltan dos para ganar!"
+	done
+
+CupHostGRCup3Round2PlayerLostEliminatedText:
+	text "Qué pena por"
+	line "<RAMNAME>."
+	line "Baja por esa escalera"
+	line "y vuelve con cuidado."
+	done
+
+CupHostGRCupRound3ChallengerText:
+	text "¡El nuevo aspirante"
+	line "es <RAMTEXT>!"
+	done
+
+CupHostGRCupRound3DuelStartText:
+	text "¡Vamos, <RAMNAME>!"
+	line "¡Tercer duelo! ¡Empezad!"
+	done
+
+CupHostGRCup1Or2Round3PlayerWonText:
+	text "¡Enhorabuena!"
+	line "¡Por fin, tres victorias seguidas!"
+	done
+
+CupHostGRCup1Or2Round3PlayerChampionText:
+	text "¡La Copa GR es"
+	line "para <RAMNAME>!"
+	done
+
+CupHostGRCup3Round3PlayerWonText:
+	text "¡Enhorabuena!"
+	line "¡Tres victorias consecutivas!"
+	done
+
+CupHostGRCup3Round3PlayerChampionText:
+	text "¡La Copa del Rey"
+	line "de esta edición es para..."
+	line "el Maestro de Cartas Pokémon,"
+	line "<RAMNAME>!"
+	done
+
+CupHostGRCup1Or2Round3PlayerLostText:
+	text "¡Gana <RAMTEXT>!"
+	line ""
+	line "¡Ha frenado en seco la victoria"
+	line "de <RAMNAME>!"
+	line "¡<RAMTEXT> supera una ronda!"
+	line "¡Le faltan dos para ganar!"
+	done
+
+CupHostGRCup1Or2Round3PlayerLostEliminatedText:
+	text "Qué pena por <RAMNAME>."
+	line "Vuelve con cuidado."
+	done
+
+CupHostGRCup3Round3PlayerLostText:
+	text "¡Ay, qué pena!"
+	line "¡<RAMNAME> ha caído!"
+	line "¡Gana <RAMTEXT>!"
+	line "¡<RAMTEXT> supera una ronda!"
+	line "¡Le faltan dos para ganar!"
+	done
+
+CupHostGRCup3Round3PlayerLostEliminatedText:
+	text "<RAMNAME>,"
+	line "puedes retirarte."
+	done
+
+CupHostGRCup1ChampionPrizeText:
+	text "¡Pues aquí tienes, <RAMNAME>!"
+	line "¡Tu Persian Oscuro!"
+	done
+
+CupHostGRCup2ChampionPrizeText:
+	text "¡Pues aquí tienes, <RAMNAME>!"
+	line "¡Tu Ordenador de Masaki!"
+	done
+
+CupHostGRCup3ChampionPrizeText:
+	text "¡Y ahora, el premio!"
+	line "¡<RAMTEXT>!"
+	done
+
+CupHostGRCup10TimesChampionRewards1Text:
+	text "<RAMNAME>,"
+	line "¿te habías dado cuenta?"
+	line "¡Con esta ya son"
+	line "10 victorias en la Copa del Rey!"
+	line "Enhorabuena."
+	line "¡Te regalo una moneda de recuerdo!"
+	done
+
+CupHostGRCup10TimesChampionRewards2Text:
+	text "¡La Moneda Horsea!"
+	line "Cuídala con cariño."
+	line "¡<RAMNAME>! ¡De verdad!"
+	line "¡Muchísimas felicidades!"
+	done
+
+CupHostGRCupPlayerChampionCongratsText:
+	text "¡<RAMNAME>! ¡De verdad,"
+	line "muchísimas felicidades!"
+	done
+
+GRChallengeHallEntranceClerkGRCup1InactiveText:
+	text "Aquí se celebra la Challenge Cup"
+	line "de los miembros del GR,"
+	line "pero ahora está en preparación."
+	line "Espera un poco, por favor."
+	done
+
+GRChallengeHallEntranceClerkGRCup1ActiveText:
+	text "Esto es el Challenge Hall"
+	line "del Team GR."
+	line "Aquí se celebra la Challenge Cup"
+	line "de los miembros del GR."
+	line "Ahora mismo se celebra"
+	line "la primera Copa GR."
+	line "Si quieres participar,"
+	line "pasa al fondo, por favor."
+	done
+
+GRChallengeHallEntranceClerkGRCup2ActiveText:
+	text "Esto es el Challenge Hall"
+	line "del Team GR."
+	line "Aquí se celebra la Challenge Cup"
+	line "de los miembros del GR."
+	line "Ahora se celebra"
+	line "la segunda Copa GR."
+	line "Si quieres participar,"
+	line "pasa al fondo, por favor."
+	done
+
+GRChallengeHallEntranceClerkGRCup2InactiveText:
+	text "Aquí se celebra la Challenge Cup"
+	line "de los miembros del GR,"
+	line "pero ahora está en preparación."
+	line "Espera un poco, por favor."
+	done
+
+GRChallengeHallEntranceClerkGRCup3InactiveText:
+	text "Aquí se celebrará la Copa"
+	line "del Rey del señor Bill Rich."
+	line "Ahora está en preparación,"
+	line "así que espera un poco."
+	done
+
+GRChallengeHallEntranceClerkGRCup3ActiveText:
+	text "Ahora mismo se celebra la Copa"
+	line "del Rey, el torneo de Bill Rich."
+	line "Si quieres participar,"
+	line "pasa al fondo, por favor."
+	done
+
+GRChallengeHallEntranceClerkGRCupPlayedText:
+	text "¿Qué tal el torneo?"
+	line ""
+	line "No, no, no pretendo"
+	line "preguntar el resultado."
+	line "Al fin y al cabo, gana"
+	line "quien es capaz de ganar."
+	line "Si quieres participar,"
+	line "pásate por aquí."
+	done
+
+Text0e32:
+	text "Ay, qué apuro..."
+	line "¿Me escucharías un momento?"
+	line "No hay manera de conseguir"
+	line "un Chansey <Lv>55."
+	line "¿Me cederías tu Chansey"
+	line "a mí, que tengo tan mala suerte?"
+	line "A cambio te doy Ordenador de"
+	line "Masaki, útil en el salón recreativo."
+	done
+
+Text0e33:
+	text "¿Qué? ¿Me lo cambias?"
+	line "Un Chansey <Lv>55..."
+	line "Cédeme el Chansey a mí, que"
+	line "tengo tan mala suerte, por favor."
+	line "A cambio te daré"
+	line "Ordenador de Masaki."
+	done
+
+Text0e34:
+	text "No quieres cederme el Chansey"
+	line "a mí, con la mala suerte que tengo."
+	line "Ay, de verdad,"
+	line "qué desgraciada soy..."
+	done
+
+Text0e35:
+	text "Vaya,"
+	line "tú también tienes mala suerte."
+	line "No tienes ningún"
+	line "Chansey <Lv>55... Lo siento."
+	done
+
+Text0e36:
+	text "Vaya, tus Chansey <Lv>55"
+	line "están todos en tus mazos."
+	line "Por mucho que quiera, no puedo"
+	line "quedarme con esa suerte."
+	done
+
+Text0e37:
+	text "¡Bien! ¡Qué suerte!"
+	line "¿Me lo cambias, entonces?"
+	done
+
+Text0e38:
+	text "¡Ay! Con esto"
+	line "yo también tengo suerte."
+	done
+
+Text0e39:
+	text "Muchísimas gracias"
+	line "por el cambio."
+	line "Gracias a ti,"
+	line "¡ahora tengo muchísima suerte!"
+	done
+
+GRChallengeHallLobbyCupHostStandbyText:
+	text "¡Anda, <RAMNAME>!"
+	line "¿Tú también por aquí?"
+	line "Soy yo, ¿no me reconoces?"
+	line "La presentadora de la Challenge Cup."
+	line "Como soy tan famosa, me han invitado"
+	line "a presentar la Copa GR de aquí."
+	line "Ay, presentar en un sitio al que"
+	line "no estoy acostumbrada cansa..."
+	done
+
+GRChallengeHallLobbyCupHostStandbyGRCup3Text:
+	text "Dicen que pronto se celebrará"
+	line "una cosa llamada Copa del Rey."
+	line "¡Y me han pedido"
+	line "que la presente yo también!"
+	line "Cuando empiece la Copa del Rey,"
+	line "¡ven a participar!"
+	done
+
+Text0e3c:
+	text "Ah, haz el favor de no hablarme."
+	line "Estoy estudiando mazos."
+	done
+
+Text0e3d:
+	text "Ah, haz el favor de no hablarme."
+	line "Estoy estudiando mazos."
+	line "Los de los participantes"
+	line "de esta Copa GR..."
+	done
+
+Text0e3e:
+	text "Ah, haz el favor de no hablarme."
+	line "Estoy estudiando mazos."
+	line "La última Copa GR"
+	line "fue impresionante."
+	line "Por supuesto, también"
+	line "estudiaré tu mazo."
+	done
+
+Text0e3f:
+	text "Estudiaba los mazos por orden"
+	line "de cierta persona."
+	line "Sí, del señor Bill Rich..."
+	line "Pero eso se ha acabado."
+	line "Y ahora, con tu permiso..."
+	done
+
+Text0e40:
+	text "Dentro de poco"
+	line "empieza la Copa GR."
+	line "Los premios son buenos,"
+	line "así que deberías participar."
+	done
+
+Text0e41:
+	text "Perdona que me meta, pero"
+	line "escucha a esta señora."
+	line "Ya sabes que ha empezado"
+	line "la Copa GR, ¿verdad?"
+	line "Los premios son buenos,"
+	line "así que deberías participar."
+	done
+
+Text0e42:
+	text "Vaya, si estás aquí ahora"
+	line "es que has perdido."
+	line "Pero esta señora"
+	line "te va a contar algo bueno:"
+	line "dicen que la Copa GR"
+	line "se va a seguir celebrando."
+	line "Puedes intentarlo"
+	line "todas las veces que quieras."
+	done
+
+Text0e43:
+	text "La Copa del Rey de Bill Rich"
+	line "empieza de repente."
+	line "Así que pásate a menudo"
+	line "a echar un vistazo."
+	line "Mirar a menudo es el truco"
+	line "para no perder la ocasión."
+	done
+
+Text0e44:
+	text "Ahora que empezó la Copa del Rey,"
+	line "esta señora no tiene más que decir."
+	line "¡Mucho ánimo!"
+	done
+
+Text0e45:
+	text "Qué apuro, nos han robado"
+	line "las cartas Pokémon..."
+	line "<RAMNAME>, recupera las cartas"
+	line "con tu esfuerzo, por favor."
+	done
+
+Text0e46:
+	text "Vaya, <RAMNAME>, qué oportuno."
+	line "Justo acabo de crear un mazo."
+	line "Y todo es gracias a ti,"
+	line "<RAMNAME>. Muchas gracias."
+	line "Hace tiempo que no juego..."
+	line "¿Te importaría un duelo conmigo?"
+	done
+
+Text0e47:
+	text "Vaya, <RAMNAME>,"
+	line "¿vienes a jugar un duelo?"
+	done
+
+Text0e48:
+	text "¿Jugar un duelo contra Kunimi?"
+	done
+
+Text0e49:
+	text "Mis duelos son con"
+	line "6 cartas de Premio."
+	line "Trátame con"
+	line "suavidad, por favor."
+	done
+
+Text0e4a:
+	text "Entonces, descansa a gusto"
+	line "aquí, entre tanto verde."
+	line "A veces también hace falta"
+	line "olvidar la lucha y descansar."
+	done
+
+Text0e4b:
+	text "Vaya, he perdido."
+	line "Toma, llévate esto."
+	done
+
+Text0e4c:
+	text "Ha sido un duelo muy divertido,"
+	line "<RAMNAME>."
+	line "Sigue así también"
+	line "en la isla del GR."
+	line "Ven cuando quieras."
+	line "Te estaré esperando."
+	done
+
+Text0e4d:
+	text "Ha sido un duelo muy divertido."
+	line ""
+	line "Vuelve otra vez, por favor."
+	line "Te estaré esperando."
+	done
+
+Text0e4e:
+	text "¡Anda, <RAMNAME>!"
+	line "¡Pasa a la sala de juego!"
+	line "Ganar a GR2..."
+	line "No lo haces nada mal."
+	line "Así que, ¿qué tal un duelo?"
+	line "¡Te vuelvo a dar un sobre!"
+	done
+
+Text0e4f:
+	text "¡Anda, <RAMNAME>!"
+	line "¿Qué tal te va?"
+	line "¡Para ganar al GR, juega"
+	line "duelos y consigue más cartas!"
+	done
+
+Text0e50:
+	text "¿Jugar un duelo contra Ayako?"
+	done
+
+Text0e51:
+	text "¡Muy bien, esta vez no perderé!"
+	line "¡Como antes, 4 cartas de Premio!"
+	done
+
+Text0e52:
+	text "¿Ah, sí? Si no quieres cartas,"
+	line "no hace falta que juegues."
+	done
+
+Text0e53:
+	text "¡Anda, si es <RAMNAME>!"
+	line "Justo a tiempo."
+	line "He cambiado de mazo"
+	line "y de sobre. ¡Juega conmigo!"
+	done
+
+Text0e54:
+	text "¡Has venido! ¡Nada de cuidar"
+	line "plantas! ¡Toca duelo, duelo!"
+	done
+
+Text0e55:
+	text "¡Como antes,"
+	line "4 cartas de Premio!"
+	done
+
+Text0e56:
+	text "¡Jo, qué poco espíritu!"
+	line "¡La próxima vez juega conmigo!"
+	line "Bueno, qué remedio..."
+	line "Me pondré a cuidar las plantas."
+	done
+
+Text0e57:
+	text "He vuelto a perder."
+	line "Toma, aquí tienes un sobre."
+	done
+
+Text0e58:
+	text "¡Esfuérzate, vence al GR"
+	line "y recupera las cartas!"
+	done
+
+Text0e59:
+	text "¡Ay, jugar siempre con"
+	line "la misma persona es un rollo!"
+	done
+
+Text0e5a:
+	text "¿¡Qué!? ¿He perdido yo?"
+	line "... Qué remedio."
+	done
+
+Text0e5b:
+	text "¡La próxima vez me esforzaré"
+	line "para no perder!"
+	done
+
+Text0e5c:
+	text "¡He ganado!"
+	line "¡Mi mazo es fortísimo!"
+	done
+
+Text0e5d:
+	text "Me alegra muchísimo que"
+	line "la señora Kunimi haya vuelto."
+	line "Muchas gracias,"
+	line "<RAMNAME>."
+	done
+
+Text0e5e:
+	text "Muchas gracias."
+	line "Gracias a ti he creado un mazo."
+	line "Aún no he jugado con nadie,"
+	line "¿te apetecería un duelo?"
+	done
+
+Text0e5f:
+	text "¿No te parece un jardín precioso?"
+	line "Cuidarlo da mucho trabajo."
+	line "¿Jugamos un duelo precioso"
+	line "en este precioso jardín?"
+	done
+
+Text0e60:
+	text "¿Jugar un duelo contra Haruna?"
+	done
+
+Text0e61:
+	text "Con 4 cartas de Premio."
+	line "Pues allá voy."
+	done
+
+Text0e62:
+	text "Qué pena, quería jugar un"
+	line "duelo precioso con <RAMNAME>."
+	line "Cuando tengas tiempo,"
+	line "juega un duelo conmigo."
+	done
+
+Text0e63:
+	text "He perdido."
+	line "Eres muy fuerte, de verdad."
+	done
+
+Text0e64:
+	text "Si te apetece,"
+	line "vuelve a jugar conmigo."
+	done
+
+Text0e65:
+	text "¡No me lo puedo creer!"
+	line "¿He ganado yo?"
+	line "¿O quizá..."
+	line "me has dejado ganar?"
+	done
+
+Text0e66:
+	text "Gracias a ti he podido volver"
+	line "a la sala de juego con todos."
+	line "Ahora solo me falta poder"
+	line "jugar duelos, y seré feliz..."
+	done
+
+Text0e67:
+	text "Hola, <RAMNAME>."
+	line "Gracias por venir."
+	line "Me he enterado de tus hazañas"
+	line "y me alegro mucho."
+	line "Yo también sé jugar duelos..."
+	line "¿Me concedes una partida?"
+	done
+
+Text0e68:
+	text "Cultivar flores"
+	line "es muy agradable."
+	line "Pero los duelos también, así que"
+	line "¿me concedes una partida?"
+	done
+
+Text0e69:
+	text "¿Jugar un duelo contra Misao?"
+	done
+
+Text0e6a:
+	text "Con 4 cartas de Premio,"
+	line "¿te parece bien?"
+	line "Pues empecemos."
+	line "Un placer jugar contigo."
+	done
+
+Text0e6b:
+	text "Hoy me rindo,"
+	line "pero otro día, juguemos."
+	done
+
+Text0e6c:
+	text "Hasta yo pierdo"
+	line "de vez en cuando."
+	done
+
+Text0e6d:
+	text "Juguemos otra partida."
+	line "La próxima no perderé."
+	done
+
+Text0e6e:
+	text "¿No te parece que mi destreza"
+	line "es digna de admiración?"
+	line "Y ahora, que tengas un buen día."
+	done
+
+Text0e6f:
+	text "¡Mirad, mirad, miraaad!"
+	line "¡Todo es del Team GR!"
+	line "Pero... la Maestra Kunimi,"
+	line "¿adónde habrá ido?"
+	line "¿Eh?"
+	line "¿Y tú quién eres...?"
+	line "¡Ah! ¡Tú eres <RAMNAME>,"
+	line "quien se opone al GR!"
+	line "¡A los que se oponen al GR"
+	line "hay que darles su merecido!"
+	done
+
+Text0e70:
+	text "Jo, ¿otra vez por aquí?"
+	line "No es a ti a quien quiero ver."
+	line "Yo quiero ver"
+	line "a Kunimi..."
+	line "Pero como no paras de insistir,"
+	line "jugaré contigo."
+	done
+
+Text0e71:
+	text "¿Jugar un duelo contra GR2?"
+	done
+
+Text0e72:
+	text "¡Seis cartas de Premiooo!"
+	line "¡Pues empecemos!"
+	done
+
+Text0e73:
+	text "Pues lárgate a otro sitio."
+	line "Que estoy esperando a Kunimi."
+	done
+
+Text0e74:
+	text "¿Eh...? He perdido..."
+	line "Pues, para empezar, toma esto."
+	done
+
+Text0e75:
+	text "¿Y tú qué?"
+	line "Qué poco nivel."
+	line "No me sirves de rival,"
+	line "vuelve cuando seas más fuerte."
+	done
+
+Text0e76:
+	text "¡Y además, de regalo especial,"
+	line "el Fragmento de Moneda GR 2!"
+	done
+
+Text0e77:
+	text "Si juntas 4 fragmentos,"
+	line "se forma 1 moneda."
+	line "Con la moneda puedes ir"
+	line "a la isla del GR."
+	line "Por cierto, a Kurushima,"
+	line "Maestro del Club Ciencia,"
+	line "me lo llevé yo"
+	line "a la isla del GR."
+	line "Pues adióóós..."
+	line "¡Nos vemos en la isla del GR!"
+	done
+
+Text0e78:
+	text "¿Quééé? ¿Ya tienes los 4?"
+	line "¡Qué pasada!"
+	line "Ve al aeropuerto,"
+	line "que podrás subir al dirigible."
+	line "Ah, sí, a Kurushima,"
+	line "Maestro del Club Ciencia,"
+	line "me lo llevé yo"
+	line "a la isla del GR."
+	line "La próxima vez te espero"
+	line "en la isla del GR."
+	done
+
+Text0e79:
+	text "¡Soy Ayako,"
+	line "del Club Verde!"
+	line "Tú eres <RAMNAME>, quien"
+	line "lucha contra el Team GR, ¿no?"
+	line "Si quieres vencer a GR2,"
+	line "deberías ver a la señora Kunimi."
+	line "Pero si no eres fuerte,"
+	line "no te diré dónde está."
+	line "Quiero ver de qué eres capaz,"
+	line "así que antes juega conmigo."
+	done
+
+Text0e7a:
+	text "Si quieres vencer a GR2,"
+	line "tienes que ver a la señora Kunimi."
+	line "Pero si no juegas conmigo"
+	line "y me ganas, no te lo diré."
+	done
+
+Text0e7b:
+	text "Sin cartas lo tendrás difícil,"
+	line "así que jugaré contigo."
+	line "Pero no te olvides de ir"
+	line "a ver a la señora Kunimi."
+	done
+
+SECTION "Text ES 2", ROMX, BANK[$82]
+Text0e7c:
+	text "Siendo tan fuerte,"
+	line "¡acaba con el GR!"
+	line "Pero con pocas cartas lo tendrás"
+	line "difícil. ¿Jugamos un duelo?"
+	done
+
+Text0e7d:
+	text "¿Jugar un duelo contra Ayako?"
+	done
+
+Text0e7e:
+	text "¡Con 4 cartas de Premio!"
+	done
+
+Text0e7f:
+	text "Si no quieres jugar,"
+	line "no tengo nada que hablar... Adiós."
+	done
+
+Text0e80:
+	text "¡Sí! ¡Ya sabía yo que eres fuerte!"
+	line "¡Toma un sobre de ampliación!"
+	done
+
+Text0e81:
+	text "Pues te diré dónde está"
+	line "la señora Kunimi."
+	line "La señora Kunimi está en casa"
+	line "de Mr. Ishihara, en Misaki."
+	line "Ve rápido a casa de Mr. Ishihara"
+	line "y habla con la señora Kunimi."
+	done
+
+Text0e82:
+	text "Por si acaso, te repito dónde"
+	line "está la señora Kunimi."
+	line "La señora Kunimi está en casa"
+	line "de Mr. Ishihara, en Misaki."
+	line "Ve rápido a casa de Mr. Ishihara"
+	line "y habla con la señora Kunimi."
+	done
+
+Text0e83:
+	text "Ya te he dado un sobre,"
+	line "¡así que vence pronto al GR!"
+	done
+
+Text0e84:
+	text "¡Jo, espabila un poco!"
+	line "¡Así no podrás ganar al GR!"
+	done
+
+Text0e85:
+	text "Me llamo Haruna."
+	line "Por supuesto, soy del Club Verde."
+	line "A la Maestra del Club, la señora"
+	line "Kunimi, la hemos hecho huir."
+	line "Me pidió que, si venías,"
+	line "<RAMNAME>, te diera esto."
+	done
+
+Text0e86:
+	text "Ve a ver a la señora Kunimi."
+	line "Ayako sabe dónde está."
+	line "Ayako lleva gorra y está"
+	line "junto a la mesa de duelo."
+	done
+
+Text0e87:
+	text "Quiero volver pronto a jugar"
+	line "a las cartas como antes."
+	line "Por eso, ve a ver a Kunimi"
+	line "y escucha lo que te diga."
+	done
+
+Text0e88:
+	text "Si GR2 no se marcha,"
+	line "la señora Kunimi no podrá volver."
+	done
+
+Text0e89:
+	text "Como GR2 ya se ha ido,"
+	line "la señora Kunimi podrá volver."
+	done
+
+Text0e8a:
+	text "Me llamo Misao,"
+	line "del Club Verde."
+	line "Tú eres <RAMNAME>,"
+	line "quien lucha contra el GR, ¿verdad?"
+	line "Verás, GR2 está buscando a"
+	line "Kunimi, la Maestra del Club."
+	line "Por lo visto quiere secuestrarla"
+	line "y llevarla a la isla del GR."
+	line "Toma, te doy esto"
+	line "que tenía escondido."
+	done
+
+Text0e8b:
+	text "Dónde está la señora Kunimi"
+	line "pregúntaselo a Ayako."
+	done
+
+Text0e8c:
+	text "Pregunta a Ayako"
+	line "y ve a ver a la señora Kunimi."
+	line "Ayako está sentada junto"
+	line "a la mesa de duelo."
+	done
+
+Text0e8d:
+	text "Lucha contra GR2 en lugar"
+	line "de la señora Kunimi, por favor."
+	done
+
+Text0e8e:
+	text "Has vencido a GR2, ¿verdad?"
+	line "Lo he visto marcharse."
+	done
+
+Text0e8f:
+	text "Desde luego, el Team GR"
+	line "me deja de piedra."
+	line "Por muy razonable que sea lo que"
+	line "digan, robar cartas está mal."
+	line "¿Cómo es que no se"
+	line "dan cuenta de eso?"
+	done
+
+Text0e90:
+	text "Cada cual disfruta de las"
+	line "cartas Pokémon a su manera."
+	line "Por fin el GR lo ha entendido."
+	line "Menos mal, menos mal."
+	done
+
+Text0e91:
+	text "¡El Team GR me cae fatal!"
+	line "¡Se llevaron las cartas de todos!"
+	line "¡Eso está muy mal!"
+	line "¡Es imperdonable!"
+	done
+
+Text0e92:
+	text "¡Ay, menos mal!"
+	line "El Team GR se ha ido."
+	done
+
+Text0e93:
+	text "El GR se ha arrepentido,"
+	line "así que ahora somos amigos."
+	done
+
+Text0e94:
+	text "Solo con mirar las cartas"
+	line "ya me siento feliz."
+	line "Por eso estoy triste porque el GR"
+	line "me quitó las cartas... Snif."
+	done
+
+Text0e95:
+	text "¡Qué bien, me han devuelto"
+	line "las cartas! ¡Gracias, <RAMNAME>!"
+	line "Voy a mirar las cartas otra vez"
+	line "para sentirme feliz."
+	done
+
+Text0e96:
+	text "Un Gran Maestro me dijo"
+	line "que jugar duelos también es genial."
+	line "Así que, además de mirar las"
+	line "cartas, igual pruebo a jugar."
+	done
+
+IshiharaUnderGRInvasionInitialText:
+	text "Hola, buenas."
+	line "Yo soy Mr. Ishihara."
+	line "Soy coleccionista de cartas Pokémon."
+	line "Me encanta reunir cartas."
+	line "Pero ahora que ha llegado el GR,"
+	line "no está la cosa para coleccionar."
+	line "He oído que el GR ha atacado"
+	line "los clubes y la Cúpula."
+	line "Me pregunto si estarán"
+	line "todos bien..."
+	done
+
+IshiharaUnderGRInvasionRepeatText:
+	text "Hola, buenas."
+	line "Yo soy Mr. Ishihara."
+	line "He oído que el GR ha atacado"
+	line "los clubes y la Cúpula."
+	line "Me pregunto si estarán"
+	line "todos bien..."
+	done
+
+IshiharaListenToNikkiText:
+	text "Hola, buenas."
+	line "Yo soy Mr. Ishihara."
+	line "Soy coleccionista de cartas Pokémon."
+	line "Me encanta reunir cartas."
+	line "Pero ahora mismo"
+	line "no está la cosa para eso."
+	line "Atiende la petición de Kunimi,"
+	line "Maestra del Club Verde."
+	done
+
+IshiharaHelpNikkiText:
+	text "Hola, buenas."
+	line "Yo soy Mr. Ishihara."
+	line "Soy coleccionista de cartas Pokémon."
+	line "Me encanta reunir cartas."
+	line "Pero ahora mismo"
+	line "no está la cosa para eso."
+	line "Cuando se cumpla el deseo de"
+	line "Kunimi, cambiemos cartas."
+	done
+
+IshiharaWantsToTrade1InitialText:
+	text "Hola, ¿eres <RAMNAME>?"
+	line "Pues cambiemos cartas."
+	line "Verás, ahora mismo busco"
+	line "un Clefairy <Lv>15."
+	line "El Clefairy que tiene"
+	line "el ataque Señuelo."
+	line "Me gustaría cambiarlo"
+	line "por mi Pikachu Volador."
+	line "¿No tendrás tú"
+	line "un Clefairy <Lv>15?"
+	done
+
+IshiharaWantsToTrade1RepeatText:
+	text "Hola, ¿eres <RAMNAME>?"
+	line "¿Disfrutas de las cartas Pokémon?"
+	line "Verás, ahora mismo busco"
+	line "un Clefairy <Lv>15."
+	line "Me gustaría cambiarlo"
+	line "por mi Pikachu Volador."
+	line "¿No tendrás tú"
+	line "un Clefairy <Lv>15?"
+	done
+
+IshiharaDeclinedTradeText:
+	text "Ya veo."
+	line "Es una lástima..."
+	line "Entonces, el cambio de cartas"
+	line "lo dejamos para otra vez..."
+	done
+
+IshiharaDoNotOwnClefairyLv15Text:
+	text "Te agradezco mucho la intención,"
+	line "pero no tienes la carta."
+	line "Entonces, el cambio de cartas"
+	line "lo dejamos para otra vez..."
+	done
+
+IshiharaUsingAllClefairyLv15InDecksText:
+	text "Vaya, vaya, tus Clefairy <Lv>15"
+	line "están todos en tus mazos."
+	line "No puedo quedarme con cartas"
+	line "que usas para jugar."
+	line "Entonces, el cambio de cartas"
+	line "lo dejamos para otra vez..."
+	done
+
+IshiharaAcceptedTrade1Text:
+	text "¡Oh, te lo agradezco mucho!"
+	line "Pues vamos allá..."
+	done
+
+TradedClefairyForFlyingPikachuText:
+	text "¡<RAMNAME> cambió Clefairy"
+	line "por Pikachu Volador!"
+	done
+
+IshiharaThanksTradedClefairyLv15Text:
+	text "Este Clefairy <Lv>15"
+	line "lo acepto con gratitud."
+	line "Muchísimas gracias."
+	line "Me has salvado."
+	done
+
+IshiharaAtHomeTradeLaterReadMyBooksText:
+	text "Hola, ¿eres <RAMNAME>?"
+	line "Pasa, pasa."
+	line "Ahora mismo no hay cartas"
+	line "que quiera ni que pueda cambiar."
+	line "Otro día"
+	line "volveremos a cambiar cartas."
+	line "Si quieres, echa un vistazo"
+	line "a los libros que he escrito."
+	line "Seguro que"
+	line "te serán útiles en los duelos."
+	done
+
+IshiharaWantsToTrade2InitialText:
+	text "Hola, ¿eres <RAMNAME>?"
+	line "Pues cambiemos cartas."
+	line "Esta vez busco"
+	line "un Clefable <Lv>34..."
+	line "Me gustaría cambiarlo por"
+	line "la nueva carta Togepi <Lv>8."
+	line "¿No tendrás tú"
+	line "un Clefable <Lv>34?"
+	done
+
+IshiharaWantsToTrade2RepeatText:
+	text "Hola, ¿eres <RAMNAME>?"
+	line "¿Disfrutas de las cartas Pokémon?"
+	line "Esta vez busco"
+	line "un Clefable <Lv>34..."
+	line "Me gustaría cambiarlo por"
+	line "la nueva carta Togepi <Lv>8."
+	line "¿No tendrás tú"
+	line "un Clefable <Lv>34?"
+	done
+
+IshiharaDoNotOwnClefableLv34Text:
+	text "No tienes ningún"
+	line "Clefable <Lv>34."
+	line "El Togepi <Lv>8 lo cambio"
+	line "por un Clefable <Lv>34."
+	line "Entonces, el cambio de cartas"
+	line "lo dejamos para otra vez..."
+	done
+
+IshiharaUsingAllClefableLv34InDecksText:
+	text "Mmm, tus Clefable <Lv>34"
+	line "están todos en tus mazos."
+	line "No puedo quedarme con cartas"
+	line "que usas para jugar."
+	line "Entonces, el cambio de cartas"
+	line "lo dejamos para otra vez..."
+	done
+
+IshiharaAcceptedTrade2Text:
+	text "¡Oh, te lo agradezco mucho!"
+	line "Pues vamos allá..."
+	done
+
+TradedClefableLv34ForTogepiLv8Text:
+	text "¡<RAMNAME> cambió Clefable <Lv>34"
+	line "por Togepi <Lv>8!"
+	done
+
+IshiharaThanksTradedClefableLv34Text:
+	text "Este Clefable <Lv>34"
+	line "lo acepto con gratitud."
+	line "Muchísimas gracias."
+	line "Me has salvado."
+	done
+
+IshiharaWantsToTrade3InitialText:
+	text "Hola, ¿eres <RAMNAME>?"
+	line "Te veo con la energía de siempre."
+	line "Esta vez busco"
+	line "un Dragonite <Lv>45."
+	line "Si lo tienes, me gustaría"
+	line "cambiarlo por un Marill <Lv>17."
+	line "¿No tendrás un"
+	line "Dragonite <Lv>45?"
+	done
+
+IshiharaWantsToTrade3RepeatText:
+	text "Esta vez busco"
+	line "un Dragonite <Lv>45."
+	line "Si lo tienes, me gustaría"
+	line "cambiarlo por un Marill <Lv>17."
+	line "¿No tendrás un"
+	line "Dragonite <Lv>45?"
+	done
+
+IshiharaDoNotOwnDragoniteLv45Text:
+	text "No tienes ningún"
+	line "Dragonite <Lv>45."
+	line "El Marill <Lv>17 lo cambio"
+	line "por un Dragonite <Lv>45."
+	line "Entonces, el cambio de cartas"
+	line "lo dejamos para otra vez..."
+	done
+
+IshiharaUsingAllDragoniteLv45InDecksText:
+	text "Mmm, tus Dragonite <Lv>45"
+	line "están todos en tus mazos."
+	line "No puedo quedarme con cartas"
+	line "que usas para jugar."
+	line "Entonces, el cambio de cartas"
+	line "lo dejamos para otra vez..."
+	done
+
+IshiharaAcceptedTrade3Text:
+	text "¡Oh, te lo agradezco mucho!"
+	line "Pues vamos allá..."
+	done
+
+TradedDragoniteLv45ForMarillLv17Text:
+	text "¡<RAMNAME> cambió Dragonite <Lv>45"
+	line "por Marill <Lv>17!"
+	done
+
+IshiharaThanksTradedDragoniteLv45Text:
+	text "Este Dragonite <Lv>45"
+	line "lo acepto con gratitud."
+	line "Muchísimas gracias."
+	line "Me has salvado."
+	done
+
+IshiharaHeadingForVillaText:
+	text "Gracias por tantos cambios,"
+	line "<RAMNAME>."
+	line "Tengo un asunto pendiente"
+	line "y me voy a mi villa."
+	line "Si te apetece, la próxima vez"
+	line "ven a visitarme a la villa."
+	done
+
+IshiharaBusyRevisitVillaText:
+	text "Hola, <RAMNAME>."
+	line "¿Disfrutas de las cartas Pokémon?"
+	line "He vuelto para"
+	line "consultar una cosa."
+	line "Ahora estoy ocupado,"
+	line "así que ven a mi villa."
+	done
+
+IshiharaDefeatedBiruritchiCongratsText:
+	text "¡Enhorabuena, <RAMNAME>!"
+	line "Me he enterado."
+	line "¡Dicen que por fin le ganaste"
+	line "a Bill Rich, el Rey del GR!"
+	line "Ya sabía yo que eres"
+	line "el mejor Maestro de Cartas."
+	line "Sigue reuniendo cartas Pokémon"
+	line "y disfrutando de los duelos."
+	done
+
+NikkiWantsToGiveAwayGiveInAntiGR2Deck1Text:
+	text "Sí, yo soy Kunimi..."
+	line "la Maestra del Club Verde."
+	line "Te lo ha dicho Ayako"
+	line "y has venido, ¿verdad?"
+	line "Muchas gracias,"
+	line "<RAMNAME>."
+	line "Si pudiste ganar a Ayako,"
+	line "seguro que lo conseguirás."
+	done
+
+NikkiWantsToGiveAwayGiveInAntiGR2Deck2Text:
+	text "Acepta esto, por favor."
+	line ""
+	line "Te será útil en el duelo"
+	line "contra GR2."
+	done
+
+ReceivedGiveInAntiGR2DeckText:
+	text "¡<RAMNAME> consiguió el mazo"
+	line "”¡Ríndete, GR2!”!"
+	done
+
+NikkiDecksFullGivesCardsInsteadText:
+	text "... Parece que ya no puedes"
+	line "llevar más mazos."
+	line "Te doy las 60 cartas"
+	line "del mazo ”¡Ríndete, GR2!”."
+	done
+
+ReceivedCardsForGiveInAntiGR2DeckText:
+	text "¡<RAMNAME> consiguió 60 cartas"
+	line "para crear el mazo!"
+	done
+
+NikkiToSendDeckConfigurationToMachineText:
+	text "Enviaré la receta del mazo"
+	line "al Laboratorio Ooyama."
+	line "Créalo con la"
+	line "Máquina Automazos."
+	done
+
+NikkiWantsToGiveOddishCoinText:
+	text "Y acepta también esto."
+	done
+
+NikkiGaveOddishCoinText:
+	text "Si quieres, úsala"
+	line "en los duelos."
+	line "Esfuérzate también por"
+	line "todos los del Club Verde."
+	done
+
+NikkiCountingOnYouInitialText:
+	text "Con mis fuerzas, no tengo"
+	line "nada que hacer contra GR2."
+	line "<RAMNAME>,"
+	line "confío en ti, por favor."
+	done
+
+NikkiCountingOnYouRepeatText:
+	text "Esfuérzate también por"
+	line "todos los del Club Verde."
+	done
+
+IshiharaMyVillaText:
+	text "Hola, ¿eres <RAMNAME>?"
+	line "Gracias por todo en la otra isla."
+	line "También me he enterado de tus"
+	line "hazañas en esta isla."
+	line "Por cierto,"
+	line "esta es mi villa."
+	line "Cuando tengo algo que pensar,"
+	line "vengo aquí a reflexionar."
+	line "Me quedaré aquí un tiempo,"
+	line "así que cambiemos cartas otra vez."
+	done
+
+IshiharaVillaSeeYouLaterText:
+	text "Hola, <RAMNAME>."
+	line "¿Disfrutas de los duelos con el GR?"
+	line "Con las cartas Pokémon, lo que"
+	line "importa siempre es disfrutar."
+	line "Por desgracia, aún no tengo"
+	line "cartas para cambiar."
+	line "Me quedaré aquí un tiempo,"
+	line "así que vuelve a visitarme."
+	done
+
+IshiharaWantsToTrade4InitialText:
 	text "Hola, ¿eres <RAMNAME>?"
 	line "¿Disfrutas de los duelos con el GR?"
+	line "Verás, colecciono las cartas"
+	line "de los pájaros legendarios."
+	line "La que quiero ahora"
+	line "es Moltres <Lv>37."
+	line "Es la carta de Moltres"
+	line "que tiene el ataque Sequía."
+	line "Pensaba cambiarla"
+	line "por mi Pikachu Surfista."
+	line "¿No tendrás tú"
+	line "un Moltres <Lv>37?"
+	done
+
+IshiharaWantsToTrade4RepeatText:
+	text "¿Disfrutas de las cartas Pokémon?"
+	line "Verás, colecciono las cartas"
+	line "de los pájaros legendarios."
+	line "La que quiero ahora"
+	line "es Moltres <Lv>37."
+	line "Pensaba cambiarla"
+	line "por mi Pikachu Surfista."
+	line "¿No tendrás tú"
+	line "un Moltres <Lv>37?"
+	done
+
+IshiharaDoNotOwnMoltresLv37Text:
+	text "Te agradezco mucho"
+	line "la intención,"
+	line "pero no tienes"
+	line "ningún Moltres <Lv>37."
+	line "Entonces, el cambio de cartas"
+	line "lo dejamos para otra vez..."
+	done
+
+IshiharaUsingAllMoltresLv37InDecksText:
+	text "Vaya, vaya, tus Moltres <Lv>37"
+	line "están todos en tus mazos."
+	line "No puedo quedarme con cartas"
+	line "que usas para jugar."
+	line "Entonces, el cambio de cartas"
+	line "lo dejamos para otra vez..."
+	done
+
+IshiharaAcceptedTrade4Text:
+	text "¡Oh, te lo agradezco mucho!"
+	line "Pues vamos allá..."
+	done
+
+TradedMoltresForSurfingPikachuText:
+	text "¡<RAMNAME> cambió Moltres"
+	line "por Pikachu Surfista!"
+	done
+
+IshiharaThanksTradedMoltresLv37Text:
+	text "Este Moltres <Lv>37"
+	line "lo acepto con gratitud."
+	line "Para empezar, ya tengo"
+	line "1 pájaro legendario."
+	line "Muchísimas gracias."
+	line "Me has salvado."
+	done
+
+IshiharaWantsToTrade5InitialText:
+	text "Hola, ¿eres <RAMNAME>?"
+	line "¿Disfrutas de los duelos con el GR?"
+	line "Colecciono las cartas"
+	line "de los pájaros legendarios."
+	line "La que quiero ahora"
+	line "es Articuno <Lv>34."
+	line "Es la carta de Articuno con el"
+	line "Poké-Power Velo Aurora."
+	line "Pensaba cambiarla"
+	line "por mi Pikachu Surfista."
+	line "Pero es una versión con otra"
+	line "ilustración que la de antes."
+	line "¿No tendrás tú"
+	line "un Articuno <Lv>34?"
+	done
+
+IshiharaWantsToTrade5RepeatText:
+	text "Hola, ¿eres <RAMNAME>?"
+	line "¿Disfrutas de las cartas Pokémon?"
+	line "Colecciono las cartas"
+	line "de los pájaros legendarios."
+	line "La que quiero ahora"
+	line "es Articuno <Lv>34."
+	line "Pensaba cambiarla"
+	line "por mi Pikachu Surfista."
+	line "Pero es una versión con otra"
+	line "ilustración que la de antes."
+	line "¿No tendrás tú"
+	line "un Articuno <Lv>34?"
+	done
+
+IshiharaDoNotOwnArticunoLv34Text:
+	text "Te agradezco mucho"
+	line "la intención,"
+	line "pero no tienes"
+	line "ningún Articuno <Lv>34."
+	line "Entonces, el cambio de cartas"
+	line "lo dejamos para otra vez..."
+	done
+
+IshiharaUsingAllArticunoLv34InDecksText:
+	text "Vaya, vaya, tus Articuno <Lv>34"
+	line "están todos en tus mazos."
+	line "No puedo quedarme con cartas"
+	line "que usas para jugar."
+	line "Entonces, el cambio de cartas"
+	line "lo dejamos para otra vez..."
+	done
+
+IshiharaAcceptedTrade5Text:
+	text "¡Oh, te lo agradezco mucho!"
+	line "Pues vamos allá..."
+	done
+
+TradedArticunoLv34ForSurfingPikachuText:
+	text "¡<RAMNAME> cambió Articuno"
+	line "por Pikachu Surfista!"
+	done
+
+IshiharaThanksTradedArticunoLv34Text:
+	text "Este Articuno <Lv>34"
+	line "lo acepto con gratitud."
+	line "Con esto ya tengo"
+	line "2 pájaros legendarios."
+	line "Muchísimas gracias."
+	line "Me has salvado."
+	done
+
+IshiharaWantsToTrade6InitialText:
+	text "Hola, ¿eres <RAMNAME>?"
+	line "¿Qué tal los duelos con el Team GR?"
 	line "De las cartas de los pájaros"
 	line "legendarios ya solo me falta una."
 	line "La que quiero ahora"
 	line "es Zapdos <Lv>40."
 	line "Es la carta de Zapdos"
 	line "que tiene Tormenta Eléctrica."
-	line "Pensaba cambiarla"
+	line "Te la cambiaría"
 	line "por mi Pikachu Volador."
-	line "Es una versión con otra"
-	line "ilustración que la de la otra isla."
+	line "La ilustración es distinta a la"
+	line "del que cambiamos en la otra isla."
 	line "¿No tendrás tú"
 	line "un Zapdos <Lv>40?"
 	done
@@ -75,30 +1975,28 @@ IshiharaWantsToTrade6RepeatText:
 	line "legendarios ya solo me falta una."
 	line "La que quiero ahora"
 	line "es Zapdos <Lv>40."
-	line "Pensaba cambiarla"
+	line "Te la cambiaría"
 	line "por mi Pikachu Volador."
-	line "Es una versión con otra"
-	line "ilustración que la de la otra isla."
+	line "La ilustración es distinta a la"
+	line "del que cambiamos en la otra isla."
 	line "¿No tendrás tú"
 	line "un Zapdos <Lv>40?"
 	done
 
 IshiharaDoNotOwnZapdosLv40Text:
-	text "Te agradezco mucho"
-	line "la intención,"
-	line "pero no tienes"
-	line "ningún Zapdos <Lv>40."
-	line "Entonces, el cambio de cartas"
-	line "lo dejamos para otra vez..."
+	text "Te agradezco la intención,"
+	line "pero no tienes un Zapdos <Lv>40."
+	line "Dejaremos el intercambio"
+	line "para otro día..."
 	done
 
 IshiharaUsingAllZapdosLv40InDecksText:
-	text "Vaya, vaya, tus Zapdos <Lv>40"
-	line "están todos en tus mazos."
+	text "Vaya, todos tus Zapdos <Lv>40"
+	line "están en tus mazos."
 	line "No puedo quedarme con cartas"
 	line "que usas para jugar."
-	line "Entonces, el cambio de cartas"
-	line "lo dejamos para otra vez..."
+	line "Dejaremos el intercambio"
+	line "para otro día..."
 	done
 
 IshiharaAcceptedTrade6Text:
@@ -112,17 +2010,17 @@ TradedZapdosLv40ForFlyingPikachuText:
 	done
 
 IshiharaThanksTradedZapdosLv40Text:
-	text "Este Zapdos <Lv>40"
-	line "lo acepto con gratitud."
-	line "Con esto ya tengo todas las cartas"
+	text "Muchas gracias"
+	line "por este Zapdos <Lv>40."
+	line "Ya tengo todas las cartas"
 	line "de los pájaros legendarios."
-	line "Me has salvado."
-	line "Muchísimas gracias."
+	line "Me has ayudado mucho."
+	line "Gracias, de verdad."
 	done
 
 IshiharaWantsToTrade7InitialText:
 	text "Hola, ¿eres <RAMNAME>?"
-	line "¿Disfrutas de los duelos con el GR?"
+	line "¿Qué tal los duelos con el Team GR?"
 	line "He conseguido una carta"
 	line "un poco curiosa."
 	line "Se llama"
@@ -147,12 +2045,12 @@ IshiharaWantsToTrade7RepeatText:
 	done
 
 IshiharaDoNotOwnDarkDragoniteText:
-	text "Te agradezco mucho"
-	line "la intención,"
-	line "pero no tienes ningún"
-	line "Dragonite Oscuro <Lv>33."
-	line "Entonces, el cambio de cartas"
-	line "lo dejamos para otra vez..."
+	text "Te agradezco la intención,"
+	line "pero no tienes ninguna carta"
+	line "de Dragonite Oscuro <Lv>33."
+	line ""
+	line "Dejaremos el intercambio"
+	line "para otro día..."
 	done
 
 IshiharaUsingAllDarkDragoniteInDecksText:
@@ -160,8 +2058,8 @@ IshiharaUsingAllDarkDragoniteInDecksText:
 	line "están todos en tus mazos."
 	line "No puedo quedarme con cartas"
 	line "que usas para jugar."
-	line "Entonces, el cambio de cartas"
-	line "lo dejamos para otra vez..."
+	line "Dejaremos el intercambio"
+	line "para otro día..."
 	done
 
 IshiharaAcceptedTrade7Text:
@@ -170,49 +2068,50 @@ IshiharaAcceptedTrade7Text:
 	done
 
 TradedDarkDragoniteForBillsComputerText:
-	text "¡<RAMNAME> cambió Dragonite Oscuro"
-	line "por Ordenador de Masaki!"
+	text "¡<RAMNAME> ha cambiado"
+	line "Dragonite Oscuro por"
+	line "Ordenador de Masaki!"
 	done
 
 IshiharaThanksTradedDarkDragoniteTradesCompleteText:
-	text "Este Dragonite Oscuro <Lv>33"
-	line "lo acepto con gratitud."
-	line "Con esto ya tengo todas las"
-	line "cartas Pokémon que necesitaba."
-	line "Me has salvado de verdad."
-	line "Te estoy muy agradecido."
+	text "Muchas gracias por este"
+	line "Dragonite Oscuro <Lv>33."
+	line "Ya tengo todas las cartas Pokémon"
+	line "que necesitaba."
+	line "Me has ayudado mucho."
+	line "Te lo agradezco de verdad."
 	line "Sigue disfrutando de las cartas"
-	line "con duelos e intercambios."
+	line "Pokémon con duelos e intercambios."
 	done
 
 IshiharaAtVillaTradeLaterReadMyBooksText:
 	text "Hola, ¿eres <RAMNAME>?"
 	line "Pasa, pasa."
-	line "Ahora mismo no hay cartas"
-	line "que quiera ni que pueda cambiar."
-	line "Otro día"
-	line "volveremos a cambiar cartas."
+	line "Ahora mismo no busco ninguna carta"
+	line "ni tengo ninguna para ofrecerte."
+	line "Ya haremos algún intercambio"
+	line "otro día."
 	line "Si quieres, echa un vistazo"
 	line "a los libros que he escrito."
-	line "También los lee"
-	line "la gente del GR."
-	line "Seguro que"
-	line "te serán útiles en los duelos."
+	line "También los leen"
+	line "los miembros del Team GR."
+	line "Seguro que te serán útiles"
+	line "en los duelos."
 	done
 
 RuiStudyingAtIshiharasVillaPostgameText:
-	text "¿Anda, <RAMNAME>?"
+	text "¡Vaya, <RAMNAME>!"
 	line "¿Tú también vienes a estudiar?"
 	line "Los libros de Mr. Ishihara son"
-	line "maravillosos para los duelos."
-	line "Yo, Rui, Gran Jefa del GR,"
-	line "vengo a menudo a estudiar."
+	line "magníficos para preparar duelos."
+	line "Hasta yo, Rui, Gran Jefa del"
+	line "Team GR, vengo a menudo a estudiar."
 	line "¿Nos habíamos visto ya aquí?"
-	line "¿?... Bueno, da igual."
-	line "Ya verás: la próxima vez"
-	line "no pienso perder contra ti."
-	line "Pero el duelo no será aquí,"
-	line "sino en el Castillo GR..."
+	line "Mmm... En fin, da igual."
+	line "Ya verás cómo la próxima vez"
+	line "no pierdo contra ti."
+	line "Para el duelo, nos veremos"
+	line "en el Castillo GR..."
 	line "Hasta luego, <RAMNAME>."
 	done
 
@@ -236,10 +2135,10 @@ IshiharaWantsToDuelInitialText:
 	line "¿Disfrutas de las cartas Pokémon?"
 	line "Gracias a ti ya tengo casi todas"
 	line "las cartas que necesitaba."
-	line "Así que los cambios de cartas"
-	line "¡se han terminado!"
-	line "Ahora disfrutemos de duelos"
-	line "con las cartas Pokémon."
+	line "¡Así que doy por terminados"
+	line "los intercambios!"
+	line "Ahora podemos divertirnos"
+	line "jugando duelos de cartas Pokémon."
 	line "¿Qué me dices, <RAMNAME>?"
 	line "¿Jugarías un duelo conmigo?"
 	done
@@ -247,10 +2146,10 @@ IshiharaWantsToDuelInitialText:
 IshiharaWantsToDuelRepeatText:
 	text "Hola, <RAMNAME>."
 	line "¿Disfrutas de las cartas Pokémon?"
-	line "Jugar contra mucha gente"
-	line "es divertido, ¿verdad, <RAMNAME>?"
-	line "Además, así se comprende"
-	line "mejor lo bueno de cada carta."
+	line "Es divertido jugar contra gente"
+	line "distinta, ¿verdad, <RAMNAME>?"
+	line "Además, así aprendes a apreciar"
+	line "mejor las cartas."
 	line "¿Qué me dices, <RAMNAME>?"
 	line "¿Jugarías un duelo conmigo?"
 	done
@@ -269,24 +2168,24 @@ IshiharaDuelStartText:
 IshiharaDeclinedDuelText:
 	text "¿Ah, no?"
 	line "Es una lástima."
-	line "Entonces, el duelo de cartas"
-	line "lo dejamos para otra vez..."
+	line "Dejaremos el duelo"
+	line "para otro día..."
 	done
 
 IshiharaPlayerWon1Text:
 	text "Impresionante, <RAMNAME>."
 	line "Me has dado una buena paliza."
-	line "Pero ha sido un duelo divertido."
-	line "Te daré esto."
+	line "Ha sido un duelo divertido."
+	line "Toma, esto es para ti."
 	done
 
 IshiharaPlayerWon2Text:
-	text "Con la carta que te acabo de dar,"
-	line "crea un mazo nuevo."
-	line "¡Y juguemos duelos"
+	text "Usa las cartas que te acabo"
+	line "de dar para crear un mazo nuevo."
+	line "¡Así podremos jugar duelos"
 	line "aún más divertidos!"
 	line "Hasta pronto, <RAMNAME>."
-	line "Vuelve a jugar cuando quieras."
+	line "¡Vuelve a jugar conmigo!"
 	done
 
 IshiharaPlayerLostText:
@@ -300,15 +2199,15 @@ IshiharaPlayerLostText:
 
 RuiStudyingAtIshiharasVilla1Text:
 	text "Ajá, ajá, ya veo..."
-	line "Qué bueno..."
+	line "Qué maravilla..."
 	done
 
 RuiStudyingAtIshiharasVilla2Text:
 	text "¿Qué? Estoy estudiando"
 	line "las cartas Pokémon."
 	line "Los libros de Mr. Ishihara son"
-	line "maravillosos para los duelos."
-	line "Deberías leerlos tú también"
+	line "magníficos para preparar duelos."
+	line "Te vendría bien leerlos"
 	line "y estudiar un poco."
 	done
 
@@ -456,6 +2355,7 @@ Text0efe:
 	line "¡Gracias, <RAMNAME>!"
 	done
 
+SECTION "Text ES 3", ROMX, BANK[$83]
 Text0eff:
 	text "Además,"
 	line "¡toma este miniordenador!"
@@ -558,18 +2458,18 @@ Text0f0b:
 	done
 
 Text0f0c:
-	text "¡Hombre, <RAMNAME>!"
+	text "¡Ah, <RAMNAME>!"
 	line "¿Qué tal te va?"
-	line "Parece que el GR usa"
-	line "cartas nuevas."
-	line "Como Charmeleon Oscuro:"
-	line "cartas de evolución oscura."
-	line "El Pokémon Básico es el mismo,"
-	line "pero puede evolucionar"
-	line "a Charmeleon o tener la evolución"
-	line "oscura de Charmeleon Oscuro."
-	line "Una vez hace la evolución oscura,"
-	line "solo puede seguir siendo oscuro."
+	line "Parece que el Team GR"
+	line "usa cartas nuevas."
+	line "Son cartas de evolución oscura,"
+	line "como Charmeleon Oscuro."
+	line "Parten del mismo Pokémon Básico,"
+	line "pero hay dos formas de evolucionar."
+	line "Puede evolucionar a Charmeleon"
+	line "o a Charmeleon Oscuro."
+	line "Tras una evolución oscura, solo"
+	line "puede haber otra evolución oscura."
 	line "Puede que sea un poco difícil,"
 	line "¡pero tú sabrás arreglártelas!"
 	done
@@ -577,22 +2477,22 @@ Text0f0c:
 Text0f0d:
 	text "¿Qué tal, <RAMNAME>?"
 	line "¿Lees mis correos?"
-	line "Parece que los del GR ponen"
-	line "todo tipo de condiciones al jugar."
-	line "Aunque haya condiciones,"
-	line "es lo mismo de siempre."
-	line "Juega muchos duelos"
+	line "Parece que el Team GR pone todo"
+	line "tipo de condiciones a los duelos."
+	line "Aunque pongan condiciones,"
+	line "haz lo mismo de siempre."
+	line "Juega varios duelos"
 	line "y estudia el mazo del rival."
-	line "Y luego crea un mazo"
-	line "que ataque sus puntos débiles."
+	line "Luego crea un mazo que aproveche"
+	line "sus puntos débiles."
 	line "¡Ánimo, <RAMNAME>!"
-	line "¡Yo estoy de tu parte!"
+	line "¡Cuentas con mi apoyo!"
 	done
 
 Text0f0e:
-	text "¡Oh, <RAMNAME>!"
+	text "¡Ah, <RAMNAME>!"
 	line "¡Parece que te va bien!"
-	line "¡La lucha contra el GR"
+	line "¡La lucha contra el Team GR"
 	line "está llegando al final!"
 	line "Pero no te precipites."
 	line "¡Vísteme despacio, que tengo prisa!"
@@ -606,35 +2506,35 @@ Text0f0e:
 
 Text0f0f:
 	text "¡<RAMNAME>! ¡Enhorabuena!"
-	line "¡Por fin has vencido al GR!"
+	line "¡Por fin has vencido al Team GR!"
 	line "Pero..."
 	line "¡no les guardes rencor!"
-	line "Ellos también aman"
-	line "las cartas Pokémon."
-	line "A partir de ahora, ellos"
-	line "también son compañeros de cartas."
+	line "Les gustan las cartas Pokémon"
+	line "tanto como a nosotros."
+	line "A partir de ahora, podremos jugar"
+	line "con ellos como amigos."
 	line "Juega con todo el mundo"
 	line "y disfruta de las cartas Pokémon."
-	line "¡Y llega a ser un gran Maestro"
+	line "¡Aspira al título de Maestro"
 	line "de Cartas, <RAMNAME>!"
 	done
 
 Text0f10:
-	text "¡Oye!"
-	line "¿Has probado la Challenge Machine?"
-	line "Es el fruto de mi investigación,"
-	line "¡la culminación de mi esfuerzo!"
-	line "¡Te ruego"
-	line "que la pruebes!"
-	line "Es un juego sencillo,"
-	line "juega sin preocupaciones."
+	text "¿Has probado ya"
+	line "la Máquina de Retos?"
+	line "Es el fruto de mi investigación."
+	line "¡Cuánto trabajo me ha costado!"
+	line "¡Anímate a probarla!"
+	line ""
+	line "Es un juego sencillo."
+	line "¡Puedes jugar sin complicarte!"
 	done
 
 Text0f11:
 	text "¡Ah, eres tú, <RAMNAME>!"
-	line "¿Dicen que venciste al Rey del GR?"
-	line "¡Si ganaste la lucha contra el GR"
-	line "fue gracias a mi apoyo!"
+	line "¿Has vencido al rey del Team GR?"
+	line "¡Si ganaste al Team GR"
+	line "fue gracias a mi ayuda!"
 	line "¡Ya me lo puedes agradecer,"
 	line "<RAMNAME>!"
 	done
@@ -655,7 +2555,7 @@ Text0f13:
 
 Text0f14:
 	text "Pues empecemos"
-	line "el duelo de práctica."
+	line "el Duelo de práctica."
 	line "Haz lo que te aconseje"
 	line "el Dr. Ooyama."
 	done
@@ -698,7 +2598,7 @@ Text0f1c:
 	text "Aún te falta un poco."
 	line "Si piensas con calma, ganarás."
 	line "¿Por qué no pruebas otra vez"
-	line "un duelo de práctica?"
+	line "un Duelo de práctica?"
 	done
 
 Text0f1d:
@@ -710,10 +2610,10 @@ Text0f1d:
 
 Text0f1e:
 	text "¡Cuánto tiempo, <RAMNAME>!"
-	line "Soy Mikasa, el investigador."
-	line "¡Repasemos bien"
-	line "cómo se juega a las cartas!"
-	line "¿Repasamos las reglas"
+	line "Soy Mikasa, del laboratorio."
+	line "¡Repasemos bien cómo se juega"
+	line "a las cartas Pokémon!"
+	line "¿Quieres repasar cómo se juega"
 	line "con un Duelo de práctica?"
 	done
 
@@ -724,8 +2624,8 @@ Text0f1f:
 Text0f20:
 	text "Si tienes dudas,"
 	line "ven cuando quieras..."
-	line "Si eliges Duelo de práctica,"
-	line "siempre está OK."
+	line "Solo tienes que elegir"
+	line "Duelo de práctica en el menú."
 	done
 
 Text0f21:
@@ -756,12 +2656,12 @@ Text0f25:
 	line "¡Empecemos con él!"
 	line "Como es una práctica,"
 	line "primero aprende los pasos."
-	line "Yo te daré consejos,"
-	line "así que haz lo que te diga."
+	line "Yo te guiaré."
+	line "Sigue mis indicaciones."
 	line "Si no haces lo que te digo,"
-	line "no se avanzará."
-	line "Si lo haces mirando el manual,"
-	line "te resultará más fácil."
+	line "no podrás avanzar."
+	line "Te resultará más fácil"
+	line "si vas consultando el manual."
 	line "¡Y ahora..."
 	line "empieza el Duelo de práctica!"
 	done
@@ -769,12 +2669,12 @@ Text0f25:
 Text0f26:
 	text "¿Qué tal? Así es como se juega"
 	line "un duelo. ¿Lo recuerdas?"
-	line "Ahora, como es un Duelo de práctica,"
-	line "te he dicho qué hacer,"
-	line "pero hay otras formas de luchar."
+	line "En el Duelo de práctica has jugado"
+	line "siguiendo mis indicaciones."
+	line "Hay otras formas de jugar."
 	line "Pruébalas en un Duelo normal."
 	line "¿Qué tal?"
-	line "¿Has entendido el juego?"
+	line "¿Has entendido cómo se juega?"
 	line "¿O prefieres"
 	line "probar otra vez?"
 	done
@@ -797,33 +2697,31 @@ Text0f29:
 Text0f2a:
 	text "Si tienes dudas,"
 	line "ven cuando quieras..."
-	line "Si eliges Duelo de práctica,"
-	line "siempre está OK."
+	line "Solo tienes que elegir"
+	line "Duelo de práctica en el menú."
 	done
 
 Text0f2b:
-	text "Para guardar la partida,"
-	line "pulsa el botón START"
-	line "y elige Diario"
-	line "en el menú."
+	text "Para guardar la partida, pulsa"
+	line "START y elige Diario en el menú."
 	line "Con ese ordenador de ahí"
 	line "también puedes hacer muchas cosas."
-	line "En fin, pruébalo"
-	line "todo."
+	line "Anda, prueba a ver"
+	line "qué puedes hacer con él."
 	done
 
 Text0f2c:
-	text "¡Esta es la Challenge Machine"
+	text "¡Esta es la Máquina de Retos"
 	line "que creó el Dr. Ooyama!"
-	line "La Challenge Machine es una máquina"
-	line "de juegos de duelos de cartas."
-	line "Las reglas del juego son sencillas."
+	line "Con la máquina puedes jugar"
+	line "duelos de cartas Pokémon."
+	line "Las reglas son sencillas."
 	line ""
 	line "Con un solo mazo, juegas contra"
 	line "5 rivales que elige la máquina."
-	line "Si con un mazo ganas a los"
-	line "5 rivales, ¡superas el reto!"
-	line "¡Además, puedes intentar batir"
+	line "Si les ganas a los 5 con ese mazo,"
+	line "¡superas el reto!"
+	line "¡También puedes intentar batir"
 	line "el récord de victorias seguidas!"
 	line "¡Venga, <RAMNAME>,"
 	line "crea un mazo y acepta el reto!"
@@ -834,17 +2732,17 @@ Text0f2d:
 	line "hay 8 clubes de cartas."
 	line "Los clubes Batalla, Agua,"
 	line "Eléctrico, Verde, Psíquico, Fuego..."
-	line "y Piedra y Ciencia:"
-	line "en total, 8 clubes."
-	line "Pero con la llegada del GR,"
+	line "Y también los de Piedra y Ciencia."
+	line "En total son 8."
+	line "Con la llegada del Team GR,"
 	line "me preocupa cómo estarán."
 	done
 
 Text0f2e:
-	text "¡Por fin"
-	line "has vencido al GR!"
-	line "¡Ya sabía yo"
-	line "que <RAMNAME> es increíble!"
+	text "¡Por fin has vencido"
+	line "al Team GR!"
+	line "¡Ya sabía yo que podías,"
+	line "<RAMNAME>!"
 	done
 
 Text0f2f:
@@ -855,18 +2753,18 @@ Text0f2f:
 	line "Según el tipo de sobre,"
 	line "las cartas que trae cambian."
 	line "El tipo de sobre que te dan"
-	line "depende del rival, pero..."
-	line "como el GR"
-	line "se ha llevado las cartas,"
-	line "si no vences a los del GR,"
-	line "no habrá más sobres."
+	line "depende del rival."
+	line "Como el Team GR se llevó las"
+	line "cartas, me temo que hay que"
+	line "vencerlos para conseguir"
+	line "nuevos tipos de sobre."
 	done
 
 Text0f30:
 	text "¡Enhorabuena, <RAMNAME>!"
-	line "¡Dicen que derrotaste al GR!"
-	line "¡Y recuperaste los sobres!"
-	line "¡Y hay más sobres del GR!"
+	line "¡Dicen que derrotaste al Team GR!"
+	line "¡Y recuperaste los sobres! Ahora"
+	line "hay más sobres del Team GR."
 	line "Así podremos jugar duelos de"
 	line "cartas Pokémon aún más divertidos."
 	done
@@ -877,48 +2775,45 @@ Text0f31:
 	line "Allí está la Máquina de Archivo"
 	line "de Mazos, que guarda tus mazos,"
 	line "y la Máquina Automazos,"
-	line "con los frutos de la investigación."
-	line "Además, en la sala de enfrente"
-	line "hay una sala de entrenamiento."
+	line "con los mazos que hemos estudiado."
+	line "En la sala de allí está"
+	line "la sala de entrenamiento."
 	line "La hizo el Dr. Ooyama para quien"
 	line "empieza con las cartas Pokémon."
-	line "Pásate"
-	line "alguna vez."
+	line "Pásate algún día."
 	done
 
 Text0f32:
 	text "Dicen que por fin derrotaste"
-	line "al Rey del GR."
-	line "Los datos de los mazos contra"
-	line "los que jugaste en esta lucha"
-	line "los hemos analizado"
-	line "y metido en la Máquina Automazos."
-	line "Las cartas Pokémon son tan profundas"
-	line "que nuestra investigación no acaba."
+	line "al rey del Team GR."
+	line "Hemos analizado los datos de"
+	line "los mazos contra los que jugaste."
+	line "Ya los hemos incorporado"
+	line "a la Máquina Automazos."
+	line "Las cartas Pokémon dan tanto juego"
+	line "que nunca acabaremos de estudiarlas."
 	done
 
 Text0f33:
 	text "Los Pokémon necesitan Energía"
 	line "para hacer cualquier cosa."
-	line "Si no tienen Energía unida,"
-	line "no pueden usar ataques"
-	line "ni retirarse"
-	line "del Puesto Activo."
+	line "Sin Energía unida no pueden"
+	line "atacar ni retirarse."
 	line "Hay 6 tipos de Energía: Planta,"
 	line "Fuego, Agua, Rayo, Psíquica y Lucha."
-	line "Cada Pokémon necesita"
-	line "una Energía distinta."
+	line "La Energía necesaria"
+	line "depende del Pokémon."
 	line "Aprende qué Energía"
 	line "necesita cada Pokémon."
 	done
 
 Text0f34:
-	text "Los Pokémon pueden atacar"
-	line "al Pokémon rival con ataques."
+	text "Los Pokémon pueden usar sus"
+	line "ataques contra el Pokémon rival."
 	line "Para usar un ataque"
 	line "hace falta Energía."
 	line "Para Cascada de Seaking,"
-	line "la Energía necesaria es <WATER><COLORLESS>."
+	line "hace falta <WATER><COLORLESS>."
 	line "<WATER><COLORLESS> es 1 Energía Agua"
 	line "y otra de cualquier tipo."
 	line "La Energía necesaria"
@@ -958,23 +2853,23 @@ Text0f36:
 Text0f37:
 	text "Algunos Pokémon tienen"
 	line "Poké-Powers."
-	line "Hay Poké-Powers que surten efecto"
-	line "solo con estar en juego,"
-	line "y otros que solo surten efecto"
+	line "Unos surten efecto en cuanto"
+	line "el Pokémon está en juego."
+	line "Otros solo surten efecto"
 	line "si los usas."
-	line "Para usar un Poké-Power,"
-	line "usa el comando Poké-Power."
-	line "Hay muchos Poké-Powers distintos:"
+	line "Para activar un Poké-Power,"
+	line "elige el comando Poké-Power."
+	line "Como hay muchos Poké-Powers,"
 	line "lee bien la descripción de la carta."
 	done
 
 Text0f38:
 	text "Tu turno termina"
 	line "cuando usas un ataque."
-	line "Si no tienes Energía para atacar"
-	line "o tu Pokémon está Paralizado,"
-	line "elige el comando Terminar"
-	line "y pulsa el botón A."
+	line "Si te falta Energía para atacar"
+	line "o tu Pokémon no puede moverse"
+	line "porque está Paralizado o Dormido,"
+	line "elige Terminar y pulsa A."
 	line "Así termina tu turno"
 	line "y empieza el del rival."
 	line "Cuando no puedas hacer nada,"
@@ -1000,14 +2895,13 @@ Text0f3a:
 	text "¡Jo, jo! ¡Hola!"
 	line "¡Qué bien que vengas, <RAMNAME>!"
 	line "¿Qué te parece, <RAMNAME>?"
-	line "Una sala de entrenamiento genial."
-	line "La hice para que se entiendan"
-	line "mejor las cartas Pokémon."
+	line "Menuda sala de entrenamiento, ¿eh?"
+	line "La hice para que entendáis mejor"
+	line "las cartas Pokémon."
 	line "Aquí puedes entrenar"
 	line "paso a paso."
 	done
 
-SECTION "Text ES 2", ROMX, BANK[$82]
 Text0f3b:
 	text "¡Jo, jo! <RAMNAME>,"
 	line "¿vas a entrenar un poco?"
@@ -1026,7 +2920,7 @@ Text0f3c:
 
 Text0f3d:
 	text "¡Jo, jo! <RAMNAME>,"
-	line "¿dicen que venciste al GR?"
+	line "¿dicen que venciste al Team GR?"
 	line "¿Te sirvió de algo"
 	line "el entrenamiento?"
 	line "Por cierto, ¿qué me dices?"
@@ -1051,8 +2945,8 @@ Text0f40:
 Text0f41:
 	text "¡Jo, jo!"
 	line "Vaya, qué pena."
-	line "Cuando te apetezca entrenar,"
-	line "ven cuando quieras."
+	line "Si te apetece entrenar otro día,"
+	line "pásate cuando quieras."
 	line "Yo estaré aquí."
 	line "Hasta luego, <RAMNAME>."
 	done
@@ -1063,8 +2957,8 @@ Text0f42:
 	done
 
 Text0f43:
-	text "Primero de todo:"
-	line "las cartas Pokémon evolucionan."
+	text "Para empezar, veremos la evolución"
+	line "en las cartas Pokémon."
 	line "Haz evolucionar al Pokémon Básico"
 	line "con cartas de Fase 1 y Fase 2."
 	line "Como es un entrenamiento,"
@@ -1082,7 +2976,7 @@ Text0f44:
 
 Text0f45:
 	text "¡Jo, jo! ¡Sigue así"
-	line "y acepta el reto del siguiente paso!"
+	line "y prueba el siguiente paso!"
 	line "Vuelve a entrenar."
 	line "¡Hasta luego! ¡Jo, jo!"
 	done
@@ -1102,18 +2996,20 @@ Text0f47:
 	done
 
 Text0f48:
-	text "El Paso 2 trata de las Condiciones"
-	line "Especiales: Envenenado, Paralizado,"
+	text "El Paso 2 trata de las"
+	line "Condiciones Especiales."
+	line "Son Envenenado, Paralizado,"
 	line "Confundido y Dormido."
-	line "Juega pensando en el efecto"
-	line "de cada una."
-	line "Si tu Pokémon está Envenenado,"
-	line "Paralizado, Confundido o Dormido,"
-	line "retíralo del Puesto Activo"
-	line "o cúralo con Cura Total."
-	line "Como es un entrenamiento, no"
-	line "puedes usar tu mazo: jugarás"
-	line "con el Mazo de entrenamiento."
+	line "Juega teniendo en cuenta"
+	line "el efecto de cada una."
+	line "Si tu Pokémon sufre una de ellas,"
+	line "puedes retirarlo del Puesto Activo"
+	line "o curarlo con Cura Total."
+	line ""
+	line "Como es un entrenamiento,"
+	line "no puedes usar tu mazo."
+	line "Jugarás con"
+	line "el Mazo de entrenamiento."
 	line "Con 4 cartas de Premio."
 	line "¡Empieza el duelo de entrenamiento!"
 	done
@@ -1124,8 +3020,8 @@ Text0f49:
 	done
 
 Text0f4a:
-	text "Aprende bien los efectos de"
-	line "Envenenado, Paralizado, etc."
+	text "Repasa los efectos de Envenenado,"
+	line "Paralizado, Confundido y Dormido."
 	line "Puedes consultarlos en el"
 	line "Glosario del ordenador."
 	line "¡Jo, jo! ¡Hasta luego!"
@@ -1140,11 +3036,11 @@ Text0f4b:
 Text0f4c:
 	text "En el Paso 3"
 	line "probarás los Poké-Powers."
-	line "Los Poké-Powers de los Pokémon"
-	line "no solo tienen su propio efecto:"
-	line "combinados con cartas de Entrenador"
-	line "y otras, su efecto es enorme."
-	line "Y como siempre, jugarás"
+	line "Son mucho más eficaces si los"
+	line "combinas con otras cartas,"
+	line "como las de Entrenador."
+	line ""
+	line "Otra vez jugarás"
 	line "con el Mazo de entrenamiento."
 	line "Con 4 cartas de Premio."
 	line "¡Empieza el duelo de entrenamiento!"
@@ -1179,9 +3075,9 @@ Text0f50:
 	text "Mmm, los Poké-Powers"
 	line "son difíciles de dominar."
 	line "Lee con calma la descripción"
-	line "del Poké-Power y entiéndela."
-	line "Y si los combinas con otras"
-	line "cartas, quizá consigas algo."
+	line "para entender bien sus efectos."
+	line "Si los combinas con otras cartas,"
+	line "quizá se te ocurra algo."
 	line "¡Jo, jo! ¡Hasta luego!"
 	line "Vuelve a entrenar."
 	done
@@ -1192,10 +3088,10 @@ Text0f51:
 	done
 
 Text0f52:
-	text "¡Jo, jo! ¡El Paso 4 es"
-	line "un combate en serio conmigo!"
-	line "Mi mazo contra"
-	line "tu mazo."
+	text "¡Jo, jo! En el Paso 4"
+	line "¡te toca un duelo en serio conmigo!"
+	line "Mi mazo contra el tuyo."
+	line ""
 	line "¡Jo, jo! Tengo"
 	line "2 mazos preparados."
 	line "A ver..."
@@ -1208,7 +3104,7 @@ Text0f53:
 	text "¿Jo, jo?"
 	line "¿Eh? ¿He perdido?"
 	line "¡Ya sabía yo que eres fuerte!"
-	line "Te daré esto tan especial."
+	line "Toma. Es algo que tenía guardado."
 	done
 
 Text0f54:
@@ -1245,7 +3141,7 @@ Text0f57:
 	done
 
 Text0f58:
-	text "Nosotros, los 3..."
+	text "Nosotros tres..."
 	done
 
 Text0f59:
@@ -1257,16 +3153,16 @@ Text0f5a:
 	done
 
 Text0f5b:
-	text "¡Nosotros 3 somos los guardianes"
+	text "¡Somos los tres guardianes"
 	line "del Altar Incoloro!"
 	line "¡Si quieres ir al Castillo GR,"
-	line "lucha contra los 3!"
+	line "lucha contra los tres!"
 	line "¡Si nos ganas a todos, te daremos"
 	line "la Moneda GR Incoloro del altar!"
-	line "Nosotros 3 no luchamos si no"
-	line "metes unas cartas concretas."
-	line "¡Venga, empieza por quien quieras!"
-	line "¡Lucha contra los 3!"
+	line "Solo lucharemos si llevas"
+	line "unas cartas concretas en el mazo."
+	line "¡Empieza por quien quieras,"
+	line "pero lucha contra los tres!"
 	done
 
 Text0f5c:
@@ -1279,9 +3175,9 @@ Text0f5c:
 Text0f5d:
 	text "¡Para entrar en el Castillo GR"
 	line "hace falta la Moneda GR Psíquico!"
-	line "¡Ve al Bastión del GR Psíquico"
+	line "¡Ve a la Fortaleza del GR Psíquico"
 	line "y busca a Mami, la líder!"
-	line "¡Ve al Bastión"
+	line "¡Venga, a la Fortaleza"
 	line "del GR Psíquicooo!"
 	done
 
@@ -1290,23 +3186,23 @@ Text0f5e:
 	line "¡Tienes la Moneda GR Psíquico!"
 	line "Entonces ya puedes entrar"
 	line "en el Castillo GR."
-	line "¡Es la primera vez que alguien"
-	line "que no es del GR entra al Castillo!"
+	line "¡Por primera vez entrará alguien"
+	line "ajeno al Team GR en el castillo!"
 	line "Si ves al señor Bill Rich,"
 	line "¡dale recuerdos de mi parte!"
 	done
 
 Text0f5f:
-	text "¡Yo soy Nishijima, del GR Incoloro!"
+	text "¡Nishijima, del GR Incoloro!"
 	line "¿Quieres un duelo conmigo?"
 	line "¡Es <RAMTEXT>!"
-	line "¡Mete 4 de estas en el mazo!"
+	line "¡Mete 4 de esa carta en el mazo!"
 	line "¡Y entonces jugaré contigo!"
 	line ""
 	line "Pero soy de lo más caprichoso:"
 	line "¡tras cada duelo cambio la carta!"
-	line "¡Así que ven al duelo"
-	line "sabiendo a lo que vienes!"
+	line "¡Así que piénsatelo bien"
+	line "antes de retarme!"
 	done
 
 Text0f60:
@@ -1331,11 +3227,11 @@ Text0f62:
 
 Text0f63:
 	text "¡Oye, oye!"
-	line "Si no hay 4 cartas"
-	line "de <RAMTEXT>,"
-	line "¡yo no juego!"
+	line "De <RAMTEXT>..."
+	line "¡Si no llevas 4 en el mazo,"
+	line "yo no juego!"
 	line "Prepara las cartas"
-	line "y vuelve al duelo."
+	line "y vuelve a retarme."
 	done
 
 Text0f64:
@@ -1365,11 +3261,11 @@ Text0f66:
 
 Text0f67:
 	text "¿Otro duelo conmigo?"
-	line "¡Tienes agallas, me gustas!"
+	line "¡Tienes agallas, eso me gusta!"
 	line "Esta vez será..."
 	line "¡<RAMTEXT>!"
-	line "Si metes 4 cartas de"
-	line "<RAMTEXT>, jugaré contigo."
+	line "¡Mete 4 de esa carta en el mazo"
+	line "y jugaré contigo!"
 	line "¿Qué? ¿Jugamos?"
 	done
 
@@ -1392,11 +3288,11 @@ Text0f69:
 	done
 
 Text0f6a:
-	text "¡Oye, oye! ¡No llevas 4 de"
-	line "la carta que te dije!"
-	line "Es <RAMTEXT>."
-	line "¡No la llevas!"
-	line "Como no hay 4 cartas,"
+	text "¡Oye, oye! No llevas en el mazo"
+	line "4 de la carta que te dije."
+	line "¡Te pedí <RAMTEXT>!"
+	line "¡Te faltan cartas!"
+	line "Hasta que no lleves las 4,"
 	line "yo no juego."
 	done
 
@@ -1442,7 +3338,7 @@ Text0f70:
 
 Text0f71:
 	text "Si con este mazo no gano,"
-	line "quizá use otros Pokémon..."
+	line "quizá use otro con otros Pokémon."
 	line "En el próximo duelo puede que"
 	line "cambie la carta que pido."
 	done
@@ -1463,29 +3359,29 @@ Text0f74:
 	done
 
 Text0f75:
-	text "Era GR2..."
-	line "Ahora soy Ishii. ¿Quieres jugar?"
+	text "Antes era GR2. Soy Ishii."
+	line "¿Quieres jugar conmigooo?"
 	line "Vale, pero como no quiero perder,"
 	line "¡hay una condicióóón!"
-	line "¡Mete 4 cartas de"
-	line "<RAMTEXT> en el mazo!"
-	line "Si puedes, jugaré"
-	line "contigo un duelo."
+	line "Mete en el mazo 4 cartas de"
+	line "<RAMTEXT>."
+	line "¡Si lo haces,"
+	line "jugaré contigooo!"
 	done
 
 Text0f76:
 	text "Si quieres jugar conmigo,"
-	line "¡mete 4 de la carta que diga!"
+	line "mete 4 cartas de las que te pida."
 	line "A ver, esta vez..."
 	line "¡<RAMTEXT>!"
-	line "Si hay 4 de esa,"
-	line "¡juego contigo!"
+	line "Si llevas 4 en el mazo,"
+	line "¡juego contigooo!"
 	done
 
 Text0f77:
-	text "¡A ver, soy Ishii!"
+	text "Eeeh... ¡Soy Ishii!"
 	line "¿Has metido las 4?"
-	line "Es <RAMTEXT>."
+	line "De <RAMTEXT>."
 	line "Te acuerdas, ¿no?"
 	done
 
@@ -1494,12 +3390,12 @@ Text0f78:
 	done
 
 Text0f79:
-	text "¡Mal! ¡No llevas 4 de"
-	line "la carta que dije!"
-	line "Si no metes <RAMTEXT>,"
-	line "¡no juegooo!"
+	text "¡Así no vale! Te faltan cartas"
+	line "de las que te pedí."
+	line "<RAMTEXT>."
+	line "¡Sin las 4 no juegooo!"
 	line "¿Entendido?"
-	line "¡Es <RAMTEXT>!"
+	line "¡<RAMTEXT>!"
 	done
 
 Text0f7a:
@@ -1513,9 +3409,10 @@ Text0f7b:
 	text "¿Quééé? ¿No juegas?"
 	line ""
 	line "¡Si no ganas a todos,"
-	line "no hay Moneda GR Incolorooo!"
+	line "no hay Moneda GR Incoloro!"
 	done
 
+SECTION "Text ES 4", ROMX, BANK[$84]
 Text0f7c:
 	text "¿Eh...? <RAMNAME>,"
 	line "¿aún quieres jugar conmigo?"
@@ -1523,7 +3420,7 @@ Text0f7c:
 	line "yo elijo la carta."
 	line "Esta vez, a ver..."
 	line "¡<RAMTEXT>!"
-	line "¡Si metes 4 de <RAMTEXT>,"
+	line "¡Si metes 4 de esa carta,"
 	line "juego contigo!"
 	done
 
@@ -1538,8 +3435,8 @@ Text0f7d:
 
 Text0f7e:
 	text "<RAMTEXT>..."
-	line "¿La has metido bien?"
-	line "¡Si hay 4 cartas,"
+	line "¿Las has metido en el mazooo?"
+	line "¡Si llevas 4,"
 	line "a jugar, a jugar!"
 	done
 
@@ -1562,8 +3459,8 @@ Text0f80:
 Text0f81:
 	text "¿Será que aún"
 	line "te faltan cartas?"
-	line "Las cartas hay que reunirlas,"
-	line "usarlas y jugar duelos."
+	line "Hay que reunir cartas"
+	line "y usarlas en los duelos, ¿eh?"
 	done
 
 Text0f82:
@@ -1572,12 +3469,12 @@ Text0f82:
 	done
 
 Text0f83:
-	text "¡Anda! Si no has ganado"
-	line "a todos, ¿eh?"
-	line "Si no ganas a todos,"
-	line "no hay Moneda GR Incolorooo."
+	text "¡Anda! ¡Si todavía"
+	line "no has ganado a todos!"
+	line "Hasta que no les ganes,"
+	line "no te doy la Moneda GR Incoloro."
 	line "Cuando hayas ganado a todos,"
-	line "habla conmigo."
+	line "ven a hablar conmigooo."
 	done
 
 Text0f84:
@@ -1607,11 +3504,11 @@ Text0f88:
 	line "del GR Incoloro!"
 	line "¡Es <RAMTEXT>!"
 	line "¡Si llevas 4, lucharé!"
-	line "¡Pero si no llegan a 4,"
+	line "¡Pero si te falta alguna,"
 	line "el combate tendrá que esperar!"
-	line "¿Llevas"
-	line "<RAMTEXT>?"
-	line "Si la llevas,"
+	line "¿Llevas 4 de esta carta?"
+	line "<RAMTEXT>"
+	line "Si las llevas,"
 	line "¡empieza el combate!"
 	done
 
@@ -1631,7 +3528,7 @@ Text0f8a:
 	line "que te pedí?"
 	line "¡Es <RAMTEXT>!"
 	line "¿Lo tienes claro?"
-	line "Si llevas 4 de <RAMTEXT>,"
+	line "Si llevas 4 de esa carta,"
 	line "¡combatamos!"
 	done
 
@@ -1640,12 +3537,12 @@ Text0f8b:
 	done
 
 Text0f8c:
-	text "¡A los ojos de Samejima"
-	line "no se les engaña!"
-	line "¡Está claro que no llevas"
-	line "4 de <RAMTEXT>!"
-	line "¡Hasta que no se cumpla la"
-	line "condición, el combate espera!"
+	text "¡A Samejima no se le engaña!"
+	line "¡Se ve a la legua que te faltan!"
+	line "¡No llevas 4 de"
+	line "<RAMTEXT>!"
+	line "El combate tendrá que esperar"
+	line "hasta que cumplas la condición."
 	done
 
 Text0f8d:
@@ -1683,10 +3580,10 @@ Text0f90:
 	done
 
 Text0f91:
-	text "No hay 4."
-	line "De <RAMTEXT>..."
-	line "Así no puedo"
-	line "combatir. ¡Resígnate!"
+	text "No llevas 4 en el mazo."
+	line "Hablo de <RAMTEXT>."
+	line "Así no puedo combatir contigo."
+	line "¡Olvídalo!"
 	done
 
 Text0f92:
@@ -1697,8 +3594,8 @@ Text0f92:
 	done
 
 Text0f93:
-	text "No hace falta que luches"
-	line "por obligación: ya me ganaste."
+	text "No tienes por qué volver a luchar."
+	line "Ya me has ganado una vez."
 	done
 
 Text0f94:
@@ -1728,18 +3625,18 @@ Text0f98:
 	done
 
 Text0f99:
-	text "En fin, si no gano de vez en"
-	line "cuando, pierdo la reputación."
+	text "Bueno, tendré que ganar alguna vez"
+	line "para salvar las apariencias."
 	done
 
 RodFinalCupIntroAndRound1OpponentText:
 	text "Bien, <RAMNAME>,"
 	line "empecemos la Copa Final."
-	line "¡Somos los Grandes Maestros que"
-	line "guardan las cartas legendarias!"
-	line "Si no nos ganas a los 4,"
-	line "no tendrás las cartas legendarias."
-	line "Primero,"
+	line "Somos los Grandes Maestros."
+	line "Custodiamos las cartas legendarias."
+	line "¡Tendrás que ganarnos a los 4"
+	line "para llevarte esas cartas!"
+	line "Para empezar,"
 	line "jugarás contra Hiroko."
 	done
 
@@ -1766,12 +3663,12 @@ CourtneyFinalCupPlayerLostText:
 	text "Ji, ji..."
 	line "He ga-na-do yo."
 	line "Así no podrás"
-	line "ganar al GR."
+	line "ganar al Team GR."
 	done
 
 SteveFinalCupReadyToDuelText:
 	text "¡Hey, <RAMNAME>!"
-	line "Battle de cartas conmigo."
+	line "¡Pokémon card battle conmigo!"
 	line "¡Un duelo con Thunder Steve"
 	line "es big great!"
 	done
@@ -2330,7 +4227,6 @@ SteveDeclinedDuelText:
 	line "suficiente como rival?"
 	done
 
-SECTION "Text ES 3", ROMX, BANK[$83]
 SteveReadyForFinalCupText:
 	text "¡Hey, <RAMNAME>!"
 	line "¡Ryuudoo is back!"
@@ -2776,6 +4672,7 @@ PokemonDomeFatGuyJackIsBackText:
 	line "y Ryuudoo."
 	done
 
+SECTION "Text ES 5", ROMX, BANK[$85]
 PokemonDomeFatGuyWeNeedRodText:
 	text "¡Ya lo sé, <RAMNAME>! ¡Tú has"
 	line "rescatado a los Grandes Maestros!"
@@ -3446,7 +5343,6 @@ TobichanWantsToDuelText:
 	line "Entonces, a la mesa de duelo."
 	done
 
-SECTION "Text ES 4", ROMX, BANK[$84]
 TobichanDuelStartInitialText:
 	text "Pues juguemos el duelo"
 	line "con 6 cartas de Premio."
@@ -4012,6 +5908,7 @@ Text10ea:
 	line "La próxima vez no perderé."
 	done
 
+SECTION "Text ES 6", ROMX, BANK[$86]
 Text10eb:
 	text "He ganado yo."
 	line "Así no ganarás al GR."
@@ -4711,7 +6608,6 @@ Text1151:
 	line "pienso perder ni de broma!"
 	done
 
-SECTION "Text ES 5", ROMX, BANK[$85]
 Text1152:
 	text "Vaya, no quieres luchar."
 	line "Bueno, normal."
@@ -5261,6 +7157,7 @@ Text11a5:
 	line "¡Ojojojojojo!"
 	done
 
+SECTION "Text ES 7", ROMX, BANK[$87]
 Text11a6:
 	text "¡Ojojojojo! ¿Recuerda la carta"
 	line "que me dio?"
@@ -5901,7 +7798,6 @@ Text11f9:
 	line "A partir de ahora, seré amable."
 	done
 
-SECTION "Text ES 6", ROMX, BANK[$86]
 Text11fa:
 	text "¿Eh? ¡<RAMNAME>! Tú venciste"
 	line "a los Grandes Maestros, ¿verdad?"
@@ -6411,6 +8307,7 @@ Text1241:
 	line "así que vuelve a jugar, ¿eh?"
 	done
 
+SECTION "Text ES 8", ROMX, BANK[$88]
 Text1242:
 	text "¡Holaaa! ¡Soy Senta!"
 	line "¡A jugar, a jugar!"
@@ -7024,7 +8921,6 @@ Text128a:
 	line "Superrecup. de Energía."
 	done
 
-SECTION "Text ES 7", ROMX, BANK[$87]
 Text128b:
 	text "¡Seguro que tú puedes ganar!"
 	line "¡Lo dejo en tus manos!"
