@@ -162,3 +162,162 @@ _CopyCardNameAndLevel_FullWidth:
 .done
 	ret
 
+
+; es: como _CopyCardNameAndLevel, pero un nombre de medio ancho ocupa EXACTAMENTE
+; a casillas: se reserva el nivel (« Lv12»), se recorta el nombre por letras y se
+; rellena con espacios. Un nombre de ancho completo usa la rutina original (sin recorte).
+; Devuelve hl en el TX_END final.
+_CopyCardNameAndLevelClamped_ES::
+	push bc
+	push de
+	ld c, a
+	ld hl, wLoadedCard1Name
+	ld a, [hli]
+	ld h, [hl]
+	ld l, a
+	ld de, wDefaultText
+	call CopyText
+	ld a, [wDefaultText]
+	cp TX_HALFWIDTH
+	ld a, c
+	pop de
+	pop bc
+	jr z, .half_width_name
+	; ancho completo (solo nombres japoneses sin traducir): rutina original; hl queda
+	; tras el nombre y el nivel, antes del relleno ($70), así que el primer $00 desde
+	; ahí es el TX_END real
+	call _CopyCardNameAndLevel
+.find_end
+	ld a, [hl]
+	or a
+	ret z
+	inc hl
+	jr .find_end
+.half_width_name
+	push bc
+	push de
+	add a
+	ld b, a ; b = medias casillas del campo
+	; e = medias casillas del nivel: 0, 4 (« Lv7») o 5 (« Lv12»)
+	ld e, 0
+	ld a, [wLoadedCard1Type]
+	cp TYPE_ENERGY
+	jr nc, .got_level_width ; energía o entrenador
+	ld a, [wLoadedCard1Level]
+	or a
+	jr z, .got_level_width
+	ld e, 4
+	cp 10
+	jr c, .got_level_width
+	inc e
+.got_level_width
+	ld a, b
+	sub e
+	ld d, a ; d = letras del nombre que caben
+	ld hl, wDefaultText + 1
+	ld c, 0
+.name_loop
+	ld a, [hl]
+	cp ' '
+	jr c, .name_done ; TX_END o código de control
+	ld a, c
+	cp d
+	jr z, .name_done
+	inc hl
+	inc c
+	jr .name_loop
+.name_done
+	ld a, b
+	sub c
+	ld b, a ; b = medias casillas que quedan para el nivel y el relleno
+	ld a, e
+	or a
+	jr z, .fill
+	ld a, ' '
+	ld [hli], a
+	ld a, 'L'
+	ld [hli], a
+	ld a, 'v'
+	ld [hli], a
+	ld a, [wLoadedCard1Level]
+	cp 10
+	jr c, .last_digit
+	ld c, '0' - 1
+.first_digit_loop
+	inc c
+	sub 10
+	jr nc, .first_digit_loop
+	add 10
+	ld [hl], c
+	inc hl
+.last_digit
+	add '0'
+	ld [hli], a
+	ld a, b
+	sub e
+	ld b, a
+.fill
+	ld a, b
+	or a
+	jr z, .done
+	ld a, ' '
+.fill_loop
+	ld [hli], a
+	dec b
+	jr nz, .fill_loop
+.done
+	ld [hl], TX_END
+	pop de
+	pop bc
+	ret
+
+; es: escribe en hl (el TX_END de la fila, devuelto por _CopyCardNameAndLevelClamped_ES)
+; la cantidad en símbolos de 3 casillas: «␠×7» o «×12» (a = cantidad, se limita a 99).
+; Conserva todos los registros.
+AppendCardCountCross_ES::
+	push af
+	push bc
+	push hl
+	cp 100
+	jr c, .got_count
+	ld a, 99
+.got_count
+	ld c, -1
+.tens_loop
+	inc c
+	sub 10
+	jr nc, .tens_loop
+	add 10
+	ld b, a ; b = unidades, c = decenas
+	ld a, c
+	or a
+	jr nz, .two_digits
+	ld [hl], TX_SYMBOL
+	inc hl
+	ld [hl], SYM_SPACE
+	inc hl
+	ld [hl], TX_SYMBOL
+	inc hl
+	ld [hl], SYM_CROSS
+	inc hl
+	jr .ones
+.two_digits
+	ld [hl], TX_SYMBOL
+	inc hl
+	ld [hl], SYM_CROSS
+	inc hl
+	ld [hl], TX_SYMBOL
+	inc hl
+	add SYM_0
+	ld [hli], a
+.ones
+	ld [hl], TX_SYMBOL
+	inc hl
+	ld a, b
+	add SYM_0
+	ld [hli], a
+	ld [hl], TX_END
+	pop hl
+	pop bc
+	pop af
+	ret

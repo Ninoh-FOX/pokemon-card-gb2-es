@@ -420,34 +420,24 @@ ENDR
 	call SaveChallengeMachine
 	ret
 
-; too hacky and verbose
+; es: registros de NAME_BUFFER_LENGTH bytes: nombre en medio ancho, relleno con
+; TX_END hasta NAME_BUFFER_GENDER y metadatos (género e ID) a cero.
+; grafías decididas por el usuario: Dr.オーヤマ = «Dr. Ooyama», ビルリッチ = «Bill Rich».
 .default_scorers
-; tcg
-; should just be textfw "Dr.オーヤマ" (+ padding)
-	textfw "Dr.オ"
-	katakana "-"
-	katakana "ヤ"
-	katakana "マ"
-	katakana ""
+.tcg_scorer
+	text "Dr. Ooyama"
 	done
+	ASSERT @ - .tcg_scorer <= NAME_BUFFER_GENDER
+	ds NAME_BUFFER_GENDER - (@ - .tcg_scorer), TX_END
+	ds NAME_BUFFER_LENGTH - NAME_BUFFER_GENDER, 0
+	ASSERT @ - .tcg_scorer == NAME_BUFFER_LENGTH
+.gr_scorer
+	text "Bill Rich"
 	done
-	done
-	done
-	done
-; gr
-; should just be textfw "ビルリッチ" (+ padding)
-	textfw "ビ"
-	katakana "ル"
-	katakana "リ"
-	katakana "ッ"
-	katakana "チ"
-	katakana ""
-	done
-	done
-	done
-	done
-	done
-	done
+	ASSERT @ - .gr_scorer <= NAME_BUFFER_GENDER
+	ds NAME_BUFFER_GENDER - (@ - .gr_scorer), TX_END
+	ds NAME_BUFFER_LENGTH - NAME_BUFFER_GENDER, 0
+	ASSERT @ - .gr_scorer == NAME_BUFFER_LENGTH
 
 ; also init if has invalid save
 ClearChallengeMachineRecords:

@@ -2726,7 +2726,7 @@ InputCurDeckName:
 
 ; handles the naming of unnamed decks
 ; es: nombre íntegramente en medio ancho, "<nombre del jugador> NNN"
-; (o "Baraja NNN" si el nombre del jugador no es de medio ancho válido),
+; (o "Mazo NNN" si el nombre del jugador no es de medio ancho válido),
 ; donde NNN es el contador de barajas sin nombre
 .UnnamedDeck
 	call EnableSRAM
@@ -2920,7 +2920,7 @@ CopyHalfWidthPlayerName_ES:
 	ret ; nc
 
 UnnamedDeckDefaultPrefix_ES:
-	text "Baraja"
+	text "Mazo"
 	done
 
 DeckSelectScreenTextItems:
@@ -3360,19 +3360,10 @@ DrawDecksScreen:
 	textitem 4, 11, Deck4Text ; "4・"
 	textitems_end
 
+; es: devuelve solo el nombre (sin el sufijo デッキ); «mazo» va en las frases
 CopyDeckName:
 	ld de, wDefaultText
-	call CopyListFromHLToDE
-	ld hl, wDefaultText
-	call GetTextLengthInTiles
-	ld b, $00
-	ld hl, wDefaultText
-	add hl, bc
-	ld d, h
-	ld e, l
-	ld hl, DeckNameSuffix
-	call CopyListFromHLToDE
-	ret
+	jp CopyDeckNameBounded_ES
 
 ; prints deck name given in hl in position de
 ; if it's an empty deck, print "NEW DECK" instead
@@ -3386,18 +3377,14 @@ PrintDeckName:
 	jr c, .empty_deck
 
 	; valid deck, get its name
+	; es: solo el nombre, acotado (sin el sufijo デッキ)
 	push de
 	ld de, wDefaultText
-	call CopyListFromHLToDEInSRAM
-	ld hl, wDefaultText
-	call GetTextLengthInTiles
-	ld b, $00
-	ld hl, wDefaultText
-	add hl, bc
-	ld d, h
-	ld e, l
-	ld hl, DeckNameSuffix
-	call CopyListFromHLToDE
+	call EnableSRAM
+	call CopyDeckNameBounded_ES
+	call DisableSRAM
+	ld e, 13 ; x=6-18
+	call CutDeckNameToTiles_ES
 	pop de
 	ld hl, wDefaultText
 	call InitTextPrinting
@@ -3412,11 +3399,36 @@ PrintDeckName:
 	scf
 	ret
 
-DeckNameSuffix:
-	katakana "デ"
-	katakana "ッ"
-	katakana "キ"
-	done
+; es: copia el nombre de mazo de hl a de, como mucho DECK_NAME_SIZE_WO_SUFFIX bytes,
+; cortando entre caracteres completos ($01-$05 + dato = 2 bytes), y lo termina con
+; TX_END. Devuelve de apuntando al TX_END. La SRAM la habilita el llamador si hace falta.
+CopyDeckNameBounded_ES:
+	ld c, 0
+.loop
+	ld a, [hl]
+	or a ; TX_END
+	jr z, .done
+	ld b, 1
+	cp TX_SYMBOL + 1
+	jr nc, .got_size
+	inc b
+.got_size
+	ld a, c
+	add b
+	cp DECK_NAME_SIZE_WO_SUFFIX + 1
+	jr nc, .done
+	ld c, a
+.copy
+	ld a, [hli]
+	ld [de], a
+	inc de
+	dec b
+	jr nz, .copy
+	jr .loop
+.done
+	xor a ; TX_END
+	ld [de], a
+	ret
 
 CopyListFromHLToDE:
 .loop
@@ -3434,11 +3446,13 @@ CopyListFromHLToDEInSRAM:
 	call DisableSRAM
 	ret
 
-; appends text in hl to wDefaultText
-; then adds "deck" to the end
+; es: copia el nombre del mazo de hl a wDefaultText y lo imprime en de, ocupando
+; exactamente DECK_MACHINE_NAME_TILES_ES casillas (x=5-17): sin el sufijo デッキ,
+; recortado entre caracteres completos y rellenado con blancos.
 ; returns carry if deck has no cards
-; hl = text to append
+; hl = deck name
 ; de = input to InitTextPrinting
+DEF DECK_MACHINE_NAME_TILES_ES EQU 13
 AppendDeckName:
 	push hl
 	call CheckIfDeckHasCards
@@ -3446,128 +3460,164 @@ AppendDeckName:
 	ret c ; no cards
 
 	push de
-	; append the text from hl
-	; es: copia acotada a los DECK_NAME_SIZE bytes del campo, con terminador
 	ld de, wDefaultText
-	ld b, DECK_NAME_SIZE
 	call EnableSRAM
-	call CopyBBytesFromHLToDE_Bank02
+	call CopyDeckNameBounded_ES
 	call DisableSRAM
-	xor a ; TX_END
-	ld [de], a
-
-	; get string length (up to DECK_NAME_SIZE_WO_SUFFIX)
+	ld e, DECK_MACHINE_NAME_TILES_ES
+	call CutDeckNameToTiles_ES
+	; relleno con blancos de símbolo (una casilla cada uno, en cualquier ancho)
+	ld a, DECK_MACHINE_NAME_TILES_ES
+	sub c
+	jr z, .terminate
+	ld b, a
+.pad_loop
+	ld [hl], TX_SYMBOL
+	inc hl
+	ld [hl], SYM_SPACE
+	inc hl
+	dec b
+	jr nz, .pad_loop
+.terminate
+	ld [hl], TX_END
+	pop de
 	ld hl, wDefaultText
-	ld a, [hl]
-	cp TX_HALFWIDTH
-	jr z, .halfwidth
-	; es: c = bytes del nombre, como mucho DECK_NAME_SIZE_WO_SUFFIX, cortando entre
-	; caracteres completos ($01-$05 = TX_FULLWIDTH1-4 / TX_SYMBOL + dato: 2 bytes)
-	ld c, 0
-.fw_len_loop
+	call InitTextPrinting
+	call ProcessText
+	or a
+	ret
+
+; es: corta el nombre de wDefaultText para que ocupe como mucho e casillas, midiendo
+; como ProcessText: TX_HALFWIDTH pasa a medio ancho; TX_HALF2FULL, TX_HIRAGANA y
+; TX_KATAKANA cierran la media casilla pendiente y vuelven a ancho completo; TX_SYMBOL
+; la cierra y ocupa una casilla; TX_END la cierra. Corta entre caracteres completos.
+; devuelve c = casillas que ocupará lo que queda, hl = posición del TX_END.
+CutDeckNameToTiles_ES:
+	ld hl, wDefaultText
+	sla e ; medias casillas
+	lb bc, 0, 0 ; b: bit 0 = medio ancho, bit 1 = media casilla pendiente; c = medias casillas
+.loop
 	ld a, [hl]
 	or a ; TX_END
-	jr z, .got_len
-	ld b, 1
-	cp TX_SYMBOL + 1
-	jr nc, .fw_got_char_size
-	inc b
-.fw_got_char_size
+	jp z, .finish
+	cp TX_SYMBOL
+	jr z, .symbol
+	cp TX_CTRL_START
+	jr c, .fw_pair ; $01-$04
+	cp TX_CTRL_END
+	jr nc, .glyph
+	cp TX_HALFWIDTH
+	jr z, .to_half
+	cp TX_HALF2FULL
+	jr z, .to_full
+	cp TX_HIRAGANA
+	jr z, .to_full
+	cp TX_KATAKANA
+	jr z, .to_full
+	inc hl ; otros códigos de control: sin ancho
+	jp .loop
+
+.to_half
+	set 0, b
+	inc hl
+	jp .loop
+
+.to_full
+	call .GetPendingHalf
 	ld a, c
-	add b
-	cp DECK_NAME_SIZE_WO_SUFFIX + 1
-	jr nc, .got_len
+	add d
+	cp e
+	jr z, .to_full_fits
+	jp nc, .finish
+.to_full_fits
 	ld c, a
-	ld a, l
-	add b
-	ld l, a
-	jr nc, .fw_len_loop
-	inc h
-	jr .fw_len_loop
-.got_len
-	ld b, $0
-	ld hl, wDefaultText
-	add hl, bc
-	ld d, h
-	ld e, l
-	; append "deck" starting from the given length
-	push bc
-	ld hl, .text_start
-	ld b, .suffix_end - .text_start
-	call CopyBBytesFromHLToDE_Bank02
-	pop bc
-	; es: pares <SPACE> completos hasta el primer límite de carácter desde el
-	; índice 26 (como el TX_END fijo original): (21 - c) / 2 pares
-	ld a, DECK_NAME_SIZE_WO_SUFFIX + 1
-	sub c
-	srl a
-	add a
-	jr z, .fw_terminate
-	ld b, a
-	ld hl, .suffix_end
-	call CopyBBytesFromHLToDE_Bank02
-.fw_terminate
-	xor a ; TX_END
-	ld [de], a
-	pop de
-	ld hl, wDefaultText
-	call InitTextPrinting
-	call ProcessText
-	or a
-	ret
+	ld b, 0
+	inc hl
+	jp .loop
 
-.halfwidth
-	; es: [TX_HALFWIDTH, letras..., TX_END] (hasta 19 letras = 10 casillas desde x=5);
-	; se rellena con espacios hasta 20 medias casillas, se añade el sufijo (3 casillas,
-	; hasta x=17) y se termina tras lo copiado.
-	; c = bytes hasta el primer TX_END o código de control (un nombre mixto de una
-	; compilación de prueba se corta ahí y sigue en medio ancho), como mucho 20
-	ld hl, wDefaultText + 1
-	ld c, 1
-.hw_len_loop
-	ld a, [hli]
-	cp ' '
-	jr c, .hw_got_len ; TX_END o código de control
-	inc c
+.symbol
+	call .GetPendingHalf
 	ld a, c
-	cp DECK_NAME_SIZE_WO_SUFFIX
-	jr nz, .hw_len_loop
-.hw_got_len
-	ld b, $00
-	ld hl, wDefaultText
-	add hl, bc
-	ld d, h
-	ld e, l
-	ld a, DECK_NAME_SIZE_WO_SUFFIX + 1
-	sub c
-	ld b, a ; espacios hasta 20 medias casillas
-	ld a, ' '
-.hw_pad_loop
-	ld [de], a
-	inc de
-	dec b
-	jr nz, .hw_pad_loop
-	ld hl, .text_start
-	ld b, .suffix_end - .text_start
-	call CopyBBytesFromHLToDE_Bank02
-	xor a ; TX_END
-	ld [de], a
-	pop de
-	ld hl, wDefaultText
-	call InitTextPrinting
-	call ProcessText
-	or a
+	add d
+	add 2
+	cp e
+	jr z, .symbol_fits
+	jp nc, .finish
+.symbol_fits
+	ld c, a
+	res 1, b
+	inc hl
+	inc hl
+	jp .loop
+
+.fw_pair
+	bit 0, b
+	jr nz, .half_glyph ; en medio ancho es un carácter de un byte
+	ld a, c
+	add 2
+	cp e
+	jr z, .fw_pair_fits
+	jp nc, .finish
+.fw_pair_fits
+	ld c, a
+	inc hl
+	inc hl
+	jp .loop
+
+.glyph
+	bit 0, b
+	jr nz, .half_glyph
+	ld a, c
+	add 2
+	cp e
+	jr z, .glyph_fits
+	jp nc, .finish
+.glyph_fits
+	ld c, a
+	inc hl
+	jp .loop
+
+.half_glyph
+	ld a, c
+	inc a
+	bit 1, b
+	jr nz, .completes_pair
+	; abre una pareja: al final se cerrará con otra media casilla
+	inc a
+	cp e
+	jr z, .opens_pair_fits
+	jp nc, .finish
+.opens_pair_fits
+	dec a
+	ld c, a
+	set 1, b
+	inc hl
+	jp .loop
+.completes_pair
+	cp e
+	jr z, .completes_pair_fits
+	jp nc, .finish
+.completes_pair_fits
+	ld c, a
+	res 1, b
+	inc hl
+	jp .loop
+
+.finish
+	ld [hl], TX_END
+	call .GetPendingHalf
+	ld a, c
+	add d
+	srl a
+	ld c, a ; casillas
 	ret
 
-.text_start
-	katakana "デ"
-	katakana "ッ"
-	katakana "キ"
-.suffix_end
-REPT 10
-	db "<SPACE>"
-ENDR
-.text_end
+.GetPendingHalf:
+	ld d, 0
+	bit 1, b
+	ret z
+	inc d
+	ret
 
 ; returns carry if the deck in hl
 ; is not valid, that is, has no cards
@@ -3996,40 +4046,44 @@ ChangeDeckName:
 	jp HandleDeckBuildScreen.skip_count
 
 ; de - coordinates
+; es: pinta « ‹nombre› » sobre el borde superior desde de, sin el sufijo デッキ:
+; un blanco, el nombre (como mucho DECK_BREAKDOWN_NAME_TILES_ES casillas) y otro blanco.
+; hl = deck name (WRAM); devuelve a = casillas pintadas
+DEF DECK_BREAKDOWN_NAME_TILES_ES EQU 16
 AppendDeckName_Breakdown:
 	push de
-	push hl
-	ld hl, .space
 	ld de, wDefaultText
-	call CopyListFromHLToDE
-	pop hl
-	call CopyListFromHLToDEInSRAM
-	ld hl, wDefaultText
-	call GetTextLengthInTiles
-	ld b, $00
-	ld hl, wDefaultText
-	add hl, bc
-	ld d, h
-	ld e, l
-	ld hl, .DeckNameSuffix
-	call CopyListFromHLToDE
+	call CopyDeckNameBounded_ES
+	ld e, DECK_BREAKDOWN_NAME_TILES_ES
+	call CutDeckNameToTiles_ES ; c = casillas
 	pop de
-	ld hl, wDefaultText
+	push bc
+	; blanco inicial
+	push de
 	call InitTextPrinting
+	ldfw de, " "
+	call Func_22ca
+	pop de
+	; nombre
+	inc d
+	push de
+	call InitTextPrinting
+	ld hl, wDefaultText
 	call ProcessText
-	or a
+	pop de
+	pop bc
+	; blanco final
+	ld a, d
+	add c
+	ld d, a
+	push bc
+	call InitTextPrinting
+	ldfw de, " "
+	call Func_22ca
+	pop bc
+	ld a, c
+	add 2
 	ret
-
-.DeckNameSuffix
-	katakana "デ"
-	katakana "ッ"
-	katakana "キ"
-	katakana " "
-	done
-
-.space
-	katakana " "
-	done
 
 HandleDeckCardsBreakdown:
 	lb de, 0, 6
@@ -4040,11 +4094,8 @@ HandleDeckCardsBreakdown:
 	or a
 	jr z, .got_name
 	lb de, 1, 6
-	call AppendDeckName_Breakdown
-	ld hl, wCurDeckName
-	call GetTextLengthInTiles
-	ld a, 5
-	add b
+	call AppendDeckName_Breakdown ; es: a = casillas pintadas
+	ld hl, wDefaultText
 	lb de, 1, 6
 	call ZeroAttributesAtDE
 .got_name
@@ -6046,21 +6097,19 @@ PrintCurDeckNumberAndName:
 .skip_deck_numeral
 	ld hl, wCurDeckName
 	ld de, wDefaultText
-	call CopyListFromHLToDE
+	call CopyDeckNameBounded_ES
+	ld a, [wCurDeck]
+	cp $ff
+	ld e, 17 ; título sin número: x=2-18
+	jr z, .cut_name
+	ld e, 13 ; x=6-18
+.cut_name
+	call CutDeckNameToTiles_ES
 	ld a, [wCurDeck]
 	cp $ff
 	jr z, .blank_deck_name
 
-; print "<deck name> deck"
-	ld hl, wDefaultText
-	call GetTextLengthInTiles
-	ld b, $0
-	ld hl, wDefaultText
-	add hl, bc
-	ld d, h
-	ld e, l
-	ld hl, DeckNameSuffix
-	call CopyListFromHLToDE
+; es: solo el nombre (sin el sufijo デッキ)
 	lb de, 6, 2
 	ld hl, wDefaultText
 	call InitTextPrinting
@@ -6432,18 +6481,9 @@ HandleGiftCenterSendCardsScreen:
 	call HandleDeckBuildScreen
 	ret
 
-; too verbose
+; es: あげるカード いちらん
 .title_text
-	hiragana "あ"
-	hiragana "げ"
-	hiragana "る"
-	katakana "カ"
-	katakana "ー"
-	katakana "ド"
-	hiragana "い"
-	hiragana "ち"
-	hiragana "ら"
-	hiragana "ん"
+	text "Cartas para regalar"
 	done
 
 .params
@@ -6933,7 +6973,7 @@ PrintCardSelectionList:
 	push bc
 	push hl
 	push de
-	call CopyCardNameAndLevel
+	farcall _CopyCardNameAndLevelClamped_ES ; es: 14 casillas exactas (x=2-15)
 	pop de
 	call AppendOwnedCardCountNumber
 	pop hl
@@ -6988,33 +7028,12 @@ PrintCardSelectionList:
 	pop bc
 	ret
 
-; appends the card count given in register e
-; to the list in hl, in numerical form
-; (i.e. its numeric symbol representation)
+; appends the owned count of card ID de to wDefaultText
+; es: «␠×7» / «×12» en x=16-18 (sustituye a N枚)
 AppendOwnedCardCountNumber:
 	push af
-	push bc
-	push de
-	push hl
-; increment hl until end is reached ($00 byte)
-.loop
-	ld a, [hl]
-	or a
-	jr z, .end
-	inc hl
-	jr .loop
-.end
-	call GetOwnedCardCount
-	call ConvertToNumericalDigits
-	ldfw bc, "枚"
-	ld [hl], c
-	inc hl
-	ld [hl], b
-	inc hl
-	ld [hl], $00 ; insert byte terminator
-	pop hl
-	pop de
-	pop bc
+	call GetOwnedCardCount ; conserva hl (TX_END de la fila)
+	farcall AppendCardCountCross_ES
 	pop af
 	ret
 
@@ -7071,26 +7090,83 @@ PrintTotalNumberOfCardsInCollection:
 	jr nz, .loop_all_cards
 
 ; hl = total number of cards in collection
+; es: «N cartas» / «1 carta» en medio ancho, alineado a la derecha en 12 medias
+; casillas (6 casillas desde x=13) para que el redibujado borre lo anterior
+	push hl
 	call .GetTotalCountDigits
-	ld hl, wTempCardCollection
+	pop hl
+	ld c, 0
+	ld a, h
+	or a
+	jr nz, .got_plural
+	ld a, l
+	dec a
+	jr nz, .got_plural
+	inc c ; singular
+.got_plural
+	; de = primer dígito significativo (el último siempre se muestra), b = cifras
 	ld de, wDecimalDigitsSymbols
-	ld b, $00
-	call .PlaceNumericalChar
-	call .PlaceNumericalChar
-	call .PlaceNumericalChar
-	call .PlaceNumericalChar
-	call .PlaceNumericalChar
-	ldfw bc, "枚"
-	ld [hl], c ; 枚
+	ld b, 5
+.skip_zeros
+	ld a, b
+	dec a
+	jr z, .got_digits
+	ld a, [de]
+	cp SYM_0
+	jr nz, .got_digits
+	inc de
+	dec b
+	jr .skip_zeros
+.got_digits
+	ld a, 12 - (.cards_text_end - .cards_text - 1)
+	bit 0, c
+	jr z, .got_field
+	ld a, 12 - (.card_text_end - .card_text - 1)
+.got_field
+	sub b ; espacios a la izquierda
+	ld hl, wTempCardCollection
+	ld [hl], TX_HALFWIDTH
 	inc hl
-	ld [hl], b
-	inc hl
-	ld [hl], TX_END
+	or a
+	jr z, .copy_digits
+	push bc
+	ld b, a
+	ld a, ' '
+.space_loop
+	ld [hli], a
+	dec b
+	jr nz, .space_loop
+	pop bc
+.copy_digits
+	ld a, [de]
+	inc de
+	sub SYM_0
+	add '0'
+	ld [hli], a
+	dec b
+	jr nz, .copy_digits
+	ld de, .cards_text
+	bit 0, c
+	jr z, .copy_suffix
+	ld de, .card_text
+.copy_suffix
+	ld a, [de]
+	inc de
+	ld [hli], a
+	or a ; TX_END
+	jr nz, .copy_suffix
 	lb de, 13, 0
 	call InitTextPrinting
 	ld hl, wTempCardCollection
 	call ProcessText
 	ret
+
+.cards_text
+	db " cartas", TX_END
+.cards_text_end
+.card_text
+	db " carta", TX_END
+.card_text_end
 
 ; places a numerical character in hl from de
 ; doesn't place a 0 if no non-0
@@ -8781,18 +8857,12 @@ _HandleDeckStatusCardList:
 	ld hl, wDefaultText
 	call ProcessText
 
+	; es: solo el nombre (sin el sufijo デッキ)
 	ld hl, wCurDeckName
 	ld de, wDefaultText
-	call CopyListFromHLToDE
-	ld hl, wDefaultText
-	call GetTextLengthInTiles
-	ld b, $00
-	ld hl, wDefaultText
-	add hl, bc
-	ld d, h
-	ld e, l
-	ld hl, DeckNameSuffix
-	call CopyListFromHLToDE
+	call CopyDeckNameBounded_ES
+	ld e, 17 ; x=3-19
+	call CutDeckNameToTiles_ES
 	lb de, 3, 1
 	ld hl, wDefaultText
 	call InitTextPrinting
@@ -9336,7 +9406,7 @@ DeckDiagnosisResult:
 	push bc
 	push hl
 	push de
-	call CopyCardNameAndLevel
+	farcall _CopyCardNameAndLevelClamped_ES ; es: 14 casillas exactas (x=2-15)
 	pop de
 	call .PrintCardCount
 	pop hl
@@ -9379,28 +9449,10 @@ DeckDiagnosisResult:
 	ret
 
 .PrintCardCount:
+	; es: «␠×7» / «×12» en x=16-18 (sustituye a N枚)
 	push af
-	push bc
-	push de
-	push hl
-.asm_bad1
-	ld a, [hl]
-	or a
-	jr z, .asm_bad8
-	inc hl
-	jr .asm_bad1
-.asm_bad8
 	call GetCountOfCardInCurDeck
-	call ConvertToNumericalDigits
-	ldfw bc, "枚"
-	ld [hl], c
-	inc hl
-	ld [hl], b
-	inc hl
-	ld [hl], TX_END
-	pop hl
-	pop de
-	pop bc
+	farcall AppendCardCountCross_ES
 	pop af
 	ret
 

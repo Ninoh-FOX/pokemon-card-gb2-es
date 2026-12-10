@@ -7810,10 +7810,23 @@ ENDR
 	inc e ; *2 + 1
 	add hl, de
 	ld [hl], a
+	; es: el indicador va siempre en (18, y), aunque el nombre sea más corto
+	pop de
+	push de
+	push bc
+	ld d, 18
+	call InitTextPrinting
+	pop bc
 	ldfw de, "○" ; "can build" symbol
 	jp .padding
 
 .cannot_build
+	pop de
+	push de
+	push bc
+	ld d, 18
+	call InitTextPrinting
+	pop bc
 	ldfw de, " "
 	call Func_22ca
 

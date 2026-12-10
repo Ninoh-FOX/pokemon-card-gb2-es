@@ -380,23 +380,15 @@ DrawBillsPCMenu:
 	inc hl
 	ld d, [hl]
 	call LoadCardDataToBuffer1_FromCardID
-	ld a, 16
-	call CopyCardNameAndLevel
+	; es: nombre y nivel en 14 casillas exactas (x=2-15) y «␠×7» / «×12» en x=16-18
+	ld a, 14
+	farcall _CopyCardNameAndLevelClamped_ES
+	ld a, [wBillsPCCurCompatibleCardOwnedCount]
+	farcall AppendCardCountCross_ES
 	pop de
-	push de
 	call InitTextPrinting
 	ld hl, wDefaultText
 	call ProcessText
-	pop bc
-	push bc
-	ld b, 16
-	ld a, [wBillsPCCurCompatibleCardOwnedCount]
-	bank1call WriteTwoDigitNumberInTxSymbol_PadSpace
-	pop de
-	ld d, 18
-	call InitTextPrinting
-	ldfw de, "枚"
-	call Func_22ca
 	ret
 
 ; return a = list size
