@@ -699,77 +699,9 @@ CardSymbolTable::
 
 ; copy the name and level of the card at wLoadedCard1 to wDefaultText
 ; a = length in number of tiles (the resulting string will be padded with spaces to match it)
+; es: movida a un banco ROMX (como en tcg1-en) para admitir nombres de medio ancho
 CopyCardNameAndLevel::
-	push bc
-	push de
-	ld c, a
-	ld a, [wLoadedCard1Type]
-	cp TYPE_ENERGY
-	jr nc, .level_done ; jump if energy or trainer
-	ld a, [wLoadedCard1Level]
-	or a
-	jr z, .level_done
-	inc c
-	inc c
-	ld a, [wLoadedCard1Level]
-	cp 10
-	jr c, .level_done
-	inc c ; second digit
-.level_done
-	ld hl, wLoadedCard1Name
-	ld a, [hli]
-	ld h, [hl]
-	ld l, a
-	ld de, wDefaultText
-	push de
-	call CopyText
-	pop hl
-	push de
-	ld e, c
-	call GetTextLengthInTiles
-	add e
-	ld c, a
-	pop hl
-	push hl
-.fill_loop
-	ld a, $70
-	ld [hli], a
-	dec c
-	jr nz, .fill_loop
-	ld [hl], TX_END
-	pop hl
-	ld a, [wLoadedCard1Type]
-	cp TYPE_ENERGY
-	jr nc, .done
-	ld a, [wLoadedCard1Level]
-	or a
-	jr z, .done
-	ld a, TX_SYMBOL
-	ld [hli], a
-	ld [hl], SYM_Lv
-	inc hl
-	ld a, [wLoadedCard1Level]
-	cp 10
-	jr c, .one_digit
-	ld [hl], TX_SYMBOL
-	inc hl
-	ld b, SYM_0 - 1
-.first_digit_loop
-	inc b
-	sub 10
-	jr nc, .first_digit_loop
-	add 10
-	ld [hl], b ; first digit
-	inc hl
-.one_digit
-	ld [hl], TX_SYMBOL
-	inc hl
-	add SYM_0
-	ld [hl], a ; last (or only) digit
-	inc hl
-.done
-	pop de
-	pop bc
+	farcall _CopyCardNameAndLevel
 	ret
 
 ; sets cursor parameters for navigating in a text box, but using

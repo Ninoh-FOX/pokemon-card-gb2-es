@@ -69,8 +69,8 @@
 	charmap "]", $5d
 	charmap "^", $5e
 	charmap "_", $5f
-	charmap "é", $60
-; es: ISO-8859-1 (é/É siguen en $60/$40)
+	charmap "é", $e9 ; es: era $60 (el glifo sigue ahí)
+; es: ISO-8859-1 puro (é $e9, É $c9; los glifos antiguos siguen en $60/$40)
 	charmap "á", $e1
 	charmap "í", $ed
 	charmap "ó", $f3

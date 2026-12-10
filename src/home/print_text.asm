@@ -297,23 +297,27 @@ ProcessTextHeader::
 	or a
 	ret
 .tx_end
-	call TerminateHalfWidthText
+	; es: no rellenar con medio espacio al volver de un texto insertado de medio
+	; ancho a un padre de medio ancho (como tcg1-en); sí si el padre es de ancho
+	; completo, para no perder la última letra impar (revisión Gemini g1)
 	ld a, [wWhichTextHeader]
 	or a
 	jr z, .no_more_text
 	; handle text header in the above level
 	dec a
 	ld [wWhichTextHeader], a
+	call GetPointerToTextHeader
+	inc hl
+	ld a, [hl] ; wFontWidth del texto padre
+	or a ; FULL_WIDTH
+	call z, TerminateHalfWidthText
 	jr ProcessTextHeader
 .no_more_text
+	call TerminateHalfWidthText
 	scf
 	ret
 .tx_ram2
 	call WriteToTextHeader_MoveToNext
-	ld a, TX_KATAKANA
-	ldh [hJapaneseSyllabary], a
-	xor a ; FULL_WIDTH
-	ld [wFontWidth], a
 	ld de, wTxRam2
 	ld hl, wWhichTxRam2
 	call HandleTxRam2Or3
@@ -321,10 +325,22 @@ ProcessTextHeader::
 	or h
 	jr z, .empty
 	call GetTextOffsetFromTextID
-	call WriteToTextHeader
-	jr ProcessTextHeader
+	jr .got_tx_ram2
 .empty
 	ld hl, wDefaultText
+.got_tx_ram2
+	; es: si el texto insertado no es de medio ancho, cerrar antes la pareja
+	; pendiente del padre para no perder su última letra (revisión Gemini g1)
+	ld a, [hl]
+	or a ; TX_END
+	jr z, .tx_ram2_full_width
+	cp TX_HALFWIDTH
+	call nz, TerminateHalfWidthText
+.tx_ram2_full_width
+	ld a, TX_KATAKANA
+	ldh [hJapaneseSyllabary], a
+	xor a ; FULL_WIDTH
+	ld [wFontWidth], a
 	call WriteToTextHeader
 	jr ProcessTextHeader
 .tx_ram3

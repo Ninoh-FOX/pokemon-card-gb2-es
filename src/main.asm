@@ -80,3 +80,6 @@ INCLUDE "engine/duel/effect_functions2.asm"
 
 SECTION "Effect Functions 1", ROMX
 INCLUDE "engine/duel/effect_functions1.asm"
+
+SECTION "ES Text Engine", ROMX
+INCLUDE "engine/es_text.asm"
