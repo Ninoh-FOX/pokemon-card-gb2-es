@@ -264,9 +264,6 @@ MainMenuContinueDuelText:
 	textfw "対戦から あそぶ"
 	done
 
-MainMenuNewGameDialogText:
-	textfw "ゲームを はじめからスタートします"
-	done
 
 MainMenuCardPopDialogText:
 	textfw "ともだちと「カードポン!」すると"
@@ -288,10 +285,6 @@ PlayerGenderFemaleText:
 	textfw "おんなのこ"
 	done
 
-ChoosePlayerGenderText:
-	textfw "あなたの せいべつを"
-	linefw "えらんでください"
-	done
 
 ConfirmPlayerGenderMaleText:
 	textfw "「おとこのこ」で いいですか?"

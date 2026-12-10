@@ -37,7 +37,7 @@
 	charmap "=", $3d
 	charmap ">", $3e
 	charmap "?", $3f
-	charmap "É", $40
+	charmap "É", $c9 ; es: era $40 (estilo antiguo)
 	charmap "A", $41
 	charmap "B", $42
 	charmap "C", $43
@@ -70,6 +70,25 @@
 	charmap "^", $5e
 	charmap "_", $5f
 	charmap "é", $60
+; es: ISO-8859-1 (é/É siguen en $60/$40)
+	charmap "á", $e1
+	charmap "í", $ed
+	charmap "ó", $f3
+	charmap "ú", $fa
+	charmap "ñ", $f1
+	charmap "ü", $fc
+	charmap "Á", $c1
+	charmap "Í", $cd
+	charmap "Ó", $d3
+	charmap "Ú", $da
+	charmap "Ñ", $d1
+	charmap "Ü", $dc
+	charmap "¿", $bf
+	charmap "¡", $a1
+	charmap "«", $ab
+	charmap "»", $bb
+	charmap "º", $ba
+	charmap "ª", $aa
 	charmap "a", $61
 	charmap "b", $62
 	charmap "c", $63

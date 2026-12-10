@@ -16,9 +16,6 @@ INCBIN "gfx/fonts/full_width/4.1bpp"
 
 INCBIN "gfx/fonts/full_width/extra.1bpp"
 
-HalfWidthFont::
-INCBIN "gfx/fonts/half_width.1bpp"
-
 Pals_6f0b0::
 	rgb 31, 31, 31
 	rgb 21, 21, 16
@@ -5135,3 +5132,9 @@ INCLUDE "data/ow_animations.asm"
 
 SECTION "OW Tile Frames 2", ROMX
 INCLUDE "data/ow_tile_frames2.asm"
+
+; es: fuente de medio ancho ampliada a $20-$FF (ISO-8859-1), fuera del banco lleno de Gfx 1
+SECTION "Half Width Font", ROMX
+
+HalfWidthFont::
+INCBIN "gfx/fonts/half_width.1bpp"

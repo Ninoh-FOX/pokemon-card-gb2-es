@@ -322,3 +322,5 @@ SRAM $02
 	"SRAM2"
 SRAM $03
 	"SRAM3"
+ROMX $80
+	"Text 18"
