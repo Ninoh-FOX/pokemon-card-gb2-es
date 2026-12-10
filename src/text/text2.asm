@@ -1622,29 +1622,14 @@ DeckText:
 	textfw "デッキ"
 	done
 
-HiraganaOptionText:
-	textfw "ひらがな"
-	done
 
 KatakanaOptionText:
 	textfw "カタカナ"
 	done
 
-UppercaseOptionText:
-	textfw "ABC "
-	done
 
-LowercaseOptionText:
-	textfw "abc "
-	done
 
-EndText:
-	textfw "おわる"
-	done
 
-WhatIsYourNameText:
-	textfw "あなたのなまえは?"
-	done
 
 HiraganaKeyboardText:
 	textfw "あ か さ た な は ま や ら"
@@ -1664,23 +1649,7 @@ KatakanaKeyboardText:
 	linefw "ャ ュ ョ ッ ヲ ゛ ゜ ー  "
 	done
 
-UppercaseKeyboardText:
-	textfw "A B C D E F G H I"
-	linefw "J K L M N O P Q R"
-	linefw "S T U V W X Y Z !"
-	linefw "? & + - ・ 0 1 2 3"
-	linefw "4 5 6 7 8 9 <No> <Lv> ぁ"
-	linefw "ぃ ぅ ぇ ぉ ァ ィ ゥ ェ ォ"
-	done
 
-LowercaseKeyboardText:
-	textfw "a b c d e f g h i"
-	linefw "j k l m n о p q r"
-	linefw "s t u v w x y z  "
-	linefw "@ & / * + - = ・ ˍ"
-	linefw ": ; _ < >        "
-	linefw "<LIGHTNING> <GRASS> <FIRE> <WATER> <PSYCHIC> <FIGHTING> <COLORLESS> <RAINBOW>  "
-	done
 
 NewDeckText:
 	textfw "あたらしく つくる"

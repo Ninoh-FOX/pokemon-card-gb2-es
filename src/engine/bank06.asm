@@ -5617,8 +5617,8 @@ InputName:
 	call LoadSymbolsFont
 	lb de, $38, $bf
 	call SetupText
-	call LoadFullWidthTextCursorTile
-	xor a ; NAME_MODE_HIRAGANA
+	call LoadHalfWidthTextCursorTile_ES
+	xor a ; es: MAYÚS
 	ld [wNamingScreenMode], a
 
 	call UpdateNamingScreenUI
@@ -5662,11 +5662,7 @@ InputName:
 	ld a, MENU_CONFIRM
 	call PlaySFXConfirmOrCancel_Bank06
 	ld a, [wNamingScreenMode]
-	inc a
-	cp NUM_NAME_MODES
-	jr c, .got_mode
-	xor a ; NAME_MODE_HIRAGANA
-.got_mode
+	xor 1 ; es: MAYÚS <-> minús
 	ld [wNamingScreenMode], a
 	xor a
 	ld [wNamingScreenCursorX], a
@@ -5685,20 +5681,7 @@ InputName:
 	ret
 
 .remove_last_char
-	ld a, [wNamingScreenBufferLength]
-	or a
-	jr z, .loop
-	ld e, a
-	ld d, $00
-	ld hl, wNamingScreenBuffer
-	add hl, de
-	dec hl
-	dec hl
-	ld [hl], TX_END
-	ld hl, wNamingScreenBufferLength
-	dec [hl]
-	dec [hl]
-	call ProcessTextWithUnderbar
+	call DeleteLastNameCharacter_ES
 	jr .loop
 
 ; called when naming (either player's or deck's) starts.
@@ -5737,8 +5720,8 @@ InitializeInputName:
 	farcall ClearNBytesFromHL
 
 	ld a, [de]
-	cp $06
-	jr z, .get_length
+	cp TX_HALFWIDTH ; es: solo se conserva un nombre ya en medio ancho
+	jr nz, .get_length
 	ld hl, wNamingScreenBuffer
 	ld a, [wNamingScreenBufferMaxLength]
 	ld b, a
@@ -5789,34 +5772,12 @@ UpdateNamingScreenUI:
 	ld hl, .end_text
 	call PlaceTextItems
 
+	ld hl, .es_options
+	call PlaceTextItems
 	ld a, [wNamingScreenMode]
 	or a
-	jr nz, .asm_1afe5
-; NAME_MODE_HIRAGANA
-	ld hl, .switches_from_hiragana
-	call PlaceTextItems
-	ldtx hl, HiraganaKeyboardText
-	jr .asm_1b00a
-.asm_1afe5
-	dec a
-	jr nz, .asm_1aff3
-; NAME_MODE_KATAKANA
-	ld hl, .switches_from_katakana
-	call PlaceTextItems
-	ldtx hl, KatakanaKeyboardText
-	jr .asm_1b00a
-.asm_1aff3
-	dec a
-	jr nz, .asm_1b001
-; NAME_MODE_UPPER_ABC
-	ld hl, .switches_from_uppercase
-	call PlaceTextItems
 	ldtx hl, UppercaseKeyboardText
-	jr .asm_1b00a
-.asm_1b001
-; NAME_MODE_LOWER_ABC
-	ld hl, .switches_from_lowercase
-	call PlaceTextItems
+	jr z, .asm_1b00a
 	ldtx hl, LowercaseKeyboardText
 .asm_1b00a
 	lb de, 2, 4
@@ -5827,6 +5788,12 @@ UpdateNamingScreenUI:
 
 .end_text
 	textitem 16, 16, EndText
+	textitems_end
+
+.es_options
+	textitem  2, 16, UppercaseOptionText
+	textitem  7, 16, LowercaseOptionText
+	textitem 12, 16, HiraganaOptionText ; es: «Borrar»
 	textitems_end
 
 .switches_from_hiragana
@@ -6130,25 +6097,27 @@ UpdateNameTextCursor:
 	or a
 	jr nz, .check_multiline
 
-; place text cursor on the next name character position
+; es: cursor de medio ancho en la posición de la siguiente letra
 	ld a, [wNamingScreenBufferLength]
-	srl a ; /2
+	or a
+	jr z, .got_half_pos
+	dec a ; letras escritas
 	ld d, a
 	ld a, [wNamingScreenBufferMaxLength]
-	srl a ; /2
-	ld e, a
+	dec a ; letras máximas
+	cp d
 	ld a, d
-	cp e
-	jr nz, .name_not_full
-	dec a
-.name_not_full
-	ld hl, wNamingScreenNamePosition
-	add [hl] ; add name x position
+	jr nz, .got_half_pos
+	dec a ; lleno: sobre la última letra
+.got_half_pos
+	add a
+	add a ; x4 px
 	ld d, a
-	ld h, 8
-	ld l, d
-	call HtimesL
-	ld a, l
+	ld a, [wNamingScreenNamePosition]
+	add a
+	add a
+	add a ; x8 px
+	add d
 	add 8
 	ld d, a ; x
 	ld e, 24 ; y
@@ -6187,6 +6156,24 @@ UpdateNameTextCursor:
 	call SetOneObjectAttributes
 	jr .done
 
+; es: cursor parpadeante de medio ancho (4 px de ancho) para la pantalla de nombres
+LoadHalfWidthTextCursorTile_ES:
+	ld hl, v0Tiles0
+	ld de, .half_tile
+	ld b, TILE_SIZE
+.loop
+	ld a, [de]
+	inc de
+	ld [hli], a
+	dec b
+	jr nz, .loop
+	ret
+
+.half_tile
+REPT TILE_SIZE
+	db $f0
+ENDR
+
 ; load, to the first tile of v0Tiles0, the graphics for the
 ; blinking black square used in name input screens
 LoadFullWidthTextCursorTile:
@@ -6209,6 +6196,9 @@ REPT TILE_SIZE
 ENDR
 
 ; return carry if player selected "Done"
+; es: teclado de medio ancho (MAYÚS / minús / Borrar / Fin).
+; el búfer es [TX_HALFWIDTH, letras..., TX_END]; wNamingScreenBufferLength cuenta
+; bytes incluida la marca (0 = nombre vacío, sin marca).
 SelectKeyboardItem:
 	ld a, [wNamingScreenCursorX]
 	ld h, a
@@ -6222,168 +6212,83 @@ SelectKeyboardItem:
 	ld a, [hli]
 	ld d, a
 	cp KEYBOARD_DONE
-	jp z, .set_carry
-
-; toggle 1
+	jr z, .set_carry
 	cp KEYBOARD_TOGGLE_1
 	jr nz, .check_toggle_2
-	ld a, [wNamingScreenMode]
-	or a
-	jr nz, .to_hiragana_mode
-; to katakana mode
-	ld a, NAME_MODE_KATAKANA
-	jp .set_mode
-.to_hiragana_mode
-	xor a ; NAME_MODE_HIRAGANA
-	jp .set_mode
-
+	xor a ; MAYÚS
+	jr .set_mode
 .check_toggle_2
 	cp KEYBOARD_TOGGLE_2
 	jr nz, .check_toggle_3
-	ld a, [wNamingScreenMode]
-	cp NAME_MODE_UPPER_ABC
-	jr c, .to_upper_abc_mode
-; to katakana mode
-	ld a, NAME_MODE_KATAKANA
-	jr .set_mode
-.to_upper_abc_mode
-	ld a, NAME_MODE_UPPER_ABC
-	jr .set_mode
-
-.check_toggle_3
-	cp KEYBOARD_TOGGLE_3
-	jr nz, .character_item
-	ld a, [wNamingScreenMode]
-	cp NAME_MODE_LOWER_ABC
-	jr nz, .to_lower_abc_mode
-; to upper abc mode
-	ld a, NAME_MODE_UPPER_ABC
-	jr .set_mode
-.to_lower_abc_mode
-	ld a, NAME_MODE_LOWER_ABC
-
+	ld a, 1 ; minús
 .set_mode
 	ld [wNamingScreenMode], a
 	call UpdateNamingScreenUI
 	or a
 	ret
-
+.check_toggle_3
+	cp KEYBOARD_TOGGLE_3
+	jr nz, .character_item
+	call DeleteLastNameCharacter_ES
+	or a
+	ret
 .character_item
-	ld a, [wNamingScreenMode]
-	cp NAME_MODE_UPPER_ABC
-	jr z, .upper_abc
-	cp NAME_MODE_LOWER_ABC
-	jr z, .lower_abc
-
-	; handle diacritics
-	ldfw bc, "゛"
-	ld a, d
-	cp b
-	jr nz, .check_handakuten
-	ld a, e
-	cp c
-	jr nz, .check_handakuten
-	push hl
-	ld hl, DakutenTable
-	call GetDiacriticCharacter
-	pop hl
-	jr c, .no_carry
-	jr .apply_diacritic
-
-.check_handakuten
-	ldfw bc, "゜"
-	ld a, d
-	cp b
-	jr nz, .not_diacritic
-	ld a, e
-	cp c
-	jr nz, .not_diacritic
-	push hl
-	ld hl, HandakutenTable
-	call GetDiacriticCharacter
-	pop hl
-	jr c, .no_carry
-
-.apply_diacritic
-; decrease length by 2
-	ld a, [wNamingScreenBufferLength]
-	dec a
-	dec a
-	ld [wNamingScreenBufferLength], a
-; get pointer to last character in buffer
-	ld hl, wNamingScreenBuffer
-	push de
-	ld d, $00
-	ld e, a
-	add hl, de
-	pop de
-	ld a, [hl]
-	jr .add_character
-
-.not_diacritic
-	ld a, d
-	or a
-	jr nz, .add_character
+	; e = carácter en MAYÚS; en minús está en el campo siguiente
 	ld a, [wNamingScreenMode]
 	or a
-	jr nz, .katakana
-; NAME_MODE_HIRAGANA
-	ld a, TX_HIRAGANA
-	jr .add_character
-.katakana
-; NAME_MODE_KATAKANA
-	ld a, TX_KATAKANA
-	jr .add_character
-.lower_abc
-	inc hl
-	inc hl
-.upper_abc
+	jr z, .got_char
 	ld e, [hl]
-	inc hl
-	ld a, [hl]
-	or a
-	jr nz, .add_character
-	ld a, TX_HIRAGANA
-
-; a = TX_* constant
-; e = character byte
-.add_character
-	ld d, a
+.got_char
 	ld hl, wNamingScreenBufferLength
 	ld a, [hl]
+	or a
+	jr nz, .has_marker
+	ld a, TX_HALFWIDTH
+	ld [wNamingScreenBuffer], a
+	ld a, 1
+	ld [hl], a
+.has_marker
 	ld c, a
-	push hl
-	ld hl, wNamingScreenBufferMaxLength
-	cp [hl]
-	pop hl
-	jr nz, .not_last_character
-; overwrite last character
-	ld hl, wNamingScreenBuffer
-	dec hl
-	dec hl
-; hl = wNamingScreenBuffer - 2
-	jr .got_char_position
-.not_last_character
+	ld a, [wNamingScreenBufferMaxLength]
+	cp c
+	jr nz, .append
+	dec c ; lleno: sustituir la última letra
+	jr .write
+.append
 	inc [hl]
-	inc [hl]
-	ld hl, wNamingScreenBuffer
-.got_char_position
+.write
 	ld b, $00
+	ld hl, wNamingScreenBuffer
 	add hl, bc
-	ld [hl], d
-	inc hl
 	ld [hl], e
 	inc hl
 	ld [hl], TX_END
 	call ProcessTextWithUnderbar
-
-.no_carry
 	or a
 	ret
 
 .set_carry
 	scf
 	ret
+
+; es: borra la última letra del nombre (si solo queda la marca, lo deja vacío)
+DeleteLastNameCharacter_ES:
+	ld hl, wNamingScreenBufferLength
+	ld a, [hl]
+	or a
+	ret z
+	dec a
+	cp 1
+	jr nz, .got_length
+	xor a
+.got_length
+	ld [hl], a
+	ld e, a
+	ld d, $00
+	ld hl, wNamingScreenBuffer
+	add hl, de
+	ld [hl], TX_END
+	jp ProcessTextWithUnderbar
 
 ; input:
 ;  hl = pointer to either DakutenTable or HandakutenTable
@@ -6498,86 +6403,95 @@ MACRO kbitem
 	db \4, \5 ; unused
 ENDM
 
+; es: tecla de carácter de medio ancho: \1 = y, \2 = x, \3 = MAYÚS, \4 = minús
+MACRO kbchar_es
+	db \1, \2
+	db \3, 0
+	db \4, 0
+	db 0, 0
+ENDM
+
 KeyboardData:
+; es: generado por herramientas/teclado_es.py (MAYÚS, minús; medio ancho)
 	; col 0
-	kbchar  4,  2, "あ", "A", "a"
-	kbchar  6,  2, "い", "J", "j"
-	kbchar  8,  2, "う", "S", "s"
-	kbchar 10,  2, "え", "?", "@"
-	kbchar 12,  2, "お", "4", ":"
-	kbchar 14,  2, "ゃ", "ぃ", "<LIGHTNING>"
+	kbchar_es  4,  2, "A", "a"
+	kbchar_es  6,  2, "J", "j"
+	kbchar_es  8,  2, "R", "r"
+	kbchar_es 10,  2, "Á", "á"
+	kbchar_es 12,  2, "0", "0"
+	kbchar_es 14,  2, "9", "9"
 	kbitem 16,  2, KEYBOARD_TOGGLE_1, 3, 2
 
 	; col 1
-	kbchar  4,  4, "か", "B", "b"
-	kbchar  6,  4, "き", "K", "k"
-	kbchar  8,  4, "く", "T", "t"
-	kbchar 10,  4, "け", "&", "&"
-	kbchar 12,  4, "こ", "5", ";"
-	kbchar 14,  4, "ゅ", "ぅ", "<GRASS>"
+	kbchar_es  4,  4, "B", "b"
+	kbchar_es  6,  4, "K", "k"
+	kbchar_es  8,  4, "S", "s"
+	kbchar_es 10,  4, "É", "é"
+	kbchar_es 12,  4, "1", "1"
+	kbchar_es 14,  4, "!", "!"
 	kbitem 16,  2, KEYBOARD_TOGGLE_1, 2, 2
 
 	; col 2
-	kbchar  4,  6, "さ", "C", "c"
-	kbchar  6,  6, "し", "L", "l"
-	kbchar  8,  6, "す", "U", "u"
-	kbchar 10,  6, "せ", "+", "/"
-	kbchar 12,  6, "そ", "6", "_"
-	kbchar 14,  6, "ょ", "ぇ", "<FIRE>"
+	kbchar_es  4,  6, "C", "c"
+	kbchar_es  6,  6, "L", "l"
+	kbchar_es  8,  6, "T", "t"
+	kbchar_es 10,  6, "Í", "í"
+	kbchar_es 12,  6, "2", "2"
+	kbchar_es 14,  6, "?", "?"
 	kbitem 16,  2, KEYBOARD_TOGGLE_1, 2, 3
 
 	; col 3
-	kbchar  4,  8, "た", "D", "d"
-	kbchar  6,  8, "ち", "M", "m"
-	kbchar  8,  8, "つ", "V", "v"
-	kbchar 10,  8, "て", "-", "*"
-	kbchar 12,  8, "と", "7", "<"
-	kbchar 14,  8, "っ", "ぉ", "<WATER>"
+	kbchar_es  4,  8, "D", "d"
+	kbchar_es  6,  8, "M", "m"
+	kbchar_es  8,  8, "U", "u"
+	kbchar_es 10,  8, "Ó", "ó"
+	kbchar_es 12,  8, "3", "3"
+	kbchar_es 14,  8, "¡", "¡"
 	kbitem 16,  7, KEYBOARD_TOGGLE_2, 2, 3
 
 	; col 4
-	kbchar  4, 10, "な", "E", "e"
-	kbchar  6, 10, "に", "N", "n"
-	kbchar  8, 10, "ぬ", "W", "w"
-	kbchar 10, 10, "ね", "・", "+"
-	kbchar 12, 10, "の", "8", ">"
-	kbchar 14, 10, "を", "ァ", "<PSYCHIC>"
+	kbchar_es  4, 10, "E", "e"
+	kbchar_es  6, 10, "N", "n"
+	kbchar_es  8, 10, "V", "v"
+	kbchar_es 10, 10, "Ú", "ú"
+	kbchar_es 12, 10, "4", "4"
+	kbchar_es 14, 10, "¿", "¿"
 	kbitem 16,  7, KEYBOARD_TOGGLE_2, 2, 2
 
 	; col 5
-	kbchar  4, 12, "は", "F", "f"
-	kbchar  6, 12, "ひ", "O", "о"
-	kbchar  8, 12, "ふ", "X", "x"
-	kbchar 10, 12, "へ", "0", "-"
-	kbchar 12, 12, "ほ", "9", " "
-	kbchar 14, 12, "゛", "ィ", "<FIGHTING>"
+	kbchar_es  4, 12, "F", "f"
+	kbchar_es  6, 12, "Ñ", "ñ"
+	kbchar_es  8, 12, "W", "w"
+	kbchar_es 10, 12, "Ü", "ü"
+	kbchar_es 12, 12, "5", "5"
+	kbchar_es 14, 12, "&", "&"
 	kbitem 16, 12, KEYBOARD_TOGGLE_3, 2, 2
 
 	; col 6
-	kbchar  4, 14, "ま", "G", "g"
-	kbchar  6, 14, "み", "P", "p"
-	kbchar  8, 14, "む", "Y", "y"
-	kbchar 10, 14, "め", "1", "="
-	kbchar 12, 14, "も", "<No>", " "
-	kbchar 14, 14, "゜", "ゥ", "<COLORLESS>"
+	kbchar_es  4, 14, "G", "g"
+	kbchar_es  6, 14, "O", "o"
+	kbchar_es  8, 14, "X", "x"
+	kbchar_es 10, 14, ".", "."
+	kbchar_es 12, 14, "6", "6"
+	kbchar_es 14, 14, "'", "'"
 	kbitem 16, 12, KEYBOARD_TOGGLE_3, 2, 2
 
 	; col 7
-	kbchar  4, 16, "や", "H", "h"
-	kbchar  6, 16, "ゆ", "Q", "q"
-	kbchar  8, 16, "よ", "Z", "z"
-	kbchar 10, 16, "わ", "2", "・"
-	kbchar 12, 16, "ん", "<Lv>", " "
-	kbchar 14, 16, "ー", "ェ", "<RAINBOW>"
+	kbchar_es  4, 16, "H", "h"
+	kbchar_es  6, 16, "P", "p"
+	kbchar_es  8, 16, "Y", "y"
+	kbchar_es 10, 16, ",", ","
+	kbchar_es 12, 16, "7", "7"
+	kbchar_es 14, 16, "/", "/"
 	kbitem 16, 16, KEYBOARD_DONE, 2, 2
 
 	; col 8
-	kbchar  4, 18, "ら", "I", "i"
-	kbchar  6, 18, "り", "R", "r"
-	kbchar  8, 18, "る", "!", " "
-	kbchar 10, 18, "れ", "3", "ˍ"
-	kbchar 12, 18, "ろ", "ぁ", " "
-	kbchar 14, 18, " ", "ォ", " "
+	kbchar_es  4, 18, "I", "i"
+	kbchar_es  6, 18, "Q", "q"
+	kbchar_es  8, 18, "Z", "z"
+	kbchar_es 10, 18, "-", "-"
+	kbchar_es 12, 18, "8", "8"
+	kbchar_es 14, 18, " ", " "
 	kbitem 16, 16, KEYBOARD_DONE, 3, 3
 
 	db  0,  0, $00, $00, $00, $00, $00, $00

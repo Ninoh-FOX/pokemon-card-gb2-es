@@ -6297,27 +6297,14 @@ PlayerNameSelection:
 	dw .default_male_name
 	dw .default_female_name
 
+; es: medio ancho, 12 bytes (MAX_PLAYER_NAME_LENGTH) con relleno de TX_END
 .default_male_name
-	katakana "パ"
-	katakana "ー"
-	katakana "ク"
-	done
-	done
-	done
-	done
-	done
-	done
+	text "Mark" ; パーク (nombre oficial de tcg1)
+	ds MAX_PLAYER_NAME_LENGTH - 5, TX_END
 
 .default_female_name
-	katakana "ミ"
-	katakana "ン"
-	katakana "ト"
-	done
-	done
-	done
-	done
-	done
-	done
+	text "Mint" ; ミント
+	ds MAX_PLAYER_NAME_LENGTH - 5, TX_END
 
 ; a = PLAYER_* gender flag
 SavePlayerGenderToSRAM:
@@ -6347,6 +6334,25 @@ LoadPlayerName:
 	call DisableSRAM
 	ld hl, wPlayerName
 	ld c, 0
+	; es: nombre de medio ancho: casillas = ceil(letras / 2)
+	ld a, [hl]
+	cp TX_HALFWIDTH
+	jr nz, .loop_chars
+	inc hl
+.loop_half_width
+	ld a, [hli]
+	or a
+	jr z, .got_half_width_length
+	inc c
+	ld a, c
+	cp MAX_PLAYER_NAME_LENGTH - 1
+	jr nz, .loop_half_width
+.got_half_width_length
+	ld a, c
+	inc a
+	srl a
+	ld c, a
+	jr .got_length
 .loop_chars
 	ld a, [hli]
 	ld b, a
