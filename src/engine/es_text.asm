@@ -45,9 +45,9 @@ _CopyCardNameAndLevel::
 	ld c, a
 	ld a, ' '
 	ld [hli], a
-	ld a, 'L'
+	ld a, 'M'
 	ld [hli], a
-	ld a, 'v'
+	ld a, 'I'
 	ld [hli], a
 	dec b
 	dec b
@@ -164,7 +164,7 @@ _CopyCardNameAndLevel_FullWidth:
 
 
 ; es: como _CopyCardNameAndLevel, pero un nombre de medio ancho ocupa EXACTAMENTE
-; a casillas: se reserva el nivel (« Lv12»), se recorta el nombre por letras y se
+; a casillas: se reserva el nivel (« MI12»), se recorta el nombre por letras y se
 ; rellena con espacios. Un nombre de ancho completo usa la rutina original (sin recorte).
 ; Devuelve hl en el TX_END final.
 _CopyCardNameAndLevelClamped_ES::
@@ -198,7 +198,7 @@ _CopyCardNameAndLevelClamped_ES::
 	push de
 	add a
 	ld b, a ; b = medias casillas del campo
-	; e = medias casillas del nivel: 0, 4 (« Lv7») o 5 (« Lv12»)
+	; e = medias casillas del nivel: 0, 4 (« MI7») o 5 (« MI12»)
 	ld e, 0
 	ld a, [wLoadedCard1Type]
 	cp TYPE_ENERGY
@@ -235,9 +235,9 @@ _CopyCardNameAndLevelClamped_ES::
 	jr z, .fill
 	ld a, ' '
 	ld [hli], a
-	ld a, 'L'
+	ld a, 'M'
 	ld [hli], a
-	ld a, 'v'
+	ld a, 'I'
 	ld [hli], a
 	ld a, [wLoadedCard1Level]
 	cp 10
