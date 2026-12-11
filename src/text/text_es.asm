@@ -265,13 +265,13 @@ DiscardActionDescription:
 	done
 
 WillDrawXPrizesText:
-	text "<RAMNAME> robará"
-	line "<RAMNUM> cartas de Premio."
+	text "<RAMNAME> robará cartas"
+	line "de Premio: <RAMNUM>."
 	done
 
 DrewXPrizesText:
-	text "<RAMNAME> ha robado"
-	line "<RAMNUM> cartas de Premio."
+	text "<RAMNAME> ha robado cartas"
+	line "de Premio: <RAMNUM>."
 	done
 
 DuelistPlacedACardInArenaText:
@@ -406,7 +406,7 @@ DuelistsTurnText:
 	done
 
 AttachedEnergyToPokemonText:
-	text "Has unido"
+	text "Se ha unido"
 	line "<RAMTEXT>"
 	line "a <RAMTEXT>."
 	done
@@ -417,8 +417,8 @@ PokemonEvolvedIntoPokemonText:
 	done
 
 PlacedOnBenchText:
-	text "Has sacado a la Banca a"
-	line "<RAMTEXT>."
+	text "<RAMTEXT>"
+	line "sale a la Banca."
 	done
 
 PlacedInArenaText:
@@ -448,7 +448,7 @@ Drew7CardsText:
 	done
 
 DeckPileCardCountText:
-	text "Mazo de <RAMNAME>: <RAMNUM> cartas."
+	text "Mazo de <RAMNAME>. Cartas: <RAMNUM>."
 	done
 
 ChooseBasicPokemonToPlaceInArenaText:
@@ -500,8 +500,8 @@ PlacingThePrizesText:
 	done
 
 EachPlayerPlacePrizesText:
-	text "Cada jugador pone <RAMNUM>"
-	line "cartas de Premio."
+	text "Cada jugador pone sus cartas"
+	line "de Premio: <RAMNUM>."
 	done
 
 IfHeadsDuelistPlaysFirstText:
@@ -1734,8 +1734,8 @@ Draw1CardFromTheDeckText:
 	done
 
 DrawCardsFromTheDeckText:
-	text "Roba <RAMNUM> cartas"
-	line "de su mazo."
+	text "Cartas que roba"
+	line "de su mazo: <RAMNUM>."
 	done
 
 DrawNoCardsFromTheDeckText:
@@ -2058,7 +2058,7 @@ TheEnergyCardFromPlayAreaWasMovedText:
 
 DrewFireEnergyFromDeckText:
 	text "<RAMNAME> roba de su mazo"
-	line "<RAMNUM> cartas de Energía Fuego."
+	line "cartas de Energía Fuego: <RAMNUM>."
 	done
 
 AffectedByMixUpText:
@@ -2251,8 +2251,8 @@ EffectTargetGeneralUnitText:
 	done
 
 DuelistDrawCardsText:
-	text "<RAMNAME> roba"
-	line "<RAMNUM> cartas."
+	text "Cartas que roba"
+	line "<RAMNAME>: <RAMNUM>."
 	done
 
 ClefairyDollMindShockName:
@@ -2265,7 +2265,7 @@ ClefairyDollMindShockDescription:
 	done
 
 DiscardingXCardsPromptText:
-	text "¿Descartar <RAMNUM> cartas?"
+	text "¿Descartar las cartas (<RAMNUM>)?"
 	done
 
 ProcedureForBurningFireText:
@@ -2342,7 +2342,7 @@ NoTrainerCardsInOppHandText:
 	done
 
 DiscardedCardText:
-	text "Has descartado"
+	text "Se ha descartado"
 	line "<RAMTEXT>."
 	done
 
@@ -2402,7 +2402,7 @@ ChoosePokemonToAttachDefenderToText:
 	done
 
 DrawUpToXCardsOneByOneText:
-	text "Puedes robar hasta <RAMNUM> cartas."
+	text "Puedes robar cartas (máx. <RAMNUM>)."
 	line "A: robar. B: terminar."
 	done
 
@@ -2461,7 +2461,7 @@ EffectTargetBasicOrEvolutionPokemonCardText:
 	done
 
 CardWasChosenText:
-	text "Has elegido"
+	text "Se ha elegido"
 	line "<RAMTEXT>."
 	done
 
@@ -2535,8 +2535,8 @@ ChooseTheCardToDiscardText:
 	done
 
 DiscardedCardsFromDeckText:
-	text "Se descartan <RAMNUM> cartas"
-	line "del mazo de <RAMNAME>."
+	text "Cartas descartadas del"
+	line "mazo de <RAMNAME>: <RAMNUM>."
 	done
 
 DiscardedCardFromHandText:
@@ -2708,7 +2708,7 @@ ChooseAFossilText:
 	done
 
 ReturnedXCardsToDeckText:
-	text "<RAMNUM> cartas vuelven al mazo."
+	text "Cartas devueltas al mazo: <RAMNUM>."
 	done
 
 ChooseBasicOrEvolutionCardText:
@@ -2746,8 +2746,8 @@ PleaseWaitDecidingNumberOfPrizesText:
 	done
 
 BeginDuelOfXPrizesWithOpponentText:
-	text "Duelo con <RAMNAME>"
-	line "a <RAMNUM> cartas de Premio."
+	text "Duelo con <RAMNAME>."
+	line "Cartas de Premio: <RAMNUM>."
 	done
 
 ReceivedCardText:
@@ -4251,11 +4251,11 @@ MachineKingDragoniteDeckName:
 	text "Rey Dragonite"
 	done
 
+SECTION "Text ES 3", ROMX, BANK[$83]
 MachineDarkCharizardDeckName:
 	text "¡Charizard Oscuro!"
 	done
 
-SECTION "Text ES 3", ROMX, BANK[$83]
 MachineDarkBlastoiseDeckName:
 	text "¡Blastoise Oscuro!"
 	done
@@ -6074,6 +6074,7 @@ PracticeDuelMasonSetupsActivePokemonIncorrectText:
 	text "Esta vez, elige a Diglett."
 	done
 
+SECTION "Text ES 4", ROMX, BANK[$84]
 PracticeDuelMasonSetupsBenchedPokemonText:
 	text "Ahora toca poner Pokémon"
 	line "en la Banca."
@@ -6085,7 +6086,6 @@ PracticeDuelMasonSetupsBenchedPokemonText:
 	line "y ponlo en la Banca."
 	done
 
-SECTION "Text ES 4", ROMX, BANK[$84]
 PracticeDuelMasonSetupsBenchedPokemonIncorrectText:
 	text "Esta vez, pon a Pidgey."
 	done
@@ -7804,6 +7804,7 @@ SpecialRuleToughEscapeTitleText:
 	text "  Retirada Difícil  "
 	done
 
+SECTION "Text ES 5", ROMX, BANK[$85]
 SpecialRuleToughEscapeDescriptionText:
 	text "En este duelo, para retirarse"
 	line "del Puesto Activo hay que"
@@ -7829,7 +7830,6 @@ TechText:
 	text "Investigador"
 	done
 
-SECTION "Text ES 5", ROMX, BANK[$85]
 DuelistIntroLightningClubMemberText:
 	text "Miembro Club Eléctrico <RAMTEXT>"
 	line "¡Mazo <RAMTEXT>!"
@@ -9410,6 +9410,7 @@ ProloguePlayerRecapLine7Text:
 	line "¡ocurrió algo terrible!"
 	done
 
+SECTION "Text ES 6", ROMX, BANK[$86]
 PrologueGRInvasionLine1Text:
 	text "¡De repente,"
 	line "atacó un misterioso ejército!"
@@ -9435,7 +9436,6 @@ ProloguePlayerToLabLine2Text:
 	line "fue al laboratorio del Dr. Ooyama."
 	done
 
-SECTION "Text ES 6", ROMX, BANK[$86]
 ProloguePlayerToLabLine3Text:
 	text "El Dr. Ooyama era investigador"
 	line "de cartas Pokémon..."
@@ -11116,6 +11116,7 @@ Text08a9:
 	line "Pues jugaré con otra persona."
 	done
 
+SECTION "Text ES 7", ROMX, BANK[$87]
 Text08aa:
 	text "¡Yamaguchi ha vuelto!"
 	line "¡Dicen que fue gracias a ti!"
@@ -11139,7 +11140,6 @@ Text08ad:
 	line "y volvamos a jugar."
 	done
 
-SECTION "Text ES 7", ROMX, BANK[$87]
 Text08ae:
 	text "Soy Natsuki."
 	line "Del Club Batalla, más o menos."
@@ -12294,6 +12294,7 @@ Text094d:
 	line "pasarme la vida perdiendo."
 	done
 
+SECTION "Text ES 8", ROMX, BANK[$88]
 TCGCupClerkCup1ActiveText:
 	text "¡Ya está en marcha"
 	line "la Copa Reto!"
@@ -12305,7 +12306,6 @@ TCGCupClerkCup1ActiveText:
 	line "¿Te animas a participar?"
 	done
 
-SECTION "Text ES 8", ROMX, BANK[$88]
 TCGCupClerkCup2ActiveText:
 	text "¡Ya está en marcha"
 	line "la Copa Reto!"
@@ -14549,6 +14549,7 @@ Text0b1b:
 	line "lo fuerte que es mi mazo!"
 	done
 
+SECTION "Text ES 9", ROMX, BANK[$89]
 Text0b1c:
 	text "Con el mazo a punto,"
 	line "estoy en plena forma."
@@ -14571,7 +14572,6 @@ Text0b1f:
 	line "Mira lo que lleva."
 	done
 
-SECTION "Text ES 9", ROMX, BANK[$89]
 Text0b20:
 	text "Con mi verdadero mazo"
 	line "podría ser un buen combate."
@@ -15795,6 +15795,7 @@ Text0bd5:
 	line "que no sabes qué te puede hacer."
 	done
 
+SECTION "Text ES 10", ROMX, BANK[$8A]
 Text0bd6:
 	text "¡Escúchame un momento!"
 	line "¿Ves esa cosa negra de allí?"
@@ -15810,7 +15811,6 @@ Text0bd7:
 	line "Me gustaría hacerme su amigo."
 	done
 
-SECTION "Text ES 10", ROMX, BANK[$8A]
 Text0bd8:
 	text "En esta sala se escondía"
 	line "una espía del GR."
@@ -16991,6 +16991,7 @@ Text0c85:
 	line "¡Vamos, que te cocino!"
 	done
 
+SECTION "Text ES 11", ROMX, BANK[$8B]
 Text0c86:
 	text "¡Dejemos que hablen las cartas"
 	line "cuantas veces haga falta!"
@@ -17017,7 +17018,6 @@ Text0c88:
 	line "que te cocine!"
 	done
 
-SECTION "Text ES 11", ROMX, BANK[$8B]
 Text0c89:
 	text "¿Has traído Pokémon de Agua"
 	line "porque somos del GR Fuego?"
@@ -18339,6 +18339,7 @@ GameCenterSlotMachine1AttendantGuidePromptText:
 	text "¿Escuchar la explicación?"
 	done
 
+SECTION "Text ES 12", ROMX, BANK[$8C]
 GameCenterSlotMachine1AttendantGuideText:
 	text "Aunque lo llame explicación,"
 	line "no tiene nada de difícil."
@@ -18369,7 +18370,6 @@ GameCenterSlotMachine5AttendantGuidePromptText:
 	text "¿Escuchar la explicación?"
 	done
 
-SECTION "Text ES 12", ROMX, BANK[$8C]
 GameCenterSlotMachine5AttendantGuideText:
 	text "Las dos tragaperras"
 	line "funcionan igual."
@@ -18519,8 +18519,8 @@ GameCenterChipDeskWelcomeText:
 	done
 
 GameCenterChipDeskDepositInfoText:
-	text "Tenemos guardadas"
-	line "<RAMNUM> fichas."
+	text "Fichas que tenemos"
+	line "guardadas: <RAMNUM>."
 	done
 
 GameCenterChipDeskDepositReturnPromptText:
@@ -18528,8 +18528,8 @@ GameCenterChipDeskDepositReturnPromptText:
 	done
 
 GameCenterChipDeskDepositReturnedText:
-	text "Pues aquí tienes"
-	line "tus <RAMNUM> fichas."
+	text "Pues aquí tienes tus fichas:"
+	line "<RAMNUM>."
 	done
 
 GameCenterChipDeskDepositReminderText:
@@ -18547,8 +18547,8 @@ GameCenterChipDeskDepositPromptText:
 	done
 
 GameCenterChipDeskDepositedText:
-	text "Muy bien, quedan guardadas"
-	line "<RAMNUM> fichas."
+	text "Muy bien. Fichas guardadas:"
+	line "<RAMNUM>."
 	done
 
 GameCenterChipGirlFirstServiceText:
@@ -19473,6 +19473,7 @@ GRChallengeMachineStaffUnderConstructionRepeatText:
 	line "dónde ponerla."
 	done
 
+SECTION "Text ES 13", ROMX, BANK[$8D]
 GRChallengeMachineStaffWelcomeText:
 	text "Es la Máquina de Retos del GR."
 	line "Es distinta de la otra. ¡Pruébala!"
@@ -19509,7 +19510,6 @@ CupHostGRCup1Round1DuelStartText:
 	line "¡Empieza el duelo!"
 	done
 
-SECTION "Text ES 13", ROMX, BANK[$8D]
 CupHostGRCup2IntroText:
 	text "¡Qué duelos tan reñidos"
 	line "estamos viendo en la Copa GR!"
@@ -20729,6 +20729,7 @@ IshiharaWantsToTrade3InitialText:
 	line "Dragonite <Lv>45?"
 	done
 
+SECTION "Text ES 14", ROMX, BANK[$8E]
 IshiharaWantsToTrade3RepeatText:
 	text "Esta vez busco"
 	line "un Dragonite <Lv>45."
@@ -20764,7 +20765,6 @@ TradedDragoniteLv45ForMarillLv17Text:
 	line "por Marill <Lv>17!"
 	done
 
-SECTION "Text ES 14", ROMX, BANK[$8E]
 IshiharaThanksTradedDragoniteLv45Text:
 	text "Acepto encantado"
 	line "este Dragonite <Lv>45."
@@ -21777,6 +21777,7 @@ Text0f2b:
 	line "qué puedes hacer con él."
 	done
 
+SECTION "Text ES 15", ROMX, BANK[$8F]
 Text0f2c:
 	text "¡Esta es la Máquina de Retos"
 	line "que creó el Dr. Ooyama!"
@@ -21812,7 +21813,6 @@ Text0f2e:
 	line "<RAMNAME>!"
 	done
 
-SECTION "Text ES 15", ROMX, BANK[$8F]
 Text0f2f:
 	text "Si ganas un duelo de cartas,"
 	line "te dan un sobre de ampliación."
@@ -22936,6 +22936,7 @@ CupHostGrandMasterCupFinalsCallPlayerText:
 	line "¡En primer lugar, <RAMNAME>!"
 	done
 
+SECTION "Text ES 16", ROMX, BANK[$90]
 CupHostGrandMasterCupFinalsCallOpponentClubMasterText:
 	text "Y del Club <RAMTEXT>,"
 	line "¡quien lo dirige, <RAMTEXT>!"
@@ -23006,7 +23007,6 @@ CupHostGrandMasterCupFinalsOpponentEliminatedText:
 	line "Vuelve con cuidado."
 	done
 
-SECTION "Text ES 16", ROMX, BANK[$90]
 RonaldGrandMasterCupFinalsPlayerWonText:
 	text "¡Maldita sea!"
 	line "¿Otra vez me gana <RAMNAME>?"
@@ -24130,6 +24130,7 @@ Text1067:
 	line "¡Jo! Toma, un sobre de ampliación."
 	done
 
+SECTION "Text ES 17", ROMX, BANK[$91]
 Text1068:
 	text "¡Vaaale, has perdido!"
 	line "¡Ya te puedes ir a casa!"
@@ -24164,7 +24165,6 @@ Text106b:
 	line "isla GR! ¡Hasta luegooo!"
 	done
 
-SECTION "Text ES 17", ROMX, BANK[$91]
 Text106c:
 	text "Soy Souta, del Club Ciencia."
 	line "Tú eres <RAMNAME>, ¿verdad?"
@@ -25360,6 +25360,7 @@ Text1121:
 	line "Mami y gánale."
 	done
 
+SECTION "Text ES 18", ROMX, BANK[$92]
 Text1122:
 	text "He visto cómo luchas"
 	line "en el monitor de atrás."
@@ -25395,7 +25396,6 @@ Text1126:
 	line "¿empezamos el combate?"
 	done
 
-SECTION "Text ES 18", ROMX, BANK[$92]
 Text1127:
 	text "Cuando un Pokémon en juego"
 	line "vaya a la pila de descartes,"
@@ -26621,6 +26621,7 @@ Text11de:
 	line "por favor."
 	done
 
+SECTION "Text ES 19", ROMX, BANK[$93]
 Text11df:
 	text "Tienes que meter 4 Pikachu"
 	line "en el mazo, si no, no vale."
@@ -26661,7 +26662,6 @@ Text11e4:
 	line "pero, claro... he perdido."
 	done
 
-SECTION "Text ES 19", ROMX, BANK[$93]
 Text11e5:
 	text "Qué fuerte eres, <RAMNAME>."
 	line "Te admiro."
@@ -27744,6 +27744,7 @@ RonaldGCPieces2PlayerWon2Text:
 	line "más del GR, te lo diré!"
 	done
 
+SECTION "Text ES 20", ROMX, BANK[$94]
 RonaldGCPieces2PlayerLostText:
 	text "Bah, si pierdes contra mí,"
 	line "no podrás plantarle cara al GR."
@@ -27769,7 +27770,6 @@ Text1272:
 	line "”Isla de los Fósiles”!"
 	done
 
-SECTION "Text ES 20", ROMX, BANK[$94]
 Text1273:
 	text "¡Por fin vamos a desembarcar"
 	line "en la isla del Team GR!"
@@ -28644,6 +28644,7 @@ ImakuniBlackDuelStartText:
 	line "¡Un duelo en serio!"
 	done
 
+SECTION "Text ES 21", ROMX, BANK[$95]
 ImakuniBlackDeclinedDuelText:
 	text "Vaya, qué pena..."
 	line "¿No íbamos a echar un duelo?"
@@ -28675,7 +28676,6 @@ ImakuniBlackPlayerWon3Text:
 	line "¿Te alegras? Di, ¿te alegras?"
 	done
 
-SECTION "Text ES 21", ROMX, BANK[$95]
 ImakuniBlackPlayerWon6Text:
 	text "¡Mira que perder 6 veces!"
 	line "¡Qué rabia me da, en serio!"
@@ -30033,6 +30033,7 @@ HayFeverName:
 	text "Polen Alergénico"
 	done
 
+SECTION "Text ES 22", ROMX, BANK[$96]
 HayFeverDescription:
 	text "Mientras este Pokémon esté en juego,"
 	line "ningún jugador puede jugar cartas de"
@@ -30053,7 +30054,6 @@ PetalWhirlwindDescription:
 	line "Confundido."
 	done
 
-SECTION "Text ES 22", ROMX, BANK[$96]
 DarkVileplumeDescription:
 	text "Quizá por su intenso polen, ningún"
 	line "otro Pokémon puede acercarse a donde"
@@ -31475,6 +31475,7 @@ PoundName:
 	text "Destructor"
 	done
 
+SECTION "Text ES 23", ROMX, BANK[$97]
 SquirtleLv15Description:
 	text "Tras nacer, se le hincha la espalda"
 	line "y se le forma un caparazón duro."
@@ -31518,7 +31519,6 @@ DarkWartortleName:
 	text "Wartortle Oscuro"
 	done
 
-SECTION "Text ES 23", ROMX, BANK[$97]
 DoubleSlapName:
 	text "Doble Bofetón"
 	done
@@ -32927,6 +32927,7 @@ MagneticStormDescription:
 	line "automáticamente."
 	done
 
+SECTION "Text ES 24", ROMX, BANK[$98]
 MagnemiteLv14Description:
 	text "Al parecer, flota por antigravedad."
 	line "Aparece de la nada y emite ondas"
@@ -32957,7 +32958,6 @@ SuperconductivityDescription:
 	line "Debilidad ni Resistencia)."
 	done
 
-SECTION "Text ES 24", ROMX, BANK[$98]
 MagnemiteLv15Description:
 	text "Al parecer, flota por antigravedad."
 	line "Aparece de la nada y emite ondas"
@@ -34301,6 +34301,7 @@ RamAltName:
 	text "Choque"
 	done
 
+SECTION "Text ES 25", ROMX, BANK[$99]
 RamDescription:
 	text "Cambia el Pokémon Defensor por un"
 	line "Pokémon en la Banca de tu rival, que"
@@ -34334,7 +34335,6 @@ KabutoArmorDescription:
 	line "Paralizado o Confundido."
 	done
 
-SECTION "Text ES 25", ROMX, BANK[$99]
 KabutoLv9Description:
 	text "Pokémon regenerado a partir del"
 	line "fósil de un ser antiguo. Se"
@@ -35605,6 +35605,7 @@ RaticateName:
 	text "Raticate"
 	done
 
+SECTION "Text ES 26", ROMX, BANK[$9A]
 SuperFangName:
 	text "Superdiente"
 	done
@@ -35651,7 +35652,6 @@ FuryAttackName:
 	text "Ataque Furia"
 	done
 
-SECTION "Text ES 26", ROMX, BANK[$9A]
 SpearowLv12Description:
 	text "Come insectos de la hierba. Como"
 	line "tiene las alas cortas, aletea"
@@ -36968,6 +36968,7 @@ GustOfWindDescription:
 	line "Activo rival."
 	done
 
+SECTION "Text ES 27", ROMX, BANK[$9B]
 MysteriousFossilDescription:
 	text "Puedes poner en juego esta carta"
 	line "como un Pokémon, y cuenta como tal"
@@ -37000,7 +37001,6 @@ ImposterOaksRevengeName:
 	text "Venganza de Falso Okido"
 	done
 
-SECTION "Text ES 27", ROMX, BANK[$9B]
 ImposterOaksRevengeDescription:
 	text "Para jugar esta carta, debes"
 	line "descartar 1 carta de tu mano. Tu"
