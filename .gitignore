@@ -1,0 +1,15 @@
+# ROMs, partidas y resultados: nunca se suben
+*.gbc
+*.gb
+*.sav
+*.srm
+*.state
+salida/
+rom/
+# binarios compilados (van en Releases)
+/instalador/instalador*
+PokemonCardGB2-ES-*
+dist/
+__pycache__/
+*.tmp
+.DS_Store
