@@ -5,19 +5,10 @@ GrowlDescription:
 	linefw "「-10」される。"
 	done
 
-CharmanderLv12Description:
-	textfw "熱いものを好む性格。雨に濡れると"
-	linefw "尻尾の先から煙が出るという。"
-	done
 
 
 
 
-CharmeleonDescription:
-	textfw "しっぽをふりまわして"
-	linefw "相手をなぎ倒し、鋭いツメで"
-	linefw "ズタズタに引き裂いてしまう。"
-	done
 
 
 
@@ -31,10 +22,6 @@ FireballDescription:
 	linefw "ダメージはなくなる。"
 	done
 
-DarkCharmeleonDescription:
-	textfw "しっぽの力は、大人5人を持ち上げて"
-	linefw "しまうほど強い。"
-	done
 
 
 
@@ -55,16 +42,7 @@ FireSpinDescription:
 	linefw "なくなる。"
 	done
 
-CharizardDescription:
-	textfw "地上1400メートルまで"
-	linefw "羽をつかって飛ぶことができる。"
-	linefw "高熱の炎をはく。"
-	done
 
-CharizardAltDescription:
-	textfw "地上1400メートルまで翼をつかって"
-	linefw "飛ぶことができる。高熱の炎をはく。"
-	done
 
 
 
@@ -79,18 +57,10 @@ ContinuousFireballDescription:
 	linefw "ダメージはなくなる。"
 	done
 
-DarkCharizardDescription:
-	textfw "とりつかれたように炎の塊を吐き出して"
-	linefw "あらゆるものを焼きつくそうとする。"
-	done
 
 
 
 
-VulpixLv11Description:
-	textfw "子どもだが6本の尻尾が美しい。"
-	linefw "成長するとさらに尻尾が増える。"
-	done
 
 
 FoxFireDescription:
@@ -101,19 +71,10 @@ FoxFireDescription:
 	linefw "あたえる)"
 	done
 
-VulpixLv13Description:
-	textfw "生まれた時、しっぽは真っ白で1本"
-	linefw "しかない。育つと、やがて先が分れて"
-	linefw "しっぽが増える。"
-	done
 
 
 
 
-NinetalesLv32Description:
-	textfw "黃金に輝く体毛と9本の長い尻尾を持つ"
-	linefw "1000年は生きると言われている。"
-	done
 
 
 MixUpDescription:
@@ -132,11 +93,6 @@ DancingEmbersDescription:
 	linefw "×10のダメージ。"
 	done
 
-NinetalesLv35Description:
-	textfw "頭が良くて執念深い。"
-	linefw "ふざけてしっぽを掴むと1000年"
-	linefw "祟られるという。"
-	done
 
 
 
@@ -153,18 +109,10 @@ NineTailsDescription:
 	linefw "×10のダメージ。"
 	done
 
-DarkNinetalesDescription:
-	textfw "不思議な妖力で、ときにはトレーナーを"
-	linefw "幻惑させることがある。"
-	done
 
 
 
 
-GrowlitheLv12Description:
-	textfw "ひとなつっこい性格だが、なわばりに"
-	linefw "入ってきた敵に対しては、激しく吠える"
-	done
 
 
 ErrandRunningDescription:
@@ -182,18 +130,8 @@ DiscardOneFireEnergyAltDescription:
 	linefw "なくなる"
 	done
 
-GrowlitheLv16Description:
-	textfw "なわばり意識がとても強い。"
-	linefw "ゆだんして近づくとほえられ、"
-	linefw "かみつかれ、痛い目にあう。"
-	done
 
 
-GrowlitheLv18Description:
-	textfw "ひとなつこく誠実な性格。"
-	linefw "敵には吠えてかみつき、追いはらおうと"
-	linefw "する。"
-	done
 
 
 
@@ -213,30 +151,17 @@ FlamesOfRageDescription:
 	done
 
 
-ArcanineLv34Description:
-	textfw "昔から多くの人をとりこにした、"
-	linefw "美しいポケモン。"
-	linefw "跳ぶように、軽やかに走る。"
-	done
 
 
 Do20DamageToSelfDescription:
 	textfw "[自分]にも20ダメージ。"
 	done
 
-ArcanineLv35Description:
-	textfw "中国で伝説のポケモン。かろやかに走る"
-	linefw "その姿に、とりこにされる者も多い。"
-	done
 
 Do30DamageToSelfDescription:
 	textfw "[自分]にも30ダメージ。"
 	done
 
-ArcanineLv45Description:
-	textfw "中国の言い伝えのある伝説のポケモン。"
-	linefw "ものすごいスピードで走るという。"
-	done
 
 
 
@@ -248,23 +173,8 @@ FireworksDescription:
 	done
 
 
-PonytaLv8Description:
-	textfw "足のヒヅメはダイヤモンドの10倍"
-	linefw "かたい。どんなものでもペチャンコに"
-	linefw "ふみつぶしてしまう。"
-	done
 
-PonytaLv10Description:
-	textfw "体が軽く足の力がものすごい。"
-	linefw "1回のジャンプで東京タワーも"
-	linefw "飛び越える。"
-	done
 
-PonytaLv15Description:
-	textfw "草食性で温厚な性格なので、やけどに"
-	linefw "さえ気をつければ、背中に乗ることも"
-	linefw "できる。"
-	done
 
 
 
@@ -284,10 +194,6 @@ SwitchWithBenchedMonDescription:
 	linefw "おこらない)"
 	done
 
-RapidashLv30Description:
-	textfw "速く動く物体をみると競争したくなり、"
-	linefw "猛烈なスピードで追いかけ始める。"
-	done
 
 
 StompDescription:
@@ -302,11 +208,6 @@ AgilityDescription:
 	linefw "ダメージや効果を受けない。"
 	done
 
-RapidashLv33Description:
-	textfw "時速は最高240キロ。"
-	linefw "メラメラ燃えながら新幹線と"
-	linefw "同じスピードでかけぬける。"
-	done
 
 
 
@@ -319,25 +220,11 @@ FlamePillarDescription:
 	linefw "10ダメージを与えてもよい。"
 	done
 
-DarkRapidashDescription:
-	textfw "気性が激しく、暴れると手がつけられ"
-	linefw "ない。高速で走る姿は赤い彗星のようだ"
-	done
 
 
 
 
-MagmarLv18Description:
-	textfw "火山の火口から生まれた。全身が"
-	linefw "燃えているため、火の玉と見分けが"
-	linefw "つかない。"
-	done
 
-MagmarLv24Description:
-	textfw "火山の火口近くでみつかった。"
-	linefw "口から炎をはく。"
-	linefw "体温は1200℃もある。"
-	done
 
 
 BurningFireDescription:
@@ -349,10 +236,6 @@ BurningFireDescription:
 	done
 
 
-MagmarLv27Description:
-	textfw "自らオレンジ色に燃えていて、炎の中に"
-	linefw "かくれると、全く見分けがつかなくなる"
-	done
 
 
 SmokescreenDescription:
@@ -361,11 +244,6 @@ SmokescreenDescription:
 	linefw "「うら」なら、そのワザは失敗する。"
 	done
 
-MagmarLv31Description:
-	textfw "火山の火口の近くで見つかった。"
-	linefw "非常に見つけにくいポケモンで、"
-	linefw "捕獲例は少ない。"
-	done
 
 
 
@@ -375,16 +253,7 @@ RageDescription:
 	linefw "の数×10のダメージを追加する。"
 	done
 
-FlareonLv22Description:
-	textfw "体に炎をためてるとき、"
-	linefw "体温が900度以上に上がるので"
-	linefw "非常に危険。"
-	done
 
-FlareonLv28Description:
-	textfw "体内に炎袋があり深く息を吸いこんだ後"
-	linefw "1700℃の火をはく。"
-	done
 
 
 
@@ -396,11 +265,6 @@ PlayingWithFireDescription:
 	linefw "このワザのダメージはなくなる。"
 	done
 
-DarkFlareonDescription:
-	textfw "一度怒りはじめたら、手をつけられなく"
-	linefw "なる。深く息を吸い込んだ後、1700"
-	linefw "℃の火を吐く。"
-	done
 
 
 
@@ -413,11 +277,6 @@ WildfireDescription:
 	done
 
 
-MoltresLv35Description:
-	textfw "伝説の鳥ポケモンの一匹。"
-	linefw "オレンジ色の燃えるような翼は"
-	linefw "見るものを圧倒する。"
-	done
 
 
 DryUpDescription:
@@ -429,11 +288,6 @@ DryUpDescription:
 	done
 
 
-MoltresSharedDescription:
-	textfw "昔から火の鳥伝説として知られる。"
-	linefw "はばたくたびにハネが明るく燃え上がり"
-	linefw "美しい。"
-	done
 
 
 FiregiverDescription:
@@ -454,17 +308,8 @@ FiregiverDescriptionCont:
 
 
 
-SquirtleLv8Description:
-	textfw "長い首を甲羅の中に引っ込める時、"
-	linefw "勢いよく水を発射する。"
-	done
 
 
-SquirtleLv14Description:
-	textfw "水面から水を噴射して、エサをとる。"
-	linefw "危なくなると甲羅に手足をひっこめて"
-	linefw "身を守る。"
-	done
 
 
 WaterPowerDescription:
@@ -473,32 +318,13 @@ WaterPowerDescription:
 	done
 
 
-SquirtleLv15Description:
-	textfw "生まれた後、背中がふくらみ、"
-	linefw "固い甲羅ができる。口から強力な"
-	linefw "あわをだす。"
-	done
-
-
-SquirtleLv16Description:
-	textfw "つぶらな瞳が魅力的なポケモンだ。"
-	linefw "水の中で泳ぐのが好きらしい。"
-	done
 
 
 
-WartortleLv22Description:
-	textfw "ペットとして人気が高い。"
-	linefw "また毛で覆われたしっぽは"
-	linefw "長生きするシンボルだ。"
-	done
 
 
-WartortleLv24Description:
-	textfw "ポカンと頭をたたかれるとき、甲羅に"
-	linefw "ひっこんでよける。でも、ちょっとだけ"
-	linefw "シッポがでているよ。"
-	done
+
+
 
 
 
@@ -516,11 +342,6 @@ MirrorShellDescription:
 	linefw "(ダメージ以外の効果は与えない)"
 	done
 
-DarkWartortleDescription:
-	textfw "機嫌が悪いとすぐに甲羅の中に身を"
-	linefw "隠してしまう。少し、性格がひねて"
-	linefw "しまったようだ。"
-	done
 
 
 
@@ -543,17 +364,7 @@ Do20DamagePlus10WaterEnergyDescription:
 	done
 
 
-BlastoiseDescription:
-	textfw "体が重たく、のしかかって相手を"
-	linefw "気絶させる。"
-	linefw "ピンチのときは、カラにかくれる。"
-	done
 
-BlastoiseAltDescription:
-	textfw "体が重たく、のしかかって相手を"
-	linefw "気絶させる。ピンチのときは、カラに"
-	linefw "かくれる。"
-	done
 
 
 
@@ -574,10 +385,6 @@ RocketTackleDescription:
 	linefw "そのまま)"
 	done
 
-DarkBlastoiseDescription:
-	textfw "好戦的な性格で、相手がなんであれ、"
-	linefw "タックルしてくる。"
-	done
 
 
 
@@ -588,11 +395,6 @@ HeadacheDescription:
 	done
 
 
-PsyduckLv15Description:
-	textfw "いつも頭痛に悩まされている。"
-	linefw "この頭痛が激しくなると"
-	linefw "不思議な力を使い始める。"
-	done
 
 
 DizzinessDescription:
@@ -600,10 +402,6 @@ DizzinessDescription:
 	done
 
 
-PsyduckLv16Description:
-	textfw "頭痛に悩まされるためか、頭をかかえて"
-	linefw "いることが多い。"
-	done
 
 
 
@@ -613,11 +411,6 @@ HyperBeamDescription:
 	linefw "」を1枚選び、トラッシュする。"
 	done
 
-GolduckLv27Description:
-	textfw "手のひらが水かきになっていて"
-	linefw "泳ぐのが得意。"
-	linefw "湖などで優雅な姿が見かけられる。"
-	done
 
 
 PsychicDescription:
@@ -626,10 +419,6 @@ PsychicDescription:
 	done
 
 
-GolduckLv28Description:
-	textfw "夕方、湖のほとりをかれいに泳ぐ姿を"
-	linefw "カッパと間違える人がいる。"
-	done
 
 
 
@@ -641,10 +430,6 @@ ThirdEyeDescription:
 	done
 
 
-DarkGolduckDescription:
-	textfw "コダック時代の頭痛がウソのように消え"
-	linefw "いつのまにか強力な超能力を身につけた"
-	done
 
 
 Do20DamagePlus10WaterEnergyAltDescription1:
@@ -656,15 +441,7 @@ Do20DamagePlus10WaterEnergyAltDescription1:
 	done
 
 
-PoliwagLv13Description:
-	textfw "スベスベした黑い皮膚は薄く湿っている"
-	linefw "内臓の一部が透けて渦巻状にみえる。"
-	done
 
-PoliwagLv15Description:
-	textfw "まだ足がはえたばかりでうまく歩けない"
-	linefw "水の中を歩いているほうが好きなようだ"
-	done
 
 
 
@@ -673,10 +450,6 @@ AmnesiaDescription:
 	linefw "そのポケモンは、そのワザを使えない。"
 	done
 
-PoliwhirlLv28Description:
-	textfw "2本の足は発達しており地上で"
-	linefw "暮らせるのに、なぜか水中生活が好き。"
-	done
 
 
 TwiddleDescription:
@@ -686,25 +459,10 @@ TwiddleDescription:
 	done
 
 
-PoliwhirlLv30Description:
-	textfw "陸でも水中でも暮らせる。地上では"
-	linefw "いつも汗をかき、皮膚をぬめぬめ"
-	linefw "させている。"
-	done
 
 
-PoliwrathLv40Description:
-	textfw "クロールやバタフライが得意で、"
-	linefw "オリンピックの選手でもぐんぐん追い"
-	linefw "抜いてゆく。"
-	done
 
 
-PoliwrathLv48Description:
-	textfw "泳ぎが得意でクロールやバタフライが"
-	linefw "できる。オリンピックの選手も"
-	linefw "かなわないほど速い。"
-	done
 
 
 
@@ -719,18 +477,9 @@ CowardiceDescription:
 	done
 
 
-TentacoolDescription:
-	textfw "水晶のように透き通った頭部から、"
-	linefw "不思議なビームを発射する。"
-	done
 
 
 
-TentacruelDescription:
-	textfw "80本の触手が自由に動く。"
-	linefw "刺されると毒におかされ、"
-	linefw "鋭い痛みがはしる。"
-	done
 
 
 GrowlAltDescription1:
@@ -741,17 +490,8 @@ GrowlAltDescription1:
 
 
 
-SeelLv10Description:
-	textfw "頭にでっぱりがあって非常にかたい。"
-	linefw "頭つきで氷山を割って進む。"
-	done
 
 
-SeelLv12Description:
-	textfw "水色の体毛に覆われた皮膚は、"
-	linefw "ぶあつくて丈夫。"
-	linefw "零下40℃でも活動できる。"
-	done
 
 
 
@@ -764,24 +504,12 @@ RestDescription:
 	done
 
 
-DewgongLv24Description:
-	textfw "寒さに勝つため、体の中に熱エネルギー"
-	linefw "をたくわえる。寒い海も8ノットで進む"
-	done
-
-
-DewgongLv42Description:
-	textfw "全身が真っ白な毛で覆われている。"
-	linefw "寒さに強くむしろ寒いほど元気になる。"
-	done
 
 
 
 
-ShellderLv8Description:
-	textfw "ダイヤモンドより固い殻に覆われている"
-	linefw "しかし、中身は意外とやわらかい。"
-	done
+
+
 
 
 Do20DamagePlus10WaterEnergyAltDescription2:
@@ -792,10 +520,6 @@ Do20DamagePlus10WaterEnergyAltDescription2:
 	linefw "ダメージ追加は2個ぶんまで。"
 	done
 
-ShellderLv16Description:
-	textfw "かたいカラはどんな攻げきもはね返す。"
-	linefw "開いた時に中を攻げきされると弱い。"
-	done
 
 
 
@@ -806,19 +530,10 @@ ClampDescription:
 	done
 
 
-CloysterDescription:
-	textfw "殻が非常に固く、"
-	linefw "ナパーム彈でも壊せない。"
-	linefw "攻擊するときだけ開く。"
-	done
 
 
 
 
-KrabbyLv17Description:
-	textfw "ハサミは強力な武器であり、横に歩く時"
-	linefw "体のバランスをとる役目もはたす。"
-	done
 
 CallForFamilyKrabbyDescription:
 	textfw "自分の山札から「クラブ」を1枚"
@@ -829,11 +544,6 @@ CallForFamilyKrabbyDescription:
 	done
 
 
-KrabbyLv20Description:
-	textfw "海の近くで見つかる。"
-	linefw "大きなハサミはもぎとっても"
-	linefw "後からまたはえてくる。"
-	done
 
 
 
@@ -844,10 +554,6 @@ FlailDescription:
 
 
 
-KinglerLv27Description:
-	textfw "固いハサミは1万馬力のパワーを"
-	linefw "持っているが、大きすぎて動きが鈍い。"
-	done
 
 
 SaltWaterDescription:
@@ -863,19 +569,9 @@ DoubleEdgedPincersDescription:
 	linefw "ダメージは2倍になる。"
 	done
 
-KinglerLv33Description:
-	textfw "ハサミは1万馬力のスーパーパワーを"
-	linefw "ひめているのだが、大きすぎてうまく"
-	linefw "動かない。"
-	done
 
 
 
-HorseaLv19Description:
-	textfw "ぜんまいのようにクルクル巻かれた"
-	linefw "尻尾で体のバランスをとる。"
-	linefw "口からスミをはくことがある。"
-	done
 
 
 HideDescription:
@@ -884,18 +580,8 @@ HideDescription:
 	linefw "よるダメージや効果を受けない。"
 	done
 
-HorseaLv20Description:
-	textfw "水面から勢いよくスミを発射して、"
-	linefw "飛んでいるムシをうち落とすことがある"
-	linefw "という。"
-	done
 
 
-SeadraLv23Description:
-	textfw "うかつにさわろうとすると"
-	linefw "体中にはえるトゲに刺されて"
-	linefw "気絶することもある。"
-	done
 
 
 WaterBombDescription:
@@ -912,36 +598,17 @@ WaterBombDescriptionCont:
 	linefw "抵抗力」の影響を受けない)"
 	done
 
-SeadraLv26Description:
-	textfw "ハネとしっぽをすばやく動かし、"
-	linefw "前を向いたまま後ろへ泳ぐこともできる"
-	linefw "ポケモン。"
-	done
 
 
 
 
-GoldeenDescription:
-	textfw "泳ぐ時、尾びれがドレスのように"
-	linefw "しなやかに揺れるので、"
-	linefw "水中の女王と呼ばれる。"
-	done
-
-
-
-SeakingDescription:
-	textfw "角がドリルのようにとがっていて、"
-	linefw "岩肌を角でくりぬき自分の巣を"
-	linefw "つくっている。"
-	done
 
 
 
 
-StaryuLv15Description:
-	textfw "海辺に多くあらわれ、"
-	linefw "夜になると中心が赤く点滅する。"
-	done
+
+
+
 
 
 StrangeBeamDescription:
@@ -951,10 +618,6 @@ StrangeBeamDescription:
 	done
 
 
-StaryuLv17Description:
-	textfw "体の一部を切り取られても、自己再生"
-	linefw "して元に戻るなぞの多い生きものだ。"
-	done
 
 
 
@@ -969,10 +632,6 @@ RecoverWaterDescription:
 
 
 
-StarmieDescription:
-	textfw "幾何学的なボディから宇宙生物では"
-	linefw "ないかと地元では疑われている。"
-	done
 
 
 
@@ -1005,11 +664,6 @@ SpinningShowerDescription:
 	linefw "トラッシュされる。"
 	done
 
-DarkStarmieDescription:
-	textfw "その生態がいまだつかめていない"
-	linefw "ポケモン。不思議な力で生まれか"
-	linefw "わることがあるという。"
-	done
 
 
 
@@ -1022,17 +676,7 @@ RapidEvolutionDescription:
 	done
 
 
-MagikarpLv6Description:
-	textfw "最新の研究で、コイキングの体から"
-	linefw "竜のDNAが検出されることが判明した"
-	linefw "らしい。"
-	done
 
-MagikarpLv8Description:
-	textfw "力もスピードもほとんどダメ。"
-	linefw "世界で一番弱くて、"
-	linefw "なさけないポケモンだ。"
-	done
 
 
 Plus10DamagePerHeadsDescription:
@@ -1046,20 +690,10 @@ IfEitherTailsDoNothingDescription:
 	linefw "なら、このワザは失敗する。"
 	done
 
-MagikarpLv10Description:
-	textfw "最新の研究で、コイキングの体から、"
-	linefw "竜のDNAが検出されることが判明した"
-	linefw "らしい。"
-	done
 
 
 
 
-GyaradosDescription:
-	textfw "非常に狂暴な性格。"
-	linefw "「りゅうのいかり」は全てのものを"
-	linefw "破壊しつくす。"
-	done
 
 
 
@@ -1078,11 +712,6 @@ FinalBeamDescriptionCont:
 	linefw "この力は使えない。"
 	done
 
-DarkGyaradosDescription:
-	textfw "深海に生息しているので滅多に見かける"
-	linefw "ことがなかったが、ついに浅瀬に姿を"
-	linefw "現した。"
-	done
 
 
 
@@ -1092,15 +721,7 @@ MayInflictSleepDescription:
 	done
 
 
-LaprasLv24Description:
-	textfw "かつてたくさんつかまえたため、絶めつ"
-	linefw "寸前になっている。人を乗せて進む。"
-	done
 
-LaprasLv31Description:
-	textfw "人の言葉を理解する、高い知能を持つ。"
-	linefw "海の上を人を乗せて進むのが好き。"
-	done
 
 
 FocusEnergyBiteDescription:
@@ -1109,17 +730,7 @@ FocusEnergyBiteDescription:
 	done
 
 
-VaporeonLv29Description:
-	textfw "水辺に住むが、しっぽには魚のような"
-	linefw "ひれが残っていて、人魚と間違う人も"
-	linefw "いる。"
-	done
 
-VaporeonLv42Description:
-	textfw "体の細胞のつくりが、"
-	linefw "水の分子と似ている。"
-	linefw "水にとけると見えなくなる。"
-	done
 
 
 WhirlpoolDescription:
@@ -1128,10 +739,6 @@ WhirlpoolDescription:
 	linefw "トラッシュさせる。"
 	done
 
-DarkVaporeonDescription:
-	textfw "水を自在にコントロールして、巨大な"
-	linefw "うずしおを作ることができるらしい。"
-	done
 
 
 
@@ -1145,10 +752,6 @@ ClairvoyanceDescription:
 	done
 
 
-OmanyteLv19Description:
-	textfw "大昔、海に住んでいた古代のポケモン。"
-	linefw "10本の足をくねらせて泳ぐ。"
-	done
 
 
 PrehistoricDreamDescription:
@@ -1167,11 +770,6 @@ PowerCantBeUsedIfStatusDescription:
 	done
 
 
-OmanyteSharedDescription:
-	textfw "絶めつしたポケモンだが、まれに化石が"
-	linefw "発見され、そこから生き返らせることが"
-	linefw "できる。"
-	done
 
 
 FossilGuidanceDescription:
@@ -1184,10 +782,6 @@ FossilGuidanceDescription:
 	done
 
 
-OmastarLv32Description:
-	textfw "触手が手足のように発達している。"
-	linefw "しがみつくと同時にかみついてくる。"
-	done
 
 
 TentacleGripDescription:
@@ -1204,11 +798,6 @@ CorrosiveAcidDescription:
 	linefw "このカードはこのワザを使えない。"
 	done
 
-OmastarLv36Description:
-	textfw "するどいキバとしょくしゅを持ちながら"
-	linefw "カラが大きすぎてエサをとれず、全滅"
-	linefw "したらしい。"
-	done
 
 
 
@@ -1221,11 +810,6 @@ AuroraVeilDescription:
 	done
 
 
-ArticunoLv34Description:
-	textfw "雪山で寒くて死にそうな時、"
-	linefw "目の前に現れるといわれる伝説の"
-	linefw "れいとうポケモン。"
-	done
 
 
 
@@ -1237,11 +821,6 @@ BlizzardDescription:
 	linefw "10ダメージ。"
 	done
 
-ArticunoLv35Description:
-	textfw "伝説の鳥ポケモンの一匹。"
-	linefw "長い尻尾がたなびいて飛んでいく姿は"
-	linefw "すばらしい。"
-	done
 
 
 QuickfreezeDescription:
@@ -1260,26 +839,13 @@ IceBreathDescription:
 	linefw "れる。"
 	done
 
-ArticunoLv37Description:
-	textfw "雪山で寒くて死にそうなとき、目の前"
-	linefw "に現れるという伝説の冷凍ポケモン。"
-	done
-
-
-
-MarillDescription:
-	textfw "全身の体毛は水をはじくので、"
-	linefw "水遊びのあとでも体はふかふかしている"
-	done
 
 
 
 
-PikachuLv5Description:
-	textfw "トキワの森で見つけることができる。"
-	linefw "ただ、すばしっこいので捕まえるのが"
-	linefw "大変。"
-	done
+
+
+
 
 
 
@@ -1288,10 +854,6 @@ ThunderJoltDescription:
 	linefw "も10ダメージ。"
 	done
 
-PikachuSharedDescription:
-	textfw "ほっぺたの両側に小さい電気袋をもつ。"
-	linefw "ピンチのときに放電する。"
-	done
 
 
 RechargeDescription:
@@ -1306,11 +868,6 @@ ThunderboltDescription:
 	linefw "」をすべてトラッシュする。"
 	done
 
-PikachuLv13Description:
-	textfw "何匹か集まっているとそこに猛烈な"
-	linefw "電気がたまり、稲妻が落ちることがある"
-	linefw "という。"
-	done
 
 
 Do10DamageToABenchedMonDescription:
@@ -1319,11 +876,6 @@ Do10DamageToABenchedMonDescription:
 	linefw "関係なく、10ダメージ。"
 	done
 
-PikachuLv14Description:
-	textfw "優しい性格で知能が高く、"
-	linefw "愛敬もあるので、研究者の間でも"
-	linefw "人気ナンバー1のポケモンだ。"
-	done
 
 
 
@@ -1334,17 +886,8 @@ FlyDescription:
 	linefw "ダメージや効果を受けない。"
 	done
 
-FlyingPikachuDescription:
-	textfw "空を飛ぶことによって自らの弱点を"
-	linefw "克服したピカチュウだ。"
-	done
 
 
-SurfingPikachuDescription:
-	textfw "ある夏休み。波の高い海岸で、"
-	linefw "なみのりをしているピカチュウが発見"
-	linefw "された。"
-	done
 
 
 
@@ -1357,11 +900,6 @@ ShortCircuitDescription:
 	done
 
 
-RaichuLv32Description:
-	textfw "長いしっぽがアースになって身を守る"
-	linefw "ため、自分自身は高電圧にもしびれない"
-	linefw "のだ。"
-	done
 
 QuickAttackAltDescription1:
 	textfw "コインを投げて「おもて」なら、"
@@ -1373,10 +911,6 @@ ThunderboltAltDescription1:
 	linefw "」を、すべてトラッシュする。"
 	done
 
-RaichuLv33Description:
-	textfw "体に電気がたまってくると、攻擊的な"
-	linefw "性格に変る。暗いところで光って見える"
-	done
 
 
 ThunderDescription:
@@ -1384,10 +918,6 @@ ThunderDescription:
 	linefw "も30ダメージ。"
 	done
 
-RaichuSharedDescription:
-	textfw "電擊は10万ボルトに達することもあり"
-	linefw "ヘタにさわるとインドゾウでも気絶する"
-	done
 
 
 GigashockDescription:
@@ -1404,10 +934,6 @@ SurpriseThunderDescription:
 	linefw "「0、10、20」いずれかのダメージ"
 	done
 
-DarkRaichuDescription:
-	textfw "身体にたまった電気を、いたずらに"
-	linefw "放電して、まわりをおどろかせる。"
-	done
 
 
 
@@ -1418,10 +944,6 @@ MagnetismDescription:
 	done
 
 
-MagnemiteLv12Description:
-	textfw "複数のコイル、レアコイルが集まると"
-	linefw "強力な磁力結界が形成されるという。"
-	done
 
 
 Selfdestruct40DamageDescription:
@@ -1431,11 +953,6 @@ Selfdestruct40DamageDescription:
 	linefw "10ダメージ。"
 	done
 
-MagnemiteLv13Description:
-	textfw "空中に浮いたまま移動して、"
-	linefw "左右のユニットから電磁波などを"
-	linefw "放射する。"
-	done
 
 
 MagneticStormDescription:
@@ -1447,11 +964,6 @@ MagneticStormDescription:
 	linefw "決まる。"
 	done
 
-MagnemiteLv14Description:
-	textfw "反重力で浮いてるらしい。"
-	linefw "どこからともなく現われて電磁波などを"
-	linefw "放射する。"
-	done
 
 
 MagnetMoveDescription:
@@ -1471,11 +983,6 @@ SuperconductivityDescription:
 	linefw "10ダメージ。"
 	done
 
-MagnemiteLv15Description:
-	textfw "反重力で浮いているらしい。"
-	linefw "どこからともなく現れて電磁波などを"
-	linefw "放射する。"
-	done
 
 
 Selfdestruct80DamageDescription:
@@ -1485,10 +992,6 @@ Selfdestruct80DamageDescription:
 	linefw "20ダメージ。"
 	done
 
-MagnetonSharedDescription:
-	textfw "複数のコイルが連結して"
-	linefw "強力な磁力線と高電圧を放射する。"
-	done
 
 
 MicrowaveDescription:
@@ -1500,11 +1003,6 @@ MicrowaveDescription:
 	linefw "1枚選び、トラッシュする。"
 	done
 
-MagnetonLv30Description:
-	textfw "連けつしたタイプのコイルは、"
-	linefw "太陽の黑点が多い時、たくさん現れると"
-	linefw "言われる。"
-	done
 
 
 SonicboomDescription:
@@ -1535,11 +1033,6 @@ MagneticLinesDescription:
 	linefw "エネルギーのつけ替えはしない。"
 	done
 
-DarkMagnetonDescription:
-	textfw "レアコイルの磁力線を利用して、"
-	linefw "パソコンのデータを破壊する事件が"
-	linefw "多発しているという。"
-	done
 
 
 
@@ -1549,23 +1042,9 @@ GroupSparkDescription:
 	done
 
 
-VoltorbLv8Description:
-	textfw "発電所などに現れる。"
-	linefw "モンスターボールとまちがえてさわって"
-	linefw "しびれる人が多い。"
-	done
-
-VoltorbLv10Description:
-	textfw "正体不明の生き物。いやな音をだしたり"
-	linefw "突然自爆したりすることもあるという。"
-	done
 
 
-VoltorbLv13Description:
-	textfw "発電所などに多く生息するが、"
-	linefw "電線などを伝わってくるのか、町でも"
-	linefw "見かけるようになった。"
-	done
+
 
 
 
@@ -1576,11 +1055,6 @@ EnergySpikeDescription:
 	linefw "切る。"
 	done
 
-ElectrodeLv35Description:
-	textfw "膨大なエレクトンエネルギーを"
-	linefw "ためこんでおり、ちょっとした刺激で"
-	linefw "大爆発を起こす。"
-	done
 
 
 ChainLightningDescription:
@@ -1590,11 +1064,6 @@ ChainLightningDescription:
 	linefw "10ダメージ。"
 	done
 
-ElectrodeLv42Description:
-	textfw "帶電性でしかも、好戦的な性格のため、"
-	linefw "なるべく近くに寄らないほうが"
-	linefw "無難である。"
-	done
 
 
 
@@ -1606,11 +1075,6 @@ EnergyBombDescription:
 	linefw "トラッシュする)"
 	done
 
-DarkElectrodeDescription:
-	textfw "研究者の間で、マルマインは、ある種の"
-	linefw "エネルギー体ではないかと考えられて"
-	linefw "いるようだ。"
-	done
 
 
 
@@ -1620,15 +1084,7 @@ LightScreenDescription:
 	linefw "(ダメージ以外の効果はそのまま)"
 	done
 
-ElectabuzzLv20Description:
-	textfw "捕獲することがとても難しいポケモン。"
-	linefw "色を識別する能力があり、赤色を好む。"
-	done
 
-ElectabuzzLv30Description:
-	textfw "大きな停電がおきた時は、エレブーが"
-	linefw "発電所の電気を食べたにちがいない。"
-	done
 
 
 ThunderpunchDescription:
@@ -1637,11 +1093,6 @@ ThunderpunchDescription:
 	linefw "[自分]にも10ダメージ。"
 	done
 
-ElectabuzzLv35Description:
-	textfw "つよい電気が大好物で、"
-	linefw "大きな発電所などにしばしば"
-	linefw "あらわれる。"
-	done
 
 
 Do20DamageNumberOfHeadsDescription:
@@ -1650,11 +1101,6 @@ Do20DamageNumberOfHeadsDescription:
 	done
 
 
-JolteonLv24Description:
-	textfw "怒ったり驚いたりすると、"
-	linefw "全身の毛が針のように逆立って"
-	linefw "相手を貫く。"
-	done
 
 QuickAttackAltDescription2:
 	textfw "コインを投げて「おもて」なら、20ダ"
@@ -1668,11 +1114,6 @@ PinMissileDescription:
 	linefw "×20のダメージ。"
 	done
 
-JolteonLv29Description:
-	textfw "怒ったり驚いたりすると、"
-	linefw "全身の毛が針の様に逆立って"
-	linefw "相手をつらぬく。"
-	done
 
 
 
@@ -1689,11 +1130,6 @@ ThunderAttackDescription:
 	linefw "自分に10ダメージ。"
 	done
 
-DarkJolteonDescription:
-	textfw "体内にためた電気をつかって、"
-	linefw "イタズラをすることがある。"
-	linefw "怒らせると恐いポケモンだ。"
-	done
 
 
 
@@ -1711,10 +1147,6 @@ ThunderCrashDescription:
 	linefw "[自分]にも20ダメージ。"
 	done
 
-ZapdosLv28Description:
-	textfw "雲の上から巨大な稲妻を落としながら"
-	linefw "現れる伝説のとりポケモンである。"
-	done
 
 
 ThunderstormDescription:
@@ -1727,22 +1159,12 @@ ThunderstormDescription:
 	linefw "ジを[自分]に与える。"
 	done
 
-ZapdosLv40Description:
-	textfw "天を司る神の鳥として、"
-	linefw "雲の上で数千年の時を過ごしている。"
-	linefw "雷はサンダーの怒りか?!"
-	done
 
 ThunderboltAltDescription2:
 	textfw "[自分]についているエネルギーカードを"
 	linefw "すべてトラッシュする。"
 	done
 
-ZapdosLv64Description:
-	textfw "伝説の鳥ポケモンのひとつ。"
-	linefw "飛ぶときにバチバチとなにかの"
-	linefw "はじけるような音がする。"
-	done
 
 
 PealOfThunderDescription:
@@ -1764,18 +1186,9 @@ BigThunderDescription:
 	linefw "選ばれる。"
 	done
 
-ZapdosLv68Description:
-	textfw "雲の上から巨大な稲妻を落としながら"
-	linefw "現れる、伝説の鳥ポケモンである。"
-	done
 
 
 
-SandshrewLv12Description:
-	textfw "地面に穴を掘って住む。"
-	linefw "自分に危険が迫ると丸くなって"
-	linefw "身をまもる。"
-	done
 
 
 SwiftDescription:
@@ -1785,11 +1198,6 @@ SwiftDescription:
 	linefw "受けない。"
 	done
 
-SandshrewLv15Description:
-	textfw "水気の少ない場所に、深い穴を掘って"
-	linefw "かくれる。えものをねらうときは出て"
-	linefw "くる。"
-	done
 
 
 FurySwipes20DamageDescription:
@@ -1797,10 +1205,6 @@ FurySwipes20DamageDescription:
 	linefw "×20のダメージ。"
 	done
 
-SandslashLv33Description:
-	textfw "すばしっこく走りまわり、"
-	linefw "背中の針と鋭い爪の攻擊が得意。"
-	done
 
 
 
@@ -1811,21 +1215,11 @@ RollingNeedleDescription:
 	linefw "×10のダメージ。"
 	done
 
-SandslashLv35Description:
-	textfw "背中を丸めるとトゲトゲのボールみたい"
-	linefw "だ。そのまま転がってぶつかってきたり"
-	linefw "逃げたりする。"
-	done
 
 
 
 
 
-DiglettLv8Description:
-	textfw "地中の浅い所を移動。"
-	linefw "掘り進んでいった後は、地面が"
-	linefw "盛り上がっているのですぐにわかる。"
-	done
 
 
 	ds $9

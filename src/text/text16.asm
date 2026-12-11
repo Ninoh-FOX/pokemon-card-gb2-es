@@ -4,17 +4,8 @@ DigUnderDescription:
 	linefw "10ダメージ。"
 	done
 
-DiglettLv15Description:
-	textfw "エサの食べ残しを目当てに、イワークが"
-	linefw "通り過ぎた後に現れることがある。"
-	done
 
 
-DiglettLv16Description:
-	textfw "地中の浅い所を移動。掘り進んでいった"
-	linefw "後は地面が盛り上がっているのですぐに"
-	linefw "わかる。"
-	done
 
 
 
@@ -24,11 +15,6 @@ EarthquakeDescription:
 	linefw "ージ。"
 	done
 
-DugtrioLv36Description:
-	textfw "地中を掘り進んで相手が"
-	linefw "油断しているところを、"
-	linefw "別の場所から攻擊する。"
-	done
 
 
 GoUndergroundDescription:
@@ -43,10 +29,6 @@ EarthWaveDescription:
 	linefw "なく10ダメージ。"
 	done
 
-DugtrioLv40Description:
-	textfw "地中を掘り進んで相手が油断している"
-	linefw "ところを、別の場所から攻擊する。"
-	done
 
 
 
@@ -66,11 +48,6 @@ KnockDownDescription:
 	linefw "「うら」なら20ダメージを追加する。"
 	done
 
-DarkDugtrioDescription:
-	textfw "大きな落とし穴を掘り、敵を待ち受ける"
-	linefw "弱った敵を、その穴につきおとすことも"
-	linefw "ある。"
-	done
 
 
 
@@ -85,10 +62,6 @@ PeekDescription:
 	done
 
 
-MankeyLv7Description:
-	textfw "身のこなしが軽く、凶暴な性格。"
-	linefw "怒って暴れると手がつけられなくなる。"
-	done
 
 
 MischiefDescription:
@@ -96,11 +69,6 @@ MischiefDescription:
 	done
 
 
-MankeyLv14Description:
-	textfw "普段は機嫌がよいのだが、"
-	linefw "とるに足らないことで顏つきが一変し、"
-	linefw "狂暴化する。"
-	done
 
 
 
@@ -109,11 +77,6 @@ TantrumDescription:
 	linefw "を「こんらん」状態にする。"
 	done
 
-PrimeapeDescription:
-	textfw "いつも猛烈に怒っており、"
-	linefw "逃げても逃げてもどこまでも"
-	linefw "追いかけてくる。"
-	done
 
 
 
@@ -129,11 +92,6 @@ FrenziedAttackDescription:
 	linefw "[自分]は「こんらん」状態になる。"
 	done
 
-DarkPrimeapeDescription:
-	textfw "もともと怒りっぽい性格だったが、"
-	linefw "最近、わをかけたように狂暴化しつつ"
-	linefw "あるようだ。"
-	done
 
 
 
@@ -147,25 +105,11 @@ FocusedOneShotDescription:
 
 
 
-MachopLv18Description:
-	textfw "筋肉をきたえるのが大好きで、"
-	linefw "様々な格闘技にいどみ、ますます強く"
-	linefw "育っていく。"
-	done
-
-
-MachopLv20Description:
-	textfw "全身が筋肉になっており、"
-	linefw "子供の大きさしかないのに、"
-	linefw "大人100人を投げ飛ばせる。"
-	done
 
 
 
-MachopLv24Description:
-	textfw "プロレス界でもワンリキーをフォール"
-	linefw "できる人間はいないと言われている。"
-	done
+
+
 
 
 
@@ -178,19 +122,9 @@ FocusBlastDescription:
 	linefw "「弱点・抵抗力」の影響を受ける)"
 	done
 
-MachokeLv24Description:
-	textfw "すごくきょうじんな肉体なので、"
-	linefw "パワーセーブベルトを着けて、強さを"
-	linefw "制ぎょしている。"
-	done
 
 
 
-MachokeLv28Description:
-	textfw "すごくきょうじんな肉体なので、"
-	linefw "パワーセーブベルトを着けて強さを"
-	linefw "制ぎょしている。"
-	done
 
 
 KarateChopDescription:
@@ -200,10 +134,6 @@ KarateChopDescription:
 	done
 
 
-MachokeLv40Description:
-	textfw "疲れることのない強靱な肉体を持つ。"
-	linefw "重い荷物の運搬などの仕事を手伝う。"
-	done
 
 
 
@@ -217,10 +147,6 @@ DragOffDescription:
 	done
 
 
-DarkMachokeDescription:
-	textfw "人には従順なはずのゴーリキーが、"
-	linefw "突然暴れ始めた。"
-	done
 
 
 
@@ -231,11 +157,6 @@ SeethingAngerDescription:
 	done
 
 
-MachampLv54Description:
-	textfw "スーパーパワフルなパンチをくらった"
-	linefw "ものは地平線まで吹っ飛んでいって"
-	linefw "しまうという。"
-	done
 
 
 StrikesBackDescription:
@@ -253,11 +174,6 @@ StrikesBackDescriptionCont:
 	done
 
 
-MachampLv67Description:
-	textfw "発達した4本の腕は、"
-	linefw "2秒間に1000発のパンチを"
-	linefw "くりだすことができる。"
-	done
 
 
 
@@ -268,10 +184,6 @@ FlingDescription:
 	linefw "このワザは使えない)"
 	done
 
-DarkMachampDescription:
-	textfw "強靭な4本の腕から繰り出されるワザを"
-	linefw "防ぐことは、不可能に近い。"
-	done
 
 
 
@@ -282,10 +194,6 @@ Harden20DamageDescription:
 	done
 
 
-GeodudeLv15Description:
-	textfw "石ころに似ているので、気がつかずに"
-	linefw "踏んだり、つまづいたりしてしまう。"
-	done
 
 
 StoneBarrage10DamageDescription:
@@ -294,11 +202,6 @@ StoneBarrage10DamageDescription:
 	linefw "メージ。"
 	done
 
-GeodudeLv16Description:
-	textfw "丸くて持ちやすいので、"
-	linefw "つかんで相手に投げてぶつける"
-	linefw "イシツブテ合戦ができる。"
-	done
 
 
 
@@ -310,11 +213,6 @@ BoulderSmashDescription:
 	linefw "の影響を受けない)"
 	done
 
-GravelerLv27Description:
-	textfw "坂道を転がりながら移動。"
-	linefw "じゃまなものはどんどん押しつぶして"
-	linefw "進んでいく。"
-	done
 
 
 StoneBarrage20DamageDescription:
@@ -329,11 +227,6 @@ EarthquakeAltDescription:
 	linefw "10ダメージ。"
 	done
 
-GravelerLv28Description:
-	textfw "坂道をころがりながら移動。"
-	linefw "じゃまなものはどんどん押しつぶして"
-	linefw "進んでいく。"
-	done
 
 Harden30DamageDescription:
 	textfw "次の相手の番、このカードがダメージを"
@@ -343,18 +236,10 @@ Harden30DamageDescription:
 	done
 
 
-GravelerLv29Description:
-	textfw "山の中の坂道を歩いていると"
-	linefw "ゴローンが転がってくることがある。"
-	done
 
 
 
 
-GolemLv36Description:
-	textfw "岩盤のような固い殻で覆われている。"
-	linefw "1年に1回脱皮して大きくなる。"
-	done
 
 
 RockBlastDescription:
@@ -371,11 +256,6 @@ RockBlastDescriptionCont:
 	linefw "「弱点・抵抗力」に関係なく与える。"
 	done
 
-GolemLv37Description:
-	textfw "岩石のようなかたい体でできている。"
-	linefw "ダイナマイトで爆破しても、ダメージを"
-	linefw "受けない。"
-	done
 
 
 Harden30DamageAltDescription:
@@ -386,11 +266,6 @@ Harden30DamageAltDescription:
 	done
 
 
-OnixLv12Description:
-	textfw "普段は土の中に住んでいる。"
-	linefw "地中を時速80キロで掘りながら"
-	linefw "エサをさがす。"
-	done
 
 
 RockSealDescription:
@@ -399,10 +274,6 @@ RockSealDescription:
 	linefw "[相手]は「にげる」ことができない。"
 	done
 
-OnixLv25Description:
-	textfw "成長すると、体の岩石成分が変化して、"
-	linefw "黑いダイヤモンドのようになる。"
-	done
 
 
 
@@ -413,10 +284,6 @@ SnivelDescription:
 	done
 
 
-CuboneLv13Description:
-	textfw "死に別れた母親の骨を頭にかぶっている"
-	linefw "寂しい時に大声で泣くという。"
-	done
 
 
 BoneTossDescription:
@@ -427,10 +294,6 @@ BoneTossDescription:
 	linefw "10ダメージ。"
 	done
 
-CuboneLv14Description:
-	textfw "頭に骨のヘルメットをかぶっているので"
-	linefw "本当の顏を見たものはいない。"
-	done
 
 
 
@@ -444,10 +307,6 @@ CallForFriendDescription:
 	done
 
 
-MarowakLv26Description:
-	textfw "体も小さく、もともと弱かった。"
-	linefw "骨を使うようになり、性格が狂暴化した"
-	done
 
 
 BoneAttackDescription:
@@ -465,11 +324,6 @@ WailDescription:
 	linefw "れの山札をよく切る。"
 	done
 
-MarowakLv32Description:
-	textfw "骨は大事な武器である。"
-	linefw "ブーメランのように投げて獲物にぶつけ"
-	linefw "気絶させる。"
-	done
 
 
 
@@ -482,17 +336,9 @@ BoneHeadbuttDescription:
 	linefw "替わる。"
 	done
 
-DarkMarowakDescription:
-	textfw "ずつきの衝擊は、はかりしれないものが"
-	linefw "あり、ベンチまでとばされてしまう。"
-	done
 
 
 
-HitmonleeLv23Description:
-	textfw "急いで走る時、だんだん足が伸びて"
-	linefw "いって、ものすごい大またになって進む"
-	done
 
 
 StretchKickDescription:
@@ -504,11 +350,6 @@ StretchKickDescription:
 	done
 
 
-HitmonleeLv30Description:
-	textfw "足が自由に伸び縮みし、"
-	linefw "遠く離れている場合でも"
-	linefw "相手を蹴りあげることができる。"
-	done
 
 
 
@@ -519,18 +360,9 @@ MatchPunchDescription:
 	linefw "関係なく、10ダメージ。"
 	done
 
-HitmonchanLv23Description:
-	textfw "何にもしてないようでも、見えない"
-	linefw "スピードでパンチを出しまくっている"
-	linefw "から気をつけろ。"
-	done
 
 
 
-HitmonchanLv33Description:
-	textfw "プロボクサーの魂がのり移っている。"
-	linefw "パンチのスピードは新幹線よりも速い。"
-	done
 
 
 
@@ -542,11 +374,6 @@ LeerDescription:
 	done
 
 
-RhyhornDescription:
-	textfw "頭は悪いが力は強く、"
-	linefw "高層ビルも体当たりでコナゴナに"
-	linefw "粉砕する。"
-	done
 
 
 
@@ -559,11 +386,6 @@ MountainBreakDescription:
 	done
 
 
-RhydonLv37Description:
-	textfw "全身を、よろいのような皮膚で守って"
-	linefw "いる。2000度のマグマの中でも"
-	linefw "生きられる。"
-	done
 
 
 RamDescription:
@@ -574,11 +396,6 @@ RamDescription:
 	linefw "20ダメージ。"
 	done
 
-RhydonLv48Description:
-	textfw "進化して後ろ足だけで立つようになった"
-	linefw "角で突かれると岩石にも"
-	linefw "穴が開いてしまう。"
-	done
 
 
 
@@ -591,10 +408,6 @@ KabutoArmorDescription:
 	linefw "だったなら、この力ははたらかない。"
 	done
 
-KabutoLv9Description:
-	textfw "古代の生物の化石から再生したポケモン"
-	linefw "硬いからで身を護っている。"
-	done
 
 
 FossilizeDescription:
@@ -612,19 +425,10 @@ SharpClawsDescription:
 	linefw "30ダメージを追加する。"
 	done
 
-KabutoLv22Description:
-	textfw "遠い昔に海だった地層から化石が"
-	linefw "発見され、復活させたポケモンである。"
-	done
 
 
 
 
-KabutopsDescription:
-	textfw "水中を自由に泳ぎ、"
-	linefw "鋭い鎌で獲物をとらえ、"
-	linefw "体液をすいとってしまう。"
-	done
 
 
 
@@ -639,10 +443,6 @@ PrehistoricPowerDescription:
 	done
 
 
-AerodactylLv28Description:
-	textfw "コハクに残された恐竜の遺伝子から"
-	linefw "復活させた。高い声で鳴きながら飛ぶ。"
-	done
 
 
 TailspinAttackDescription:
@@ -650,11 +450,6 @@ TailspinAttackDescription:
 	linefw "関係なく、10ダメージ。"
 	done
 
-AerodactylLv30Description:
-	textfw "のこぎりのような形のキバで、相手の"
-	linefw "ノドをかみ切ってしまう。狂暴な古代の"
-	linefw "ポケモンだ。"
-	done
 
 
 
@@ -664,17 +459,7 @@ PsychicBeamDescription:
 	linefw "10ダメージ。"
 	done
 
-AbraLv8Description:
-	textfw "相手の考えていることを読みとって、"
-	linefw "ピンチになる前にテレポートで逃げて"
-	linefw "しまう。"
-	done
 
-AbraLv10Description:
-	textfw "1日18時間は寝ている。"
-	linefw "眠っている間でも、"
-	linefw "さまざまな超能力をつかう。"
-	done
 
 
 VanishDescription:
@@ -685,10 +470,6 @@ VanishDescription:
 	linefw "よく切る。"
 	done
 
-AbraLv14Description:
-	textfw "危険が迫るとテレポートしてしまうので"
-	linefw "見つけても捕獲できない場合が多い。"
-	done
 
 
 RecoverPsychicDescription:
@@ -700,11 +481,6 @@ RecoverPsychicDescription:
 	linefw "このワザの効果はなくなる。"
 	done
 
-KadabraLv38Description:
-	textfw "ある朝のこと。"
-	linefw "超能力少年がベットから目覚めると"
-	linefw "ユンゲラーに変身していた。"
-	done
 
 
 PsychoPanicDescription:
@@ -722,10 +498,6 @@ BlinkDescription:
 	linefw "(ダメージ以外の効果は受ける)"
 	done
 
-KadabraLv39Description:
-	textfw "体から特別なアルファ波が出ていて、"
-	linefw "そばに近よるだけで頭が痛くなってくる"
-	done
 
 
 
@@ -743,11 +515,6 @@ MindShockDescription:
 	linefw "抵抗力」に影響を受けない。"
 	done
 
-DarkKadabraDescription:
-	textfw "不可思議な事件の影にはユンゲラーの超"
-	linefw "能力が介在しているらしいという噂があ"
-	linefw "る。"
-	done
 
 
 
@@ -761,10 +528,6 @@ DamageSwapDescription:
 	linefw "状態のとき、この力は使えない。"
 	done
 
-AlakazamLv42Description:
-	textfw "力ワザをあまり好まず、"
-	linefw "超能力を自在にあやつって相手を倒す。"
-	done
 
 
 TransDamageDescription:
@@ -774,11 +537,6 @@ TransDamageDescription:
 	linefw "カウンターを、[相手]にのせかえる。"
 	done
 
-AlakazamLv45Description:
-	textfw "スーパーコンピュータよりすばやく"
-	linefw "検さくする頭腦を持つ。知能指数は"
-	linefw "だいたい5000。"
-	done
 
 
 
@@ -788,19 +546,9 @@ TeleportBlastDescription:
 	linefw "[自分]と入れ替えてもよい。"
 	done
 
-DarkAlakazamDescription:
-	textfw "何かに操られているかのように、"
-	linefw "戦闘中は表情ひとつ変えることがない"
-	linefw "という。"
-	done
 
 
 
-SlowpokeLv9Description:
-	textfw "いつもボーっとして、なにを考えている"
-	linefw "のかわからない。尻尾でエサをつるのが"
-	linefw "得意。"
-	done
 
 
 AfternoonNapDescription:
@@ -809,10 +557,6 @@ AfternoonNapDescription:
 	linefw "その後、その山札をよく切る。"
 	done
 
-SlowpokeLv16Description:
-	textfw "釣りをするぐらい知能があるのに、"
-	linefw "それ以上の知的な行動はみられない。"
-	done
 
 
 SpacingOutDescription:
@@ -832,11 +576,6 @@ ScavengeDescription:
 	linefw "なる。"
 	done
 
-SlowpokeLv18Description:
-	textfw "いつもボーッとしていて、"
-	linefw "何を考えているかわからない。"
-	linefw "尻尾でエサをつるのが得意。"
-	done
 
 
 
@@ -851,11 +590,6 @@ StrangeBehaviorDescription:
 	done
 
 
-SlowbroLv26Description:
-	textfw "ヤドンが海にエサをとりに行ったとき、"
-	linefw "シェルダーにしっぽをかまれて"
-	linefw "ヤドランになった。"
-	done
 
 
 BigYawnDescription:
@@ -869,11 +603,6 @@ BigSnoreDescription:
 	linefw "このワザは使えない。"
 	done
 
-SlowbroLv35Description:
-	textfw "くっついているシェルダーは、ヤドンの"
-	linefw "食べ残したものをエサにして生きている"
-	linefw "という。"
-	done
 
 
 
@@ -887,10 +616,6 @@ ReelInDescription:
 	done
 
 
-DarkSlowbroDescription:
-	textfw "ぼーっとしているのが好きなだけに、"
-	linefw "人間に利用されてしまうことがある。"
-	done
 
 
 
@@ -911,11 +636,6 @@ DestinyBondDescription:
 	done
 
 
-GastlyLv8Description:
-	textfw "うすいガス状の生命体。"
-	linefw "ガスにつつまれるとインドゾウも"
-	linefw "2秒でたおれる。"
-	done
 
 
 SpookifyDescription:
@@ -925,10 +645,6 @@ SpookifyDescription:
 	done
 
 
-GastlyLv13Description:
-	textfw "姿がほとんど見えない。知らない間に"
-	linefw "ガスにおかされて気を失う。"
-	done
 
 
 
@@ -938,11 +654,6 @@ EnergyConversionDescription:
 	linefw "その後、[自分]に10ダメージ。"
 	done
 
-GastlyLv17Description:
-	textfw "謎のポケモン。"
-	linefw "光化学スモッグから発生したという説と"
-	linefw "超次元の生命体だという説がある。"
-	done
 
 
 
@@ -956,11 +667,6 @@ TransparencyDescription:
 	done
 
 
-HaunterSharedDescription1:
-	textfw "暗闇で誰もいないのに、"
-	linefw "見られているような気がしたら"
-	linefw "そこにゴーストがいるのだ。"
-	done
 
 
 DreamEaterDescription:
@@ -976,11 +682,6 @@ GrudgeDescription:
 	linefw "追加する。"
 	done
 
-HaunterSharedDescription2:
-	textfw "ブロックのかべもすり抜けるので、"
-	linefw "異次元空間の住人ではないかとうわさに"
-	linefw "なっている。"
-	done
 
 
 PoltergeistDescription:
@@ -1005,11 +706,6 @@ BotherDescription:
 	linefw "その後、その山札をよく切る。"
 	done
 
-DarkHaunterDescription:
-	textfw "暗闇にひそんでいるので、なかなか"
-	linefw "正体がわからない。トレーナーをも"
-	linefw "脅かすこともあるという。"
-	done
 
 
 
@@ -1024,11 +720,6 @@ CurseDescription:
 
 
 
-GengarLv38Description:
-	textfw "山で遭難したときに、"
-	linefw "命をうばいに暗闇から現れることが"
-	linefw "あるという。"
-	done
 
 
 PowerOfDarknessDescription:
@@ -1041,10 +732,6 @@ PowerOfDarknessDescription:
 	done
 
 
-GengarLv40Description:
-	textfw "満月の夜、影が勝手に動きだして笑う"
-	linefw "のは、ゲンガーのしわざにちがいない。"
-	done
 
 
 
@@ -1065,10 +752,6 @@ PushAsideDescription:
 	linefw "ついているカードをすべて山札にもどす"
 	done
 
-DarkGengarDescription:
-	textfw "暗闇の中で、ポケモンがいなくなったら"
-	linefw "それはゲンガーの仕業にまちがいない。"
-	done
 
 
 
@@ -1083,15 +766,7 @@ LongDistanceHypnosisDescription:
 	done
 
 
-DrowzeeLv10Description:
-	textfw "その風貌から女性たちの人気は低い。"
-	linefw "小声で独り言をつぶやく癖がある。"
-	done
 
-DrowzeeLv12Description:
-	textfw "ユメを食べるという伝説の生き物、"
-	linefw "バクの子孫。催眠術が得意だ。"
-	done
 
 
 
@@ -1105,10 +780,6 @@ PuppetMasterDescription:
 	linefw "かまわない)"
 	done
 
-HypnoLv30Description:
-	textfw "相手と目が合った時に、さいみん術など"
-	linefw "数々の超能力を使うという。"
-	done
 
 
 ProphecyDescription:
@@ -1118,11 +789,6 @@ ProphecyDescription:
 	linefw "どす。"
 	done
 
-HypnoLv36Description:
-	textfw "振り子のようなモノを持ち歩く。"
-	linefw "子どもに催眠術をかけ、"
-	linefw "どこかへ連れ去る事件があった。"
-	done
 
 
 
@@ -1135,11 +801,6 @@ BenchManipulationDescription:
 	linefw "・抵抗力」の影響を受けない)"
 	done
 
-DarkHypnoDescription:
-	textfw "振り子のようなものを持ち歩く。"
-	linefw "人通りの少ない道や夕暮れの学校にも"
-	linefw "現れるらしい。"
-	done
 
 
 
@@ -1157,11 +818,6 @@ JugglingDescription:
 	done
 
 
-MrMimeLv20Description:
-	textfw "パントマイムの邪魔をすると、"
-	linefw "突然大きな掌でおうふくビンタをして"
-	linefw "くるという。"
-	done
 
 
 InvisibleWallDescription:
@@ -1180,32 +836,13 @@ MeditateDescription:
 	linefw "×10のダメージを追加する。"
 	done
 
-MrMimeLv28Description:
-	textfw "人を信じこませるのがうまい。"
-	linefw "パントマイムで作った壁が"
-	linefw "本当に現れるという。"
-	done
 
 
 
 
 
-JynxLv18Description:
-	textfw "腰を振るように歩いている。"
-	linefw "ゆだんをすると思わずつられて踊って"
-	linefw "しまうという。"
-	done
 
-JynxLv23Description:
-	textfw "人間のような言葉を話すが、"
-	linefw "まだ何を言っているのか不明で、"
-	linefw "現在研究されている。"
-	done
 
-JynxLv27Description:
-	textfw "独特のリズムをもつらしく、踊るように"
-	linefw "かろやかに、腰をふるようにして歩く。"
-	done
 
 
 EnergyControlDescription:
@@ -1223,10 +860,6 @@ TelekinesisDescription:
 	done
 
 
-MewtwoLv30Description:
-	textfw "一人の科学者が何年も恐ろしい遺伝子"
-	linefw "研究を続けた結果、誕生した。"
-	done
 
 BarrierDescription:
 	textfw "[自分]についている「超」エネルギー"
@@ -1237,11 +870,6 @@ BarrierDescription:
 	linefw "このワザの効果はなくなる。"
 	done
 
-MewtwoLv53Description:
-	textfw "研究のために遺伝子を"
-	linefw "どんどん組み替えていった結果、"
-	linefw "狂暴なポケモンになった。"
-	done
 
 
 PsycrushDescription:
@@ -1250,10 +878,6 @@ PsycrushDescription:
 	linefw "ダメージ。"
 	done
 
-MewtwoLv54Description:
-	textfw "一人の科学者が何年も恐ろしい"
-	linefw "遺伝子研究を続けた結果、誕生した。"
-	done
 
 
 EnergyAbsorptionDescription:
@@ -1262,11 +886,6 @@ EnergyAbsorptionDescription:
 	done
 
 
-MewtwoLv60Description:
-	textfw "ポケモンの遺伝子を組み替えていった"
-	linefw "結果、かつてない狂暴なポケモンを"
-	linefw "誕生させた。"
-	done
 
 
 CompleteRecoveryDescription:
@@ -1285,10 +904,6 @@ PsychoBlastDescription:
 	linefw "」から1枚を選び、トラッシュする。"
 	done
 
-MewtwoLv67Description:
-	textfw "ひとりの科学者が何年も恐ろしい"
-	linefw "遺伝子研究を続けた結果、誕生した。"
-	done
 
 
 
@@ -1309,11 +924,6 @@ DarkAmplificationDescription:
 	linefw "×20のダメージを追加する。"
 	done
 
-GRsMewtwoDescription:
-	textfw "わるいポケモンをコントロールする力を"
-	linefw "もつという。なかなか、その姿をみる"
-	linefw "ことはできない。"
-	done
 
 
 
@@ -1326,11 +936,6 @@ NeutralShieldDescription:
 	done
 
 
-MewLv8Description:
-	textfw "今でも幻のポケモンといわれる。"
-	linefw "その姿を見たものは全国でもほとんど"
-	linefw "いない。"
-	done
 
 
 MysteryAttackDescription:
@@ -1338,11 +943,6 @@ MysteryAttackDescription:
 	linefw "与える。(なにも与えないときもある)"
 	done
 
-MewLv15Description:
-	textfw "南アメリカに生息する、絶滅したはずの"
-	linefw "ポケモン。"
-	linefw "知能が高く、何でも覚える。"
-	done
 
 
 PsywaveDescription:
@@ -1360,25 +960,11 @@ DevolutionBeamDescription:
 	linefw "させる。"
 	done
 
-MewLv23Description:
-	textfw "いまでも幻のポケモンといわれる。"
-	linefw "その姿を見たものは"
-	linefw "全国でもほとんどいない。"
-	done
 
 
 
-PidgeyLv8Description:
-	textfw "戦いは好きではない。"
-	linefw "草むらの中に隠れて小さい虫などを"
-	linefw "とらえる。"
-	done
 
 
-PidgeyLv10Description:
-	textfw "森や林に多く分布。地上でも激しく"
-	linefw "羽ばたいて砂をかけたりする。"
-	done
 
 
 
@@ -1389,11 +975,6 @@ MirrorMoveDescription:
 	done
 
 
-PidgeottoLv36Description:
-	textfw "足のツメが発達している。"
-	linefw "エサのタマタマをつかんで"
-	linefw "100キロ先の巣まで運ぶ。"
-	done
 
 
 TwisterDescription:
@@ -1412,11 +993,6 @@ FlyAltDescription:
 	linefw "によるダメージや効果を受けない。"
 	done
 
-PidgeottoLv38Description:
-	textfw "広いなわばりを持っており、侵入する"
-	linefw "じゃま者は、てってい的に、つつかれて"
-	linefw "しまう。"
-	done
 
 
 
@@ -1435,10 +1011,6 @@ GaleDescription:
 	linefw "ケモンは、それぞれ自動的に選ばれる。"
 	done
 
-PidgeotLv38Description:
-	textfw "美しいハネを広げて相手を威嚇する。"
-	linefw "マッハ2で空を飛び回る。"
-	done
 
 
 HurricaneDescription:
@@ -1447,17 +1019,8 @@ HurricaneDescription:
 	linefw "カードを、持ち主の手札にもどす。"
 	done
 
-PidgeotLv40Description:
-	textfw "美しい羽を広げて相手を威嚇する。"
-	linefw "マッハ2で空を飛び回る。"
-	done
 
 
-RattataLv9Description:
-	textfw "キバは長くて鋭い。"
-	linefw "一生のびつづけるので"
-	linefw "固いモノをかじってけずる。"
-	done
 
 
 TrickeryDescription:
@@ -1469,16 +1032,7 @@ TrickeryDescription:
 	linefw "使えない。"
 	done
 
-RattataLv12Description:
-	textfw "くるみやどんぐりなどの木の実、"
-	linefw "加工品では、チーズ、牛乳などを"
-	linefw "好んで食べる。"
-	done
 
-RattataLv15Description:
-	textfw "何でもかじって攻擊。小さいうえに"
-	linefw "動きがすばやく、いろんな所に出没する"
-	done
 
 
 
@@ -1487,52 +1041,20 @@ SuperFangDescription:
 	linefw "ダメージを与える。"
 	done
 
-RaticateDescription:
-	textfw "後ろ足の指には、"
-	linefw "3本の小さなみずかきがついている。"
-	linefw "川を泳いでわたる。"
-	done
-
-
-
-DarkRaticateDescription:
-	textfw "ラッタの前歯は強力で、2階建ての"
-	linefw "木造家屋なら5分で倒壊してしまう。"
-	done
-
-
-SpearowLv9Description:
-	textfw "高く飛ぶのは苦手。"
-	linefw "なわばりを守るために、もうスピードで"
-	linefw "飛び回っている。"
-	done
-
-
-SpearowLv12Description:
-	textfw "草むらの虫などを食べる。羽が短い"
-	linefw "ために、いつも忙しく羽ばたいている。"
-	done
-
-SpearowLv13Description:
-	textfw "忙しくあちこちを飛び回る。"
-	linefw "体力は少ないがオウムがえしを"
-	linefw "使うとてごわい。"
-	done
 
 
 
 
-FearowLv24Description:
-	textfw "大きな翼で大空を飛び続けることが"
-	linefw "できる。1回も降りなくても平気だ。"
-	done
 
 
-FearowLv27Description:
-	textfw "大きな翼で大空を飛び続けることが"
-	linefw "できる。"
-	linefw "1日降りなくてもだいじょうぶ。"
-	done
+
+
+
+
+
+
+
+
 
 
 
@@ -1548,10 +1070,6 @@ DrillDiveDescription:
 	linefw "使えず、「にげる」こともできない。"
 	done
 
-DarkFearowDescription:
-	textfw "雲間から、突然、急降下して"
-	linefw "くりだすワザをよけるのはむずかしい。"
-	done
 
 
 
@@ -1563,18 +1081,9 @@ MetronomeDescription:
 	done
 
 
-ClefairyLv14Description:
-	textfw "愛くるしい姿からペット用に人気がある"
-	linefw "ただし、なかなか見つけられない。"
-	done
 
 
 
-ClefairyLv15Description:
-	textfw "不思議でかわいいので多くのファンが"
-	linefw "いる。ただし、生息地が限られ、"
-	linefw "見つけるのが大変。"
-	done
 
 
 MinimizeAltDescription:
@@ -1583,11 +1092,6 @@ MinimizeAltDescription:
 	linefw "る。(ダメージ以外の効果はそのまま)"
 	done
 
-ClefableDescription:
-	textfw "耳が良くて、1キロ離れたところで"
-	linefw "落とした針の音をみごとに"
-	linefw "聞きわけられる。"
-	done
 
 
 
@@ -1609,18 +1113,10 @@ DarkSongDescription:
 	linefw "関係なく、10ダメージ。"
 	done
 
-DarkClefableDescription:
-	textfw "あたりの気配を感じ取り、妖精だけが"
-	linefw "もつ不思議な力で仲間を守る。"
-	done
 
 
 
 
-JigglypuffLv12Description:
-	textfw "丸くて大きい瞳で誘いこみ、心地よい"
-	linefw "歌をうたい、相手を眠らせる。"
-	done
 
 
 FriendshipSongDescription:
@@ -1638,16 +1134,8 @@ ExpandDescription:
 	linefw "ージは「-10」される。"
 	done
 
-JigglypuffLv13Description:
-	textfw "つぶらな瞳が揺れるとき、眠たくなる"
-	linefw "ような不思議で気持ちいい歌を歌う。"
-	done
 
 
-JigglypuffLv14Description:
-	textfw "気に食わないことがあると"
-	linefw "プーッと風船のように膨れる。"
-	done
 
 
 
@@ -1656,11 +1144,6 @@ DoTheWaveDescription:
 	linefw "ジを追加する。"
 	done
 
-WigglytuffLv36Description:
-	textfw "キメ細かくしなやかな体毛は、"
-	linefw "うっとりするほど。"
-	linefw "毛皮は高級品だ。"
-	done
 
 
 HelpingHandDescription:
@@ -1677,10 +1160,6 @@ ExpandAltDescription:
 	linefw "ダメージは「-10」される。"
 	done
 
-WigglytuffLv40Description:
-	textfw "ボディに彈力性があり、怒らせると息を"
-	linefw "吸い込んで、どんどん大きくふくらむ。"
-	done
 
 
 
@@ -1692,11 +1171,6 @@ CoinHurlDescription:
 	done
 
 
-MeowthLv10Description:
-	textfw "「ねこにこばん」というワザで、"
-	linefw "おこづかいを稼いでくれる、うれしい"
-	linefw "ポケモンでもある。"
-	done
 
 
 CatPunchDescription:
@@ -1706,10 +1180,6 @@ CatPunchDescription:
 	linefw "れる。"
 	done
 
-MeowthLv13Description:
-	textfw "よなよな出かけては落ちているコインを"
-	linefw "拾い集めて帰ってくる。"
-	done
 
 
 ClearProfitDescription:
@@ -1718,11 +1188,6 @@ ClearProfitDescription:
 	linefw "カードを引く。"
 	done
 
-MeowthLv14Description:
-	textfw "丸いものが大好き。夜な夜な出かけては"
-	linefw "落ちているコインを拾い集めて帰って"
-	linefw "くる。"
-	done
 
 
 PayDayDescription:
@@ -1730,17 +1195,7 @@ PayDayDescription:
 	linefw "らカードを1枚引いて、手札に加える。"
 	done
 
-MeowthLv15Description:
-	textfw "昼間は寝てばかりいる。"
-	linefw "夜になると目が輝き、"
-	linefw "なわばりを歩きまわる。"
-	done
 
-MeowthLv17Description:
-	textfw "夜のほうが元気があるようだ。丸くて"
-	linefw "光るものが好きで見つけるとひろわずに"
-	linefw "いられない。"
-	done
 
 
 
@@ -1751,11 +1206,6 @@ PounceDescription:
 	done
 
 
-PersianDescription:
-	textfw "気性が激しく、"
-	linefw "尻尾をまっすぐたてたら要注意。"
-	linefw "とびかかって噛みつくまえぶれだ。"
-	done
 
 
 
@@ -1768,11 +1218,6 @@ FascinateDescription:
 	done
 
 
-DarkPersianDescription:
-	textfw "毛並の美しさから、鑑賞用として飼う"
-	linefw "女性も多い。ロケット団のボスのペット"
-	linefw "でもある。"
-	done
 
 
 

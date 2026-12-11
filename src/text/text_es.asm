@@ -589,7 +589,7 @@ HavePokemonPowerButUnableDueToGoopGasAttackText:
 	done
 
 HavePokemonPowerButUnableDueToStareText:
-	text "Pero Mirada Paralizante impide"
+	text "Pero Mirada de Impacto impide"
 	line "que use su Poké-Power."
 	done
 
@@ -964,7 +964,7 @@ NoAttacksMayBeChosenText:
 	done
 
 YouDidNotReceiveAnAttackToMirrorMoveText:
-	text "Movimiento Espejo no puede copiar"
+	text "Espejo no puede copiar"
 	line "ningún ataque del turno rival."
 	done
 
@@ -1038,7 +1038,7 @@ UnableDueToToxicGasText:
 
 UnableDueToStareText:
 	text "No se puede usar por"
-	line "el efecto de Mirada Paralizante."
+	line "el efecto de Mirada de Impacto."
 	done
 
 NoBasicEnergyCardsAttachedToOpponentText:
@@ -1209,7 +1209,7 @@ ConfusionInflictionCheckText:
 	done
 
 VenomPowderCheckText:
-	text "¡Polvo Venenoso! Si sale cara:"
+	text "¡Polvo de Escamas! Si sale cara:"
 	line "Defensor Envenenado y Confundido."
 	done
 
@@ -1361,7 +1361,7 @@ DamageCheckIfTailsPlusDamageText:
 	done
 
 SinkholeCheckText:
-	text "¡Tirada de Socavón!"
+	text "¡Tirada de Trampa de Foso!"
 	line "Cruz: ¡20 de daño!"
 	done
 
@@ -1584,7 +1584,7 @@ UnableToUseTrainerDueToSpookifyText:
 	done
 
 UnableToAttackDueToTailWagText:
-	text "Por el efecto de Mover la Cola,"
+	text "Por el efecto de Agitacola,"
 	line "no puede atacar."
 	done
 
@@ -1624,7 +1624,7 @@ ReceivedDamageDueToStrikesBackText:
 	done
 
 UnableToEvolveDueToPrehistoricPowerText:
-	text "Por el efecto de Poder Prehistórico,"
+	text "Por el efecto de Poder Pasado,"
 	line "no puede evolucionar."
 	done
 
@@ -1664,7 +1664,7 @@ NoDamageOrEffectDueToTransparencyText:
 	done
 
 UnableToUseTrainerDueToHayFeverText:
-	text "Por el efecto de Fiebre del Heno,"
+	text "Por el efecto de Polen Alergénico,"
 	line "no puede usar cartas de Entrenador."
 	done
 
@@ -1842,7 +1842,7 @@ ChooseBasicFightingPokemonText:
 	done
 
 ProcedureForEnergyTransferText:
-	text "  Cómo usar Energía Trans"
+	text "  Cómo usar Transferencia de Energía"
 	line ""
 	line "1.Elige el Pokémon del que sale"
 	line "  la Energía Planta y pulsa A."
@@ -1898,7 +1898,7 @@ ChooseAnEnergyCardText:
 	done
 
 ProcedureForProphecyText:
-	text "  Cómo usar Profecía"
+	text "  Cómo usar Premonición"
 	line ""
 	line "1.Elige tu mazo o el mazo"
 	line "  del rival."
@@ -3985,7 +3985,7 @@ MachineAwesomeFossilsDeckDescriptionText:
 
 MachineNewMachokeDeckDescriptionText:
 	text "Mazo del Machoke renacido: ataca"
-	line "a la Banca con Esfera Aural."
+	line "a la Banca con Onda Certera."
 	done
 
 MachineRockFestivalDeckDescriptionText:
@@ -4104,7 +4104,7 @@ MachineMewLv15DeckDescriptionText:
 	done
 
 MachineVenusaurLv64DeckDescriptionText:
-	text "Con la Energía Solar de Venusaur,"
+	text "Con la Poder Solar de Venusaur,"
 	line "los efectos especiales no asustan."
 	done
 
@@ -4360,8 +4360,8 @@ MachineWaterGangDeckDescriptionText:
 	done
 
 MachineFireballDeckDescriptionText:
-	text "En este mazo, Bolas de Fuego"
-	line "lo reduce todo a cenizas."
+	text "Con este mazo, Ráfaga de Bolas"
+	line "de Fuego lo reduce todo a cenizas."
 	done
 
 MachineCompleteCombustionDeckDescriptionText:
@@ -4440,8 +4440,8 @@ MachineKingDragoniteDeckDescriptionText:
 	done
 
 MachineDarkCharizardDeckDescriptionText:
-	text "¡Bolas de Fuego es muy fuerte!"
-	line "¡Domina a Charizard Oscuro!"
+	text "¡Ráfaga de Bolas de Fuego, qué"
+	line "fuerza! ¡Domina a Charizard Oscuro!"
 	done
 
 MachineDarkBlastoiseDeckDescriptionText:
@@ -6276,7 +6276,7 @@ PracticeDuelTurn5Instr2Text:
 	done
 
 PracticeDuelTurn5Instr3Text:
-	text "3. Ataca con Peligro Cuerno,"
+	text "3. Ataca con Picotazo de Cuerno,"
 	line "   el ataque de Nidoran♂."
 	done
 
@@ -6297,7 +6297,7 @@ PracticeDuelTurn5Mason2Text:
 	done
 
 PracticeDuelTurn5Mason3Text:
-	text "Ataca con Peligro Cuerno,"
+	text "Ataca con Picotazo de Cuerno,"
 	line "el ataque de Nidoran♂."
 	line "Lanza una moneda."
 	line "Si sale cara, el ataque funciona."
@@ -7833,12 +7833,12 @@ DuelistIntroLightningClubMemberText:
 	line "¡Mazo <RAMTEXT>!"
 	done
 
+SECTION "Text ES 5", ROMX, BANK[$85]
 DuelistIntroPsychicClubMemberText:
 	text "Miembro Club Psíquico <RAMTEXT>"
 	line "¡Mazo <RAMTEXT>!"
 	done
 
-SECTION "Text ES 5", ROMX, BANK[$85]
 DuelistIntroRockClubMemberText:
 	text "Miembro Club Piedra <RAMTEXT>"
 	line "¡Mazo <RAMTEXT>!"
@@ -9447,6 +9447,7 @@ ConfigTitleText_2:
 	text "Ajustes"
 	done
 
+SECTION "Text ES 6", ROMX, BANK[$86]
 ConfigFrameColorText:
 	text " Color del marco "
 	done
@@ -9459,7 +9460,6 @@ ConfigFrameColorBlueText:
 	text "Azul"
 	done
 
-SECTION "Text ES 6", ROMX, BANK[$86]
 ConfigFrameColorGreenText:
 	text "Verde"
 	done
@@ -14145,7 +14145,7 @@ RemoveEnergiesBookName:
 	done
 
 PrehistoricPowerBookName:
-	text "”Poder Prehistórico”"
+	text "”Poder Pasado”"
 	done
 
 WeaknessResistanceBookName:
@@ -28043,8 +28043,8 @@ CombosBookText:
 EnergyTransBookText:
 	text "Has sacado a Exeggutor al Puesto"
 	line "Activo, ¿pero no tiene Energía?"
-	line "En ese caso, ¡usa Energía Trans"
-	line "de Venusaur!"
+	line "Entonces, ¡usa Transferencia de"
+	line "Energía de Venusaur!"
 	line "Mueve Energía Planta y usa"
 	line "Lanzahuevos MAX."
 	line "Por ejemplo, con 8 Energías unidas,"
@@ -28119,7 +28119,7 @@ PrehistoricPowerBookText:
 	line "a tus Pokémon sin parar."
 	line "Cuando acabes de evolucionarlos,"
 	line "evoluciona el Fósil a Aerodactyl."
-	line "¡Poder Prehistórico vuelve"
+	line "¡Poder Pasado vuelve"
 	line "a impedir que el rival evolucione!"
 	done
 
@@ -28443,7 +28443,7 @@ LegendaryPokemonCardsVol1BookText:
 	line "Moltres <Lv>40"
 	line "¡Con Traer Fuego añades"
 	line "Energía Fuego a tu mano!"
-	line "¡Ataque Celeste también"
+	line "¡Ataque Aéreo también"
 	line "es un ataque potente!"
 	line "¡La tiene Hiroko, la reina del"
 	line "fuego de los Grandes Maestros!"
@@ -28954,16 +28954,33 @@ SeedName:
 	text "Semilla"
 	done
 
+BulbasaurLv12Description:
+	text "Aguanta días sin comer y sigue bien."
+	line "La semilla de su lomo tiene tantos"
+	line "nutrientes que no le hace falta."
+	done
+
 LeechSeedName:
 	text "Drenadoras"
 	done
 
+BulbasaurLv13Description:
+	text "Desde que nace tiene una semilla en"
+	line "el lomo que crece poco a poco."
+	done
+
 FirstAidName:
-	text "Primeros Auxilios"
+	text "Curarse"
 	done
 
 PoisonSeedName:
 	text "Semilla Venenosa"
+	done
+
+BulbasaurLv15Description:
+	text "Nace con una extraña semilla en el"
+	line "lomo que, según dicen, crece a la"
+	line "par que su cuerpo."
 	done
 
 IvysaurName:
@@ -28978,12 +28995,24 @@ PoisonPowderName:
 	text "Polvo Veneno"
 	done
 
+IvysaurLv20Description:
+	text "Tiene un capullo en el lomo y dicen"
+	line "que, al absorber nutrientes, da una"
+	line "gran flor."
+	done
+
 LeechSeedAltName:
 	text "Drenadoras"
 	done
 
 VineWhipAltName:
 	text "Látigo Cepa"
+	done
+
+IvysaurLv26Description:
+	text "Cuando el capullo, crecido gracias"
+	line "a los nutrientes, desprende aroma,"
+	line "es señal de que pronto florecerá."
 	done
 
 DarkIvysaurName:
@@ -28998,24 +29027,42 @@ FuryStrikesName:
 	text "Golpes Múltiples"
 	done
 
+DarkIvysaurDescription:
+	text "Maneja a su antojo las enredaderas"
+	line "de su lomo y a veces tira de sus"
+	line "rivales sin motivo."
+	done
+
 VenusaurName:
 	text "Venusaur"
 	done
 
 SolarPowerName:
-	text "Energía Solar"
+	text "Poder Solar"
 	done
 
 MegaDrainName:
 	text "Megaagotar"
 	done
 
+VenusaurLv64Description:
+	text "Abre una gran flor alimentada por la"
+	line "energía solar. Se desplaza como"
+	line "atraído hacia los lugares soleados."
+	done
+
 EnergyTransName:
-	text "Energía Trans"
+	text "Transferencia de Energía"
 	done
 
 SolarbeamName:
 	text "Rayo Solar"
+	done
+
+VenusaurLv67Description:
+	text "Su flor desprende un aroma"
+	line "embriagador que calma los ánimos"
+	line "de quienes luchan."
 	done
 
 DarkVenusaurName:
@@ -29024,6 +29071,12 @@ DarkVenusaurName:
 
 HorridPollenName:
 	text "Polen Horrible"
+	done
+
+DarkVenusaurDescription:
+	text "Al abrirse su gran flor, con una"
+	line "probabilidad de 1 entre un millón,"
+	line "esparce polen que altera al rival."
 	done
 
 CaterpieName:
@@ -29036,6 +29089,12 @@ StringShotName:
 
 WormName:
 	text "Gusano"
+	done
+
+CaterpieDescription:
+	text "Lo cubre una piel verde. Cuando"
+	line "muda y crece, teje hilo y se"
+	line "convierte en crisálida."
 	done
 
 MetapodName:
@@ -29054,12 +29113,24 @@ CocoonName:
 	text "Capullo"
 	done
 
+MetapodLv20Description:
+	text "Si recibe un golpe fuerte antes de"
+	line "que se le endurezca la coraza, se"
+	line "le sale el interior. ¡Cuidado!"
+	done
+
 StiffenName:
-	text "Fortaleza"
+	text "Solidificarse"
 	done
 
 StunSporeName:
 	text "Paralizador"
+	done
+
+MetapodLv21Description:
+	text "Lo envuelve una coraza dura, pero"
+	line "su interior es blando y no resiste"
+	line "los ataques fuertes."
 	done
 
 ButterfreeName:
@@ -29074,6 +29145,12 @@ ButterflyName:
 	text "Mariposa"
 	done
 
+ButterfreeDescription:
+	text "Protege sus alas un polvo que repele"
+	line "el agua, así que vuela incluso en"
+	line "los días de lluvia."
+	done
+
 WeedleName:
 	text "Weedle"
 	done
@@ -29086,12 +29163,24 @@ HairyBugName:
 	text "Oruga"
 	done
 
+WeedleLv12Description:
+	text "Abunda en bosques y praderas. En la"
+	line "cabeza tiene un aguijón venenoso,"
+	line "pequeño y afilado, de unos 5 cm."
+	done
+
 PeckName:
 	text "Picotazo"
 	done
 
 PoisonHornName:
 	text "Cuerno Veneno"
+	done
+
+WeedleLv15Description:
+	text "Le encantan las hojas y se le ve en"
+	line "los bosques. Es venenoso, así que"
+	line "hay que tener cuidado."
 	done
 
 KakunaName:
@@ -29106,6 +29195,18 @@ RolloutName:
 	text "Rodar"
 	done
 
+KakunaLv20Description:
+	text "Apenas puede moverse por sí mismo,"
+	line "pero si hay peligro se endurece"
+	line "para protegerse."
+	done
+
+KakunaLv23Description:
+	text "Es un estado pasajero mientras forma"
+	line "su cuerpo adulto. Apenas puede"
+	line "moverse por sí mismo."
+	done
+
 BeedrillName:
 	text "Beedrill"
 	done
@@ -29118,12 +29219,18 @@ PoisonBeeName:
 	text "Abeja Veneno"
 	done
 
+BeedrillDescription:
+	text "A veces aparecen en grupo. Vuelan a"
+	line "toda velocidad y pican sin parar con"
+	line "el aguijón venenoso de su cola."
+	done
+
 EkansName:
 	text "Ekans"
 	done
 
 SpitPoisonName:
-	text "Escupir Veneno"
+	text "Veneno Líquido"
 	done
 
 WrapName:
@@ -29134,8 +29241,20 @@ SnakeName:
 	text "Serpiente"
 	done
 
+EkansLv10Description:
+	text "Vive en cementerios y lugares así."
+	line "Mueve la lengua sin parar para"
+	line "percibir el peligro a su alrededor."
+	done
+
 BiteName:
 	text "Mordisco"
+	done
+
+EkansLv15Description:
+	text "Es carnívoro y se lo traga todo sin"
+	line "masticar. Le encantan los huevos de"
+	line "Pidgey y de Spearow."
 	done
 
 ArbokName:
@@ -29154,8 +29273,20 @@ CobraName:
 	text "Cobra"
 	done
 
+ArbokLv27Description:
+	text "El dibujo de su vientre parece una"
+	line "cara terrible. Los rivales débiles"
+	line "huyen con solo verlo."
+	done
+
 DeadlyPoisonName:
 	text "Veneno Mortal"
+	done
+
+ArbokLv30Description:
+	text "Se rumorea que el temible dibujo de"
+	line "su vientre varía según la región"
+	line "en la que vive."
 	done
 
 DarkArbokName:
@@ -29163,11 +29294,17 @@ DarkArbokName:
 	done
 
 StareName:
-	text "Mirada Paralizante"
+	text "Mirada de Impacto"
 	done
 
 PoisonVaporName:
 	text "Niebla Venenosa"
+	done
+
+DarkArbokDescription:
+	text "Con solo mirarte, te deja inmóvil."
+	line "Si te lo encuentras, lo mejor es"
+	line "apartar la vista."
 	done
 
 NidoranFName:
@@ -29175,7 +29312,13 @@ NidoranFName:
 	done
 
 TailWhipName:
-	text "Mover la Cola"
+	text "Agitacola"
+	done
+
+NidoranFLv12Description:
+	text "Aunque es pequeño, tiene un aguijón"
+	line "venenoso: ¡cuidado! Las hembras"
+	line "tienen el cuerno más pequeño."
 	done
 
 FurySwipesName:
@@ -29183,7 +29326,13 @@ FurySwipesName:
 	done
 
 CallForFamilyName:
-	text "Llamar a la Familia"
+	text "Llamar a Aliados"
+	done
+
+NidoranFLv13Description:
+	text "Aunque es pequeño, su aguijón es muy"
+	line "potente: ¡cuidado! Las hembras"
+	line "tienen el cuerno más pequeño."
 	done
 
 NidorinaName:
@@ -29194,12 +29343,24 @@ StrengthInNumbersName:
 	text "Fuerza del Grupo"
 	done
 
+NidorinaLv22Description:
+	text "Al ser hembra, el cuerno le crece"
+	line "despacio. Le gusta la lucha cuerpo"
+	line "a cuerpo: arañar y morder."
+	done
+
 SupersonicName:
 	text "Supersónico"
 	done
 
 DoubleKickName:
 	text "Doble Patada"
+	done
+
+NidorinaLv24Description:
+	text "Al ser hembra, es de carácter"
+	line "apacible. Sus ultrasonidos"
+	line "confunden a los rivales."
 	done
 
 NidoqueenName:
@@ -29218,12 +29379,24 @@ DrillName:
 	text "Taladro"
 	done
 
+NidoqueenDescription:
+	text "Le cubren el vientre unas escamas"
+	line "duras como agujas, que se erizan"
+	line "cuando se excita."
+	done
+
 NidoranMName:
 	text "Nidoran♂"
 	done
 
 HornHazardName:
-	text "Peligro Cuerno"
+	text "Picotazo de Cuerno"
+	done
+
+NidoranMLv20Description:
+	text "Tiene orejas grandes que agita para"
+	line "oír sonidos lejanos. Si se enfada,"
+	line "saca su aguijón venenoso."
 	done
 
 FocusEnergyName:
@@ -29234,6 +29407,12 @@ HornRushName:
 	text "Embestida con Cuerno"
 	done
 
+NidoranMLv22Description:
+	text "Levanta las orejas ante el peligro."
+	line "Cuanto mayores sus púas, más fuerte"
+	line "es el veneno que suelta."
+	done
+
 NidorinoName:
 	text "Nidorino"
 	done
@@ -29242,8 +29421,20 @@ SwiftLungeName:
 	text "Estocada Veloz"
 	done
 
+NidorinoLv23Description:
+	text "Se enfada enseguida y busca pelea."
+	line "Además, su cuerno suelta una toxina"
+	line "muy potente al clavarse."
+	done
+
 HornDrillName:
 	text "Perforador"
+	done
+
+NidorinoLv25Description:
+	text "Tiene muy mal genio. Agita su gran"
+	line "cuerno y es capaz de atravesar"
+	line "hasta un diamante."
 	done
 
 NidokingName:
@@ -29258,6 +29449,12 @@ ToxicName:
 	text "Tóxico"
 	done
 
+NidokingDescription:
+	text "Destaca por su piel, dura como la"
+	line "piedra, y su largo cuerno, que es"
+	line "venenoso: ¡cuidado!"
+	done
+
 ZubatName:
 	text "Zubat"
 	done
@@ -29270,12 +29467,28 @@ BatName:
 	text "Murciélago"
 	done
 
+ZubatLv9Description:
+	text "Vive en cuevas oscuras. De noche,"
+	line "a veces se le ve salir volando."
+	done
+
 LeechLifeName:
 	text "Chupavidas"
 	done
 
+ZubatLv10Description:
+	text "No tiene ojos. Vuela en la oscuridad"
+	line "emitiendo ultrasonidos por la boca."
+	done
+
 SuspiciousSoundwaveName:
 	text "Onda Sospechosa"
+	done
+
+ZubatLv12Description:
+	text "Surgen en grupo en lugares oscuros."
+	line "Se acercan a su presa guiándose por"
+	line "ultrasonidos."
 	done
 
 GolbatName:
@@ -29286,8 +29499,20 @@ NosediveName:
 	text "Picado"
 	done
 
+GolbatLv25Description:
+	text "Cuando muerde, chupa tanta sangre"
+	line "que a veces pesa demasiado y ya no"
+	line "puede volar."
+	done
+
 WingAttackName:
 	text "Ataque Ala"
+	done
+
+GolbatLv29Description:
+	text "Muerde con sus afilados colmillos"
+	line "y chupa 300 cc de sangre de una"
+	line "sola vez."
 	done
 
 DarkGolbatName:
@@ -29302,20 +29527,38 @@ FlitterName:
 	text "Vuelo Errático"
 	done
 
+DarkGolbatDescription:
+	text "Se acerca por la espalda sin hacer"
+	line "ruido y muerde. A veces sus"
+	line "mordiscos pueden ser mortales."
+	done
+
 OddishName:
 	text "Oddish"
 	done
 
 SproutName:
-	text "Brotar"
+	text "Multiplicarse"
 	done
 
 WeedName:
 	text "Hierbajo"
 	done
 
+OddishLv8Description:
+	text "También lo llaman Arukimendesu."
+	line "De noche, dicen que recorre hasta"
+	line "300 metros con sus 2 raíces."
+	done
+
 SleepPowderName:
 	text "Somnífero"
+	done
+
+OddishLv21Description:
+	text "Dicen que, para salvar la especie,"
+	line "de noche sale a caminar y va"
+	line "esparciendo polen."
 	done
 
 GloomName:
@@ -29326,12 +29569,23 @@ FoulOdorName:
 	text "Mal Olor"
 	done
 
+GloomDescription:
+	text "Sus pistilos sueltan un olor tan"
+	line "horrible que llega a 2 km y hace"
+	line "perder el conocimiento."
+	done
+
 DarkGloomName:
 	text "Gloom Oscuro"
 	done
 
 PollenStenchName:
 	text "Polen Apestoso"
+	done
+
+DarkGloomDescription:
+	text "Dicen que su olor es tan intenso que"
+	line "a veces lo confunde su propio polen."
 	done
 
 VileplumeName:
@@ -29350,16 +29604,28 @@ FlowerName:
 	text "Flor"
 	done
 
+VileplumeDescription:
+	text "De sus pétalos, los más grandes del"
+	line "mundo, esparce sin piedad un polen"
+	line "que provoca alergia."
+	done
+
 DarkVileplumeName:
 	text "Vileplume Oscuro"
 	done
 
 HayFeverName:
-	text "Fiebre del Heno"
+	text "Polen Alergénico"
 	done
 
 PetalWhirlwindName:
 	text "Remolino de Pétalos"
+	done
+
+DarkVileplumeDescription:
+	text "Quizá por su intenso polen, ningún"
+	line "otro Pokémon puede acercarse a donde"
+	line "vive Vileplume."
 	done
 
 ParasName:
@@ -29378,8 +29644,20 @@ MushroomName:
 	text "Hongo"
 	done
 
+ParasLv8Description:
+	text "Lo que crece en el lomo del insecto"
+	line "es un hongo llamado cordyceps, que"
+	line "crece a la vez que él."
+	done
+
 ScatterSporesName:
 	text "Esparcir Esporas"
+	done
+
+ParasLv15Description:
+	text "Cava agujeros y chupa raíces. Los"
+	line "hongos de su lomo crecen gracias"
+	line "al extracto de su cuerpo."
 	done
 
 ParasectName:
@@ -29390,8 +29668,20 @@ SlashName:
 	text "Cuchillada"
 	done
 
+ParasectLv28Description:
+	text "Esparce esporas tóxicas desde el"
+	line "sombrero del hongo. En China usan"
+	line "esas esporas como medicina."
+	done
+
 ToxicSporeName:
 	text "Espora Tóxica"
+	done
+
+ParasectLv29Description:
+	text "Actúa según la voluntad del hongo,"
+	line "que ya es más grande que el insecto."
+	line "Dicen que le gusta la humedad."
 	done
 
 VenonatName:
@@ -29402,6 +29692,12 @@ InsectName:
 	text "Insecto"
 	done
 
+VenonatLv12Description:
+	text "Sus ojos le hacen de radar para"
+	line "moverse en la oscuridad. Dispara"
+	line "rayos por los ojos."
+	done
+
 DisableName:
 	text "Anulación"
 	done
@@ -29410,12 +29706,18 @@ PsybeamName:
 	text "Psicorrayo"
 	done
 
+VenonatLv15Description:
+	text "Al parecer vive bajo árboles grandes"
+	line "y come insectos. De noche se acerca"
+	line "a las luces."
+	done
+
 VenomothName:
 	text "Venomoth"
 	done
 
 StirUpTwisterName:
-	text "Levantar Tornado"
+	text "Levantar un Tornado"
 	done
 
 RainbowPowderName:
@@ -29426,12 +29728,24 @@ PoisonMothName:
 	text "Polilla Venenosa"
 	done
 
+VenomothLv22Description:
+	text "Al parecer, el polvo de sus alas"
+	line "tiene venenos distintos según"
+	line "su color."
+	done
+
 ShiftName:
 	text "Cambio de Color"
 	done
 
 VenomPowderName:
-	text "Polvo Venenoso"
+	text "Polvo de Escamas"
+	done
+
+VenomothLv28Description:
+	text "Sus alas tienen un polvo que, cada"
+	line "vez que aletea, esparce como"
+	line "polvo muy venenoso."
 	done
 
 BellsproutName:
@@ -29440,6 +29754,18 @@ BellsproutName:
 
 SwayName:
 	text "Balanceo"
+	done
+
+BellsproutLv10Description:
+	text "Atrapa insectos pequeños y se los"
+	line "come. Al parecer, a veces bebe agua"
+	line "con las raíces de sus pies."
+	done
+
+BellsproutLv11Description:
+	text "Por su capullo con cara humana, se"
+	line "rumorea que podría ser una especie"
+	line "de la legendaria mandrágora."
 	done
 
 WeepinbellName:
@@ -29458,6 +29784,18 @@ FlycatcherName:
 	text "Matamoscas"
 	done
 
+WeepinbellLv23Description:
+	text "Primero suelta polvo venenoso para"
+	line "inmovilizar al rival y luego lo"
+	line "remata con ácido."
+	done
+
+WeepinbellLv28Description:
+	text "Sus hojas cortan como cuchillas y"
+	line "desgarran al rival. Por la boca"
+	line "escupe un líquido que lo disuelve."
+	done
+
 VictreebelName:
 	text "Victreebel"
 	done
@@ -29470,6 +29808,12 @@ AcidName:
 	text "Ácido"
 	done
 
+VictreebelDescription:
+	text "Atrae a sus presas con un aroma"
+	line "dulce como la miel. Las que entran"
+	line "en su boca acaban disueltas."
+	done
+
 GrimerName:
 	text "Grimer"
 	done
@@ -29479,11 +29823,17 @@ PoisonGasName:
 	done
 
 StickyHandsName:
-	text "Manos Pegajosas"
+	text "Pegarse"
 	done
 
 SludgeCategoryName:
 	text "Lodo"
+	done
+
+GrimerLv10Description:
+	text "Hace poco se confirmó que surge en"
+	line "depuradoras y va por las cloacas"
+	line "hasta aparecer en las ciudades."
 	done
 
 NastyGooName:
@@ -29492,6 +29842,12 @@ NastyGooName:
 
 MinimizeName:
 	text "Reducción"
+	done
+
+GrimerLv17Description:
+	text "Lodo expuesto a los rayos X de la"
+	line "Luna se convirtió en Grimer."
+	line "Le encanta la porquería."
 	done
 
 MukName:
@@ -29506,6 +29862,12 @@ SludgeMoveName:
 	text "Residuos"
 	done
 
+MukDescription:
+	text "Suele estar mezclado con el suelo"
+	line "y no se ve. Si lo tocas, te"
+	line "intoxica con un veneno mortal."
+	done
+
 DarkMukName:
 	text "Muk Oscuro"
 	done
@@ -29518,6 +29880,12 @@ SludgePunchName:
 	text "Puño Lodo"
 	done
 
+DarkMukDescription:
+	text "Aparece de repente y esparce lodo."
+	line "Cuando aparece un Muk, cunde el"
+	line "pánico en toda la ciudad."
+	done
+
 ExeggcuteName:
 	text "Exeggcute"
 	done
@@ -29528,6 +29896,12 @@ HypnosisMoveName:
 
 EggName:
 	text "Huevo"
+	done
+
+ExeggcuteDescription:
+	text "Parecen huevos de algo, pero se ha"
+	line "descubierto que son seres cercanos"
+	line "a las semillas de una planta."
 	done
 
 ExeggutorName:
@@ -29546,16 +29920,40 @@ CoconutName:
 	text "Coco"
 	done
 
+ExeggutorDescription:
+	text "Lo llaman la selva tropical andante."
+	line "Cada uno de sus frutos tiene cara"
+	line "y voluntad propia."
+	done
+
 KoffingName:
 	text "Koffing"
+	done
+
+KoffingLv12Description:
+	text "Se descubrió en una fábrica de"
+	line "armas, pero parece que se ha"
+	line "extendido en los últimos años."
 	done
 
 FoulGasName:
 	text "Gas Fétido"
 	done
 
+KoffingLv13Description:
+	text "Su fino cuerpo, como un globo, está"
+	line "lleno de gas muy venenoso. Si se"
+	line "acerca, apesta."
+	done
+
 ConfusionGasName:
 	text "Gas Confusor"
+	done
+
+KoffingLv14Description:
+	text "Donde hace calor, el gas de su"
+	line "cuerpo se hincha y puede estallar."
+	line "¡Cuidado!"
 	done
 
 WeezingName:
@@ -29570,12 +29968,24 @@ GasExplosionName:
 	text "Explosión de Gas"
 	done
 
+WeezingLv26Description:
+	text "Dicen que, donde se acumulan mucho"
+	line "tiempo 2 gases tóxicos, aparecen"
+	line "Koffing gemelos."
+	done
+
 SmogName:
 	text "Polución"
 	done
 
 SelfdestructName:
 	text "Autodestrucción"
+	done
+
+WeezingLv27Description:
+	text "Muy rara vez, por mutación,"
+	line "surgen 2 Koffing gemelos pequeños"
+	line "aún unidos."
 	done
 
 DarkWeezingName:
@@ -29590,6 +30000,11 @@ StunGasName:
 	text "Gas Paralizante"
 	done
 
+DarkWeezingDescription:
+	text "Se le ha visto multiplicarse en"
+	line "vertederos de residuos industriales."
+	done
+
 TangelaName:
 	text "Tangela"
 	done
@@ -29602,8 +30017,19 @@ VineName:
 	text "Enredadera"
 	done
 
+TangelaLv8Description:
+	text "Lo envuelven lianas azules y no se"
+	line "le ve el cuerpo. Atrapa con ellas"
+	line "a quien se le acerca."
+	done
+
 PoisonWhipName:
 	text "Látigo Venenoso"
+	done
+
+TangelaLv12Description:
+	text "Lo cubren lianas como algas y, al"
+	line "andar, se balancea de lado a lado."
 	done
 
 ScytherName:
@@ -29618,8 +30044,20 @@ MantisName:
 	text "Mantis"
 	done
 
+ScytherLv23Description:
+	text "Es rápido como un ninja. Cuando se"
+	line "mueve muy deprisa, parece que hay"
+	line "varios a la vez."
+	done
+
 SwordsDanceName:
 	text "Danza Espada"
+	done
+
+ScytherLv25Description:
+	text "Despedaza a sus presas con sus"
+	line "afiladas guadañas y las remata."
+	line "Muy pocas veces vuela con las alas."
 	done
 
 PinsirName:
@@ -29634,12 +30072,24 @@ StagbeetleName:
 	text "Escarabajo"
 	done
 
+PinsirLv15Description:
+	text "Si no logra partir a su presa con"
+	line "los cuernos, la agita sin soltarla"
+	line "y la lanza por los aires."
+	done
+
 IrongripName:
 	text "Pinza Férrea"
 	done
 
 GuillotineName:
 	text "Guillotina"
+	done
+
+PinsirLv24Description:
+	text "Sus 2 largos cuernos son potentes."
+	line "Cuando atrapa algo, no lo suelta"
+	line "hasta partirlo."
 	done
 
 CharmanderName:
@@ -29658,12 +30108,29 @@ LizardName:
 	text "Lagartija"
 	done
 
+CharmanderLv9Description:
+	text "Es tan mono que mucha gente intenta"
+	line "abrazarlo y acaba quemándose."
+	done
+
 EmberName:
 	text "Ascuas"
 	done
 
+CharmanderLv10Description:
+	text "Desde que nace tiene una llama en la"
+	line "cola. Si la llama se apaga, su vida"
+	line "se acaba."
+	done
+
 GrowlName:
 	text "Gruñido"
+	done
+
+CharmanderLv12Description:
+	text "Le gustan las cosas calientes. Si se"
+	line "moja con la lluvia, dicen que le"
+	line "sale humo de la punta de la cola."
 	done
 
 CharmeleonName:
@@ -29678,6 +30145,12 @@ FlameName:
 	text "Llama"
 	done
 
+CharmeleonDescription:
+	text "Derriba a sus rivales a coletazos"
+	line "y los despedaza con sus afiladas"
+	line "garras."
+	done
+
 DarkCharmeleonName:
 	text "Charmeleon Oscuro"
 	done
@@ -29688,6 +30161,11 @@ TailSlapName:
 
 FireballName:
 	text "Bola de Fuego"
+	done
+
+DarkCharmeleonDescription:
+	text "Su cola es tan fuerte que podría"
+	line "levantar a 5 adultos."
 	done
 
 CharizardName:
@@ -29702,6 +30180,18 @@ FireSpinName:
 	text "Giro Fuego"
 	done
 
+CharizardDescription:
+	text "Con sus alas puede volar hasta"
+	line "1400 metros de altura. Escupe"
+	line "llamas abrasadoras."
+	done
+
+CharizardAltDescription:
+	text "Con sus alas puede volar hasta 1400"
+	line "metros de altura. Escupe llamas"
+	line "abrasadoras."
+	done
+
 DarkCharizardName:
 	text "Charizard Oscuro"
 	done
@@ -29711,7 +30201,13 @@ NailFlickName:
 	done
 
 ContinuousFireballName:
-	text "Bolas de Fuego"
+	text "Ráfaga de Bolas de Fuego"
+	done
+
+DarkCharizardDescription:
+	text "Como poseído, escupe bolas de fuego"
+	line "que intentan reducirlo todo a"
+	line "cenizas."
 	done
 
 VulpixName:
@@ -29726,8 +30222,19 @@ FoxName:
 	text "Zorro"
 	done
 
+VulpixLv11Description:
+	text "Aunque es pequeño, sus 6 colas son"
+	line "preciosas. Al crecer le salen más."
+	done
+
 FoxFireName:
-	text "Fuego Fatuo"
+	text "Fuego de Zorro"
+	done
+
+VulpixLv13Description:
+	text "Al nacer tiene una sola cola, blanca"
+	line "del todo. Al crecer, la punta se"
+	line "le divide y le salen más colas."
 	done
 
 NinetalesName:
@@ -29735,11 +30242,16 @@ NinetalesName:
 	done
 
 LureAltName:
-	text "Seducir"
+	text "Rapto"
 	done
 
 FireBlastName:
 	text "Llamarada"
+	done
+
+NinetalesLv32Description:
+	text "Tiene un pelaje dorado y 9 colas"
+	line "largas. Dicen que vive 1000 años."
 	done
 
 MixUpName:
@@ -29748,6 +30260,12 @@ MixUpName:
 
 DancingEmbersName:
 	text "Danza de Ascuas"
+	done
+
+NinetalesLv35Description:
+	text "Es listo y rencoroso. Dicen que, si"
+	line "le tiras de la cola en broma, te"
+	line "maldice durante 1000 años."
 	done
 
 DarkNinetalesName:
@@ -29762,6 +30280,11 @@ NineTailsName:
 	text "Nueve Colas"
 	done
 
+DarkNinetalesDescription:
+	text "Con su misterioso poder, a veces"
+	line "llega a hechizar a su Entrenador."
+	done
+
 GrowlitheName:
 	text "Growlithe"
 	done
@@ -29774,12 +30297,30 @@ PuppyName:
 	text "Perrito"
 	done
 
+GrowlitheLv12Description:
+	text "Es cariñoso, pero ladra con furia"
+	line "a los enemigos que entran en su"
+	line "territorio."
+	done
+
 ErrandRunningName:
 	text "Recado"
 	done
 
+GrowlitheLv16Description:
+	text "Es muy territorial. Si te acercas"
+	line "sin cuidado, te ladra, te muerde"
+	line "y lo pasas mal."
+	done
+
 FlareName:
 	text "Llama"
+	done
+
+GrowlitheLv18Description:
+	text "Es cariñoso y leal. A los enemigos"
+	line "les ladra y los muerde para"
+	line "ahuyentarlos."
 	done
 
 ArcanineName:
@@ -29798,8 +30339,26 @@ LegendaryName:
 	text "Legendario"
 	done
 
+ArcanineLv34Description:
+	text "Pokémon precioso que ha cautivado"
+	line "a mucha gente desde antaño. Corre"
+	line "ágil, como si fuera saltando."
+	done
+
 TakeDownName:
 	text "Derribo"
+	done
+
+ArcanineLv35Description:
+	text "Pokémon legendario en China. Mucha"
+	line "gente cae rendida ante su forma"
+	line "grácil de correr."
+	done
+
+ArcanineLv45Description:
+	text "Pokémon legendario de las leyendas"
+	line "chinas. Dicen que corre a una"
+	line "velocidad increíble."
 	done
 
 PonytaName:
@@ -29811,11 +30370,29 @@ SmashKickName:
 	done
 
 FireworksName:
-	text "Pavesas"
+	text "Chispas"
 	done
 
 FireHorseName:
 	text "Caballo de Fuego"
+	done
+
+PonytaLv8Description:
+	text "Sus cascos son 10 veces más duros"
+	line "que el diamante. Aplasta con ellos"
+	line "cualquier cosa."
+	done
+
+PonytaLv10Description:
+	text "Es ligero y sus patas son muy"
+	line "fuertes. De un salto puede pasar"
+	line "por encima de la Torre de Tokio."
+	done
+
+PonytaLv15Description:
+	text "Es herbívoro y de carácter apacible."
+	line "Si tienes cuidado de no quemarte,"
+	line "puedes montar en su lomo."
 	done
 
 RapidashName:
@@ -29827,7 +30404,13 @@ FlameInfernoName:
 	done
 
 KickAwayName:
-	text "Mandar a Patadas"
+	text "Alejar de una Patada"
+	done
+
+RapidashLv30Description:
+	text "Cuando ve algo que se mueve deprisa,"
+	line "le entran ganas de echar una"
+	line "carrera y lo persigue a toda mecha."
 	done
 
 StompName:
@@ -29836,6 +30419,12 @@ StompName:
 
 AgilityName:
 	text "Agilidad"
+	done
+
+RapidashLv33Description:
+	text "Alcanza los 240 km/h. Envuelto en"
+	line "llamas, corre a la velocidad de"
+	line "un tren bala."
 	done
 
 DarkRapidashName:
@@ -29850,6 +30439,12 @@ FlamePillarName:
 	text "Columna de Fuego"
 	done
 
+DarkRapidashDescription:
+	text "Tiene un genio muy fuerte y, si se"
+	line "desboca, nadie lo para. Al correr"
+	line "parece un cometa rojo."
+	done
+
 MagmarName:
 	text "Magmar"
 	done
@@ -29862,6 +30457,18 @@ SpitfireName:
 	text "Escupefuego"
 	done
 
+MagmarLv18Description:
+	text "Nació en el cráter de un volcán."
+	line "Como arde todo su cuerpo, no se"
+	line "distingue de una bola de fuego."
+	done
+
+MagmarLv24Description:
+	text "Se encontró cerca del cráter de un"
+	line "volcán. Escupe fuego por la boca."
+	line "Su cuerpo está a 1200 grados."
+	done
+
 BurningFireName:
 	text "Fuego Abrasador"
 	done
@@ -29870,8 +30477,20 @@ MagmaPunchName:
 	text "Puño Magma"
 	done
 
+MagmarLv27Description:
+	text "Arde con un color anaranjado y, si"
+	line "se esconde entre las llamas, es"
+	line "imposible distinguirlo."
+	done
+
 SmokescreenName:
 	text "Pantalla de Humo"
+	done
+
+MagmarLv31Description:
+	text "Se encontró cerca del cráter de un"
+	line "volcán. Es muy difícil de encontrar"
+	line "y se han capturado muy pocos."
 	done
 
 FlareonName:
@@ -29886,12 +30505,30 @@ RageName:
 	text "Furia"
 	done
 
+FlareonLv22Description:
+	text "Cuando acumula fuego en su cuerpo,"
+	line "su temperatura pasa de 900 grados,"
+	line "así que es muy peligroso."
+	done
+
+FlareonLv28Description:
+	text "Tiene una bolsa de fuego en su"
+	line "interior. Tras inspirar hondo,"
+	line "escupe fuego a 1700 grados."
+	done
+
 DarkFlareonName:
 	text "Flareon Oscuro"
 	done
 
 PlayingWithFireName:
 	text "Jugar con Fuego"
+	done
+
+DarkFlareonDescription:
+	text "Una vez que se enfada, no hay quien"
+	line "lo pare. Tras inspirar hondo,"
+	line "escupe fuego a 1700 grados."
 	done
 
 MoltresName:
@@ -29903,7 +30540,14 @@ WildfireName:
 	done
 
 DiveBombName:
-	text "Ataque Celeste"
+	text "Ataque Aéreo"
+	done
+
+SECTION "Text ES 22", ROMX, BANK[$96]
+MoltresLv35Description:
+	text "Uno de los pájaros legendarios."
+	line "Sus alas anaranjadas, que parecen"
+	line "arder, impresionan a quien las ve."
 	done
 
 DryUpName:
@@ -29912,6 +30556,12 @@ DryUpName:
 
 FireWingName:
 	text "Ala de Fuego"
+	done
+
+MoltresSharedDescription:
+	text "Conocido desde antiguo como el ave"
+	line "fénix. Cada vez que aletea, sus"
+	line "plumas arden con un brillo precioso."
 	done
 
 FiregiverName:
@@ -29934,8 +30584,19 @@ TinyTurtleName:
 	text "Tortuguita"
 	done
 
+SquirtleLv8Description:
+	text "Al meter el largo cuello en el"
+	line "caparazón, dispara agua con fuerza."
+	done
+
 SkullBashName:
 	text "Cabezazo"
+	done
+
+SquirtleLv14Description:
+	text "Lanza chorros de agua desde la"
+	line "superficie para cazar. Si hay"
+	line "peligro, se esconde en el caparazón."
 	done
 
 WaterPowerName:
@@ -29946,8 +30607,20 @@ PoundName:
 	text "Destructor"
 	done
 
+SquirtleLv15Description:
+	text "Tras nacer, se le hincha la espalda"
+	line "y se le forma un caparazón duro."
+	line "Echa burbujas potentes por la boca."
+	done
+
 ShellAttackName:
 	text "Ataque Caparazón"
+	done
+
+SquirtleLv16Description:
+	text "Sus ojos redondos son encantadores."
+	line "Al parecer, le gusta nadar en"
+	line "el agua."
 	done
 
 WartortleName:
@@ -29958,8 +30631,20 @@ TurtleName:
 	text "Tortuga"
 	done
 
+WartortleLv22Description:
+	text "Es muy popular como mascota."
+	line "Además, su cola peluda es"
+	line "símbolo de longevidad."
+	done
+
 SurfName:
 	text "Surf"
+	done
+
+WartortleLv24Description:
+	text "Si le dan un coscorrón, se mete en"
+	line "el caparazón para esquivarlo. ¡Pero"
+	line "se le queda asomando la cola!"
 	done
 
 DarkWartortleName:
@@ -29972,6 +30657,12 @@ DoubleSlapName:
 
 MirrorShellName:
 	text "Caparazón Espejo"
+	done
+
+DarkWartortleDescription:
+	text "Cuando está de mal humor se esconde"
+	line "enseguida en el caparazón. Parece"
+	line "que se le ha agriado el carácter."
 	done
 
 BlastoiseName:
@@ -29990,6 +30681,18 @@ ShellfishName:
 	text "Marisco"
 	done
 
+BlastoiseDescription:
+	text "Es muy pesado: se echa encima del"
+	line "rival y lo deja sin sentido. En los"
+	line "apuros, se esconde en la concha."
+	done
+
+BlastoiseAltDescription:
+	text "Es muy pesado: se echa encima del"
+	line "rival y lo deja sin sentido. En los"
+	line "apuros, se esconde en la concha."
+	done
+
 DarkBlastoiseName:
 	text "Blastoise Oscuro"
 	done
@@ -30000,6 +30703,11 @@ HydrocannonName:
 
 RocketTackleName:
 	text "Placaje Cohete"
+	done
+
+DarkBlastoiseDescription:
+	text "Es muy belicoso: embiste a quien"
+	line "sea, sin importar el rival."
 	done
 
 PsyduckName:
@@ -30014,12 +30722,24 @@ DuckName:
 	text "Pato"
 	done
 
+PsyduckLv15Description:
+	text "Siempre sufre dolores de cabeza."
+	line "Cuando se agravan, empieza a usar"
+	line "poderes misteriosos."
+	done
+
 DizzinessName:
 	text "Mareo"
 	done
 
 WaterGunName:
 	text "Pistola Agua"
+	done
+
+PsyduckLv16Description:
+	text "Quizá por sus dolores de cabeza,"
+	line "suele estar con la cabeza entre"
+	line "las manos."
 	done
 
 GolduckName:
@@ -30034,12 +30754,24 @@ HyperBeamName:
 	text "Hiperrayo"
 	done
 
+GolduckLv27Description:
+	text "Tiene membranas en las manos y nada"
+	line "muy bien. Se le ve nadar con"
+	line "elegancia en los lagos."
+	done
+
 PsychicName:
 	text "Psíquico"
 	done
 
 WaveSplashName:
 	text "Salpicadura"
+	done
+
+GolduckLv28Description:
+	text "Al atardecer, hay quien lo confunde"
+	line "con un kappa al verlo nadar con"
+	line "elegancia en la orilla del lago."
 	done
 
 DarkGolduckName:
@@ -30054,12 +30786,30 @@ SuperPsyName:
 	text "Superconfusión"
 	done
 
+DarkGolduckDescription:
+	text "Sus dolores de cabeza de Psyduck"
+	line "se esfumaron y, sin darse cuenta,"
+	line "adquirió poderes psíquicos."
+	done
+
 PoliwagName:
 	text "Poliwag"
 	done
 
 TadpoleName:
 	text "Renacuajo"
+	done
+
+PoliwagLv13Description:
+	text "Su piel negra y lisa está húmeda."
+	line "Se le transparentan parte de los"
+	line "órganos, que parecen una espiral."
+	done
+
+PoliwagLv15Description:
+	text "Le acaban de salir las patas y aún"
+	line "no anda bien. Parece que prefiere"
+	line "andar por el agua."
 	done
 
 PoliwhirlName:
@@ -30070,6 +30820,12 @@ AmnesiaName:
 	text "Amnesia"
 	done
 
+PoliwhirlLv28Description:
+	text "Tiene 2 patas desarrolladas y podría"
+	line "vivir en tierra, pero por algún"
+	line "motivo prefiere vivir en el agua."
+	done
+
 TwiddleName:
 	text "Vueltas"
 	done
@@ -30078,12 +30834,30 @@ BodySlamName:
 	text "Golpe Cuerpo"
 	done
 
+PoliwhirlLv30Description:
+	text "Vive en tierra y en el agua. Fuera"
+	line "del agua no para de sudar y tiene"
+	line "la piel siempre resbaladiza."
+	done
+
 PoliwrathName:
 	text "Poliwrath"
 	done
 
+PoliwrathLv40Description:
+	text "Nada muy bien a crol y a mariposa,"
+	line "y adelanta sin problemas incluso"
+	line "a nadadores olímpicos."
+	done
+
 WhirlpoolName:
 	text "Torbellino"
+	done
+
+PoliwrathLv48Description:
+	text "Nada muy bien a crol y a mariposa."
+	line "Es tan rápido que ni los nadadores"
+	line "olímpicos pueden con él."
 	done
 
 TentacoolName:
@@ -30098,12 +30872,24 @@ JellyfishName:
 	text "Medusa"
 	done
 
+TentacoolDescription:
+	text "Dispara rayos misteriosos desde"
+	line "su cabeza, transparente como"
+	line "el cristal."
+	done
+
 TentacruelName:
 	text "Tentacruel"
 	done
 
 JellyfishStingName:
 	text "Aguijón Medusa"
+	done
+
+TentacruelDescription:
+	text "Mueve a su antojo 80 tentáculos."
+	line "Si te pica, te envenena y sientes"
+	line "un dolor agudo."
 	done
 
 SeelName:
@@ -30118,8 +30904,20 @@ SeaLionName:
 	text "León Marino"
 	done
 
+SeelLv10Description:
+	text "Tiene un saliente muy duro en la"
+	line "cabeza. Avanza rompiendo icebergs"
+	line "a cabezazos."
+	done
+
 HeadbuttName:
 	text "Golpe Cabeza"
+	done
+
+SeelLv12Description:
+	text "Su piel, cubierta de pelo celeste,"
+	line "es gruesa y resistente. Aguanta"
+	line "hasta 40 grados bajo cero."
 	done
 
 DewgongName:
@@ -30134,8 +30932,20 @@ AuroraWaveName:
 	text "Onda Aurora"
 	done
 
+DewgongLv24Description:
+	text "Para vencer al frío, acumula energía"
+	line "térmica en su cuerpo. Nada a"
+	line "8 nudos por mares helados."
+	done
+
 AuroraBeamName:
 	text "Rayo Aurora"
+	done
+
+DewgongLv42Description:
+	text "Lo cubre un pelaje blanquísimo."
+	line "Aguanta bien el frío: cuanto más"
+	line "frío hace, más animado está."
 	done
 
 ShellderName:
@@ -30150,8 +30960,20 @@ BivalveName:
 	text "Bivalvo"
 	done
 
+ShellderLv8Description:
+	text "Lo cubre una concha más dura que el"
+	line "diamante, pero su interior es"
+	line "sorprendentemente blando."
+	done
+
 WaterSpoutName:
-	text "Chorro de Agua"
+	text "Salpicar"
+	done
+
+ShellderLv16Description:
+	text "Su dura concha repele cualquier"
+	line "ataque, pero es débil si le atacan"
+	line "por dentro cuando la abre."
 	done
 
 CloysterName:
@@ -30166,6 +30988,12 @@ SpikeCannonName:
 	text "Clavo Cañón"
 	done
 
+CloysterDescription:
+	text "Su concha es tan dura que ni el"
+	line "napalm la rompe. Solo la abre"
+	line "cuando ataca."
+	done
+
 KrabbyName:
 	text "Krabby"
 	done
@@ -30178,8 +31006,20 @@ RiverCrabName:
 	text "Cangrejo"
 	done
 
+KrabbyLv17Description:
+	text "Sus pinzas son un arma potente y le"
+	line "ayudan a mantener el equilibrio"
+	line "cuando anda de lado."
+	done
+
 IrongripAltName:
 	text "Agarre"
+	done
+
+KrabbyLv20Description:
+	text "Se encuentra cerca del mar. Aunque"
+	line "le arranquen las grandes pinzas,"
+	line "le vuelven a salir."
 	done
 
 KinglerName:
@@ -30198,12 +31038,24 @@ PincerName:
 	text "Tenaza"
 	done
 
+KinglerLv27Description:
+	text "Su dura pinza tiene una fuerza de"
+	line "10000 caballos, pero es tan grande"
+	line "que lo vuelve torpe."
+	done
+
 SaltWaterName:
-	text "Violinista"
+	text "Llamar a la Marea"
 	done
 
 DoubleEdgedPincersName:
 	text "Pinza de Doble Filo"
+	done
+
+KinglerLv33Description:
+	text "Su pinza guarda una fuerza de 10000"
+	line "caballos, pero es tan grande que"
+	line "no la mueve bien."
 	done
 
 HorseaName:
@@ -30214,16 +31066,40 @@ DragonName:
 	text "Dragón"
 	done
 
+HorseaLv19Description:
+	text "Mantiene el equilibrio con su cola,"
+	line "enroscada como un muelle. A veces"
+	line "escupe tinta por la boca."
+	done
+
 HideName:
 	text "Esconderse"
+	done
+
+HorseaLv20Description:
+	text "Dicen que dispara tinta con fuerza"
+	line "desde la superficie para derribar"
+	line "a los insectos que vuelan."
 	done
 
 SeadraName:
 	text "Seadra"
 	done
 
+SeadraLv23Description:
+	text "Si intentas tocarlo sin cuidado, te"
+	line "pinchan las púas de su cuerpo y"
+	line "puedes perder el conocimiento."
+	done
+
 WaterBombName:
 	text "Bomba de Agua"
+	done
+
+SeadraLv26Description:
+	text "Mueve rápido las aletas y la cola,"
+	line "y puede nadar hacia atrás sin"
+	line "dejar de mirar al frente."
 	done
 
 GoldeenName:
@@ -30238,6 +31114,12 @@ GoldfishName:
 	text "Pez Color"
 	done
 
+GoldeenDescription:
+	text "Al nadar, su aleta caudal ondea"
+	line "como un vestido; por eso la llaman"
+	line "la reina del agua."
+	done
+
 SeakingName:
 	text "Seaking"
 	done
@@ -30246,16 +31128,27 @@ WaterfallName:
 	text "Cascada"
 	done
 
+SeakingDescription:
+	text "Tiene un cuerno afilado como un"
+	line "taladro, con el que perfora la roca"
+	line "para hacer su nido."
+	done
+
 StaryuName:
 	text "Staryu"
 	done
 
 SlapName:
-	text "Palmada"
+	text "Bofetada"
 	done
 
 StarshapeName:
 	text "Estrellada"
+	done
+
+StaryuLv15Description:
+	text "Aparece mucho en las playas. De"
+	line "noche, su centro parpadea en rojo."
 	done
 
 StrangeBeamName:
@@ -30264,6 +31157,12 @@ StrangeBeamName:
 
 SpinningAttackName:
 	text "Ataque Giratorio"
+	done
+
+StaryuLv17Description:
+	text "Aunque le corten un trozo, se"
+	line "regenera. Es un ser lleno de"
+	line "misterios."
 	done
 
 StarmieName:
@@ -30282,6 +31181,12 @@ MysteriousName:
 	text "Misterioso"
 	done
 
+StarmieDescription:
+	text "Por su cuerpo geométrico, en su"
+	line "tierra sospechan que es un ser"
+	line "de otro planeta."
+	done
+
 DarkStarmieName:
 	text "Starmie Oscuro"
 	done
@@ -30292,6 +31197,12 @@ RebirthName:
 
 SpinningShowerName:
 	text "Ducha Giratoria"
+	done
+
+DarkStarmieDescription:
+	text "Pokémon cuyos hábitos aún no se"
+	line "conocen. Dicen que, con un poder"
+	line "misterioso, a veces renace."
 	done
 
 MagikarpName:
@@ -30310,12 +31221,30 @@ FishName:
 	text "Pez"
 	done
 
+MagikarpLv6Description:
+	text "Al parecer, un estudio reciente ha"
+	line "hallado ADN de dragón en el cuerpo"
+	line "de Magikarp."
+	done
+
+MagikarpLv8Description:
+	text "Casi no tiene fuerza ni velocidad."
+	line "Es el Pokémon más débil y patético"
+	line "del mundo."
+	done
+
 TrickleName:
-	text "Chapoteo"
+	text "Coleteo"
 	done
 
 DragonRageName:
 	text "Furia Dragón"
+	done
+
+MagikarpLv10Description:
+	text "Al parecer, un estudio reciente ha"
+	line "hallado ADN de dragón en el cuerpo"
+	line "de Magikarp."
 	done
 
 GyaradosName:
@@ -30330,12 +31259,24 @@ AtrociousName:
 	text "Atrocidad"
 	done
 
+GyaradosDescription:
+	text "Tiene un carácter muy violento."
+	line "Su Furia Dragón lo destruye"
+	line "todo a su paso."
+	done
+
 DarkGyaradosName:
 	text "Gyarados Oscuro"
 	done
 
 FinalBeamName:
 	text "Rayo Final"
+	done
+
+DarkGyaradosDescription:
+	text "Vive en las profundidades y casi"
+	line "nunca se le veía, pero por fin ha"
+	line "aparecido en aguas poco profundas."
 	done
 
 LaprasName:
@@ -30350,6 +31291,18 @@ TransportName:
 	text "Transporte"
 	done
 
+LaprasLv24Description:
+	text "Se capturaron tantos en el pasado"
+	line "que está al borde de la extinción."
+	line "Lleva personas sobre su lomo."
+	done
+
+LaprasLv31Description:
+	text "Muy inteligente: entiende el habla"
+	line "humana. Le encanta llevar personas"
+	line "sobre el mar."
+	done
+
 VaporeonName:
 	text "Vaporeon"
 	done
@@ -30358,8 +31311,26 @@ BubbleJetName:
 	text "Burbuja"
 	done
 
+VaporeonLv29Description:
+	text "Vive cerca del agua, pero su cola"
+	line "conserva una aleta como de pez, y"
+	line "hay quien lo confunde con sirenas."
+	done
+
+VaporeonLv42Description:
+	text "Sus células se parecen a las"
+	line "moléculas del agua. Si se disuelve"
+	line "en ella, se vuelve invisible."
+	done
+
 DarkVaporeonName:
 	text "Vaporeon Oscuro"
+	done
+
+DarkVaporeonDescription:
+	text "Al parecer, controla el agua a su"
+	line "antojo y puede crear torbellinos"
+	line "gigantescos."
 	done
 
 OmanyteName:
@@ -30378,12 +31349,24 @@ SpiralName:
 	text "Espiral"
 	done
 
+OmanyteLv19Description:
+	text "Pokémon antiguo que vivió en el mar"
+	line "hace muchísimo tiempo. Nada"
+	line "agitando sus 10 patas."
+	done
+
 PrehistoricDreamName:
 	text "Sueño Prehistórico"
 	done
 
 RollingTackleName:
 	text "Placaje Rodante"
+	done
+
+OmanyteSharedDescription:
+	text "Es un Pokémon extinto, pero a veces"
+	line "se hallan fósiles con los que se"
+	line "puede devolverlo a la vida."
 	done
 
 FossilGuidanceName:
@@ -30394,12 +31377,24 @@ OmastarName:
 	text "Omastar"
 	done
 
+OmastarLv32Description:
+	text "Sus tentáculos se han desarrollado"
+	line "como brazos y patas. Se agarra a"
+	line "su presa y a la vez la muerde."
+	done
+
 TentacleGripName:
 	text "Agarre de Tentáculos"
 	done
 
 CorrosiveAcidName:
 	text "Ácido Corrosivo"
+	done
+
+OmastarLv36Description:
+	text "Pese a sus colmillos y tentáculos,"
+	line "su concha era tan grande que no"
+	line "podía cazar y se extinguió."
 	done
 
 ArticunoName:
@@ -30414,12 +31409,24 @@ FreezeName:
 	text "Congelar"
 	done
 
+ArticunoLv34Description:
+	text "Pokémon legendario de hielo que,"
+	line "según dicen, se aparece ante quien"
+	line "se muere de frío en la montaña."
+	done
+
 FreezeDryName:
 	text "Liofilizar"
 	done
 
 BlizzardName:
 	text "Ventisca"
+	done
+
+ArticunoLv35Description:
+	text "Uno de los pájaros legendarios."
+	line "Verlo volar con su larga cola al"
+	line "viento es maravilloso."
 	done
 
 QuickfreezeName:
@@ -30430,12 +31437,24 @@ IceBreathName:
 	text "Aliento Helado"
 	done
 
+ArticunoLv37Description:
+	text "Pokémon legendario de hielo que,"
+	line "según dicen, se aparece ante quien"
+	line "se muere de frío en la montaña."
+	done
+
 MarillName:
 	text "Marill"
 	done
 
 AquamouseName:
 	text "Ratón Agua"
+	done
+
+MarillDescription:
+	text "Su pelaje repele el agua, así que"
+	line "sigue mullido incluso después de"
+	line "jugar en el agua."
 	done
 
 PikachuName:
@@ -30450,12 +31469,24 @@ MouseName:
 	text "Ratón"
 	done
 
+PikachuLv5Description:
+	text "Se encuentra en el Bosque Verde."
+	line "Pero es tan rápido que cuesta"
+	line "mucho atraparlo."
+	done
+
 GnawName:
 	text "Roer"
 	done
 
 ThunderJoltName:
 	text "Electrochoque"
+	done
+
+PikachuSharedDescription:
+	text "Tiene una pequeña bolsa eléctrica"
+	line "en cada mejilla. En los apuros,"
+	line "suelta descargas."
 	done
 
 RechargeName:
@@ -30466,8 +31497,20 @@ ThunderboltName:
 	text "Rayo"
 	done
 
+PikachuLv13Description:
+	text "Dicen que, si se juntan varios, se"
+	line "acumula tanta electricidad que"
+	line "pueden caer rayos."
+	done
+
 SparkName:
 	text "Chispa"
+	done
+
+PikachuLv14Description:
+	text "Es amable, listo y simpático; entre"
+	line "los investigadores es el Pokémon"
+	line "más popular."
 	done
 
 FlyingPikachuName:
@@ -30478,8 +31521,19 @@ FlyName:
 	text "Vuelo"
 	done
 
+FlyingPikachuDescription:
+	text "Este Pikachu ha superado su"
+	line "Debilidad gracias a que vuela."
+	done
+
 SurfingPikachuName:
 	text "Pikachu Surfista"
+	done
+
+SurfingPikachuDescription:
+	text "Unas vacaciones de verano, en una"
+	line "playa con mucho oleaje, se halló"
+	line "a un Pikachu haciendo surf."
 	done
 
 RaichuName:
@@ -30487,15 +31541,33 @@ RaichuName:
 	done
 
 ShortCircuitName:
-	text "Cortocircuito"
+	text "Fuga Eléctrica"
 	done
 
 SparkingKickName:
 	text "Patada Eléctrica"
 	done
 
+RaichuLv32Description:
+	text "Su larga cola le hace de toma de"
+	line "tierra y lo protege, así que ni el"
+	line "alto voltaje lo paraliza."
+	done
+
+RaichuLv33Description:
+	text "Cuando acumula electricidad, se"
+	line "vuelve agresivo. En la oscuridad"
+	line "se le ve brillar."
+	done
+
 ThunderName:
 	text "Trueno"
+	done
+
+RaichuSharedDescription:
+	text "Sus descargas pueden alcanzar los"
+	line "100000 voltios. Si lo tocas, deja"
+	line "sin sentido hasta a un elefante."
 	done
 
 GigashockName:
@@ -30510,6 +31582,12 @@ SurpriseThunderName:
 	text "Trueno Sorpresa"
 	done
 
+DarkRaichuDescription:
+	text "Suelta por diversión la electricidad"
+	line "que acumula y asusta a todos"
+	line "los que tiene cerca."
+	done
+
 MagnemiteName:
 	text "Magnemite"
 	done
@@ -30522,12 +31600,30 @@ MagnetCategoryName:
 	text "Imán"
 	done
 
+MagnemiteLv12Description:
+	text "Dicen que, cuando se juntan varios"
+	line "Magnemite y Magneton, crean una"
+	line "potente barrera magnética."
+	done
+
 ThunderWaveName:
 	text "Onda Trueno"
 	done
 
+MagnemiteLv13Description:
+	text "Se desplaza flotando en el aire y"
+	line "emite ondas electromagnéticas por"
+	line "las unidades de sus lados."
+	done
+
 MagneticStormName:
 	text "Tormenta Magnética"
+	done
+
+MagnemiteLv14Description:
+	text "Al parecer, flota por antigravedad."
+	line "Aparece de la nada y emite ondas"
+	line "electromagnéticas."
 	done
 
 MagnetMoveName:
@@ -30538,12 +31634,30 @@ SuperconductivityName:
 	text "Superconductividad"
 	done
 
+MagnemiteLv15Description:
+	text "Al parecer, flota por antigravedad."
+	line "Aparece de la nada y emite ondas"
+	line "electromagnéticas."
+	done
+
 MagnetonName:
 	text "Magneton"
 	done
 
+MagnetonSharedDescription:
+	text "Varios Magnemite unidos emiten"
+	line "potentes líneas magnéticas y"
+	line "alto voltaje."
+	done
+
 MicrowaveName:
 	text "Microondas"
+	done
+
+MagnetonLv30Description:
+	text "Dicen que estos Magnemite unidos"
+	line "aparecen en masa cuando hay"
+	line "muchas manchas solares."
 	done
 
 SonicboomName:
@@ -30558,6 +31672,12 @@ MagneticLinesName:
 	text "Líneas Magnéticas"
 	done
 
+DarkMagnetonDescription:
+	text "Dicen que abundan los casos en que"
+	line "usa sus líneas magnéticas para"
+	line "borrar datos de ordenadores."
+	done
+
 VoltorbName:
 	text "Voltorb"
 	done
@@ -30570,8 +31690,26 @@ BallName:
 	text "Bola"
 	done
 
+VoltorbLv8Description:
+	text "Aparece en centrales eléctricas."
+	line "Mucha gente lo toca creyendo que es"
+	line "una Poké Ball y recibe una descarga."
+	done
+
+VoltorbLv10Description:
+	text "Un ser de origen desconocido. Dicen"
+	line "que a veces hace ruidos molestos"
+	line "o explota de repente."
+	done
+
 SpeedBallName:
 	text "Bola Veloz"
+	done
+
+VoltorbLv13Description:
+	text "Abunda en centrales eléctricas, pero"
+	line "quizá viaja por los cables, pues ya"
+	line "se le ve también en las ciudades."
 	done
 
 ElectrodeName:
@@ -30582,8 +31720,20 @@ EnergySpikeName:
 	text "Control de Energía"
 	done
 
+ElectrodeLv35Description:
+	text "Acumula una enorme cantidad de"
+	line "energía eléctrica, y el menor"
+	line "estímulo lo hace estallar."
+	done
+
 ChainLightningName:
 	text "Chisporroteo"
+	done
+
+ElectrodeLv42Description:
+	text "Está cargado de electricidad y es"
+	line "belicoso, así que lo más prudente"
+	line "es no acercarse."
 	done
 
 DarkElectrodeName:
@@ -30594,6 +31744,12 @@ EnergyBombName:
 	text "Bomba de Energía"
 	done
 
+DarkElectrodeDescription:
+	text "Al parecer, los investigadores creen"
+	line "que Electrode podría ser una especie"
+	line "de ser hecho de energía."
+	done
+
 ElectabuzzName:
 	text "Electabuzz"
 	done
@@ -30602,8 +31758,26 @@ LightScreenName:
 	text "Pantalla de Luz"
 	done
 
+ElectabuzzLv20Description:
+	text "Es muy difícil de capturar. Sabe"
+	line "distinguir los colores y prefiere"
+	line "el rojo."
+	done
+
+ElectabuzzLv30Description:
+	text "Cuando hay un gran apagón, seguro"
+	line "que Electabuzz se ha comido la"
+	line "electricidad de la central."
+	done
+
 ThunderpunchName:
 	text "Puño Trueno"
+	done
+
+ElectabuzzLv35Description:
+	text "Le encanta la electricidad fuerte y"
+	line "a menudo aparece en las grandes"
+	line "centrales eléctricas."
 	done
 
 JolteonName:
@@ -30614,8 +31788,20 @@ StunNeedleName:
 	text "Aguja Paralizante"
 	done
 
+JolteonLv24Description:
+	text "Si se enfada o se asusta, se le"
+	line "eriza todo el pelo como agujas"
+	line "que atraviesan al rival."
+	done
+
 PinMissileName:
 	text "Pin Misil"
+	done
+
+JolteonLv29Description:
+	text "Si se enfada o se asusta, se le"
+	line "eriza todo el pelo como agujas"
+	line "que atraviesan al rival."
 	done
 
 DarkJolteonName:
@@ -30630,28 +31816,56 @@ ThunderAttackName:
 	text "Ataque Trueno"
 	done
 
+DarkJolteonDescription:
+	text "Usa la electricidad que acumula"
+	line "para hacer travesuras. Enfadado,"
+	line "es un Pokémon temible."
+	done
+
 ZapdosName:
 	text "Zapdos"
 	done
 
 RagingThunderName:
-	text "Rayo Caído"
+	text "Caída de un Rayo"
 	done
 
 ThunderCrashName:
 	text "Choque Trueno"
 	done
 
+ZapdosLv28Description:
+	text "Pájaro legendario que aparece desde"
+	line "las nubes lanzando rayos enormes."
+	done
+
 ThunderstormName:
 	text "Tormenta Eléctrica"
 	done
 
+ZapdosLv40Description:
+	text "Ave divina que rige el cielo; lleva"
+	line "miles de años sobre las nubes."
+	line "¿Serán los truenos su furia?"
+	done
+
+ZapdosLv64Description:
+	text "Uno de los pájaros legendarios."
+	line "Al volar se oye un chisporroteo,"
+	line "como si algo estallara."
+	done
+
 PealOfThunderName:
-	text "Trueno Entrante"
+	text "Trueno Inminente"
 	done
 
 BigThunderName:
 	text "Gran Trueno"
+	done
+
+ZapdosLv68Description:
+	text "Pájaro legendario que aparece desde"
+	line "las nubes lanzando rayos enormes."
 	done
 
 SandshrewName:
@@ -30662,12 +31876,30 @@ SandAttackName:
 	text "Ataque Arena"
 	done
 
+SandshrewLv12Description:
+	text "Vive en agujeros que cava en el"
+	line "suelo. Si corre peligro, se hace"
+	line "una bola para protegerse."
+	done
+
 SwiftName:
 	text "Meteoros"
 	done
 
+SandshrewLv15Description:
+	text "Se esconde en agujeros profundos"
+	line "en lugares secos. Sale cuando va"
+	line "a por una presa."
+	done
+
 SandslashName:
 	text "Sandslash"
+	done
+
+SandslashLv33Description:
+	text "Corre muy deprisa y es experto en"
+	line "atacar con las púas de su lomo y"
+	line "sus afiladas garras."
 	done
 
 SandVeilName:
@@ -30676,6 +31908,12 @@ SandVeilName:
 
 RollingNeedleName:
 	text "Aguja Rodante"
+	done
+
+SandslashLv35Description:
+	text "Al encorvarse parece una bola de"
+	line "pinchos. Así, rueda para embestir"
+	line "o para huir."
 	done
 
 DiglettName:
@@ -30694,12 +31932,29 @@ MoleName:
 	text "Topo"
 	done
 
+DiglettLv8Description:
+	text "Se mueve bajo tierra a poca"
+	line "profundidad. Por donde pasa, el"
+	line "suelo se abomba y se nota enseguida."
+	done
+
 DigUnderName:
-	text "Bajo Tierra"
+	text "Meterse Bajo Tierra"
+	done
+
+DiglettLv15Description:
+	text "A veces aparece tras el paso de un"
+	line "Onix, en busca de sus sobras."
 	done
 
 TripOverName:
 	text "Zancadilla"
+	done
+
+DiglettLv16Description:
+	text "Se mueve bajo tierra a poca"
+	line "profundidad. Por donde pasa, el"
+	line "suelo se abomba y se nota enseguida."
 	done
 
 DugtrioName:
@@ -30710,6 +31965,12 @@ EarthquakeName:
 	text "Terremoto"
 	done
 
+DugtrioLv36Description:
+	text "Cava bajo tierra y, cuando el rival"
+	line "se descuida, ataca desde otro"
+	line "lugar."
+	done
+
 GoUndergroundName:
 	text "Enterrarse"
 	done
@@ -30718,16 +31979,28 @@ EarthWaveName:
 	text "Onda Terrestre"
 	done
 
+DugtrioLv40Description:
+	text "Cava bajo tierra y, cuando el rival"
+	line "se descuida, ataca desde otro"
+	line "lugar."
+	done
+
 DarkDugtrioName:
 	text "Dugtrio Oscuro"
 	done
 
 SinkholeName:
-	text "Socavón"
+	text "Trampa de Foso"
 	done
 
 KnockDownName:
 	text "Derribar"
+	done
+
+DarkDugtrioDescription:
+	text "Cava grandes trampas y espera a sus"
+	line "enemigos. A veces empuja a los"
+	line "debilitados dentro del agujero."
 	done
 
 MankeyName:
@@ -30742,6 +32015,12 @@ PigMonkeyName:
 	text "Mono Cerdo"
 	done
 
+MankeyLv7Description:
+	text "Es ágil y violento. Cuando se"
+	line "enfada y se desboca, no hay quien"
+	line "lo pare."
+	done
+
 MischiefName:
 	text "Diablura"
 	done
@@ -30750,12 +32029,24 @@ AngerName:
 	text "Enfadarse"
 	done
 
+MankeyLv14Description:
+	text "Suele estar de buen humor, pero por"
+	line "cualquier tontería le cambia la"
+	line "cara y se vuelve violento."
+	done
+
 PrimeapeName:
 	text "Primeape"
 	done
 
 TantrumName:
 	text "Rabieta"
+	done
+
+PrimeapeDescription:
+	text "Siempre está furioso y, por mucho"
+	line "que huyas, te persigue hasta el"
+	line "fin del mundo."
 	done
 
 DarkPrimeapeName:
@@ -30770,12 +32061,18 @@ FrenziedAttackName:
 	text "Frenesí"
 	done
 
+DarkPrimeapeDescription:
+	text "Ya tenía mal genio, pero parece que"
+	line "últimamente se está volviendo aún"
+	line "más violento."
+	done
+
 MachopName:
 	text "Machop"
 	done
 
 FocusedOneShotName:
-	text "Puño Certero"
+	text "Todo a un Golpe"
 	done
 
 CorkscrewPunchName:
@@ -30786,8 +32083,20 @@ SuperpowerName:
 	text "Superpoder"
 	done
 
+MachopLv18Description:
+	text "Le encanta entrenar los músculos."
+	line "Practica todo tipo de artes"
+	line "marciales y es cada vez más fuerte."
+	done
+
 LowKickName:
 	text "Patada Baja"
+	done
+
+MachopLv20Description:
+	text "Todo su cuerpo es músculo. Aunque"
+	line "es del tamaño de un niño, puede"
+	line "lanzar a 100 adultos."
 	done
 
 PunchName:
@@ -30796,6 +32105,12 @@ PunchName:
 
 KickName:
 	text "Patada"
+	done
+
+MachopLv24Description:
+	text "Dicen que ni en la lucha libre hay"
+	line "quien pueda hacerle una caída"
+	line "a Machop."
 	done
 
 MachokeName:
@@ -30807,7 +32122,13 @@ WickedJabName:
 	done
 
 FocusBlastName:
-	text "Esfera Aural"
+	text "Onda Certera"
+	done
+
+MachokeLv24Description:
+	text "Su cuerpo es tan fuerte que lleva"
+	line "un cinturón de control de potencia"
+	line "para dominar su fuerza."
 	done
 
 MegaKickName:
@@ -30815,7 +32136,13 @@ MegaKickName:
 	done
 
 SteadyPunchName:
-	text "Puño Uno-Dos"
+	text "Uno-Dos"
+	done
+
+MachokeLv28Description:
+	text "Su cuerpo es tan fuerte que lleva"
+	line "un cinturón de control de potencia"
+	line "para dominar su fuerza."
 	done
 
 KarateChopName:
@@ -30824,6 +32151,12 @@ KarateChopName:
 
 SubmissionName:
 	text "Sumisión"
+	done
+
+MachokeLv40Description:
+	text "Tiene un cuerpo fuerte que nunca se"
+	line "cansa. Ayuda en trabajos como"
+	line "transportar cargas pesadas."
 	done
 
 DarkMachokeName:
@@ -30835,7 +32168,13 @@ DragOffName:
 	done
 
 KnockBackName:
-	text "Mandar a Golpes"
+	text "Alejar de un Puñetazo"
+	done
+
+DarkMachokeDescription:
+	text "Machoke, que debería obedecer a las"
+	line "personas, de repente se ha puesto"
+	line "a causar destrozos."
 	done
 
 MachampName:
@@ -30850,12 +32189,24 @@ FlingName:
 	text "Lanzar Lejos"
 	done
 
+MachampLv54Description:
+	text "Dicen que quien recibe uno de sus"
+	line "superpuñetazos sale volando"
+	line "hasta el horizonte."
+	done
+
 StrikesBackName:
 	text "Contraataque"
 	done
 
 SeismicTossName:
 	text "Sísmico"
+	done
+
+MachampLv67Description:
+	text "Con sus 4 brazos desarrollados"
+	line "puede dar 1000 puñetazos en"
+	line "2 segundos."
 	done
 
 DarkMachampName:
@@ -30866,20 +32217,37 @@ FlingAltName:
 	text "Echar Fuera"
 	done
 
+DarkMachampDescription:
+	text "Es casi imposible defenderse de los"
+	line "golpes de sus 4 potentes brazos."
+	done
+
 GeodudeName:
 	text "Geodude"
 	done
 
 HardenName:
-	text "Endurecerse"
+	text "Fortaleza"
 	done
 
 RockName:
 	text "Roca"
 	done
 
+GeodudeLv15Description:
+	text "Como parece una piedra, hay quien"
+	line "lo pisa o tropieza con él sin"
+	line "darse cuenta."
+	done
+
 StoneBarrageName:
 	text "Lluvia de Piedras"
+	done
+
+GeodudeLv16Description:
+	text "Es redondo y fácil de agarrar, así"
+	line "que se puede jugar a lanzarse"
+	line "Geodude como en una pelea."
 	done
 
 GravelerName:
@@ -30887,15 +32255,33 @@ GravelerName:
 	done
 
 BoulderSmashName:
-	text "Rompepiedras"
+	text "Romper Rocas"
+	done
+
+GravelerLv27Description:
+	text "Se desplaza rodando cuesta abajo."
+	line "Avanza aplastando todo lo que le"
+	line "estorba."
 	done
 
 StoneBarrageAltName:
 	text "Lluvia de Rocas"
 	done
 
+GravelerLv28Description:
+	text "Se desplaza rodando cuesta abajo."
+	line "Avanza aplastando todo lo que le"
+	line "estorba."
+	done
+
 RockThrowName:
-	text "Caída de Rocas"
+	text "Lanzarrocas"
+	done
+
+GravelerLv29Description:
+	text "Si caminas por una cuesta de la"
+	line "montaña, puede que te caiga"
+	line "rodando un Graveler."
 	done
 
 GolemName:
@@ -30903,15 +32289,27 @@ GolemName:
 	done
 
 AvalancheName:
-	text "Avalancha"
+	text "Rocas Rodantes"
 	done
 
 MegatonName:
 	text "Megatón"
 	done
 
+GolemLv36Description:
+	text "Lo cubre una coraza dura como la"
+	line "roca madre. Muda una vez al año"
+	line "para crecer."
+	done
+
 RockBlastName:
-	text "Lanzarrocas"
+	text "Pedrada"
+	done
+
+GolemLv37Description:
+	text "Su cuerpo es duro como la roca."
+	line "Ni siquiera la dinamita le hace"
+	line "daño."
 	done
 
 OnixName:
@@ -30922,8 +32320,20 @@ RockSnakeName:
 	text "Serpiente Roca"
 	done
 
+OnixLv12Description:
+	text "Suele vivir bajo tierra. Busca"
+	line "comida cavando bajo el suelo"
+	line "a 80 km/h."
+	done
+
 RockSealName:
 	text "Sello Roca"
+	done
+
+OnixLv25Description:
+	text "Al crecer, los minerales de su"
+	line "cuerpo cambian y se vuelve como"
+	line "un diamante negro."
 	done
 
 CuboneName:
@@ -30938,8 +32348,20 @@ LonelyName:
 	text "Solitario"
 	done
 
+CuboneLv13Description:
+	text "Lleva en la cabeza el cráneo de su"
+	line "madre muerta. Dicen que llora a"
+	line "gritos cuando se siente solo."
+	done
+
 BoneTossName:
 	text "Lanzar Hueso"
+	done
+
+CuboneLv14Description:
+	text "Lleva un casco de hueso en la"
+	line "cabeza, así que nadie ha visto"
+	line "su verdadera cara."
 	done
 
 MarowakName:
@@ -30958,12 +32380,24 @@ BoneKeeperName:
 	text "Apilahueso"
 	done
 
+MarowakLv26Description:
+	text "Era pequeño y débil, pero al"
+	line "empezar a usar huesos se le volvió"
+	line "violento el carácter."
+	done
+
 BoneAttackName:
 	text "Ataque Hueso"
 	done
 
 WailName:
 	text "Berrear"
+	done
+
+MarowakLv32Description:
+	text "El hueso es su arma más preciada."
+	line "Lo lanza como un bumerán contra"
+	line "su presa y la deja sin sentido."
 	done
 
 DarkMarowakName:
@@ -30974,12 +32408,24 @@ BoneHeadbuttName:
 	text "Cabezazo Hueso"
 	done
 
+DarkMarowakDescription:
+	text "Sus cabezazos tienen una fuerza"
+	line "incalculable: mandan al rival"
+	line "hasta la Banca."
+	done
+
 HitmonleeName:
 	text "Hitmonlee"
 	done
 
 RollingKickName:
 	text "Patada Giro"
+	done
+
+HitmonleeLv23Description:
+	text "Cuando corre deprisa, las piernas"
+	line "se le alargan poco a poco y avanza"
+	line "a zancadas enormes."
 	done
 
 StretchKickName:
@@ -30990,6 +32436,12 @@ HighJumpKick:
 	text "Patada Salto Alta"
 	done
 
+HitmonleeLv30Description:
+	text "Estira y encoge las piernas a su"
+	line "antojo, y patea al rival aunque"
+	line "esté muy lejos."
+	done
+
 HitmonchanName:
 	text "Hitmonchan"
 	done
@@ -30998,12 +32450,24 @@ MatchPunchName:
 	text "Ultrapuño"
 	done
 
+HitmonchanLv23Description:
+	text "Aunque parezca que no hace nada,"
+	line "lanza puñetazos a una velocidad"
+	line "invisible. ¡Cuidado!"
+	done
+
 JabName:
 	text "Directo"
 	done
 
 SpecialPunchName:
 	text "Puño Especial"
+	done
+
+HitmonchanLv33Description:
+	text "Lo posee el alma de un boxeador."
+	line "Sus puñetazos son más rápidos que"
+	line "un tren bala."
 	done
 
 RhyhornName:
@@ -31018,6 +32482,12 @@ SpikesName:
 	text "Pinchos"
 	done
 
+RhyhornDescription:
+	text "Es torpe pero muy fuerte: hace"
+	line "añicos un rascacielos con"
+	line "un placaje."
+	done
+
 RhydonName:
 	text "Rhydon"
 	done
@@ -31030,8 +32500,20 @@ OneTwoStrikeName:
 	text "Doble Estocada"
 	done
 
+RhydonLv37Description:
+	text "Lo protege una piel como una"
+	line "armadura. Puede vivir hasta en"
+	line "magma a 2000 grados."
+	done
+
 RamAltName:
 	text "Choque"
+	done
+
+RhydonLv48Description:
+	text "Al evolucionar se sostiene solo"
+	line "con las patas traseras. Su cuerno"
+	line "agujerea hasta la roca."
 	done
 
 KabutoName:
@@ -31042,12 +32524,25 @@ KabutoArmorName:
 	text "Armadura Kabuto"
 	done
 
+KabutoLv9Description:
+	text "Pokémon regenerado a partir del"
+	line "fósil de un ser antiguo. Se"
+	line "protege con su dura concha."
+	done
+
 FossilizeName:
 	text "Fosilizar"
 	done
 
 SharpClawsName:
-	text "Garra Afilada"
+	text "Garras Afiladas"
+	done
+
+SECTION "Text ES 23", ROMX, BANK[$97]
+KabutoLv22Description:
+	text "Pokémon resucitado de un fósil"
+	line "hallado en estratos que fueron"
+	line "mar hace muchísimo tiempo."
 	done
 
 KabutopsName:
@@ -31062,20 +32557,38 @@ AbsorbName:
 	text "Absorber"
 	done
 
+KabutopsDescription:
+	text "Nada a su antojo en el agua, caza"
+	line "sus presas con afiladas guadañas"
+	line "y les chupa los fluidos."
+	done
+
 AerodactylName:
 	text "Aerodactyl"
 	done
 
 PrehistoricPowerName:
-	text "Poder Prehistórico"
+	text "Poder Pasado"
 	done
 
 FossilName:
 	text "Fósil"
 	done
 
+AerodactylLv28Description:
+	text "Revivió de genes de dinosaurio"
+	line "conservados en ámbar. Vuela"
+	line "chillando con voz aguda."
+	done
+
 TailspinAttackName:
 	text "Ataque en Barrena"
+	done
+
+AerodactylLv30Description:
+	text "Corta el cuello del rival con sus"
+	line "colmillos en forma de sierra. Es un"
+	line "violento Pokémon antiguo."
 	done
 
 AbraName:
@@ -31086,12 +32599,36 @@ PsychicBeamName:
 	text "Rayo Psíquico"
 	done
 
+AbraLv8Description:
+	text "Lee la mente del rival y, antes de"
+	line "verse en apuros, huye con"
+	line "Teletransporte."
+	done
+
+AbraLv10Description:
+	text "Duerme 18 horas al día. Incluso"
+	line "dormido usa todo tipo de"
+	line "poderes psíquicos."
+	done
+
 VanishName:
 	text "Desaparecer"
 	done
 
+AbraLv14Description:
+	text "Si hay peligro, se teletransporta,"
+	line "así que aunque lo encuentres, a"
+	line "menudo no puedes capturarlo."
+	done
+
 KadabraName:
 	text "Kadabra"
+	done
+
+KadabraLv38Description:
+	text "Una mañana, un chico con poderes"
+	line "psíquicos despertó en su cama"
+	line "convertido en Kadabra."
 	done
 
 PsychoPanicName:
@@ -31100,6 +32637,12 @@ PsychoPanicName:
 
 BlinkName:
 	text "Parpadeo"
+	done
+
+KadabraLv39Description:
+	text "Su cuerpo emite unas ondas alfa"
+	line "especiales: con solo acercarte,"
+	line "empieza a dolerte la cabeza."
 	done
 
 DarkKadabraName:
@@ -31114,6 +32657,12 @@ MindShockName:
 	text "Choque Mental"
 	done
 
+DarkKadabraDescription:
+	text "Se rumorea que tras los sucesos"
+	line "inexplicables están los poderes"
+	line "psíquicos de Kadabra."
+	done
+
 AlakazamName:
 	text "Alakazam"
 	done
@@ -31122,8 +32671,20 @@ DamageSwapName:
 	text "Intercambio de Daño"
 	done
 
+AlakazamLv42Description:
+	text "No le gusta mucho usar la fuerza:"
+	line "vence al rival dominando sus"
+	line "poderes psíquicos."
+	done
+
 TransDamageName:
 	text "Transferir Daño"
+	done
+
+AlakazamLv45Description:
+	text "Su cerebro busca datos más rápido"
+	line "que un superordenador. Tiene un"
+	line "cociente intelectual de unos 5000."
 	done
 
 DarkAlakazamName:
@@ -31134,6 +32695,12 @@ TeleportBlastName:
 	text "Teletransp. Explosivo"
 	done
 
+DarkAlakazamDescription:
+	text "Dicen que, como si algo lo"
+	line "controlara, en combate no cambia"
+	line "nunca de expresión."
+	done
+
 SlowpokeName:
 	text "Slowpoke"
 	done
@@ -31142,8 +32709,20 @@ DopeyName:
 	text "Atontado"
 	done
 
+SlowpokeLv9Description:
+	text "Siempre está en las nubes y no se"
+	line "sabe qué piensa. Se le da bien"
+	line "pescar con la cola."
+	done
+
 AfternoonNapName:
 	text "Siesta al Sol"
+	done
+
+SlowpokeLv16Description:
+	text "Es tan listo como para pescar, pero"
+	line "no se le ha visto hacer nada más"
+	line "inteligente."
 	done
 
 SpacingOutName:
@@ -31151,7 +32730,13 @@ SpacingOutName:
 	done
 
 ScavengeName:
-	text "Rebuscar"
+	text "Rebuscar en la Basura"
+	done
+
+SlowpokeLv18Description:
+	text "Siempre está en las nubes y no se"
+	line "sabe qué piensa. Se le da bien"
+	line "pescar con la cola."
 	done
 
 SlowbroName:
@@ -31166,12 +32751,24 @@ HermitcrabName:
 	text "Ermitaño"
 	done
 
+SlowbroLv26Description:
+	text "Cuando Slowpoke fue a pescar al"
+	line "mar, un Shellder le mordió la cola"
+	line "y se convirtió en Slowbro."
+	done
+
 BigYawnName:
 	text "Gran Bostezo"
 	done
 
 BigSnoreName:
 	text "Gran Ronquido"
+	done
+
+SlowbroLv35Description:
+	text "Dicen que el Shellder que lleva"
+	line "pegado vive de las sobras que"
+	line "deja Slowpoke."
 	done
 
 DarkSlowbroName:
@@ -31184,6 +32781,12 @@ ReelInName:
 
 FickleAttackName:
 	text "Ataque Caprichoso"
+	done
+
+DarkSlowbroDescription:
+	text "Como le encanta estar en las nubes,"
+	line "a veces las personas se aprovechan"
+	line "de él."
 	done
 
 GastlyName:
@@ -31202,6 +32805,12 @@ GasName:
 	text "Gas"
 	done
 
+GastlyLv8Description:
+	text "Ser vivo de gas muy tenue. Si su gas"
+	line "te envuelve, hasta un elefante cae"
+	line "en 2 segundos."
+	done
+
 SpookifyName:
 	text "Asustar"
 	done
@@ -31210,12 +32819,24 @@ FadeToBlackName:
 	text "Oscuridad"
 	done
 
+GastlyLv13Description:
+	text "Casi no se le ve. Sin que te des"
+	line "cuenta, su gas te afecta y pierdes"
+	line "el conocimiento."
+	done
+
 LickName:
 	text "Lengüetazo"
 	done
 
 EnergyConversionName:
 	text "Conversión de Energía"
+	done
+
+GastlyLv17Description:
+	text "Pokémon misterioso. Unos creen que"
+	line "nació del smog fotoquímico; otros,"
+	line "que viene de otra dimensión."
 	done
 
 HaunterName:
@@ -31230,6 +32851,12 @@ NightmareName:
 	text "Pesadilla"
 	done
 
+HaunterSharedDescription1:
+	text "Si en la oscuridad sientes que te"
+	line "observan sin que haya nadie, es que"
+	line "ahí hay un Haunter."
+	done
+
 DreamEaterName:
 	text "Comesueños"
 	done
@@ -31239,7 +32866,13 @@ EerieLightName:
 	done
 
 GrudgeName:
-	text "Rencor"
+	text "Rabia"
+	done
+
+HaunterSharedDescription2:
+	text "Atraviesa hasta los muros de"
+	line "bloques, así que se rumorea que"
+	line "vive en otra dimensión."
 	done
 
 PoltergeistName:
@@ -31258,6 +32891,12 @@ BotherName:
 	text "Fastidiar"
 	done
 
+DarkHaunterDescription:
+	text "Se oculta en la oscuridad y cuesta"
+	line "saber qué es. Dicen que a veces"
+	line "asusta incluso a su Entrenador."
+	done
+
 GengarName:
 	text "Gengar"
 	done
@@ -31267,11 +32906,17 @@ CurseName:
 	done
 
 DarkMindName:
-	text "Mente Oscura"
+	text "Tinieblas"
 	done
 
 ShadowName:
 	text "Sombra"
+	done
+
+GengarLv38Description:
+	text "Dicen que, si te pierdes en la"
+	line "montaña, sale de la oscuridad"
+	line "para arrebatarte la vida."
 	done
 
 PowerOfDarknessName:
@@ -31280,6 +32925,12 @@ PowerOfDarknessName:
 
 PsyHorrorName:
 	text "Horror Psíquico"
+	done
+
+GengarLv40Description:
+	text "Si en noches de luna llena una"
+	line "sombra se mueve sola y se ríe,"
+	line "seguro que es obra de Gengar."
 	done
 
 DarkGengarName:
@@ -31294,6 +32945,12 @@ PushAsideName:
 	text "Desaparición"
 	done
 
+DarkGengarDescription:
+	text "Si un Pokémon desaparece en la"
+	line "oscuridad, seguro que es obra"
+	line "de Gengar."
+	done
+
 DrowzeeName:
 	text "Drowzee"
 	done
@@ -31306,6 +32963,18 @@ HypnosisCategoryName:
 	text "Hipnosis"
 	done
 
+DrowzeeLv10Description:
+	text "Por su aspecto, no es muy popular"
+	line "entre las mujeres. Suele murmurar"
+	line "para sí en voz baja."
+	done
+
+DrowzeeLv12Description:
+	text "Descendiente del tapir, el ser"
+	line "legendario que, dicen, come sueños."
+	line "Se le da bien la hipnosis."
+	done
+
 HypnoName:
 	text "Hypno"
 	done
@@ -31314,8 +32983,20 @@ PuppetMasterName:
 	text "Titiritero"
 	done
 
+HypnoLv30Description:
+	text "Dicen que, al cruzar la mirada con"
+	line "el rival, usa la hipnosis y otros"
+	line "muchos poderes psíquicos."
+	done
+
 ProphecyName:
-	text "Profecía"
+	text "Premonición"
+	done
+
+HypnoLv36Description:
+	text "Lleva consigo algo como un péndulo."
+	line "Hubo un caso en que hipnotizó a un"
+	line "niño y se lo llevó a algún sitio."
 	done
 
 DarkHypnoName:
@@ -31328,6 +33009,12 @@ PsypunchName:
 
 BenchManipulationName:
 	text "Manipular Banca"
+	done
+
+DarkHypnoDescription:
+	text "Lleva consigo algo como un péndulo."
+	line "Al parecer, aparece en calles poco"
+	line "transitadas y escuelas al anochecer."
 	done
 
 MrMimeName:
@@ -31346,12 +33033,24 @@ BarrierName:
 	text "Barrera"
 	done
 
+MrMimeLv20Description:
+	text "Dicen que, si le interrumpes la"
+	line "pantomima, te da de repente un"
+	line "Doble Bofetón con su gran mano."
+	done
+
 InvisibleWallName:
 	text "Muro Misterioso"
 	done
 
 MeditateName:
-	text "Postura de Yoga"
+	text "Meditación"
+	done
+
+MrMimeLv28Description:
+	text "Se le da bien hacer creer cosas."
+	line "Dicen que las paredes que crea con"
+	line "su pantomima aparecen de verdad."
 	done
 
 JynxName:
@@ -31370,6 +33069,24 @@ HumanShapeName:
 	text "Forma Humana"
 	done
 
+JynxLv18Description:
+	text "Camina meneando las caderas. Dicen"
+	line "que, si te descuidas, acabas"
+	line "bailando con él sin querer."
+	done
+
+JynxLv23Description:
+	text "Habla algo parecido al idioma"
+	line "humano, pero aún no se sabe qué"
+	line "dice y se está investigando."
+	done
+
+JynxLv27Description:
+	text "Parece que tiene un ritmo propio:"
+	line "camina ágil, como bailando,"
+	line "meneando las caderas."
+	done
+
 MewtwoName:
 	text "Mewtwo"
 	done
@@ -31382,8 +33099,26 @@ GeneticName:
 	text "Genético"
 	done
 
+MewtwoLv30Description:
+	text "Nació tras años de terribles"
+	line "investigaciones genéticas de"
+	line "un científico."
+	done
+
+MewtwoLv53Description:
+	text "Tras recombinar sus genes una y"
+	line "otra vez para investigar, se volvió"
+	line "un Pokémon violento."
+	done
+
 PsycrushName:
 	text "Psicochoque"
+	done
+
+MewtwoLv54Description:
+	text "Nació tras años de terribles"
+	line "investigaciones genéticas de"
+	line "un científico."
 	done
 
 EnergyAbsorptionName:
@@ -31394,12 +33129,24 @@ PsyburnName:
 	text "Psicoquemadura"
 	done
 
+MewtwoLv60Description:
+	text "Al recombinar los genes de un"
+	line "Pokémon, nació un Pokémon más"
+	line "violento que ningún otro."
+	done
+
 CompleteRecoveryName:
 	text "Recuperación Total"
 	done
 
 PsychoBlastName:
 	text "Psicoexplosión"
+	done
+
+MewtwoLv67Description:
+	text "Nació tras años de terribles"
+	line "investigaciones genéticas de"
+	line "un científico."
 	done
 
 GRsMewtwoName:
@@ -31414,6 +33161,12 @@ DarkAmplificationName:
 	text "Amplificación Oscura"
 	done
 
+GRsMewtwoDescription:
+	text "Dicen que puede controlar a los"
+	line "Pokémon malvados. Es muy difícil"
+	line "llegar a verlo."
+	done
+
 MewName:
 	text "Mew"
 	done
@@ -31426,8 +33179,20 @@ NewSpeciesName:
 	text "Nueva Especie"
 	done
 
+MewLv8Description:
+	text "Aún hoy lo llaman el Pokémon"
+	line "singular. Casi nadie en todo el"
+	line "país lo ha visto."
+	done
+
 MysteryAttackName:
 	text "Poder Desconocido"
+	done
+
+MewLv15Description:
+	text "Pokémon de Sudamérica que se creía"
+	line "extinto. Es muy inteligente y lo"
+	line "aprende todo."
 	done
 
 PsywaveName:
@@ -31438,6 +33203,12 @@ DevolutionBeamName:
 	text "Rayo Involución"
 	done
 
+MewLv23Description:
+	text "Aún hoy lo llaman el Pokémon"
+	line "singular. Casi nadie en todo"
+	line "el país lo ha visto."
+	done
+
 PidgeyName:
 	text "Pidgey"
 	done
@@ -31446,8 +33217,20 @@ TinyBirdName:
 	text "Pajarito"
 	done
 
+PidgeyLv8Description:
+	text "No le gusta luchar. Se esconde entre"
+	line "la hierba alta para cazar insectos"
+	line "pequeños y otras presas."
+	done
+
 GustName:
 	text "Tornado"
+	done
+
+PidgeyLv10Description:
+	text "Abunda en bosques y arboledas. En el"
+	line "suelo aletea con fuerza y lanza"
+	line "arena a su alrededor."
 	done
 
 PidgeottoName:
@@ -31455,15 +33238,27 @@ PidgeottoName:
 	done
 
 MirrorMoveName:
-	text "Movimiento Espejo"
+	text "Espejo"
 	done
 
 BirdName:
 	text "Pájaro"
 	done
 
+PidgeottoLv36Description:
+	text "Tiene las garras muy desarrolladas."
+	line "Atrapa a los Exeggcute de los que"
+	line "come y los lleva a su nido a 100 km."
+	done
+
 TwisterName:
 	text "Ciclón"
+	done
+
+PidgeottoLv38Description:
+	text "Tiene un territorio extenso. Si"
+	line "alguien entra a molestar, lo echa"
+	line "a picotazos sin piedad."
 	done
 
 PidgeotName:
@@ -31478,16 +33273,45 @@ GaleName:
 	text "Vendaval"
 	done
 
+PidgeotLv38Description:
+	text "Despliega sus preciosas alas para"
+	line "intimidar al rival. Vuela a"
+	line "Mach 2."
+	done
+
 HurricaneName:
 	text "Huracán"
+	done
+
+PidgeotLv40Description:
+	text "Despliega sus preciosas alas para"
+	line "intimidar al rival. Vuela a"
+	line "Mach 2."
 	done
 
 RattataName:
 	text "Rattata"
 	done
 
+RattataLv9Description:
+	text "Tiene colmillos largos y afilados."
+	line "Como le crecen toda la vida, los"
+	line "desgasta royendo cosas duras."
+	done
+
 TrickeryName:
 	text "Travesura"
+	done
+
+RattataLv12Description:
+	text "Le gusta comer frutos secos como"
+	line "nueces o bellotas y, de lo"
+	line "elaborado, queso, leche y demás."
+	done
+
+RattataLv15Description:
+	text "Ataca royéndolo todo. Es pequeño y"
+	line "rápido, y aparece por todas partes."
 	done
 
 RaticateName:
@@ -31498,6 +33322,12 @@ SuperFangName:
 	text "Superdiente"
 	done
 
+RaticateDescription:
+	text "Los dedos de sus patas traseras"
+	line "tienen 3 pequeñas membranas."
+	line "Cruza los ríos nadando."
+	done
+
 DarkRaticateName:
 	text "Raticate Oscuro"
 	done
@@ -31506,12 +33336,36 @@ HyperFangName:
 	text "Hipercolmillo"
 	done
 
+DarkRaticateDescription:
+	text "Los incisivos de Raticate son tan"
+	line "potentes que tiran una casa de"
+	line "madera de 2 pisos en 5 minutos."
+	done
+
 SpearowName:
 	text "Spearow"
 	done
 
+SpearowLv9Description:
+	text "No vuela bien a gran altura. Vuela"
+	line "de un lado a otro a toda velocidad"
+	line "para defender su territorio."
+	done
+
 FuryAttackName:
 	text "Ataque Furia"
+	done
+
+SpearowLv12Description:
+	text "Come insectos de la hierba. Como"
+	line "tiene las alas cortas, siempre"
+	line "aletea con mucho ajetreo."
+	done
+
+SpearowLv13Description:
+	text "Vuela ajetreado de aquí para allá."
+	line "Tiene poca energía, pero con"
+	line "Movimiento Espejo es temible."
 	done
 
 FearowName:
@@ -31526,8 +33380,20 @@ BeakName:
 	text "Pico"
 	done
 
+FearowLv24Description:
+	text "Con sus grandes alas puede volar sin"
+	line "parar por el cielo. Puede pasarse"
+	line "sin bajar ni una vez."
+	done
+
 DrillPeckName:
 	text "Pico Taladro"
+	done
+
+FearowLv27Description:
+	text "Con sus grandes alas puede volar sin"
+	line "parar por el cielo. Aguanta un día"
+	line "entero sin bajar."
 	done
 
 DarkFearowName:
@@ -31542,6 +33408,12 @@ DrillDiveName:
 	text "Picado Taladro"
 	done
 
+DarkFearowDescription:
+	text "Es difícil esquivar los ataques"
+	line "que lanza en picado, de repente,"
+	line "desde las nubes."
+	done
+
 ClefairyName:
 	text "Clefairy"
 	done
@@ -31554,6 +33426,12 @@ FairyName:
 	text "Hada"
 	done
 
+ClefairyLv14Description:
+	text "Por su adorable aspecto es muy"
+	line "popular como mascota. Pero cuesta"
+	line "mucho encontrarlo."
+	done
+
 FollowMeName:
 	text "Señuelo"
 	done
@@ -31562,8 +33440,20 @@ ShiningFingersName:
 	text "Dedos Brillantes"
 	done
 
+ClefairyLv15Description:
+	text "Es misterioso y mono, y tiene muchos"
+	line "fans. Pero vive en pocos lugares"
+	line "y es difícil de encontrar."
+	done
+
 ClefableName:
 	text "Clefable"
+	done
+
+ClefableDescription:
+	text "Tiene muy buen oído: distingue sin"
+	line "problemas el ruido de una aguja que"
+	line "cae a 1 km de distancia."
 	done
 
 DarkClefableName:
@@ -31578,6 +33468,12 @@ DarkSongName:
 	text "Canción Oscura"
 	done
 
+DarkClefableDescription:
+	text "Percibe lo que pasa a su alrededor"
+	line "y protege a los suyos con el poder"
+	line "misterioso propio de las hadas."
+	done
+
 JigglypuffName:
 	text "Jigglypuff"
 	done
@@ -31590,16 +33486,33 @@ BalloonName:
 	text "Globo"
 	done
 
+JigglypuffLv12Description:
+	text "Atrae al rival con sus grandes ojos"
+	line "redondos, le canta una canción"
+	line "agradable y lo duerme."
+	done
+
 FriendshipSongName:
-	text "Canción Amistosa"
+	text "Canción de la Amistad"
 	done
 
 ExpandName:
 	text "Inflarse"
 	done
 
+JigglypuffLv13Description:
+	text "Cuando sus ojos redondos tiemblan,"
+	line "canta una canción misteriosa y"
+	line "agradable que da sueño."
+	done
+
 LullabyName:
 	text "Nana"
+	done
+
+JigglypuffLv14Description:
+	text "Cuando algo no le gusta, se hincha"
+	line "como un globo."
 	done
 
 WigglytuffName:
@@ -31610,8 +33523,20 @@ DoTheWaveName:
 	text "Círculo de Amigos"
 	done
 
+WigglytuffLv36Description:
+	text "Su pelaje fino y suave es una"
+	line "maravilla. Su piel es un artículo"
+	line "de lujo."
+	done
+
 HelpingHandName:
 	text "Refuerzo"
+	done
+
+WigglytuffLv40Description:
+	text "Su cuerpo es elástico. Si se enfada,"
+	line "inspira aire y se hincha cada"
+	line "vez más."
 	done
 
 MeowthName:
@@ -31626,16 +33551,45 @@ ScratchCatName:
 	text "Gato Araña"
 	done
 
+MeowthLv10Description:
+	text "Con su ataque Día de Pago te gana"
+	line "algo de dinero, así que es un"
+	line "Pokémon muy agradecido."
+	done
+
 CatPunchName:
 	text "Puño Gato"
 	done
 
+MeowthLv13Description:
+	text "Sale todas las noches y vuelve con"
+	line "las monedas que encuentra tiradas."
+	done
+
 ClearProfitName:
-	text "Pura Ganancia"
+	text "Puro Beneficio"
+	done
+
+MeowthLv14Description:
+	text "Le encantan las cosas redondas."
+	line "Sale todas las noches y vuelve con"
+	line "las monedas que encuentra tiradas."
 	done
 
 PayDayName:
 	text "Día de Pago"
+	done
+
+MeowthLv15Description:
+	text "De día no hace más que dormir."
+	line "De noche le brillan los ojos y"
+	line "recorre su territorio."
+	done
+
+MeowthLv17Description:
+	text "Parece tener más energía de noche."
+	line "Le gustan las cosas redondas que"
+	line "brillan y no puede evitar cogerlas."
 	done
 
 PersianName:
@@ -31650,6 +33604,12 @@ ClassyCatName:
 	text "Gato Fino"
 	done
 
+PersianDescription:
+	text "Tiene mucho genio. Si pone la cola"
+	line "recta, ¡cuidado! Es la señal de que"
+	line "va a saltar a morderte."
+	done
+
 DarkPersianName:
 	text "Persian Oscuro"
 	done
@@ -31660,6 +33620,12 @@ FascinateName:
 
 PoisonClawsName:
 	text "Garra Venenosa"
+	done
+
+DarkPersianDescription:
+	text "Por su precioso pelaje, mucha gente"
+	line "lo tiene para lucirlo. También es"
+	line "la mascota del jefe del Team Rocket."
 	done
 
 FarfetchdName:
@@ -31678,12 +33644,35 @@ WildDuckName:
 	text "Pato Salvaje"
 	done
 
+FarfetchdLv20Description:
+	text "Siempre lleva consigo un tallo de"
+	line "planta para hacer su nido."
+	done
+
+FarfetchdAltDescription:
+	text "El tallo que lleva es su arma más"
+	line "preciada: corta de todo con él"
+	line "como si blandiera una espada."
+	done
+
 DoduoName:
 	text "Doduo"
 	done
 
 TwinBirdName:
 	text "Ave Gemela"
+	done
+
+DoduoLv8Description:
+	text "No vuela bien, pero corre deprisa."
+	line "Cruza la tierra dejando enormes"
+	line "huellas."
+	done
+
+DoduoLv10Description:
+	text "Pokémon de 2 cabezas descubierto"
+	line "por una mutación. Corre a"
+	line "100 km/h."
 	done
 
 DodrioName:
@@ -31698,8 +33687,20 @@ TripleBirdName:
 	text "Ave Triple"
 	done
 
+DodrioLv25Description:
+	text "Traza estrategias complejas con sus"
+	line "3 cabezas. Dicen que, al dormir,"
+	line "siempre hay una despierta."
+	done
+
 RetreatAidName:
 	text "Ayuda en Retirada"
+	done
+
+DodrioLv28Description:
+	text "Especie rara que casi nunca se ve."
+	line "Sus 3 cabezas expresan alegría,"
+	line "tristeza e ira."
 	done
 
 LickitungName:
@@ -31714,8 +33715,20 @@ LickingName:
 	text "Lametazo"
 	done
 
+LickitungLv20Description:
+	text "Su lengua se estira como la de un"
+	line "camaleón. Si te lame, por algún"
+	line "motivo, sientes un hormigueo."
+	done
+
 TongueWrapName:
 	text "Lengua Atrapadora"
+	done
+
+LickitungLv26Description:
+	text "Su lengua mide el doble que él. La"
+	line "mueve como una mano para atrapar"
+	line "comida o atacar."
 	done
 
 ChanseyName:
@@ -31726,8 +33739,20 @@ DoubleSlapAltName:
 	text "Doble Bofetón"
 	done
 
+ChanseyLv40Description:
+	text "Hay muy pocos ejemplares. Dicen que"
+	line "trae la felicidad a quien lo"
+	line "captura."
+	done
+
 ScrunchName:
 	text "Enroscarse"
+	done
+
+ChanseyLv55Description:
+	text "Pone varios huevos al día. Al"
+	line "parecer, son muy nutritivos y"
+	line "están riquísimos."
 	done
 
 KangaskhanName:
@@ -31742,8 +33767,20 @@ ParentName:
 	text "Padres"
 	done
 
+KangaskhanLv36Description:
+	text "La cría casi nunca sale de la bolsa"
+	line "de la barriga de su madre. Se"
+	line "independiza a los 3 años."
+	done
+
 DizzyPunchName:
 	text "Puño Mareo"
+	done
+
+KangaskhanLv38Description:
+	text "La cría casi nunca sale de la bolsa"
+	line "de la barriga de su madre. Se"
+	line "independiza a los 3 años."
 	done
 
 FetchName:
@@ -31752,6 +33789,12 @@ FetchName:
 
 CometPunchName:
 	text "Puño Cometa"
+	done
+
+KangaskhanLv40Description:
+	text "La hembra cría a su pequeño en la"
+	line "bolsa de la barriga. Se le dan"
+	line "bien los puñetazos seguidos."
 	done
 
 TaurosName:
@@ -31766,8 +33809,19 @@ WildBullName:
 	text "Toro Bravo"
 	done
 
+TaurosLv32Description:
+	text "Cuando embiste, se azota el cuerpo"
+	line "con sus 2 colas."
+	done
+
 KickingAndStampingName:
 	text "Patadas y Pisotones"
+	done
+
+TaurosLv35Description:
+	text "Cuando elige una presa, carga en"
+	line "línea recta azotándose el cuerpo"
+	line "con las colas."
 	done
 
 DittoName:
@@ -31782,8 +33836,32 @@ TransformName:
 	text "Transformación"
 	done
 
+DittoDescription:
+	text "Puede copiar al instante el tejido"
+	line "celular de su rival y transformarse"
+	line "en una copia exacta."
+	done
+
 EvolutionName:
 	text "Evolución"
+	done
+
+EeveeLv5Description:
+	text "Tiene genes irregulares. La"
+	line "radiación de ciertas piedras le"
+	line "provoca mutaciones repentinas."
+	done
+
+EeveeLv9Description:
+	text "Pokémon especial del que hay muy"
+	line "pocas capturas y que cuesta"
+	line "clasificar."
+	done
+
+EeveeLv12Description:
+	text "Pokémon poco común que puede"
+	line "evolucionar en 3 Pokémon"
+	line "distintos."
 	done
 
 PorygonName:
@@ -31802,8 +33880,26 @@ VirtualName:
 	text "Virtual"
 	done
 
+PorygonLv12Description:
+	text "Con la ciencia más avanzada, por"
+	line "fin se logró crear un Pokémon"
+	line "artificial."
+	done
+
 Porygon3DAttackName:
 	text "Ataque 3D"
+	done
+
+PorygonSharedDescription:
+	text "Su cuerpo está hecho de programas."
+	line "Puede moverse a su antojo por el"
+	line "espacio electrónico."
+	done
+
+PorygonLv20Description:
+	text "Para conseguir un Porygon, cada vez"
+	line "hay más adultos que se pasan día"
+	line "y noche en las tragaperras."
 	done
 
 CoolPorygonName:
@@ -31811,7 +33907,7 @@ CoolPorygonName:
 	done
 
 TextureMagicName:
-	text "Magia Textura"
+	text "Magia de Texturas"
 	done
 
 SnorlaxName:
@@ -31826,12 +33922,24 @@ SleepingName:
 	text "Dormir"
 	done
 
+SnorlaxLv20Description:
+	text "No está a gusto si no come 400 kg"
+	line "al día. Cuando acaba de comer,"
+	line "se queda dormido."
+	done
+
 GuardName:
 	text "Bloqueo"
 	done
 
 RollOverName:
 	text "Tumbarse"
+	done
+
+SnorlaxLv35Description:
+	text "Le encanta echar cabezadas y a"
+	line "veces se duerme en mitad del"
+	line "camino."
 	done
 
 HungrySnorlaxName:
@@ -31842,8 +33950,26 @@ EatName:
 	text "Comer"
 	done
 
+HungrySnorlaxDescription:
+	text "Es un vago: solo come y duerme. Al"
+	line "parecer, cada vez engorda más y es"
+	line "cada vez más perezoso."
+	done
+
 DratiniName:
 	text "Dratini"
+	done
+
+DratiniLv10Description:
+	text "Incluso de pequeño mide más de"
+	line "2 metros. Crece mudando la piel"
+	line "una y otra vez."
+	done
+
+DratiniLv12Description:
+	text "La captura de un Dratini fue lo que"
+	line "empezó la búsqueda del Pokémon"
+	line "legendario."
 	done
 
 DragonairName:
@@ -31852,6 +33978,12 @@ DragonairName:
 
 SlamName:
 	text "Atizar"
+	done
+
+DragonairDescription:
+	text "Dicen que vive en mares y lagos."
+	line "No tiene alas, pero a veces se le"
+	line "ve volando."
 	done
 
 DarkDragonairName:
@@ -31866,6 +33998,12 @@ TailStrikeName:
 	text "Golpe de Cola"
 	done
 
+DarkDragonairDescription:
+	text "Dicen que hace llover o nevar a su"
+	line "antojo y que usa poderes extraños"
+	line "propios de un Pokémon legendario."
+	done
+
 DragoniteName:
 	text "Dragonite"
 	done
@@ -31874,12 +34012,24 @@ HealingWindName:
 	text "Viento Curativo"
 	done
 
+DragoniteLv41Description:
+	text "Pocos lo han visto, pero existe: es"
+	line "la encarnación del mar. Parece que"
+	line "es tan listo como un humano."
+	done
+
 SpecialDeliveryName:
 	text "Transporte"
 	done
 
 SupersonicFlightName:
 	text "Vuelo Supersónico"
+	done
+
+DragoniteSharedDescription:
+	text "Vuela pese a su gran tamaño. Da la"
+	line "vuelta a la Tierra en unas"
+	line "16 horas."
 	done
 
 StepInName:
@@ -31891,11 +34041,17 @@ DarkDragoniteName:
 	done
 
 SummonMinionsName:
-	text "Llamar Secuaces"
+	text "Llamar a Secuaces"
 	done
 
 GiantTailName:
 	text "Cola Gigante"
+	done
+
+DarkDragoniteDescription:
+	text "Encarnación del dios de la"
+	line "destrucción. Pesa más de 200 kg,"
+	line "pero vuela a su antojo con 2 alas."
 	done
 
 TogepiName:
@@ -31904,6 +34060,12 @@ TogepiName:
 
 SpikeBallName:
 	text "Bola de Púas"
+	done
+
+TogepiDescription:
+	text "Como es un bebé, si hay peligro se"
+	line "esfuerza por echar a los enemigos"
+	line "soltando veneno por la cabeza."
 	done
 
 LugiaName:
@@ -31916,6 +34078,12 @@ AeroblastName:
 
 DivingName:
 	text "Buceo"
+	done
+
+LugiaDescription:
+	text "Dicen que, por tener un poder"
+	line "demasiado grande, pasa el tiempo"
+	line "en calma en el fondo del mar."
 	done
 
 SuperPotionName:

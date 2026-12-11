@@ -160,11 +160,6 @@ RecycleEnergyDescription:
 
 
 
-BulbasaurLv12Description:
-	textfw "何日だって、何も食べなくても元気。"
-	linefw "背中のタネにたくさんの栄養があるから"
-	linefw "平気だ。"
-	done
 
 
 LeechSeedDescription:
@@ -173,10 +168,6 @@ LeechSeedDescription:
 	linefw "とりのぞく。"
 	done
 
-BulbasaurLv13Description:
-	textfw "生まれたときから背中に植物の"
-	linefw "タネがあって少しづつ大きく育つ。"
-	done
 
 
 FirstAidDescription:
@@ -189,18 +180,10 @@ InflictPoisonDescription:
 	textfw "[相手]を「どく」状態にする。"
 	done
 
-BulbasaurLv15Description:
-	textfw "生まれた時から背中に不思議なタネが"
-	linefw "植えてあって、身体とともに育つという"
-	done
 
 
 
 
-IvysaurLv20Description:
-	textfw "つぼみが背中についていて養分を"
-	linefw "吸収していくと、大きな花が咲くという"
-	done
 
 
 IvysaursLeechSeedDescription:
@@ -210,11 +193,6 @@ IvysaursLeechSeedDescription:
 	done
 
 
-IvysaurLv26Description:
-	textfw "養分をとって大きくなったつぼみから、"
-	linefw "香りがただよいだすと、もうすぐ花が"
-	linefw "ひらくしょうこだよ。"
-	done
 
 
 
@@ -234,11 +212,6 @@ FuryStrikesDescription:
 	linefw "ダメージ。これを3回くりかえす。"
 	done
 
-DarkIvysaurDescription:
-	textfw "背中からのびる、よく発達した"
-	linefw "つるを自在に操り、相手をむやみに"
-	linefw "ひっぱったりすることがある。"
-	done
 
 
 
@@ -258,11 +231,6 @@ MegaDrainDescription:
 	linefw "[自分]からとりのぞく。"
 	done
 
-VenusaurLv64Description:
-	textfw "太陽エネルギーを栄養にして大きな花が"
-	linefw "開く。ひなたに引き寄せられるように移"
-	linefw "動する。"
-	done
 
 
 EnergyTransDescription:
@@ -275,10 +243,6 @@ EnergyTransDescription:
 	done
 
 
-VenusaurLv67Description:
-	textfw "花からうっとりする香りがただよい、"
-	linefw "戦う者の気持ちをなだめてしまう。"
-	done
 
 
 
@@ -289,11 +253,6 @@ HorridPollenDescription:
 	linefw "いずれかの状態になる。"
 	done
 
-DarkVenusaurDescription:
-	textfw "大きな花が開いたとき、100万分の1"
-	linefw "の確率で、花粉をまき散らし、相手を"
-	linefw "特殊状態にする。"
-	done
 
 
 
@@ -303,11 +262,6 @@ MayInflictParalysisDescription:
 	done
 
 
-CaterpieDescription:
-	textfw "緑の皮膚に覆われている。"
-	linefw "脱皮して成長すると糸をかけて"
-	linefw "サナギにかわる。"
-	done
 
 
 
@@ -326,10 +280,6 @@ MayInflictConfusionDescription:
 	done
 
 
-MetapodLv20Description:
-	textfw "カラが固くなる前に、強い衝擊を"
-	linefw "受けると、中身が出てしまうので注意。"
-	done
 
 
 PreventDamageCardEffectDescription:
@@ -340,11 +290,6 @@ PreventDamageCardEffectDescription:
 	done
 
 
-MetapodLv21Description:
-	textfw "硬いカラに包まれているが"
-	linefw "中身はやわらかいので、"
-	linefw "強い攻擊には耐えられない。"
-	done
 
 
 
@@ -356,10 +301,6 @@ WhirlwindDescription:
 	done
 
 
-ButterfreeDescription:
-	textfw "羽は水をはじくリンプンに守られている"
-	linefw "雨の日でも空を飛ぶことができる。"
-	done
 
 
 
@@ -369,19 +310,9 @@ MayInflictPoisonDescription:
 	done
 
 
-WeedleLv12Description:
-	textfw "森や草地に多く生息する。"
-	linefw "頭の先に5センチぐらいの"
-	linefw "小さく鋭い毒バリをもつ。"
-	done
 
 
 
-WeedleLv15Description:
-	textfw "葉っぱが大好物で、森の中で見つける"
-	linefw "ことができる。毒を持っているので"
-	linefw "注意が必要。"
-	done
 
 
 
@@ -396,16 +327,7 @@ PoisonFluidDescription:
 	done
 
 
-KakunaLv20Description:
-	textfw "自分ではほとんど動けないが、"
-	linefw "危ない時は固くなって身を護っている"
-	linefw "ようだ。"
-	done
 
-KakunaLv23Description:
-	textfw "大人の体をつくるための一時的な状態。"
-	linefw "自分ではほとんど動けない。"
-	done
 
 
 
@@ -415,21 +337,11 @@ Do30DamageNumberOfHeadsDescription:
 	done
 
 
-BeedrillDescription:
-	textfw "集団で現れることもある。"
-	linefw "猛スピードで飛び回りおしりの"
-	linefw "毒バリで刺しまくる。"
-	done
 
 
 
 
 
-EkansLv10Description:
-	textfw "墓地などに棲息する。"
-	linefw "舌をチロチロさせて、"
-	linefw "まわりの危険を感じ取る。"
-	done
 
 
 MayInflictPoisonAltDescription:
@@ -437,11 +349,6 @@ MayInflictPoisonAltDescription:
 	linefw "[相手]を「どく」状態にする。"
 	done
 
-EkansLv15Description:
-	textfw "肉食でなんでも噛まずに飲み込んで"
-	linefw "しまう。ポッポやオニスズメの卵が"
-	linefw "大好物。"
-	done
 
 
 
@@ -455,11 +362,6 @@ TerrorStrikeDescription:
 
 
 
-ArbokLv27Description:
-	textfw "お腹の模様がこわい顏に見える。"
-	linefw "弱い敵はその模様を見ただけで"
-	linefw "逃げ出してしまう。"
-	done
 
 MayInflictParalysisAltDescription:
 	textfw "コインを投げて「おもて」なら、"
@@ -474,10 +376,6 @@ DeadlyPoisonDescription:
 	linefw "追加する。"
 	done
 
-ArbokLv30Description:
-	textfw "おなかの恐ろしい模様は、地域によって"
-	linefw "何種類かパターンがあるといううわさだ"
-	done
 
 
 
@@ -497,11 +395,6 @@ PoisonVaporDescription:
 	linefw "ダメージ。"
 	done
 
-DarkArbokDescription:
-	textfw "にらまれるだけで、カラダがかたまって"
-	linefw "しまう。出会ったら、まず目をそらした"
-	linefw "方がよい。"
-	done
 
 
 
@@ -512,10 +405,6 @@ TailWhipDescription:
 	linefw "限り、ワザを使えない。"
 	done
 
-NidoranFLv12Description:
-	textfw "身体は小さくても毒バリを持つので"
-	linefw "注意が必要だ。メスのほうが角が小さい"
-	done
 
 
 FurySwipes10DamageDescription:
@@ -532,11 +421,6 @@ CallForFamilyNidoranDescription:
 	linefw "ワザは使えない)"
 	done
 
-NidoranFLv13Description:
-	textfw "小さくても毒バリの威力は強烈で"
-	linefw "注意が必要。"
-	linefw "メスのほうが角が小さい。"
-	done
 
 
 
@@ -552,11 +436,6 @@ FurySwipes30DamageDescription:
 	linefw "×30のダメージ。"
 	done
 
-NidorinaLv22Description:
-	textfw "メスなのでツノの育ちが遅い。"
-	linefw "ひっかいたりかみついたりと、"
-	linefw "肉だん戦を好む。"
-	done
 
 
 MayInflictConfusionAltDescription:
@@ -565,11 +444,6 @@ MayInflictConfusionAltDescription:
 	done
 
 
-NidorinaLv24Description:
-	textfw "メスなので性格は温厚。"
-	linefw "口から出す超音波は相手を惑わす力が"
-	linefw "ある。"
-	done
 
 
 
@@ -580,11 +454,6 @@ BoyfriendsDescription:
 
 
 
-NidoqueenDescription:
-	textfw "固くて針のようなウロコが"
-	linefw "腹を覆っている。"
-	linefw "興奮すると針が逆立つ。"
-	done
 
 
 
@@ -593,11 +462,6 @@ IfTailsDoNothingDescription:
 	linefw "は失敗する。"
 	done
 
-NidoranMLv20Description:
-	textfw "耳が大きく、遠くの音を聞くときに、"
-	linefw "耳がはばたく様に動く。"
-	linefw "怒ると毒バリをだす。"
-	done
 
 
 FocusEnergyHornRushDescription:
@@ -612,10 +476,6 @@ IfTailsDoNothingAltDescription:
 	linefw "このワザは失敗する。"
 	done
 
-NidoranMLv22Description:
-	textfw "耳を立てて危険を感じとる。身体の"
-	linefw "トゲが大きいほど強い毒をだす。"
-	done
 
 
 
@@ -625,18 +485,8 @@ SwiftLungeDescription:
 	linefw "ダメージ。"
 	done
 
-NidorinoLv23Description:
-	textfw "すぐに怒って戦おうとする。"
-	linefw "しかも頭のツノはささると強れつな"
-	linefw "毒素を出すしくみ。"
-	done
 
 
-NidorinoLv25Description:
-	textfw "怒りやすい性格。"
-	linefw "発達した角をふりまわして"
-	linefw "ダイヤモンドも串刺しにする。"
-	done
 
 
 
@@ -654,20 +504,10 @@ ToxicDescription:
 	linefw "ダメージは、20ダメージ。"
 	done
 
-NidokingDescription:
-	textfw "石のように固い皮膚と"
-	linefw "長く伸びた角が特徵。"
-	linefw "角には毒もあるので注意が必要だ。"
-	done
 
 
 
 
-ZubatLv9Description:
-	textfw "暗い洞窟に生息する。夜になると、"
-	linefw "まれに飛んでいく姿が目擊されることも"
-	linefw "ある。"
-	done
 
 
 LeechLifeDescription:
@@ -676,16 +516,8 @@ LeechLifeDescription:
 	linefw "とりのぞく。"
 	done
 
-ZubatLv10Description:
-	textfw "両方の眼が存在しない。"
-	linefw "口から超音波を出して暗闇を飛び回る。"
-	done
 
 
-ZubatLv12Description:
-	textfw "暗い場所に集団で発生する。超音波を"
-	linefw "出して、ターゲットに近づいていく。"
-	done
 
 
 LeechLifeAltDescription:
@@ -700,18 +532,8 @@ NosediveDescription:
 	linefw "[自分]にも40ダメージ。"
 	done
 
-GolbatLv25Description:
-	textfw "かみついたら最後、血を吸いまくるので"
-	linefw "重たくなって、自分で飛べなくなること"
-	linefw "もある。"
-	done
 
 
-GolbatLv29Description:
-	textfw "鋭い牙でかみついて、"
-	linefw "1度に300ccの血を吸い取って"
-	linefw "しまう。"
-	done
 
 
 
@@ -730,11 +552,6 @@ FlitterDescription:
 	linefw "20ダメージ。"
 	done
 
-DarkGolbatDescription:
-	textfw "物音をたてずに背後にしのびより、"
-	linefw "かみつく。時には、致命傷になりかね"
-	linefw "ない。"
-	done
 
 
 
@@ -747,22 +564,12 @@ SproutDescription:
 	done
 
 
-OddishLv8Description:
-	textfw "別名アルキメンデス。"
-	linefw "夜になると2本の根っこで"
-	linefw "300メートルも歩くという。"
-	done
 
 
 InflictSleepDescription:
 	textfw "[相手]を「ねむり」状態にする。"
 	done
 
-OddishLv21Description:
-	textfw "「種の保存」のため、夜になると"
-	linefw "歩きまわり、花粉を撒き散らしている"
-	linefw "という。"
-	done
 
 
 
@@ -771,10 +578,6 @@ FoulOdorDescription:
 	linefw "それぞれ「こんらん」状態にする。"
 	done
 
-GloomDescription:
-	textfw "めしべが放つとてつもなく臭い匂いは、"
-	linefw "2キロ先までとどき、気を失わせる。"
-	done
 
 
 
@@ -788,11 +591,6 @@ PollenStenchDescription:
 	linefw "この力は使えない。"
 	done
 
-DarkGloomDescription:
-	textfw "あまりにも強烈な匂いなのか、"
-	linefw "自分の花粉で混乱してしまうこともある"
-	linefw "という。"
-	done
 
 
 
@@ -813,11 +611,6 @@ PetalDanceDescription:
 	done
 
 
-VileplumeDescription:
-	textfw "世界一大きい花びらから"
-	linefw "アレルギーを起こす花粉をオニのように"
-	linefw "ばらまく。"
-	done
 
 
 
@@ -838,21 +631,11 @@ PetalWhirlwindDescription:
 	linefw "「こんらん」状態にする。"
 	done
 
-DarkVileplumeDescription:
-	textfw "強烈な花粉のためか、ラフレシアの生息"
-	linefw "する場所に他のポケモンは近づくことが"
-	linefw "できない。"
-	done
 
 
 
 
 
-ParasLv8Description:
-	textfw "虫の背中にはえているのは"
-	linefw "トウチュウカソウというキノコ。"
-	linefw "育つとキノコも大きくなる。"
-	done
 
 
 ScatterSporesDescription:
@@ -862,33 +645,14 @@ ScatterSporesDescription:
 	linefw "このワザは使えない)"
 	done
 
-ParasLv15Description:
-	textfw "穴を掘って、木の根っこを吸う。"
-	linefw "背中のキノコは身体からエキスをもらい"
-	linefw "成長する。"
-	done
 
 
 
-ParasectLv28Description:
-	textfw "キノコのカサから毒胞子を巻き散らす。"
-	linefw "しかし中国ではこの胞子を漢方薬にする"
-	done
-
-
-ParasectLv29Description:
-	textfw "虫の身体より大きくなったキノコの"
-	linefw "意思で活動する。湿った場所を好む"
-	linefw "という。"
-	done
 
 
 
-VenonatLv12Description:
-	textfw "暗闇でも目がレーダーの役割をして、"
-	linefw "活動できる。"
-	linefw "目からビームを発射する。"
-	done
+
+
 
 
 DisableDescription:
@@ -899,11 +663,6 @@ DisableDescription:
 	done
 
 
-VenonatLv15Description:
-	textfw "大きな木の下にすんでいて虫などを"
-	linefw "食べているらしい。夜は明かりのそばに"
-	linefw "やって来る。"
-	done
 
 
 
@@ -924,11 +683,6 @@ RainbowPowderDescription:
 	done
 
 
-VenomothLv22Description:
-	textfw "ハネをおおっているりんぷんは、"
-	linefw "色の違いによってさまざまな毒を"
-	linefw "持っているらしい。"
-	done
 
 
 ShiftDescription:
@@ -954,19 +708,9 @@ VenomPowderDescription:
 	linefw "にする。"
 	done
 
-VenomothLv28Description:
-	textfw "羽にリンプンがついていて、"
-	linefw "ヒラヒラとはばたくたびに"
-	linefw "猛毒の粉をばらまく。"
-	done
 
 
 
-BellsproutLv10Description:
-	textfw "小さい虫をとらえて食べる。"
-	linefw "足のねっこを使い、水分をほきゅうする"
-	linefw "こともあるらしい。"
-	done
 
 CallForFamilyBellsproutDescription:
 	textfw "自分の山札から「マダツボミ」を1枚"
@@ -976,11 +720,6 @@ CallForFamilyBellsproutDescription:
 	linefw "使えない)"
 	done
 
-BellsproutLv11Description:
-	textfw "人の顏のようなツボミから、"
-	linefw "伝説のマンドラゴラの1種ではないかと"
-	linefw "ささやかれている。"
-	done
 
 
 
@@ -1000,17 +739,7 @@ DissolveDescription:
 	done
 
 
-WeepinbellLv23Description:
-	textfw "まず毒の粉をはき、相手の動きを"
-	linefw "止めてしまってから、ようかいえきで"
-	linefw "とどめをさす。"
-	done
 
-WeepinbellLv28Description:
-	textfw "葉っぱの部分はカッターになって"
-	linefw "相手を切り裂く。"
-	linefw "口からはなんでもとかす液体をはく。"
-	done
 
 
 
@@ -1028,11 +757,6 @@ AcidDescription:
 	linefw "「にげる」ことができない。"
 	done
 
-VictreebelDescription:
-	textfw "蜜のような香りで、"
-	linefw "口の中に誘いこまれたら最期。"
-	linefw "溶解液で溶かされてしまう。"
-	done
 
 
 
@@ -1044,10 +768,6 @@ StickyHandsDescription:
 	done
 
 
-GrimerLv10Description:
-	textfw "汚水処理場で発生し、下水道を移動して"
-	linefw "町に出没することが、最近確認された。"
-	done
 
 
 
@@ -1058,11 +778,6 @@ MinimizeDescription:
 	linefw "(ダメージ以外の効果はそのまま)"
 	done
 
-GrimerLv17Description:
-	textfw "月からのエックス線をあびた"
-	linefw "ヘドロがベトベターに変化した。"
-	linefw "汚いモノが大好物。"
-	done
 
 
 
@@ -1075,10 +790,6 @@ ToxicGasDescription:
 	done
 
 
-MukDescription:
-	textfw "普段は地面にまざっていてわからない。"
-	linefw "体にさわると猛毒におかされる。"
-	done
 
 
 
@@ -1092,19 +803,10 @@ StickyGooDescription:
 	done
 
 
-DarkMukDescription:
-	textfw "突然現れ、ヘドロをまき散らす。"
-	linefw "ベトベトンが現れると町中がパニックに"
-	linefw "なる。"
-	done
 
 
 
 
-ExeggcuteDescription:
-	textfw "何かの卵のようだが、実は植物の種に"
-	linefw "近い生き物であることがわかった。"
-	done
 
 
 
@@ -1121,17 +823,8 @@ BigEggsplosionDescription:
 	done
 
 
-ExeggutorDescription:
-	textfw "歩く熱帶雨林と呼ばれる。"
-	linefw "実の1つ1つに顏があって"
-	linefw "それぞれ意志を持っている。"
-	done
 
 
-KoffingLv12Description:
-	textfw "第一発見場所は兵器工場であったが、"
-	linefw "近年、生息地が広まってきているらしい"
-	done
 
 
 FoulGasDescription:
@@ -1140,18 +833,8 @@ FoulGasDescription:
 	linefw "「うら」なら「こんらん」状態にする。"
 	done
 
-KoffingLv13Description:
-	textfw "うすいバルーン状の体に"
-	linefw "猛毒のガスがつまっている。"
-	linefw "ちかくに来ると臭い。"
-	done
 
 
-KoffingLv14Description:
-	textfw "暑いところでは、体の中のガスが"
-	linefw "ふくらんで破裂する危険もあるので"
-	linefw "注意だ。"
-	done
 
 
 
@@ -1178,11 +861,6 @@ GasExplosionDescription:
 	linefw "対戦ポケモンを「どく」状態にする。"
 	done
 
-WeezingLv26Description:
-	textfw "2つの毒ガスの成分が長い時間"
-	linefw "ふきだまる場所で、双子のドガースが"
-	linefw "でるらしい。"
-	done
 
 
 
@@ -1193,11 +871,6 @@ Selfdestruct60DamageDescription:
 	linefw "10ダメージ。"
 	done
 
-WeezingLv27Description:
-	textfw "ごくまれに突然変異で"
-	linefw "双子の小さいドガースが連結したまま"
-	linefw "出ることがある。"
-	done
 
 
 
@@ -1217,25 +890,12 @@ StunGasDescription:
 	linefw "「うら」なら「マヒ」状態にする。"
 	done
 
-DarkWeezingDescription:
-	textfw "産業廃棄物の放置場所で増殖している"
-	linefw "ところを目擊された。"
-	done
 
 
 
 
-TangelaLv8Description:
-	textfw "ブルーのツル植物がからみあい、"
-	linefw "正体は見えない。"
-	linefw "近づくものにからみついてくる。"
-	done
 
 
-TangelaLv12Description:
-	textfw "全身が海草のようなツルに覆われていて"
-	linefw "歩くたびにゆらゆら揺れる。"
-	done
 
 
 
@@ -1246,11 +906,6 @@ SlashingStrikeDescription:
 	done
 
 
-ScytherLv23Description:
-	textfw "忍者のようなすばやさ。"
-	linefw "あまりに速く動いた時は何匹もいる様に"
-	linefw "見える。"
-	done
 
 
 SwordsDanceDescription:
@@ -1258,11 +913,6 @@ SwordsDanceDescription:
 	linefw "「きりさく」のダメージは2倍になる。"
 	done
 
-ScytherLv25Description:
-	textfw "鋭い鎌で獲物を切り裂き、"
-	linefw "息の根をとめる。"
-	linefw "ごくまれに羽を使って飛ぶ。"
-	done
 
 
 
@@ -1272,19 +922,9 @@ IfHeadsDo10DamageDescription:
 	done
 
 
-PinsirLv15Description:
-	textfw "ツノではさんでもちぎれない場合は"
-	linefw "はさんだまま振り回し、投げ飛ばす戦法"
-	linefw "を使う。"
-	done
 
 
 
-PinsirLv24Description:
-	textfw "2本の長い角はパワフル。"
-	linefw "1度はさまれてしまったらちぎれるまで"
-	linefw "離さない。"
-	done
 
 
 
@@ -1299,10 +939,6 @@ GatherFireDescription:
 
 
 
-CharmanderLv9Description:
-	textfw "かわいいので、つい抱きしめようとして"
-	linefw "やけどをしてしまう人が多いらしい。"
-	done
 
 
 DiscardOneFireEnergyDescription:
@@ -1312,11 +948,6 @@ DiscardOneFireEnergyDescription:
 	linefw "なくなる。"
 	done
 
-CharmanderLv10Description:
-	textfw "生まれたときから"
-	linefw "尻尾に炎がともっている。"
-	linefw "炎が消えたとき、その命はつきてしまう"
-	done
 
 
 	ds $1b

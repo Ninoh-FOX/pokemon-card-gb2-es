@@ -7,11 +7,6 @@ LeekSlapDescription:
 
 
 
-FarfetchdLv20Description:
-	textfw "自分の巣を作るための"
-	linefw "植物のクキを一本"
-	linefw "いつも持って歩いている。"
-	done
 
 LeekSlapAltDescription:
 	textfw "このワザは、このカードが場に出てから"
@@ -21,11 +16,6 @@ LeekSlapAltDescription:
 	linefw "(その場合もワザは使ったことになる)"
 	done
 
-FarfetchdAltDescription:
-	textfw "もっているクキは大切な武器であり、"
-	linefw "刀を振るようにいろんなものを切ること"
-	linefw "ができる。"
-	done
 
 
 GrowlAltDescription2:
@@ -35,24 +25,11 @@ GrowlAltDescription2:
 	done
 
 
-DoduoLv8Description:
-	textfw "飛ぶのは苦手だが走るのは速い。"
-	linefw "巨大な足跡を残して大地を駆け抜ける。"
-	done
-
-DoduoLv10Description:
-	textfw "突然変異で見つかった"
-	linefw "ふたつの頭を持つポケモン。"
-	linefw "時速100キロで走る。"
-	done
 
 
 
 
-DodrioLv25Description:
-	textfw "3つの頭で高度な作戦をねる。寝る時も"
-	linefw "どれか、1つは起きているという。"
-	done
+
 
 
 RetreatAidDescription:
@@ -62,61 +39,27 @@ RetreatAidDescription:
 	linefw "1個ぶん少なくなる。"
 	done
 
-DodrioLv28Description:
-	textfw "滅多に見つからない珍種。"
-	linefw "3つの頭は「喜び」「悲しみ」"
-	linefw "「怒り」の感情を表わす。"
-	done
 
 
 
 
-LickitungLv20Description:
-	textfw "ベロがカメレオンみたいにぐんぐん"
-	linefw "伸びてゆく。なめられるとなぜか"
-	linefw "ピリピリしびれてくる。"
-	done
-
-
-LickitungLv26Description:
-	textfw "舌が身長の2倍もある。"
-	linefw "エサをとったり、攻擊をしたりと、"
-	linefw "まるで手のように動かせる。"
-	done
 
 
 
-ChanseyLv40Description:
-	textfw "生息数がとても少ない。捕まえた人には"
-	linefw "幸せをもたらすといわれている。"
-	done
+
+
 
 
 Do80DamageToSelfDescription:
 	textfw "[自分]にも80ダメージ。"
 	done
 
-ChanseyLv55Description:
-	textfw "1日にいくつかタマゴを産む。"
-	linefw "そのタマゴは栄養満点で"
-	linefw "ものすごくおいしいらしい。"
-	done
 
 
 
 
-KangaskhanLv36Description:
-	textfw "子どもは母親のおなかにある袋から"
-	linefw "ほとんど出てこない。約3年で親ばなれ"
-	linefw "する。"
-	done
 
 
-KangaskhanLv38Description:
-	textfw "子どもは、母親のおなかにある袋から"
-	linefw "ほとんど出てこない。約3年で親ばなれ"
-	linefw "する。"
-	done
 
 
 FetchDescription:
@@ -125,11 +68,6 @@ FetchDescription:
 	done
 
 
-KangaskhanLv40Description:
-	textfw "メスはおなかの袋に"
-	linefw "子どもをいれて育てる。"
-	linefw "連続パンチ攻擊が得意。"
-	done
 
 
 
@@ -141,11 +79,6 @@ RampageDescription:
 	done
 
 
-TaurosLv32Description:
-	textfw "体当たりしてくるとき"
-	linefw "2本の尻尾で自分の体を"
-	linefw "ピシピシとたたく。"
-	done
 
 
 KickingAndStampingDescription:
@@ -157,11 +90,6 @@ KickingAndStampingDescription:
 	linefw "おこらない)"
 	done
 
-TaurosLv35Description:
-	textfw "えものにねらいをつけると、しっぽで"
-	linefw "体をたたきながらまっすぐつっこんで"
-	linefw "くる。"
-	done
 
 
 
@@ -181,17 +109,8 @@ MorphDescriptionCont:
 	done
 
 
-DittoDescription:
-	textfw "細胞組織を一瞬でコピーして、"
-	linefw "相手そっくりに変身する能力がある。"
-	done
 
 
-EeveeLv5Description:
-	textfw "不規則な遺伝子を持つ。石からでる"
-	linefw "放射線によって、身体が突然変異を"
-	linefw "おこす。"
-	done
 
 SandAttackDescription:
 	textfw "次の相手の番、このワザを受けた"
@@ -200,15 +119,7 @@ SandAttackDescription:
 	linefw "する。"
 	done
 
-EeveeLv9Description:
-	textfw "捕獲例が非常に少なく、分類が難しい、"
-	linefw "特殊なポケモンだ。"
-	done
 
-EeveeLv12Description:
-	textfw "3種類のポケモンに進化する"
-	linefw "可能性をもつめずらしいポケモンだ。"
-	done
 
 
 
@@ -230,11 +141,6 @@ Conversion2Description:
 	done
 
 
-PorygonLv12Description:
-	textfw "最高の科学力をつかい、"
-	linefw "ついに人工のポケモンをつくることに"
-	linefw "成功した。"
-	done
 
 
 Porygon3DAttack10DamageDescription:
@@ -242,11 +148,6 @@ Porygon3DAttack10DamageDescription:
 	linefw "×10のダメージ。"
 	done
 
-PorygonSharedDescription:
-	textfw "身体がプログラムでできている。"
-	linefw "電子空間を自由自在に移動できる能力を"
-	linefw "持つ。"
-	done
 
 Conversion1AltDescription:
 	textfw "[相手]に「弱点」があれば、それを"
@@ -256,10 +157,6 @@ Conversion1AltDescription:
 	linefw "このワザの効果は消える)"
 	done
 
-PorygonLv20Description:
-	textfw "ポリゴンを手に入れるため、日夜"
-	linefw "スロットに向かう大人が急増している。"
-	done
 
 
 
@@ -289,11 +186,6 @@ ThickSkinnedDescription:
 	done
 
 
-SnorlaxLv20Description:
-	textfw "1日に食べ物を400キロ"
-	linefw "食べないと気がすまない。"
-	linefw "食べおわると眠ってしまう。"
-	done
 
 
 GuardDescription:
@@ -312,10 +204,6 @@ RollOverDescription:
 	linefw "状態にする。"
 	done
 
-SnorlaxLv35Description:
-	textfw "いねむりが大好きで、道の真ん中で"
-	linefw "眠り込んでしまうことがある。"
-	done
 
 
 
@@ -333,30 +221,12 @@ RolloutDescription:
 	linefw "ダメージを追加してもよい。"
 	done
 
-HungrySnorlaxDescription:
-	textfw "ぐうだらで食べて寝るだけ。だから"
-	linefw "どんどん太っていき、ますます怠けて"
-	linefw "しまうらしい。"
-	done
-
-
-DratiniLv10Description:
-	textfw "子どもでも身長は2メートル以上。"
-	linefw "脱皮をくりかえして大きくなる。"
-	done
-
-DratiniLv12Description:
-	textfw "ミニリュウの捕獲が、「伝説のポケモン"
-	linefw "」探しのきっかけとなった。"
-	done
 
 
 
-DragonairDescription:
-	textfw "海や湖などに住むという。"
-	linefw "羽を持たないが、"
-	linefw "たまに空を飛ぶ姿が目擊される。"
-	done
+
+
+
 
 
 
@@ -371,11 +241,6 @@ EvolutionaryLightDescription:
 	done
 
 
-DarkDragonairDescription:
-	textfw "自由に雨や雪を降らせたり、"
-	linefw "伝説のポケモンらしい不思議な力を"
-	linefw "使うことができるという。"
-	done
 
 
 
@@ -386,10 +251,6 @@ HealingWindDescription:
 	linefw "を、それぞれ2個ずつとりのぞいてよい"
 	done
 
-DragoniteLv41Description:
-	textfw "姿を見た人は少ないが実在する海の化身"
-	linefw "知能も人間に匹敵するらしい。"
-	done
 
 
 SpecialDeliveryDescription:
@@ -402,10 +263,6 @@ SpecialDeliveryDescription:
 	done
 
 
-DragoniteSharedDescription:
-	textfw "大きな体格で空を飛ぶ。"
-	linefw "地球を約16時間で1周してしまう。"
-	done
 
 
 StepInDescription:
@@ -431,11 +288,6 @@ SummonMinionsDescription:
 	done
 
 
-DarkDragoniteDescription:
-	textfw "「破壊の神」の化身。200kgを"
-	linefw "越える重さだが、2つの翼で自由自在に"
-	linefw "空を飛ぶ。"
-	done
 
 
 SnivelAltDescription:
@@ -453,11 +305,6 @@ MetronomeCoinTossDescription:
 	done
 
 
-TogepiDescription:
-	textfw "赤んぼうなので、もしものときは、"
-	linefw "頭の先から毒を出して、敵を追い"
-	linefw "はらおうとがんばる。"
-	done
 
 
 
@@ -467,10 +314,6 @@ AeroblastDescription:
 	done
 
 
-LugiaDescription:
-	textfw "強すぎる能力を持つため、深い海の底で"
-	linefw "静かに時を過ごすと伝えられる。"
-	done
 
 
 SuperPotionDescription:
