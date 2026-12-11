@@ -761,10 +761,10 @@ TextBoxFrameColorSettingMenuBoxParams:
 	menubox_params FALSE, 18, 1, \
 		SYM_CURSOR_R, SYM_SPACE, SYM_CURSOR_R, SYM_CURSOR_R, \
 		NONE, PAD_B | PAD_UP | PAD_DOWN, TRUE, 0, SaveAndApplyNewTextBoxFrameColor, NULL
-	textitem  1, 0, ConfigFrameColorRedText
-	textitem  6, 0, ConfigFrameColorBlueText
-	textitem 11, 0, ConfigFrameColorGreenText
-	textitem 16, 0, ConfigFrameColorBlackText
+	textitem  1, 0, ConfigFrameColorRedText   ; es: positions were 1, 6, 11, 16
+	textitem  5, 0, ConfigFrameColorBlueText
+	textitem  9, 0, ConfigFrameColorGreenText
+	textitem 14, 0, ConfigFrameColorBlackText
 	textitems_end
 
 ConfigExitMenuBoxParams:

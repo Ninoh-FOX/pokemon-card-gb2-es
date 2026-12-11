@@ -3300,7 +3300,7 @@ _PCMenu:
 	push bc
 	push de
 	push hl
-	lb de, 10, 0
+	lb de, 9, 0 ; es: was 10 (box widened for "Álbum de cartas")
 	ld b, BANK(.menu_params)
 	ld hl, .menu_params
 	call LoadMenuBoxParams
@@ -3314,7 +3314,7 @@ _PCMenu:
 	ret
 
 .menu_params
-	menubox_params TRUE, 10, 12, \
+	menubox_params TRUE, 11, 12, \
 		SYM_CURSOR_R, SYM_SPACE, SYM_CURSOR_R, SYM_CURSOR_R, \
 		PAD_A, PAD_B, FALSE, 1, NULL, NULL
 	textitem 2,  2, PCMenuCardAlbumText
@@ -5624,7 +5624,7 @@ HandlePopupMenu:
 	textitems_end
 
 .Sam
-	menubox_params TRUE, 10, 10, \
+	menubox_params TRUE, 12, 10, \
 		SYM_CURSOR_R, SYM_SPACE, SYM_CURSOR_R, SYM_CURSOR_R, \
 		PAD_A, PAD_B, FALSE, 1, NULL, NULL
 	textitem 2, 2, MasonLabPracticeDuelText
