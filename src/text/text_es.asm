@@ -30,7 +30,7 @@ RetreatText:
 	done
 
 WeaknessText:
-	text "Debil."
+	text "Débil."
 	done
 
 ResistanceText:
@@ -8097,31 +8097,31 @@ ReceivedAnotherBoosterPackText:
 	done
 
 BoosterPack1Text:
-	text "Exp 1"
+	text "Exp. 1"
 	done
 
 BoosterPack2Text:
-	text "Exp 2"
+	text "Exp. 2"
 	done
 
 BoosterPack3Text:
-	text "Exp 3"
+	text "Exp. 3"
 	done
 
 BoosterPack4Text:
-	text "Exp 4"
+	text "Exp. 4"
 	done
 
 BoosterPack5Text:
-	text "Exp 5"
+	text "Exp. 5"
 	done
 
 BoosterPack6Text:
-	text "Exp 6"
+	text "Exp. 6"
 	done
 
 BoosterPack7Text:
-	text "Exp 7"
+	text "Exp. 7"
 	done
 
 GetPackText:
