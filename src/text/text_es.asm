@@ -1,6 +1,1493 @@
 ; generado por herramientas/textos.py insertar: no editar a mano
 
 SECTION "Text ES 1", ROMX, BANK[$81]
+HandText:
+	text "Mano"
+	done
+
+CheckText:
+	text "Examinar"
+	done
+
+AttackText:
+	text "Atacar"
+	done
+
+PokemonPowerHiraganaText:
+	text "Poder"
+	done
+
+DoneText:
+	text "Fin"
+	done
+
+TypeText:
+	text "Tipo"
+	done
+
+RetreatText:
+	text "Retirada"
+	done
+
+WeaknessText:
+	text "Debil."
+	done
+
+ResistanceText:
+	text "Resist."
+	done
+
+PokemonPowerKanjiText:
+	text "Poké-Power"
+	done
+
+PokemonTCGText:
+	text "Cartas Pokémon"
+	done
+
+LengthText:
+	text "Alt."
+	done
+
+WeightText:
+	text "Peso"
+	done
+
+PokemonText:
+	text " "
+	done
+
+LengthUnitMetresText:
+	text "m"
+	done
+
+WeightUnitKilogramsText:
+	text "kg"
+	done
+
+AllCardsOwnedText:
+	text ": todas sus cartas"
+	done
+
+TotalCardsCountText:
+	text "Total de cartas                     "
+	done
+
+TotalUniqueCardsCountText:
+	text "Tipos de carta                      "
+	done
+
+GrassPokemonText:
+	text "Pokémon Planta"
+	done
+
+FirePokemonText:
+	text "Pokémon Fuego"
+	done
+
+WaterPokemonText:
+	text "Pokémon Agua"
+	done
+
+LightningPokemonText:
+	text "Pokémon Rayo"
+	done
+
+FightingPokemonText:
+	text "Pokémon Lucha"
+	done
+
+PsychicPokemonText:
+	text "Pokémon Psíquico"
+	done
+
+ColorlessPokemonText:
+	text "Pokémon Incoloro"
+	done
+
+TrainerCardText:
+	text "Carta de Entrenador"
+	done
+
+EnergyCardText:
+	text "Carta de Energía"
+	done
+
+DeckPrinterText:
+	text "Mazo"
+	done
+
+AttackByText:
+	text ": ataque"
+	done
+
+NoBenchedPokemonText:
+	text "No hay Pokémon en la Banca."
+	done
+
+UnableDueToSleepText:
+	text "No puede: está Dormido."
+	done
+
+UnableDueToParalysisText:
+	text "No puede: está Paralizado."
+	done
+
+ReceivedXDamageDueToPoisonText:
+	text "<RAMTEXT> está Envenenado:"
+	line "recibe <RAMNUM> de daño."
+	done
+
+ReceivedXDamageDueToToxicText:
+	text "<RAMTEXT> está Gravemente"
+	line "Envenenado: recibe <RAMNUM> de daño."
+	done
+
+IsStillAsleepText:
+	text "<RAMTEXT>"
+	line "sigue Dormido."
+	done
+
+IsCuredOfSleepText:
+	text "<RAMTEXT>"
+	line "se ha despertado."
+	done
+
+IsCuredOfParalysisText:
+	text "<RAMTEXT>"
+	line "ya no está Paralizado."
+	done
+
+BetweenTurnsText:
+	text "Revisión Pokémon."
+	done
+
+UnableToUseItText:
+	text "No se puede usar ahora."
+	done
+
+NoEnergyCardsText:
+	text "No hay cartas de Energía."
+	done
+
+IsThisOKText:
+	text "¿Te parece bien?"
+	done
+
+YesOrNoText:
+	text "Sí      No"
+	done
+
+DiscardActionName:
+	text "Descartar"
+	done
+
+IncompleteText:
+	text "Inacabado"
+	done
+
+DamageText:
+	text "Daño"
+	done
+
+UsedText:
+	text "Se usa"
+	line "<RAMTEXT>."
+	done
+
+ReceivedDamageText:
+	text "Ha recibido daño."
+	done
+
+PokemonsAttackText:
+	text "¡<RAMTEXT> usa"
+	line "<RAMTEXT>!"
+	done
+
+ResistanceLessDamageText:
+	text "Por su Resistencia, <RAMTEXT>"
+	line "recibe <RAMNUM> de daño."
+	done
+
+WeaknessMoreDamageText:
+	text "Por su Debilidad, <RAMTEXT>"
+	line "recibe <RAMNUM> de daño."
+	done
+
+WeaknessResistanceMixedDamageText:
+	text "Por su Debilidad u otros, <RAMTEXT>"
+	line "recibe <RAMNUM> de daño."
+	done
+
+ResistanceNoDamageText:
+	text "¡Por su Resistencia, <RAMTEXT>"
+	line "no recibe daño!"
+	done
+
+AttackDamageText:
+	text "<RAMTEXT> recibe"
+	line "<RAMNUM> de daño."
+	done
+
+NoDamageText:
+	text "¡<RAMTEXT>"
+	line "no recibe daño!"
+	done
+
+NoSelectableAttacksText:
+	text "No hay ataques que elegir."
+	done
+
+UnableToRetreatText:
+	text "No puede retirarse."
+	done
+
+Only1EnergyCardPerTurnText:
+	text "En tu turno solo puedes"
+	line "jugar 1 carta de Energía."
+	done
+
+UseThisPokemonPowerPromptText:
+	text "¿Usar este Poké-Power?"
+	done
+
+PokemonPowerSelectNotRequiredText:
+	text "Este Poké-Power no hace"
+	line "falta elegirlo."
+	done
+
+DiscardActionDescription:
+	text "En tu turno puedes descartar"
+	line "esta carta. No cuenta como"
+	line "Fuera de Combate."
+	line "(Descartar no es un"
+	line "Poké-Power.)"
+	done
+
+WillDrawXPrizesText:
+	text "<RAMNAME> robará"
+	line "<RAMNUM> cartas de Premio."
+	done
+
+DrewXPrizesText:
+	text "<RAMNAME> ha robado"
+	line "<RAMNUM> cartas de Premio."
+	done
+
+DuelistPlacedACardInArenaText:
+	text "<RAMNAME> pone en el Puesto"
+	line "Activo a <RAMTEXT>."
+	done
+
+UnableToSelectText:
+	text "No se puede elegir."
+	done
+
+ColorListText:
+	text "Planta"
+	line "Fuego"
+	line "Agua"
+	line "Rayo"
+	line "Lucha"
+	line "Psíquico"
+	done
+
+GrassSymbolText:
+	text "<GRASS>"
+	done
+
+FireSymbolText:
+	text "<FIRE>"
+	done
+
+WaterSymbolText:
+	text "<WATER>"
+	done
+
+LightningSymbolText:
+	text "<LIGHTNING>"
+	done
+
+FightingSymbolText:
+	text "<FIGHTING>"
+	done
+
+PsychicSymbolText:
+	text "<PSYCHIC>"
+	done
+
+BenchText:
+	text "Banca"
+	done
+
+KnockOutText:
+	text "Fuera de Combate        "
+	done
+
+DamageToSelfDueToConfusionText:
+	text "¡Se ataca a sí mismo sin querer!"
+	done
+
+ChooseEnergyCardToRemoveText:
+	text "Elige la carta de Energía"
+	line "que quitarás."
+	done
+
+ChooseEnergyCardToDiscardText:
+	text "Elige la carta de Energía"
+	line "que descartarás."
+	done
+
+ChooseNextActivePokemonText:
+	text "El Pokémon Activo está K.O."
+	line "Elige el Pokémon que sacarás."
+	done
+
+PressStartWhenReadyText:
+	text "Cuando todo esté listo, que uno"
+	line "de los dos pulse START."
+	done
+
+YouPlayFirstText:
+	text "Empiezas tú."
+	done
+
+YouPlaySecondText:
+	text "Juegas en segundo lugar."
+	done
+
+TransmissionErrorTryAgainText:
+	text "Error de comunicación."
+	line "Vuelve a empezar."
+	done
+
+ChooseCardToCheckText:
+	text "Elige la carta"
+	line "que examinarás."
+	done
+
+TransmittingDataText:
+	text "Comunicando..."
+	done
+
+OpponentsTurnWaitingMenuHandCheckText:
+	text "Esperando..."
+	line "    Mano        Examinar"
+	done
+
+SelectingBenchPokemonSubmenuHandCheckBackText:
+	text "Eligiendo Pokémon de la Banca"
+	line "    Mano        Examinar    Volver"
+	done
+
+RetreatedToTheBenchText:
+	text "<RAMTEXT> se ha"
+	line "retirado a la Banca."
+	done
+
+RetreatWasUnsuccessfulText:
+	text "<RAMTEXT> no ha"
+	line "podido retirarse."
+	done
+
+UsePokemonPowerText:
+	text "<RAMTEXT> usa el"
+	line "Poké-Power <RAMTEXT>."
+	done
+
+FinishedTurnWithoutAttackingText:
+	text "Ha terminado el turno"
+	line "sin atacar."
+	done
+
+DuelistsTurnText:
+	text "Turno de <RAMNAME>."
+	done
+
+AttachedEnergyToPokemonText:
+	text "Has unido <RAMTEXT>"
+	line "a <RAMTEXT>."
+	done
+
+PokemonEvolvedIntoPokemonText:
+	text "¡<RAMTEXT> ha evolucionado"
+	line "a <RAMTEXT>!"
+	done
+
+PlacedOnBenchText:
+	text "Has puesto a <RAMTEXT>"
+	line "en la Banca."
+	done
+
+PlacedInArenaText:
+	text "Has puesto a <RAMTEXT>"
+	line "en el Puesto Activo."
+	done
+
+ShufflesTheDeckText:
+	text "Se baraja el mazo de <RAMNAME>."
+	done
+
+PracticeDuelNoShufflesText:
+	text "Es una práctica: no se baraja."
+	done
+
+EachPlayerShuffleOpponentsDeckText:
+	text "Se barajan los dos mazos."
+	done
+
+EachPlayerDraw7CardsText:
+	text "Cada jugador roba 7 cartas."
+	done
+
+Drew7CardsText:
+	text "<RAMNAME> roba"
+	line "7 cartas."
+	done
+
+DeckPileCardCountText:
+	text "Mazo de <RAMNAME>: <RAMNUM> cartas."
+	done
+
+ChooseBasicPokemonToPlaceInArenaText:
+	text "Elige el Pokémon Básico que"
+	line "sacarás al Puesto Activo."
+	done
+
+NoBasicPokemonInHandText:
+	text "<RAMNAME> no tenía Pokémon"
+	line "Básicos en la mano."
+	done
+
+NeitherPlayerHasBasicPokemonText:
+	text "Ningún jugador tenía Pokémon"
+	line "Básicos en la mano."
+	done
+
+ReturnCardsToDeckAndDrawAgainText:
+	text "Se devuelven las cartas al"
+	line "mazo y se vuelve a robar."
+	done
+
+ChooseUpToXBasicPokemonToPlaceOnBenchText:
+	text "Puedes elegir hasta <RAMNUM> Pokémon"
+	line "Básicos para la Banca."
+	done
+
+ChooseActivePokemonText:
+	text "Elige el Pokémon"
+	line "del Puesto Activo."
+	done
+
+ChooseBenchedPokemonText:
+	text "Elige el Pokémon"
+	line "de la Banca."
+	done
+
+YouDrewText:
+	text "Has robado <RAMTEXT>."
+	done
+
+YouCannotSelectThisCardText:
+	text "No puedes elegir esta carta."
+	done
+
+PlacingThePrizesText:
+	text "Se ponen las cartas de Premio."
+	done
+
+EachPlayerPlacePrizesText:
+	text "Cada jugador pone <RAMNUM>"
+	line "cartas de Premio."
+	done
+
+IfHeadsDuelistPlaysFirstText:
+	text "Si sale cara,"
+	line "empieza <RAMTEXT>."
+	done
+
+CoinTossToDecideWhoPlaysFirstText:
+	text "Se lanza una moneda para"
+	line "decidir quién empieza."
+	done
+
+DecisionText:
+	text "Se decide el resultado."
+	done
+
+DuelWasADrawText:
+	text "Empate en el duelo con <RAMNAME>."
+	done
+
+WonDuelText:
+	text "¡Has ganado a <RAMNAME>!"
+	done
+
+LostDuelText:
+	text "Has perdido el duelo"
+	line "con <RAMNAME>..."
+	done
+
+StartSuddenDeathMatchText:
+	text "¡Empieza la Muerte Súbita!"
+	line "Duelo con 1 carta de Premio."
+	done
+
+PrizesLeftActivePokemonCardsInDeckText:
+	text "Premios"
+	line "Activo"
+	line "Mazo"
+	done
+
+NoneText:
+	text "No"
+	done
+
+YesText:
+	text "Sí"
+	done
+
+CardsUnitText:
+	text " "
+	done
+
+DrewFromPrizesText:
+	text "<RAMNAME> roba de sus Premios"
+	line "<RAMTEXT>."
+	done
+
+TookAllThePrizesText:
+	text "¡<RAMNAME> se ha llevado todas"
+	line "sus cartas de Premio!"
+	done
+
+NoPokemonInPlayAreaText:
+	text "<RAMNAME> se ha quedado"
+	line "sin Pokémon en juego."
+	done
+
+WasKnockedOutText:
+	text "<RAMTEXT> está Fuera de Combate."
+	done
+
+HavePokemonPowerText:
+	text "<RAMTEXT>"
+	line "tiene un Poké-Power."
+	done
+
+HavePokemonPowerButUnableDueToToxicGasText:
+	text "Pero, por el efecto de Gas Químico,"
+	line "no puede usar Poké-Power."
+	done
+
+HavePokemonPowerButUnableDueToGoopGasAttackText:
+	text "Pero, por ¡Esparce Gas Viscoso!,"
+	line "no puede usar Poké-Power."
+	done
+
+HavePokemonPowerButUnableDueToStareText:
+	text "Pero, por Mirada Paralizante,"
+	line "no puede usar Poké-Power."
+	done
+
+MenuUseCheckText:
+	text " Usar"
+	line " Examinar"
+	done
+
+MenuPutOutCheckText:
+	text " Jugar"
+	line " Examinar"
+	done
+
+MenuSelectCheckText:
+	text " Elegir"
+	line " Examinar"
+	done
+
+UnusedText008c:
+	text "B<RAMNUM>S<RAMNUM>"
+	done
+
+DuelistIsThinkingText:
+	text "<RAMNAME> está pensando"
+	done
+
+ClearOpponentNameText:
+	text "          "
+	done
+
+DebugComputerOpponentSelectionText:
+	text "Elegir rival CPU"
+	done
+
+NumberOfPrizesText:
+	text "Nº de Premios"
+	done
+
+DebugRandom1Text:
+	text "Aleatorio 1"
+	done
+
+DebugRandom2Text:
+	text "Aleatorio 2"
+	done
+
+DebugRandom3Text:
+	text "Aleatorio 3"
+	done
+
+DebugRandom4Text:
+	text "Aleatorio 4"
+	done
+
+DebugTrainingComputerOpponentText:
+	text "CPU didáct."
+	done
+
+Player1Text:
+	text "Jugador 1"
+	done
+
+Player2Text:
+	text "Player2"
+	done
+
+DebugDirectionLeftToRightText:
+	text "Izq. a der."
+	done
+
+DebugDirectionRightToLeftText:
+	text "Der. a izq."
+	done
+
+DebugChangeExecuteEndText:
+	text "START:Cambiar"
+	line "    A:Ejecutar"
+	line "    B:Salir"
+	done
+
+DebugDuelMenu1Text:
+	text "Otros"
+	line "Veneno"
+	line "Sueño"
+	line "Parálisis"
+	line "Confusión"
+	line "Tóxico"
+	line "Borrar"
+	line "Humo"
+	line "Mano rival"
+	line "Mano a descartes"
+	line "Elegir mazo"
+	line "Elegir descartes"
+	line "Mano a mazo"
+	line "Robar Premio"
+	line "Cambiar jugador"
+	line "Barajar mazo"
+	line "Banca a descartes"
+	line "Cambiar carta"
+	done
+
+DebugDuelMenu2Text:
+	text "Ganar partida"
+	line "Perder partida"
+	line "Empatar partida"
+	line "Entorno limitado"
+	line "Modo pausa"
+	line "Cambiar duelo CPU"
+	line "Jugador 2 = CPU"
+	line "Lanzar moneda x20"
+	line "Guardar estado"
+	line "Cargar archivo"
+	done
+
+DebugSaveFileText:
+	text "Guardar archivo"
+	done
+
+DebugLoadFileLastSavedFileText:
+	text "Cargar archivo"
+	line " 0 Último guardado"
+	done
+
+DebugPauseModeOnText:
+	text "Modo pausa activado."
+	line "SELECT pausa el juego."
+	done
+
+DebugPauseModeOffText:
+	text "Modo pausa desactivado."
+	done
+
+DebugComputerModeOffText:
+	text "Modo CPU"
+	line "desactivado."
+	done
+
+DebugComputerModeOnText:
+	text "Modo CPU"
+	line "activado."
+	done
+
+DebugCardCategoryListText:
+	text "Pokémon <GRASS>"
+	line "Pokémon <FIRE>"
+	line "Pokémon <WATER>"
+	line "Pokémon <LIGHTNING>"
+	line "Pokémon <FIGHTING>"
+	line "Pokémon <PSYCHIC>"
+	line "Pokémon <COLORLESS>"
+	line "Entrenador"
+	line "Energía"
+	done
+
+DebugBoosterPackListText:
+	text "Primeros Pokémon"
+	line "Poder Legendario"
+	line "Isla de los Fósiles"
+	line "Superbatalla"
+	line "Pokémon Voladores"
+	line "Somos el Team Rocket"
+	line "Ambición Team Rocket"
+	line "Especial"
+	line "Energía"
+	line "Sobre Regalo 1"
+	line "Sobre Regalo 2"
+	line "Sobre Regalo 3"
+	line "Sobre Regalo 4"
+	line "Sobre DDI"
+	done
+
+DebugSpecialDuelRuleListText:
+	text "Borrar"
+	line "Planta sin estados"
+	line "Rayo: ataque +10"
+	line "Fuego sin Debil. Agua"
+	line "Banca de 3"
+	line "Agua: retirada -1"
+	line "Lucha ignora Resist."
+	line "Resistencia -30 a -10"
+	line "Energía Básica a mano"
+	line "Retirada +1"
+	line "Descartes inservibles"
+	done
+
+DebugCardListText:
+	text "Lista de cartas"
+	done
+
+DebugTestCoinFlipText:
+	text "Probar lanzar moneda."
+	done
+
+DebugEndWithoutPrizesText:
+	text "¿Terminar sin Premios?"
+	done
+
+ResetBackUpRamPromptText:
+	text "¿Reiniciar la RAM de guardado?"
+	done
+
+DebugIncidentAbortPleaseSubmitRomText:
+	text "!!!! ABORT !!!!"
+	line "Ha ocurrido un error grave."
+	line "Se detiene el programa."
+	line "Entrega el cartucho, por favor."
+	done
+
+NoCardsInHandText:
+	text "No tienes cartas en la mano."
+	done
+
+TheDiscardPileHasNoCardsText:
+	text "No hay cartas en los descartes."
+	done
+
+DuelistDiscardPileText:
+	text "Descartes: <RAMNAME>"
+	done
+
+DuelistHandText:
+	text "Mano: <RAMNAME>"
+	done
+
+DuelistPlayAreaText:
+	text "En juego: <RAMNAME>"
+	done
+
+DuelistDeckText:
+	text "Mazo: <RAMNAME>"
+	done
+
+DuelistPrizeCardsText:
+	text "Premios: <RAMNAME>"
+	done
+
+PleaseSelectHandText:
+	text "Elige una carta"
+	line "de la mano."
+	done
+
+EnergyCardsAttachedToPokemonText:
+	text "Cartas de Energía unidas"
+	line "al Pokémon"
+	done
+
+PleaseSelectCardText:
+	text "Elige una"
+	line "carta."
+	done
+
+NoPokemonWithDamageCountersText:
+	text "No hay Pokémon con contadores"
+	line "de daño."
+	done
+
+NoDamageCountersText:
+	text "No tiene contadores de daño."
+	done
+
+NoEnergyAttachedToPokemonInOppPlayAreaText:
+	text "Los Pokémon rivales en juego"
+	line "no tienen Energía unida."
+	done
+
+NoEnergyCardsInDiscardPileText:
+	text "No hay cartas de Energía"
+	line "en los descartes."
+	done
+
+NoBasicEnergyCardsInDiscardPileText:
+	text "No hay cartas de Energía Básica"
+	line "en los descartes."
+	done
+
+NoCardsLeftInTheDeckText:
+	text "No quedan cartas en el mazo."
+	done
+
+NoSpaceOnTheBenchText:
+	text "No hay sitio en la Banca."
+	done
+
+NoPokemonCapableOfEvolvingText:
+	text "Ningún Pokémon puede evolucionar."
+	done
+
+CantEvolvePokemonInSameTurnItsPlacedText:
+	text "No puede evolucionar el turno"
+	line "en que se juega."
+	done
+
+NotAffectedByStatusText:
+	text "No está Envenenado, Dormido,"
+	line "Paralizado ni Confundido."
+	done
+
+NotEnoughCardsInHandText:
+	text "No tienes cartas suficientes."
+	done
+
+EffectNoBenchedPokemonText:
+	text "No hay Pokémon en la Banca."
+	done
+
+NoBasicPokemonInDiscardPileText:
+	text "No hay Pokémon Básicos"
+	line "en los descartes."
+	done
+
+NoPokemonInDiscardPileText:
+	text "No hay Pokémon"
+	line "en los descartes."
+	done
+
+ConditionsForEvolvingToStage2NotFulfilledText:
+	text "No se cumplen las condiciones"
+	line "para evolucionar a Fase 2."
+	done
+
+NoExchangeableCardsInHandText:
+	text "No hay cartas que cambiar."
+	done
+
+NoCardsInDiscardPileText:
+	text "No hay cartas en los descartes."
+	done
+
+NoEvolvedPokemonText:
+	text "No hay Pokémon evolucionados."
+	done
+
+NoEnergyCardsAttachedToPokemonInYourPlayAreaText:
+	text "Tus Pokémon en juego no tienen"
+	line "cartas de Energía unidas."
+	done
+
+NoEnergyCardsAttachedToPokemonInOppPlayAreaText:
+	text "Los Pokémon rivales en juego no"
+	line "tienen cartas de Energía unidas."
+	done
+
+EnergyRequiredToRetreatText:
+	text "Para retirarse hacen falta"
+	line "<RAMNUM> de Energía."
+	done
+
+NotEnoughEnergyCardsText:
+	text "Faltan cartas de Energía."
+	done
+
+NotEnoughFireEnergyText:
+	text "No hay Energía Fuego suficiente."
+	done
+
+NotEnoughPsychicEnergyText:
+	text "No hay Energía Psíquica suficiente."
+	done
+
+NotEnoughWaterEnergyText:
+	text "No hay Energía Agua suficiente."
+	done
+
+NoTrainerCardsInDiscardPileText:
+	text "No hay cartas de Entrenador"
+	line "en los descartes."
+	done
+
+NoAttacksMayBeChosenText:
+	text "No hay ataques que elegir."
+	done
+
+YouDidNotReceiveAnAttackToMirrorMoveText:
+	text "En el turno rival no has recibido"
+	line "un ataque para Movimiento Espejo."
+	done
+
+CannotBeUsedTwiceText:
+	text "Ya se ha usado, así que"
+	line "no se puede usar."
+	done
+
+NoWeaknessText:
+	text "No tiene Debilidad."
+	done
+
+NoResistanceText:
+	text "No tiene Resistencia."
+	done
+
+CannotChangeWeaknessDueToNoWeaknessText:
+	text "El Defensor no tiene Debilidad,"
+	line "así que no se puede cambiar."
+	done
+
+OnlyOncePerTurnText:
+	text "Solo una vez en tu turno."
+	done
+
+CannotUseDueToStatusText:
+	text "No se puede usar por estar"
+	line "Dormido, Paralizado o Confundido."
+	done
+
+CannotBeUsedInTurnWhichWasPlayedText:
+	text "No se puede usar el turno"
+	line "en que se juega."
+	done
+
+NoEnergyCardsAttachedText:
+	text "No tiene cartas de Energía unidas."
+	done
+
+NoGrassEnergyText:
+	text "No hay Energía Planta."
+	done
+
+CannotUseSinceTheresOnly1PokemonText:
+	text "Solo hay 1, así que no se puede."
+	done
+
+CannotUseBecauseItWillBeKnockedOutText:
+	text "Quedaría Fuera de Combate,"
+	line "así que no se puede usar."
+	done
+
+CanOnlyBeUsedOnTheBenchText:
+	text "Solo se puede usar en la Banca."
+	done
+
+NoBenchedPokemonOnBenchText:
+	text "No hay Pokémon en la Banca."
+	done
+
+OpponentIsNotAsleepText:
+	text "El Defensor"
+	line "no está Dormido."
+	done
+
+UnableDueToToxicGasText:
+	text "No se puede usar por"
+	line "el efecto de Gas Químico."
+	done
+
+UnableDueToStareText:
+	text "No se puede usar por"
+	line "el efecto de Mirada Paralizante."
+	done
+
+NoBasicEnergyCardsAttachedToOpponentText:
+	text "El Defensor no tiene cartas"
+	line "de Energía Básica unidas."
+	done
+
+NoSpecialEnergyCardsInDiscardPileText:
+	text "No hay cartas de Energía Especial"
+	line "en los descartes."
+	done
+
+NoBasicEnergyAttachedToPokemonInOppPlayAreaText:
+	text "Los Pokémon rivales en juego no"
+	line "tienen Energía Básica unida."
+	done
+
+NoBasicEnergyAttachedToPokemonInYourPlayAreaText:
+	text "Tus Pokémon en juego no tienen"
+	line "Energía Básica unida."
+	done
+
+CannotUseThisTurnText:
+	text "No se puede usar este turno."
+	done
+
+CannotUseDueToNotAsleepText:
+	text "No está Dormido, así que"
+	line "no se puede usar."
+	done
+
+NoCardsInOpponentsHandText:
+	text "El rival no tiene cartas en la mano."
+	done
+
+NoEvolutionCardsInDiscardPileText:
+	text "No hay cartas de Evolución"
+	line "en los descartes."
+	done
+
+NoPokemonEvolvingFromFossilText:
+	text "No hay Pokémon evolucionados"
+	line "de Fósil Misterioso."
+	done
+
+CannotUseSinceItAlreadyHas2FoodCountersText:
+	text "Ya tiene 2 contadores de comida,"
+	line "así que no se puede usar."
+	done
+
+CannotEvolveText:
+	text "No puede evolucionar."
+	done
+
+CannotUseText:
+	text "No se puede usar."
+	done
+
+NotEnoughEnergyCardsInHandText:
+	text "Falta Energía en la mano."
+	done
+
+NoWaterEnergyInOppPlayAreaText:
+	text "El rival no tiene Energía Agua."
+	done
+
+CannotUseThisAttackText:
+	text "No se puede usar este ataque."
+	done
+
+TransmissionErrorSimpleText:
+	text "Error de comunicación."
+	done
+
+BackUpIsBrokenText:
+	text "Los datos guardados están dañados."
+	done
+
+PrinterNotConnectedErrorText:
+	text "Error <No>0<RAMNUM>"
+	line "La impresora no está conectada."
+	done
+
+PrinterLowBatteryErrorText:
+	text "Error <No>0<RAMNUM>"
+	line "A la impresora le queda poca pila."
+	done
+
+PrinterPaperJamErrorText:
+	text "Error <No>0<RAMNUM>"
+	line "Papel atascado en la impresora."
+	done
+
+PrinterErrorText:
+	text "Error <No>0<RAMNUM>"
+	line "Error de la impresora."
+	done
+
+PrinterPacketErrorText:
+	text "Error <No>0<RAMNUM>"
+	line "Error de paquete de la impresora."
+	done
+
+PrintingWasInterruptedText:
+	text "Se ha interrumpido la impresión."
+	done
+
+CardPopUnavailableOnSGBText:
+	text "En Super Game Boy no se puede"
+	line "jugar a Card Pop!."
+	line "Juega en Game Boy"
+	line "o Game Boy Color."
+	done
+
+GBCOnlyText:
+	text "  Este cartucho es solo"
+	line "para Game Boy Color."
+	line "  Úsalo en una"
+	line "  Game Boy Color."
+	done
+
+SandAttackCheckText:
+	text "¡Tirada de Ataque Arena!"
+	line "Cruz: el ataque falla."
+	done
+
+SmokescreenCheckText:
+	text "¡Tirada de Pantalla de Humo!"
+	line "Cruz: el ataque falla."
+	done
+
+LightningFlashCheckText:
+	text "¡Tirada de Destello Trueno!"
+	line "Cruz: el ataque falla."
+	done
+
+ParalysisInflictionCheckText:
+	text "¡Tirada de Parálisis!"
+	line "Cara: el Defensor, Paralizado."
+	done
+
+SleepInflictionCheckText:
+	text "¡Tirada de Sueño!"
+	line "Cara: el Defensor, Dormido."
+	done
+
+PoisonInflictionCheckText:
+	text "¡Tirada de Veneno!"
+	line "Cara: el Defensor, Envenenado."
+	done
+
+PoisonedIfHeadsParalyzedIfTailsText:
+	text "Cara: el Defensor, Envenenado."
+	line "Cruz: el Defensor, Paralizado."
+	done
+
+IfHeadsPlus20AndParalysisText:
+	text "Cara: +20 de daño y"
+	line "el Defensor, Paralizado."
+	done
+
+ConfusionInflictionCheckText:
+	text "¡Tirada de Confusión!"
+	line "Cara: el Defensor, Confundido."
+	done
+
+VenomPowderCheckText:
+	text "¡Tirada de Polvo Venenoso! Cara:"
+	line "Defensor Envenenado y Confundido."
+	done
+
+IfTailsYourPokemonBecomesConfusedText:
+	text "Cruz: este Pokémon"
+	line "queda Confundido."
+	done
+
+DamageCheckIfTailsNoDamageText:
+	text "¡Tirada de daño!"
+	line "Cruz: ¡no hace daño!"
+	done
+
+IfHeadsDraw1CardFromDeckText:
+	text "Cara: ¡roba 1 carta"
+	line "del mazo!"
+	done
+
+FlipUntilTails10DamageTimesHeadsText:
+	text "Lanza hasta que salga cruz:"
+	line "¡10 de daño por cada cara!"
+	done
+
+IfHeadPlus10IfTails10ToYourselfText:
+	text "Cara: ¡+10 de daño!"
+	line "Cruz: ¡10 de daño a sí mismo!"
+	done
+
+DamageToOppBenchIfHeadsDamageToYoursIfTailsText:
+	text "Cara: Banca rival; cruz: tu Banca."
+	line "¡10 de daño a todos!"
+	done
+
+IfHeadsSwitchOutOpponentsActivePokemonText:
+	text "Cara: cambia al"
+	line "Pokémon Activo rival."
+	done
+
+HealSuccessCheckText:
+	text "Cara: ¡Curación"
+	line "conseguida!"
+	done
+
+IfTailsDamageToYourselfTooText:
+	text "Cruz: ¡también <RAMNUM>"
+	line "de daño a sí mismo!"
+	done
+
+AttackSuccessCheckText:
+	text "¡Tirada de acierto!"
+	line "Cara: ¡el ataque acierta!"
+	done
+
+TrainerCardSuccessCheckText:
+	text "¡Tirada de carta de Entrenador!"
+	line "Cara: ¡funciona!"
+	done
+
+GamblerQuantityCheckText:
+	text "¡Tirada de cartas!"
+	line "¡Cara: 8! ¡Cruz: 1!"
+	done
+
+IfHeadsNoDamageNextTurnText:
+	text "Cara: ¡no recibe daño en el"
+	line "próximo turno rival!"
+	done
+
+DamageCheckSimpleText:
+	text "Tirada de daño"
+	done
+
+DamageCheckIfHeadsPlusDamageText:
+	text "¡Tirada de daño!"
+	line "Cara: ¡+<RAMNUM> de daño!"
+	done
+
+DamageCheckXDamageTimesHeadsText:
+	text "¡Tirada de daño!"
+	line "¡<RAMNUM> de daño por cada cara!"
+	done
+
+DamageCheckPlusXDamageForEachHeadsText:
+	text "¡Tirada de daño!"
+	line "¡+<RAMNUM> de daño por cada cara!"
+	done
+
+AcidCheckText:
+	text "¡Tirada de Ácido!"
+	line "Cara: no podrá retirarse."
+	done
+
+TransparencyCheckText:
+	text "¡Tirada de Transparencia!"
+	line "Cara: no le afecta el ataque."
+	done
+
+ConfusionCheckDamageText:
+	text "Comprobación de Confusión."
+	line "Cruz: daño a sí mismo."
+	done
+
+ConfusionCheckRetreatText:
+	text "¡Tirada de Confusión!"
+	line "Cruz: no puede retirarse."
+	done
+
+PokemonsSleepCheckText:
+	text "¡Comprueba si <RAMTEXT>"
+	line "sigue Dormido!"
+	done
+
+PoisonedIfHeadsConfusedIfTailsText:
+	text "Cara: el Defensor, Envenenado."
+	line "Cruz: Confundido."
+	done
+
+IfHeadsDoNotReceiveDamageOrEffectText:
+	text "Cara: ¡en el próximo turno rival"
+	line "no le afectan los ataques!"
+	done
+
+IfHeadsOpponentCannotAttackText:
+	text "Cara: ¡en el próximo turno rival,"
+	line "el Defensor no podrá atacar!"
+	done
+
+FinalBeamSuccessCheckText:
+	text "Cara: ¡Rayo Final"
+	line "acierta!"
+	done
+
+ConfuseOppIfHeadsConfuseYourselfIfTailsText:
+	text "Confundido: con cara, el Defensor;"
+	line "con cruz, este Pokémon."
+	done
+
+LongDistanceHypnosisCheckText:
+	text "Dormido: con cara, el Defensor;"
+	line "con cruz, este Pokémon."
+	done
+
+DamageCheckXDamageTimesTailsText:
+	text "¡Tirada de daño!"
+	line "¡<RAMNUM> de daño por cada cruz!"
+	done
+
+DamageCheckIfTailsPlusDamageText:
+	text "¡Tirada de daño!"
+	line "Cruz: ¡+<RAMNUM> de daño!"
+	done
+
+SinkholeCheckText:
+	text "¡Tirada de Socavón!"
+	line "Cruz: ¡20 de daño!"
+	done
+
+ConfusedIfHeadsSleepIfTailsText:
+	text "Cara: el Defensor, Confundido."
+	line "Cruz: Dormido."
+	done
+
+ParalyzedIfHeadsPoisonedIfTailsText:
+	text "Cara: el Defensor, Paralizado."
+	line "Cruz: Envenenado."
+	done
+
+AsleepIfHeadsConfusedIfTailsText:
+	text "Cara: el Defensor, Dormido."
+	line "Cruz: Confundido."
+	done
+
+IfTails40DamageToYourselfTooText:
+	text "Cruz: ¡también 40 de"
+	line "daño a sí mismo!"
+	done
+
+FlipUntilTails20DamageTimesHeadsText:
+	text "Lanza hasta que salga cruz:"
+	line "¡20 de daño por cada cara!"
+	done
+
+IfHeadsDiscard1EnergyCardText:
+	text "Cara: ¡descarta 1 carta"
+	line "de Energía!"
+	done
+
+IfHeadsOpponentCannotRetreatText:
+	text "Cara: el Defensor no podrá"
+	line "retirarse en su próximo turno."
+	done
+
+IfHeads10DamageToBenchText:
+	text "Cara: ¡10 de daño a"
+	line "los Pokémon en la Banca!"
+	done
+
+IfTails30DamageTo1OfYourPokemonText:
+	text "Cruz: ¡30 de daño a uno de"
+	line "tus Pokémon en juego!"
+	done
+
+Plus20DamageIfHeads20DamageToYourselfIfTailsText:
+	text "Cara: +20 de daño."
+	line "Cruz: 20 de daño a sí mismo."
+	done
+
+IfTailsNoDamageToOppAnd20ToYourselfText:
+	text "Cruz: no hace daño y recibe"
+	line "20 de daño él mismo."
+	done
+
+BlinkCheckText:
+	text "¡Tirada de Parpadeo!"
+	line "Cara: no recibe daño."
+	done
+
+IfHeads20DamageTo1OfOppPokemonText:
+	text "Cara: ¡20 de daño a un"
+	line "Pokémon rival en juego!"
+	done
+
+IfHeadsDoNotReceiveDamageText:
+	text "Cara: ¡en el próximo turno rival"
+	line "no recibe daño de ataques!"
+	done
+
+IfHeadsDiscard1EnergyCardFromOpponentText:
+	text "Cara: ¡descarta 1 carta de"
+	line "Energía del Defensor!"
+	done
+
+IfTailsDiscard1EnergyCardFromYourselfText:
+	text "Cruz: ¡descarta 1 carta de"
+	line "Energía de este Pokémon!"
+	done
+
+IfHeads30DamageToOppIfTails10DamageToBenchText:
+	text "Cara: 30 de daño al Defensor."
+	line "Cruz: 10 de daño a la Banca."
+	done
+
+FailIfEitherOf2CoinsIsTailsText:
+	text "Lanza 2 monedas: ¡si sale alguna"
+	line "cruz, el ataque falla!"
+	done
+
+KickingAndStampingCheckText:
+	text "Cara: +10 de daño."
+	line "Cruz: cambia al Defensor."
+	done
+
+DrawCardForEachHeadsText:
+	text "Roba 1 carta por cada cara."
+	done
+
+ClearProfitCheckText:
+	text "Lanza hasta que salga cruz y"
+	line "roba 1 carta por cada cara."
+	done
+
+FocusedOneShotCheckText:
+	text "Cara: Tortazo hará el doble el"
+	line "próximo turno. Cruz: no se podrá."
+	done
+
+ParalyzedIfHeadsUnableToAttackNextTurnIfTailsText:
+	text "Cara: el Defensor, Paralizado."
+	line "Cruz: no podrá usarlo el próximo."
+	done
+
+ForEachHeads10DamageToBenchInAnyWayYouLikeText:
+	text "Reparte como quieras 10 de daño"
+	line "por cara entre la Banca."
+	done
+
+PoisonMistCheckText:
+	text "Cara: el Veneno hará 20 hasta el"
+	line "inicio de tu próximo turno."
+	done
+
+DryUpCheckText:
+	text "Quita 1 Energía Agua"
+	line "por cada cara."
+	done
+
 PrehistoricDreamCheckText:
 	text "Cara: +10 de daño a los Pokémon"
 	line "evolucionados de Fósil Misterioso."
@@ -454,6 +1941,7 @@ ProcedureForDevolutionBeamText:
 	line "3.Pulsa B para cancelar."
 	done
 
+SECTION "Text ES 2", ROMX, BANK[$82]
 ProcedureForStrangeBehaviorText:
 	text "  Cómo usar Conducta Extraña"
 	line ""
@@ -2023,7 +3511,6 @@ DismantledTheseDecksText:
 	text "Mazos deshechos."
 	done
 
-SECTION "Text ES 2", ROMX, BANK[$82]
 DeleteSavedDeckPromptText:
 	text "¿Seguro que se puede borrar"
 	line "este archivo?"
@@ -2655,6 +4142,7 @@ MachineOminousMeadowDeckName:
 	text "Prado Sospechoso"
 	done
 
+SECTION "Text ES 3", ROMX, BANK[$83]
 MachineAtrociousWeezingDeckName:
 	text "Weezing Atroz"
 	done
@@ -3216,7 +4704,7 @@ GlossaryEarthPowerTitleText:
 	done
 
 GlossaryLowResistanceTitleText:
-	text "Resistencia Baja"
+	text "Resistencia Reducida"
 	done
 
 GlossaryEnergyReturnTitleText:
@@ -3232,21 +4720,20 @@ GlossaryBlackHoleTitleText:
 	done
 
 GlossaryDeckDescriptionText:
-	text "El montón de cartas que se usa en"
-	line "los duelos de cartas Pokémon se"
-	line "llama ”mazo”."
-	line "Un mazo siempre tiene"
-	line "60 cartas."
-	line "En un mazo no puede haber más de"
-	line "4 cartas con el mismo nombre."
-	line "Crear tu propio mazo y luchar"
-	line "con él: esa es la gracia de las"
-	line "cartas Pokémon."
+	text "En las cartas Pokémon, el conjunto"
+	line "de cartas que usas en un duelo"
+	line "se llama ”mazo”."
+	line "Un mazo tiene siempre 60 cartas."
+	line "No puedes incluir más de 4 cartas"
+	line "con el mismo nombre."
+	line "¡La gracia de las cartas Pokémon"
+	line "es crear tu propio mazo y batirte"
+	line "en duelo con él!"
 	done
 
 GlossaryDeckPileDescriptionText:
 	text "El montón del que robas cartas"
-	line "se llama ”mazo”."
+	line "se llama ”pila de robo”."
 	line "Al empezar tu turno, robas"
 	line "1 carta de tu mazo."
 	line "Si en ese momento no te quedan"
@@ -3256,13 +4743,12 @@ GlossaryDeckPileDescriptionText:
 
 GlossaryDiscardPileDescriptionText:
 	text "El lugar donde se dejan las cartas"
-	line "ya usadas se llama ”pila de"
-	line "descartes”. Poner una carta en ella"
-	line "se llama ”descartar”."
-	line "Con la orden Examinar puedes"
-	line "mirar las cartas de tu pila de"
-	line "descartes y también las de la"
-	line "pila de descartes del rival."
+	line "ya usadas se llama"
+	line "”pila de descartes”. Poner allí"
+	line "una carta se llama ”descartar”."
+	line "Con la opción ”Examinar” puedes"
+	line "ver las cartas de tu pila de"
+	line "descartes y las de la del rival."
 	done
 
 GlossaryHandDescriptionText:
@@ -3274,14 +4760,12 @@ GlossaryHandDescriptionText:
 	done
 
 GlossaryArenaDescriptionText:
-	text "El lugar donde está el Pokémon"
-	line "que lucha en ese momento se"
-	line "llama ”Puesto Activo”."
-	line "El Pokémon del Puesto Activo se"
-	line "llama ”Pokémon Activo”."
-	line "El juego avanza usando"
-	line "al Pokémon Activo del"
-	line "Puesto Activo."
+	text "El ”Puesto Activo” es el lugar"
+	line "donde está el Pokémon que lucha."
+	line "El Pokémon que está ahí se llama"
+	line "”Pokémon Activo”."
+	line "Durante el duelo juegas con el"
+	line "Pokémon Activo del Puesto Activo."
 	done
 
 GlossaryBenchDescriptionText:
@@ -3296,9 +4780,9 @@ GlossaryBenchDescriptionText:
 GlossaryActivePokemonDescriptionText:
 	text "El Pokémon que está en el Puesto"
 	line "Activo se llama ”Pokémon Activo”."
-	line "Con los ataques de este Pokémon"
-	line "Activo atacas y dejas Fuera de"
-	line "Combate a los Pokémon del rival."
+	line "Con sus ataques puedes dejar"
+	line "Fuera de Combate a los Pokémon"
+	line "del rival."
 	done
 
 GlossaryBenchedPokemonDescriptionText:
@@ -3315,17 +4799,16 @@ GlossaryBenchedPokemonDescriptionText:
 	done
 
 GlossaryPrizesDescriptionText:
-	text "Las cartas que sirven para contar"
-	line "cuántos Pokémon rivales has"
-	line "derrotado se llaman ”cartas de"
-	line "Premio”. Cada vez que dejas Fuera"
-	line "de Combate a un Pokémon del rival,"
-	line "robas 1 carta de Premio."
-	line "Si te llevas todas las cartas de"
-	line "Premio, ganas el duelo."
-	line "O sea: en las cartas Pokémon"
-	line "basta con derrotar a tantos Pokémon"
-	line "rivales como cartas de Premio haya."
+	text "Las ”cartas de Premio” sirven"
+	line "para contar cuántos Pokémon"
+	line "del rival has derrotado."
+	line "Cada vez que dejas a uno Fuera"
+	line "de Combate, robas 1 carta de Premio."
+	line "Cuando consigues todas tus cartas"
+	line "de Premio, ganas el duelo."
+	line "Es decir, basta con derrotar"
+	line "a tantos Pokémon del rival como"
+	line "cartas de Premio se hayan puesto."
 	done
 
 GlossaryDamageCountersDescriptionText:
@@ -3345,15 +4828,13 @@ GlossaryDamageCountersDescriptionText:
 GlossaryEnergyCardsDescriptionText:
 	text "Las ”cartas de Energía” son"
 	line "cartas que representan Energía."
-	line "Hay 7 tipos de"
-	line "Energía en total:"
+	line "Hay 7 tipos de Energía:"
 	line "<GRASS>Planta, <FIRE>Fuego,"
 	line "<WATER>Agua, <LIGHTNING>Rayo,"
 	line "<PSYCHIC>Psíquica, <FIGHTING>Lucha"
 	line "y <COLORLESS>Incolora."
 	line "En tu turno solo puedes jugar"
-	line "1 carta de Energía"
-	line "de tu mano."
+	line "1 carta de Energía de tu mano."
 	done
 
 GlossaryTrainerCardsDescriptionText:
@@ -3426,13 +4907,12 @@ GlossaryPokemonPowerDescriptionText:
 	text "A diferencia de los ataques, los"
 	line "”Poké-Power” también pueden"
 	line "usarlos los Pokémon en la Banca."
-	line "Hay Poké-Power que surten efecto"
-	line "solo con tener al Pokémon"
-	line "en juego,"
-	line "otros que surten efecto al"
-	line "elegirlos con la orden Poder,"
-	line "y otros que se usan una vez al"
-	line "jugar el Pokémon de la mano."
+	line "Algunos surten efecto con solo"
+	line "tener al Pokémon en juego."
+	line "Otros surten efecto al elegirlos"
+	line "con la opción ”Poder”."
+	line "Otros solo se pueden usar una vez,"
+	line "al jugar el Pokémon de la mano."
 	line "¡Lee bien la descripción"
 	line "de cada carta!"
 	done
@@ -3447,10 +4927,10 @@ GlossaryWeaknessDescriptionText:
 
 GlossaryResistanceDescriptionText:
 	text "Algunos Pokémon tienen"
-	line "”Resistencia”. Un Pokémon con"
-	line "Resistencia recibe 30 menos de"
-	line "daño de los Pokémon del color"
-	line "(tipo) de su Resistencia."
+	line "”Resistencia”. Si un Pokémon"
+	line "tiene Resistencia a un tipo,"
+	line "los Pokémon de ese tipo le hacen"
+	line "30 puntos de daño menos."
 	done
 
 GlossaryRetreatDescriptionText:
@@ -3468,16 +4948,14 @@ GlossaryRetreatDescriptionText:
 
 GlossaryPoisonedDescriptionText:
 	text "Si un Pokémon queda Envenenado,"
-	line "recibe 10 de daño"
-	line "en cada Revisión"
-	line "Pokémon."
+	line "recibe 10 puntos de daño en cada"
+	line "Revisión Pokémon."
 	line "Para curar el Envenenamiento,"
 	line "puedes retirar al Pokémon a la"
 	line "Banca o usar la carta de"
 	line "Entrenador Cura Total."
 	line "También se cura si el Pokémon"
-	line "evoluciona o"
-	line "involuciona."
+	line "evoluciona o involuciona."
 	done
 
 GlossaryParalyzedDescriptionText:
@@ -3500,9 +4978,9 @@ GlossaryAsleepDescriptionText:
 	line "No puede retirarse ni usar"
 	line "ataques ni Poké-Power."
 	line "En cada Revisión Pokémon se lanza"
-	line "una moneda: si sale cara,"
-	line "se despierta; si sale cruz,"
-	line "sigue Dormido."
+	line "una moneda. Si sale cara, se"
+	line "despierta. Si sale cruz, sigue"
+	line "Dormido."
 	line "También se cura con Cura Total"
 	line "o si el Pokémon evoluciona"
 	line "o involuciona."
@@ -3526,28 +5004,24 @@ GlossaryConfusedDescriptionText:
 GlossaryDecision1TakenAllPrizesDescriptionText:
 	text "Si un Pokémon se queda sin PS,"
 	line "queda Fuera de Combate."
-	line "Si un Pokémon del rival queda"
-	line "Fuera de Combate, por cada uno"
-	line "robas 1 carta de Premio."
-	line "Así, gana quien deje Fuera"
-	line "de Combate a Pokémon rivales"
-	line "y robe todas sus cartas de Premio."
-	line "O sea: si dejas Fuera de Combate"
-	line "a tantos Pokémon rivales como"
+	line "Por cada Pokémon del rival que"
+	line "quede Fuera de Combate, robas"
+	line "1 carta de Premio."
+	line "Gana quien consiga así todas"
+	line "sus cartas de Premio."
+	line "Es decir, si dejas Fuera de Combate"
+	line "a tantos Pokémon del rival como"
 	line "cartas de Premio pusiste al"
 	line "empezar, ganas el duelo."
 	done
 
 GlossaryDecision2DeckedOutDescriptionText:
-	text "Si al empezar tu turno vas a"
-	line "robar del mazo y no te queda"
-	line "ninguna carta, como no puedes"
-	line "robar, pierdes"
-	line "el duelo."
+	text "Si al empezar tu turno no puedes"
+	line "robar porque no queda ninguna"
+	line "carta en tu mazo, pierdes el duelo."
 	line "Con los efectos de algunas cartas"
-	line "puedes robar muchas del mazo:"
-	line "vigila cuántas cartas"
-	line "te quedan."
+	line "puedes robar muchas del mazo,"
+	line "así que vigila cuántas te quedan."
 	done
 
 GlossaryDecision3RunOutOfPokemonDescriptionText:
@@ -3559,7 +5033,6 @@ GlossaryDecision3RunOutOfPokemonDescriptionText:
 	line "Pokémon en la Banca."
 	done
 
-SECTION "Text ES 3", ROMX, BANK[$83]
 GlossarySuddenDeathDescriptionText:
 	text "Si los dos jugadores se llevan a la"
 	line "vez todas sus cartas de Premio,"
@@ -3578,8 +5051,9 @@ GlossaryChlorophyllDescriptionText:
 	line "”Poder Verde”"
 	line ""
 	line "En este duelo, los Pokémon Planta"
-	line "no pueden estar Envenenados,"
-	line "Paralizados, Confusos ni Dormidos."
+	line "no pueden quedar Envenenados,"
+	line "Paralizados, Confundidos ni"
+	line "Dormidos."
 	line ""
 	line "* Solo se aplica una regla especial"
 	line "  si el rival la impone."
@@ -3589,9 +5063,9 @@ GlossaryThunderChargeDescriptionText:
 	text "Regla especial 2"
 	line "”Carga Rayo”"
 	line ""
-	line "En este duelo, los ataques de"
-	line "Pokémon Rayo al Pokémon Activo"
-	line "rival hacen 10 más de daño."
+	line "En este duelo, los Pokémon Rayo"
+	line "hacen 10 puntos de daño más con"
+	line "sus ataques al Pokémon Activo rival."
 	line ""
 	line "* Solo se aplica una regla especial"
 	line "  si el rival la impone."
@@ -3627,10 +5101,9 @@ GlossaryRunningWaterDescriptionText:
 	text "Regla especial 5"
 	line "”Agua Fluida”"
 	line ""
-	line "En este duelo,"
-	line "la Energía que necesitan los"
-	line "Pokémon Agua para retirarse"
-	line "disminuye en 1."
+	line "En este duelo, los Pokémon Agua"
+	line "necesitan 1 Energía menos para"
+	line "retirarse."
 	line ""
 	line "* Solo se aplica una regla especial"
 	line "  si el rival la impone."
@@ -3650,11 +5123,11 @@ GlossaryEarthPowerDescriptionText:
 
 GlossaryLowResistanceDescriptionText:
 	text "Regla especial 7"
-	line "”Resistencia Baja”"
+	line "”Resistencia Reducida”"
 	line ""
 	line "En este duelo, la Resistencia"
-	line "pasa de -30"
-	line "a -10."
+	line "reduce el daño en 10 puntos"
+	line "en vez de 30."
 	line ""
 	line "* Solo se aplica una regla especial"
 	line "  si el rival la impone."
@@ -3664,11 +5137,10 @@ GlossaryEnergyReturnDescriptionText:
 	text "Regla especial 8"
 	line "”Retorno de Energía”"
 	line ""
-	line "En este duelo, cuando se descarta"
+	line "En este duelo, si se descarta"
 	line "un Pokémon en juego, sus cartas"
 	line "de Energía Básica unidas vuelven"
-	line "a la mano de su dueño."
-	line ""
+	line "a la mano de su propietario."
 	line ""
 	line "* Solo se aplica una regla especial"
 	line "  si el rival la impone."
@@ -3678,10 +5150,9 @@ GlossaryToughEscapeDescriptionText:
 	text "Regla especial 9"
 	line "”Retirada Difícil”"
 	line ""
-	line "En este duelo, la Energía que"
-	line "se descarta para retirar"
-	line "al Pokémon Activo"
-	line "aumenta en 1."
+	line "En este duelo, para retirar al"
+	line "Pokémon Activo hay que descartar"
+	line "1 Energía más."
 	line ""
 	line "* Solo se aplica una regla especial"
 	line "  si el rival la impone."
@@ -3689,7 +5160,7 @@ GlossaryToughEscapeDescriptionText:
 
 GlossaryBlackHoleDescriptionText:
 	text "Regla especial 10"
-	line "”Agujero Negro”"
+	line "”Descartes en Agujero Negro”"
 	line ""
 	line "En este duelo, las cartas"
 	line "descartadas no se pueden usar."
@@ -3702,12 +5173,12 @@ GlossaryBlackHoleDescriptionText:
 
 DebugDeckMenuText:
 	text "Editar mazo"
-	line "Lista cartas (todas)"
+	line "Todas las cartas"
 	line "Lista del álbum"
 	line "Máquina de Archivo"
-	line "Menú impresión"
+	line "Menú de impresión"
 	line "Máquina Automazos"
-	line "Centro Regalos"
+	line "Centro de Regalos"
 	line "Diagnóstico"
 	done
 
@@ -3718,13 +5189,13 @@ DebugAutoDeckMachineMenuText:
 
 DebugTransmittingMenuText:
 	text "Dar cartas"
-	line "Recibir cart."
+	line "Tomar cartas"
 	line "Dar mazo"
 	line "Recibir mazo"
 	done
 
 DebugLectureDuelText:
-	text "Duelo lección"
+	text "Duelo guiado"
 	done
 
 FirstStrikeDeckText:
@@ -3732,7 +5203,7 @@ FirstStrikeDeckText:
 	done
 
 ThunderboltDeckName:
-	text "100.000 Voltios"
+	text "100000 V"
 	done
 
 DuelistGR1Name:
@@ -3768,7 +5239,7 @@ DemonicForestDeckName:
 	done
 
 GatheringNidoranDeckName:
-	text "Reunión Nidoran"
+	text "¡Venid, Nidoran!"
 	done
 
 RunningWildDeckName:
@@ -3872,7 +5343,7 @@ StarterDeckName:
 	done
 
 VengefulAntiGR3DeckName:
-	text "Venganza GR3"
+	text "Revancha contra GR3"
 	done
 
 NaturalScienceDeckName:
@@ -3884,11 +5355,11 @@ BenchTrapDeckName:
 	done
 
 EyeOfTheStormDeckName:
-	text "Ojo del Tifón"
+	text "Ojo de Tifón"
 	done
 
 SweatAntiGR1DeckName:
-	text "¡Derrota a GR1!"
+	text "¡Vence a GR1!"
 	done
 
 SmashDeckName:
@@ -3896,7 +5367,7 @@ SmashDeckName:
 	done
 
 GreatEarthquakeDeckName:
-	text "Gran Terremoto"
+	text "Gran Seísmo"
 	done
 
 GreatDragonDeckName:
@@ -3912,11 +5383,11 @@ SuperDestructivePowerDeckName:
 	done
 
 PsychicEliteDeckName:
-	text "Élite Psíquica"
+	text "Superélite"
 	done
 
 DirectHitDeckName:
-	text "Impacto Directo"
+	text "De Lleno"
 	done
 
 ThrowOutDeckName:
@@ -3964,11 +5435,11 @@ PuppetMasterDeckName:
 	done
 
 SurvivingWaterDeckName:
-	text "Agua Superviviente"
+	text "Agua Restante"
 	done
 
 SurvivingGreenDeckName:
-	text "Verde Superviviente"
+	text "Verde Restante"
 	done
 
 ImmortalPokemonDeckName:
@@ -4020,11 +5491,11 @@ IncinerateDeckName:
 	done
 
 GhostDeckName:
-	text "Fantasmas"
+	text "Fantasma"
 	done
 
 GoArcanineDeckName:
-	text "¡Adelante, Arcanine!"
+	text "¡Vamos, Arcanine!"
 	done
 
 UnforgivingAntiGR4DeckName:
@@ -4056,7 +5527,7 @@ DuelistAnnaName:
 	done
 
 EeveeShowdownDeckName:
-	text "Duelo Eevee"
+	text "Duelo de Eevee"
 	done
 
 DuelistIshiiName:
@@ -4188,7 +5659,7 @@ DuelistSamejimaName:
 	done
 
 AwesomeFossilDeckName:
-	text "Fósiles con Clase"
+	text "Fósiles Finos"
 	done
 
 DuelistShokoName:
@@ -4204,7 +5675,7 @@ DuelistJesName:
 	done
 
 DuelistAndrewName:
-	text "Jota"
+	text "Joota"
 	done
 
 SkySparkDeckName:
@@ -4224,7 +5695,7 @@ DuelistNicholasName:
 	done
 
 DuelistJosephName:
-	text "Sota"
+	text "Souta"
 	done
 
 DuelistJohnName:
@@ -4272,7 +5743,7 @@ DuelistTobichanName:
 	done
 
 TripleZapdosDeckName:
-	text "Triple Trueno"
+	text "Triple Zapdos"
 	done
 
 TrainerImprisonDeckName:
@@ -4280,15 +5751,15 @@ TrainerImprisonDeckName:
 	done
 
 YourPracticeDeck1Name:
-	text "Entrenamiento 1"
+	text "Práctica 1"
 	done
 
 YourPracticeDeck2Name:
-	text "Entrenamiento 2"
+	text "Práctica 2"
 	done
 
 YourPracticeDeck3Name:
-	text "Entrenamiento 3"
+	text "Práctica 3"
 	done
 
 RagingBillowOfFistsDeckName:
@@ -4376,7 +5847,7 @@ FireballDeckName:
 	done
 
 BenchCallDeckName:
-	text "Llamada a la Banca"
+	text "Llamar a Banca"
 	done
 
 DuelistPawnName:
@@ -4496,7 +5967,7 @@ DuelistJenniferName:
 	done
 
 DuelistYosukeName:
-	text "Yosuke"
+	text "Yousuke"
 	done
 
 DuelistRonaldName:
@@ -4532,7 +6003,7 @@ DuelistRodName:
 	done
 
 DuelistRyokoName:
-	text "Ryoko"
+	text "Ryouko"
 	done
 
 DuelistRookName:
@@ -4572,13 +6043,14 @@ DrMasonText:
 	done
 
 PracticeDuelHeaderPlayersTurnNumberText:
-	text "<RAMNAME>: jugada <RAMNUM>"
+	text "<RAMNAME>, turno <RAMNUM>"
 	done
 
 PracticeDuelHeaderKnockedOutReplaceText:
-	text "Relevo tras Fuera de Combate"
+	text "Relevo tras caer"
 	done
 
+SECTION "Text ES 4", ROMX, BANK[$84]
 PracticeDuelMasonSetupsActivePokemonText:
 	text "Cuando hayas robado 7 cartas,"
 	line "prepararemos el duelo."
@@ -4591,24 +6063,22 @@ PracticeDuelMasonSetupsActivePokemonText:
 	done
 
 PracticeDuelMasonSetupsActivePokemonIncorrectText:
-	text "De momento, esta vez"
-	line "elige a Diglett."
+	text "Esta vez, elige a Diglett."
 	done
 
 PracticeDuelMasonSetupsBenchedPokemonText:
-	text "Ahora pon Pokémon"
+	text "Ahora toca poner Pokémon"
 	line "en la Banca."
 	line "Los Pokémon de la Banca esperan"
 	line "para relevar al Pokémon Activo."
-	line "En la Banca también solo"
-	line "puedes poner Pokémon Básicos."
+	line "En la Banca, igual que en el Puesto"
+	line "Activo, solo caben Pokémon Básicos."
 	line "Elige a Pidgey de tu mano"
 	line "y ponlo en la Banca."
 	done
 
 PracticeDuelMasonSetupsBenchedPokemonIncorrectText:
-	text "De momento, esta vez"
-	line "pon a Pidgey."
+	text "Esta vez, pon a Pidgey."
 	done
 
 PracticeDuelMasonSetupsFinishPressBText:
@@ -4617,8 +6087,8 @@ PracticeDuelMasonSetupsFinishPressBText:
 	done
 
 PracticeDuelTurn1Instr1Text:
-	text "1.Elige ”Mano” en el menú y"
-	line "  elige la Energía Lucha."
+	text "1. Abre ”Mano” en el menú y"
+	line "   elige la Energía Lucha."
 	done
 
 PracticeDuelTurn1Instr2Text:
@@ -4627,14 +6097,14 @@ PracticeDuelTurn1Instr2Text:
 	done
 
 PracticeDuelTurn1Instr3Text:
-	text "3.Elige ”Atacar” en el menú y"
-	line "  luego el ataque Excavar."
+	text "3. Elige ”Atacar” en el menú"
+	line "   y selecciona Excavar."
 	done
 
 PracticeDuelTurn1Mason1Text:
 	text "Para usar los ataques de un"
 	line "Pokémon, hace falta Energía."
-	line "Elige ”Mano” en el menú"
+	line "Abre ”Mano” en el menú"
 	line "y elige la Energía Lucha."
 	done
 
@@ -4646,10 +6116,10 @@ PracticeDuelTurn1Mason2Text:
 	done
 
 PracticeDuelTurn1Mason3Text:
-	text "Y, para terminar,"
-	line "ataca usando un ataque."
+	text "Ya solo queda atacar."
+	line ""
 	line "Elige ”Atacar” en el menú"
-	line "y ataca con Excavar."
+	line "y usa Excavar."
 	done
 
 PracticeDuelMasonProceedAsTaughtText:
@@ -4659,9 +6129,8 @@ PracticeDuelMasonProceedAsTaughtText:
 
 PracticeDuelMasonIncorrectRetryText:
 	text "Esto es una práctica, así que"
-	line "haz lo que te digo."
-	line "Vuelve a"
-	line "intentarlo."
+	line "sigue mis instrucciones."
+	line "Vuelve a intentarlo."
 	done
 
 PracticeDuelMasonExplainAgainPromptText:
@@ -4701,33 +6170,32 @@ PracticeDuelTurn3Instr2Text:
 	done
 
 PracticeDuelTurn3Instr3Text:
-	text "3.Usa el ataque de Dugtrio"
-	line "  y ataca con Cuchillada."
+	text "3. Ataca con Cuchillada,"
+	line "   el ataque de Dugtrio."
 	done
 
 PracticeDuelTurn3Mason1Text:
-	text "Si sigue así, Diglett caerá,"
-	line "así que vamos a evolucionar."
-	line "Pon a Dugtrio, de tu mano,"
-	line "sobre Diglett y evoluciona."
-	line "Al evolucionar, sus PS"
-	line "pasan de 30 a 70."
+	text "Si seguimos así, Diglett caerá."
+	line "Vamos a hacerlo evolucionar."
+	line "Pon a Dugtrio de tu mano sobre"
+	line "Diglett para que evolucione."
+	line "Al evolucionar, sus PS suben"
+	line "de 30 a 70."
 	done
 
 PracticeDuelTurn3Mason2Text:
-	text "Para usar Cuchillada, de Dugtrio,"
-	line "no hay Energía suficiente."
-	line "Une otra Energía Lucha"
-	line "a Dugtrio."
+	text "A Dugtrio le falta Energía"
+	line "para usar Cuchillada."
+	line "Une otra Energía Lucha a Dugtrio."
 	done
 
 PracticeDuelTurn3Mason3Text:
 	text "Ya puedes usar Cuchillada,"
 	line "el ataque de Dugtrio."
-	line "Ataca a Seel con la"
-	line "Cuchillada de Dugtrio."
-	line "Has dejado a Seel Fuera de"
-	line "Combate: roba 1 carta de Premio."
+	line "Ataca a Seel con Cuchillada."
+	line ""
+	line "Seel ha quedado Fuera de Combate."
+	line "Roba 1 carta de Premio."
 	done
 
 PracticeDuelTurn4Instr1Text:
@@ -4741,8 +6209,8 @@ PracticeDuelTurn4Instr2Text:
 	done
 
 PracticeDuelTurn4Instr3Text:
-	text "3.Usa el ataque de Dugtrio"
-	line "  y ataca con Cuchillada."
+	text "3. Ataca con Cuchillada,"
+	line "   el ataque de Dugtrio."
 	done
 
 PracticeDuelTurn4Mason1Text:
@@ -4758,8 +6226,8 @@ PracticeDuelTurn4Mason2Text:
 	done
 
 PracticeDuelTurn4Mason3Text:
-	text "Y Dugtrio ataca"
-	line "con Cuchillada."
+	text "Ahora ataca con Dugtrio."
+	line "Usa Cuchillada."
 	done
 
 PracticeDuelKnockedOutInstr1Text:
@@ -4769,19 +6237,19 @@ PracticeDuelKnockedOutInstr1Text:
 	done
 
 PracticeDuelKnockedOutMason1Text:
-	text "Saca un Pokémon de la Banca en"
-	line "lugar del que ha quedado K.O."
-	line "Puedes sacar a los que están"
-	line "en la Banca, Pidgey o Nidoran♂,"
-	line "pero esta vez saca a Nidoran♂"
+	text "El Pokémon ha quedado Fuera de"
+	line "Combate. Saca a uno de la Banca."
+	line "Puedes elegir a Pidgey o Nidoran♂."
+	line ""
+	line "Esta vez, saca a Nidoran♂"
 	line "al Puesto Activo."
 	done
 
 PracticeDuelKnockedOutMason2Text:
-	text "Con el botón SELECT puedes"
-	line "consultar mucha información."
-	line "Es importante revisar la mano"
-	line "y la situación en juego."
+	text "Pulsa SELECT para consultar"
+	line "distintos datos."
+	line "Es importante que revises la mano"
+	line "y lo que hay en juego."
 	done
 
 PracticeDuelKnockedOutMasonIncorrectText:
@@ -4800,8 +6268,8 @@ PracticeDuelTurn5Instr2Text:
 	done
 
 PracticeDuelTurn5Instr3Text:
-	text "3.Ataque de Nidoran♂:"
-	line "  ataca con Peligro Cuerno."
+	text "3. Ataca con Peligro Cuerno,"
+	line "   el ataque de Nidoran♂."
 	done
 
 PracticeDuelTurn5Mason1Text:
@@ -4821,10 +6289,10 @@ PracticeDuelTurn5Mason2Text:
 	done
 
 PracticeDuelTurn5Mason3Text:
-	text "Ataca con el ataque de Nidoran♂:"
-	line "Peligro Cuerno."
-	line "En este ataque se lanza"
-	line "una moneda: si sale cara, acierta."
+	text "Ataca con Peligro Cuerno,"
+	line "el ataque de Nidoran♂."
+	line "Lanza una moneda."
+	line "Si sale cara, el ataque funciona."
 	done
 
 PracticeDuelTurn6Instr1Text:
@@ -4838,8 +6306,8 @@ PracticeDuelTurn6Instr2Text:
 	done
 
 PracticeDuelTurn6Instr3Text:
-	text "3.Ataque de Nidorino:"
-	line "  ataca con Doble Patada."
+	text "3. Ataca con Doble Patada,"
+	line "   el ataque de Nidorino."
 	done
 
 PracticeDuelTurn6Mason1Text:
@@ -4850,23 +6318,21 @@ PracticeDuelTurn6Mason1Text:
 	done
 
 PracticeDuelTurn6Mason2Text:
-	text "Prepara Doble Patada, el ataque"
-	line "del Nidorino evolucionado."
-	line "Une la Energía Planta"
-	line "de tu mano a Nidorino."
+	text "Prepara a Nidorino para que use"
+	line "Doble Patada."
+	line "Une a Nidorino la Energía Planta"
+	line "que tienes en la mano."
 	done
 
 PracticeDuelTurn6Mason3Text:
 	text "¡Venga, ataca con Doble Patada,"
 	line "el ataque de Nidorino!"
-	line "En Doble Patada se lanzan monedas"
-	line "para decidir el daño."
-	line "Si las 2 monedas que lanzas"
-	line "salen cara, hace 60 de daño."
-	line "El Seaking del rival"
-	line "quedará Fuera de Combate."
-	line "Si lo consigues, robas tu carta"
-	line "de Premio y ganas, <RAMNAME>."
+	line "Para calcular el daño del ataque,"
+	line "lanza 2 monedas."
+	line "Si salen 2 caras, hace 60 de daño."
+	line "¡Seaking queda Fuera de Combate!"
+	line "Roba entonces tu carta de Premio."
+	line "¡Ganas, <RAMNAME>!"
 	done
 
 DeckDiagnosisStep1Text:
@@ -4907,7 +6373,7 @@ DeckDiagnosisExitText:
 
 DeckDiagnosisStep1MenuText:
 	text "Paso 1"
-	line "Repaso del mazo"
+	line "Revisar mazo"
 	line "Consejo 1"
 	line "Consejo 2"
 	line "Consejo 3"
@@ -5019,8 +6485,8 @@ DeckDiagnosisDialogStep1Advice2Text:
 	done
 
 DeckDiagnosisDialogStep1Advice3Text:
-	text "¡Mete las cartas de Evolución"
-	line "pensando en el equilibrio!"
+	text "¡Procura equilibrar las cartas"
+	line "de Evolución del mazo!"
 	done
 
 DeckDiagnosisDialogBackText:
@@ -5051,8 +6517,7 @@ DeckDiagnosisDialogStep3Advice2Text:
 	done
 
 DeckDiagnosisDialogStep3Advice3Text:
-	text "Pensemos en qué"
-	line "falla."
+	text "Veamos qué falla."
 	done
 
 DeckDiagnosisDialogStep4Advice1Text:
@@ -5061,17 +6526,17 @@ DeckDiagnosisDialogStep4Advice1Text:
 	done
 
 DeckDiagnosisDialogStep4Advice2Text:
-	text "¡Crea mazos metiendo bien"
-	line "Pokémon Incoloros!"
+	text "¡Saca partido a los Pokémon"
+	line "Incoloros al crear tu mazo!"
 	done
 
 DeckDiagnosisDialogStep4Advice3Text:
-	text "Cómo usar Profesor Okido."
+	text "Cómo usar la carta Profesor Okido."
 	done
 
 DeckDiagnosisDialogStep4Advice4Text:
-	text "Cómo luchar con mazos"
-	line "”rápidos” y ”muro”."
+	text "Cómo jugar con mazos de ataque"
+	line "rápido y con mazos muro."
 	done
 
 DeckDiagnosisChooseDeckToCheckText:
@@ -5080,13 +6545,13 @@ DeckDiagnosisChooseDeckToCheckText:
 	done
 
 DeckDiagnosisCheckingDeckText:
-	text "”Mazo <RAMTEXT>”:"
-	line "¿lo reviso?"
+	text "”Mazo <RAMTEXT>”"
+	line "Estoy revisando el mazo..."
 	done
 
 DeckDiagnosisCheckedDeckText:
-	text "”<RAMTEXT>”:"
-	line "repaso del mazo terminado."
+	text "”<RAMTEXT>”"
+	line "Repaso del mazo terminado."
 	done
 
 DeckDiagnosisResultRareCardsHeaderText:
@@ -5100,13 +6565,13 @@ DeckDiagnosisResultEvolutionMismatchedHeaderText:
 	done
 
 DeckDiagnosisResultEnergyMismatchedHeaderText:
-	text "”<RAMTEXT>”:"
-	line "Energía de otro color"
+	text "”<RAMTEXT>”"
+	line "Energía de color incompatible"
 	done
 
 DeckDiagnosisResultPokemonPowerCardsHeaderText:
-	text "”<RAMTEXT>”:"
-	line "cartas con Poké-Power"
+	text "”<RAMTEXT>”"
+	line "Con Poké-Power"
 	done
 
 DeckDiagnosisCheckAnotherDeckPromptText:
@@ -5114,13 +6579,14 @@ DeckDiagnosisCheckAnotherDeckPromptText:
 	done
 
 DeckDiagnosisStep1Advice1Description1Text:
-	text "Las cartas de Pokémon Básico son"
-	line "la base de todas las cartas Pokémon."
-	line "Al empezar el duelo, solo los"
-	line "Básicos se ponen en juego directos."
-	line "Sin Pokémon no hay duelo."
-	line "Y sin Pokémon Básicos, ¡tampoco"
-	line "puedes jugar cartas de Evolución!"
+	text "Los Pokémon Básicos son la base"
+	line "de todas las cartas Pokémon."
+	line "Solo los Básicos se pueden poner"
+	line "directamente en juego, también"
+	line "al empezar el duelo."
+	line "¡Sin Pokémon no hay duelo!"
+	line "¡Y sin Básicos tampoco puedes"
+	line "jugar cartas de Evolución!"
 	done
 
 DeckDiagnosisStep1Advice1Description2Text:
@@ -5163,32 +6629,27 @@ DeckDiagnosisStep1Advice3Description1Text:
 	done
 
 DeckDiagnosisStep1Advice3Description2Text:
-	text "En el mazo conviene que haya más"
-	line "Básicos y menos Fase 1 y Fase 2,"
-	line "en ese orden."
-	line "Algo así como 4 Básicos,"
-	line "3 de Fase 1"
-	line "y 2 de Fase 2."
+	text "Pon más Básicos que cartas de"
+	line "Fase 1, y menos de Fase 2 aún."
+	line "Por ejemplo: 4 Básicos,"
+	line "3 de Fase 1 y 2 de Fase 2."
 	done
 
 DeckDiagnosisStep2Advice1DescriptionText:
-	text "¡Masaki y Profesor Okido"
-	line "son cartas muy buenas para"
-	line "remontar!"
-	line "Mete unas 2 cartas de Profesor"
-	line "Okido en el mazo."
-	line "Y prueba con unas 2 de Masaki."
+	text "¡Masaki y Profesor Okido son"
+	line "muy buenas cartas para darle la"
+	line "vuelta al duelo!"
+	line "Prueba a meter en el mazo unas"
+	line "2 de Profesor Okido y otras"
+	line "2 de Masaki."
 	done
 
 DeckDiagnosisStep2Advice2DescriptionText:
-	text "Después, lo importante es Poción"
+	text "Ahora toca hablar de Poción"
 	line "y Cambio Pokémon."
-	line "Poción y Cambio Pokémon"
-	line "son fáciles de usar, así que"
-	line "prueba a meterlas."
-	line "Mete unas 3 Pociones"
-	line "y unos 2 Cambio Pokémon."
-	line ""
+	line "Son cartas fáciles de usar."
+	line "Prueba a meter unas 3 de Poción"
+	line "y 2 de Cambio Pokémon."
 	done
 
 DeckDiagnosisStep2Advice3DescriptionText:
@@ -5203,34 +6664,32 @@ DeckDiagnosisStep2Advice3DescriptionText:
 	done
 
 DeckDiagnosisStep3Advice1Description1Text:
-	text "Primero, crea un mazo de"
-	line "2 colores + Incoloro."
-	line "Con 2 colores + Incoloro es fácil"
-	line "de entender y de jugar."
-	line "Es difícil que la Energía no"
-	line "coincida, y es bueno para cubrir"
-	line "las Debilidades al luchar."
-	line "Piensa en cómo compensarlas."
+	text "Para empezar, prueba con un mazo"
+	line "de 2 colores y Pokémon Incoloros."
+	line "Es fácil de entender y de jugar."
+	line "Así es más fácil que coincidan"
+	line "los colores de la Energía y"
+	line "compensar las Debilidades."
+	line "Piensa en cómo cubrirlas."
 	done
 
 DeckDiagnosisStep3Advice1Description2Text:
-	text "Por ejemplo,"
-	line "en un mazo de Pokémon Rayo,"
-	line "como los Pokémon Rayo"
-	line "son débiles ante los Lucha,"
-	line "mete Pokémon Psíquicos, fuertes"
-	line "contra Lucha, o Incoloros"
-	line "(tipo Volador)."
+	text "Imagina un mazo centrado"
+	line "en Pokémon Rayo."
+	line "Como son débiles ante los Lucha,"
+	line "mete Pokémon fuertes contra ellos,"
+	line "como los Psíquicos o los"
+	line "Incoloros de tipo Volador."
 	done
 
 DeckDiagnosisStep3Advice1Description3Text:
-	text "Y en un mazo de Pokémon Fuego,"
-	line "como los Pokémon Fuego son"
-	line "débiles ante los Agua,"
-	line "mete Pokémon Rayo, fuertes contra"
-	line "Agua. Y como los Rayo son débiles"
-	line "ante Lucha, mete también algún"
-	line "Incoloro (tipo Volador)."
+	text "En un mazo de Pokémon Fuego,"
+	line "mete Pokémon Rayo. Son fuertes"
+	line "contra los Pokémon Agua, que son"
+	line "la debilidad de los de Fuego."
+	line "Como los de Rayo son débiles ante"
+	line "Lucha, mete también algún Pokémon"
+	line "Incoloro de tipo Volador."
 	done
 
 DeckDiagnosisStep3Advice1Description4Text:
@@ -5249,8 +6708,8 @@ DeckDiagnosisStep3Advice2Description1Text:
 	done
 
 DeckDiagnosisStep3Advice2Description2Text:
-	text "Por ejemplo,"
-	line "¡Fuego + Rayo + Planta va bien!"
+	text "Por ejemplo, Fuego + Rayo + Planta"
+	line "va sorprendentemente bien."
 	line "Aunque parece un semáforo..."
 	line "¡Ja, ja, ja!"
 	done
@@ -5268,13 +6727,13 @@ DeckDiagnosisStep3Advice3Description1Text:
 
 DeckDiagnosisStep3Advice3Description2Text:
 	text "Lo más importante es el equilibrio"
-	line "del conjunto, así que ojo."
-	line "Puedes reducir los colores del"
-	line "mazo, meter menos Evolución,"
-	line "usar Entrenadores para robar"
-	line "muchas cartas... Hay muchas"
-	line "formas: prueba cosas distintas"
-	line "y disfruta de los duelos."
+	line "del mazo, así que ojo."
+	line "Puedes reducir el número de colores"
+	line "o de cartas de Evolución, o usar"
+	line "cartas de Entrenador para robar"
+	line "más cartas. Hay muchas formas."
+	line "¡Prueba cosas distintas"
+	line "y disfruta de los duelos!"
 	done
 
 DeckDiagnosisStep4Advice1Description1Text:
@@ -5282,8 +6741,8 @@ DeckDiagnosisStep4Advice1Description1Text:
 	line ""
 	line "Los Pokémon Fuego tienen muchos"
 	line "ataques que descartan Energía"
-	line "Fuego, así que en mazos con"
-	line "muchos Fuego mete unas 2"
+	line "Fuego. Si llevas muchos Pokémon"
+	line "Fuego, mete unas 2 cartas de"
 	line "Recuperación de Energía."
 	done
 
@@ -5292,7 +6751,7 @@ DeckDiagnosisStep4Advice1Description2Text:
 	line "ataques que también les hacen"
 	line "daño a ellos mismos."
 	line "En esos mazos conviene meter"
-	line "unos 2 Defensor."
+	line "unas 2 cartas de Defensor."
 	done
 
 DeckDiagnosisStep4Advice1Description3Text:
@@ -5316,20 +6775,19 @@ DeckDiagnosisStep4Advice1Description4Text:
 
 DeckDiagnosisStep4Advice1Description5Text:
 	text "Bastantes Pokémon Lucha necesitan"
-	line "mucha Energía para"
-	line "retirarse."
-	line "En mazos con muchos"
-	line "Pokémon Lucha, prueba a meter"
-	line "de 2 a 4 Cambio Pokémon."
+	line "mucha Energía para retirarse."
+	line "Si llevas muchos de ese tipo,"
+	line "prueba a meter de 2 a 4 cartas"
+	line "de Cambio Pokémon."
 	done
 
 DeckDiagnosisStep4Advice1Description6Text:
 	text "A veces la Resistencia frena"
-	line "el daño de los Pokémon Psíquicos,"
-	line "así que en esos mazos prueba a"
-	line "meter de 2 a 4 Ráfaga de Viento."
+	line "el daño de los Pokémon Psíquicos."
+	line "Prueba a meter de 2 a 4 cartas"
+	line "de Ráfaga de Viento en esos mazos."
 	line ""
-	line "En mazos con muchos Incoloros"
+	line "Con muchos Pokémon Incoloros,"
 	line "conviene meter 4 cartas de"
 	line "Doble Energía Incolora."
 	done
@@ -5337,68 +6795,71 @@ DeckDiagnosisStep4Advice1Description6Text:
 DeckDiagnosisStep4Advice2Description1Text:
 	text "Los Pokémon Incoloros pueden usar"
 	line "ataques con Energía de cualquier"
-	line "color, así que son fáciles de usar"
+	line "color. Por eso encajan bien"
 	line "en cualquier mazo."
 	line "Recuerda que los de tipo Normal"
-	line "y Volador tienen otra Resistencia."
+	line "y Volador tienen Resistencias"
+	line "distintas."
 	done
 
 DeckDiagnosisStep4Advice2Description2Text:
-	text "En mazos con muchos Pokémon"
-	line "Incoloros, mete de 2 a 4"
+	text "Si llevas muchos Pokémon Incoloros,"
+	line "mete de 2 a 4 cartas de"
 	line "Doble Energía Incolora."
-	line "Aunque no metas Incoloros, si usas"
-	line "Pokémon con ataques Incoloros,"
-	line "los mazos multicolor serán"
-	line "más fáciles de usar."
+	line "También puedes usar Pokémon de"
+	line "otros colores con ataques que"
+	line "admitan Energía de cualquier tipo."
+	line "Así te será más fácil jugar"
+	line "con un mazo multicolor."
 	done
 
 DeckDiagnosisStep4Advice2Description3Text:
-	text "Por ejemplo, cartas como Ponyta"
-	line "con Patada, Squirtle con"
-	line "Ataque Caparazón, Scyther con"
-	line "Cuchillada o Machop con Puñetazo."
-	line ""
+	text "Por ejemplo, Ponyta con Patada,"
+	line "Squirtle con Ataque Caparazón,"
+	line "Scyther con Cuchillada o Machop"
+	line "con Puñetazo."
 	done
 
 DeckDiagnosisStep4Advice3Description1Text:
-	text "Usa Profesor Okido sin"
-	line "miedo."
-	line "Descartar toda la mano da"
-	line "vértigo, pero al principio de la"
-	line "partida, si no tienes Básicos,"
-	line "o si tienes Pokémon pero no"
-	line "cartas de Energía, ¡descarta"
-	line "la mano sin miedo y roba 7!"
+	text "¡Usa la carta Profesor Okido"
+	line "sin miedo!"
+	line "Descartar toda la mano cuesta."
+	line "Pero si al empezar la partida"
+	line "no tienes ningún Básico,"
+	line "o tienes Pokémon pero te falta"
+	line "Energía, ¡descarta la mano"
+	line "y roba 7 cartas!"
 	done
 
 DeckDiagnosisStep4Advice3Description2Text:
-	text "Así el mazo funcionará"
-	line "de forma muy distinta."
-	line "Una jugada atrevida es la clave"
-	line "para remontar."
-	line "Conviene tener al menos 2"
-	line "Profesor Okido en el mazo."
+	text "Así verás cómo cambia la forma"
+	line "de jugar con el mazo."
+	line "Una jugada atrevida puede darte"
+	line "la vuelta al duelo."
+	line "Conviene llevar al menos 2 cartas"
+	line "de Profesor Okido en el mazo."
 	done
 
 DeckDiagnosisStep4Advice4Description1Text:
-	text "Mazo rápido"
-	line "Se ataca rápido con Pokémon como"
-	line "Staryu, Machop o Voltorb, que"
-	line "hacen 20 de daño con 1 Energía"
-	line "de color."
-	line "Si la partida se alarga, sufre..."
-	line "También hay que meter algún"
-	line "Pokémon con ataques potentes."
+	text "Mazo de ataque rápido"
+	line "Ataca pronto con Pokémon como"
+	line "Staryu, Machop o Voltorb."
+	line "Hacen 20 de daño con 1 Energía"
+	line "de color. Si el duelo se alarga,"
+	line "lo tendrás difícil..."
+	line "Mete también algún Pokémon"
+	line "con ataques potentes."
 	done
 
 DeckDiagnosisStep4Advice4Description2Text:
 	text "Mazo muro"
-	line "Pokémon con muchos <HP>, como Onix,"
-	line "Chansey o Lickitung, defienden el"
-	line "Puesto Activo mientras crías en"
-	line "la Banca Pokémon con ataques"
-	line "potentes. Es lo contrario al rápido."
+	line "Protege el Puesto Activo con"
+	line "Pokémon de muchos <HP>, como Onix,"
+	line "Chansey o Lickitung. Mientras,"
+	line "prepara en la Banca a Pokémon"
+	line "con ataques potentes."
+	line "¡Justo al revés que con un mazo"
+	line "de ataque rápido!"
 	done
 
 DeckDiagnosisTooFewBasicPokemonText:
@@ -5448,20 +6909,20 @@ DeckDiagnosisNoEnergyText:
 	line "no se puede hacer nada!"
 	done
 
-SECTION "Text ES 4", ROMX, BANK[$84]
 DeckDiagnosisEvolutionMismatchedText:
-	text "Hay cartas de Pokémon sin su"
-	line "Pokémon de antes de evolucionar."
+	text "Hay cartas de Pokémon sin la"
+	line "forma de la que evolucionan."
 	done
 
 DeckDiagnosisEvolutionMismatchedListText:
-	text "Estas son las cartas sin su"
-	line "Pokémon previo a la evolución."
+	text "Estas cartas no tienen en el mazo"
+	line "la forma de la que evolucionan."
 	done
 
 DeckDiagnosisEvolutionUnbalancedText:
-	text "Hay evoluciones con mal"
-	line "equilibrio entre Básico, Fase 1 y 2."
+	text "Algunas cadenas de evolución"
+	line "tienen un mal equilibrio entre"
+	line "Básicos, Fase 1 y Fase 2."
 	done
 
 DeckDiagnosisEvolutionUnbalancedListText:
@@ -5475,8 +6936,8 @@ DeckDiagnosisPokemonEnergyMismatchedText:
 	done
 
 DeckDiagnosisPokemonEnergyMismatchedListText:
-	text "Estas son las cartas de Energía"
-	line "que no coinciden con los Pokémon."
+	text "Estas cartas de Energía no son"
+	line "del color de tus Pokémon."
 	done
 
 DeckDiagnosisPokemonEnergyUnbalancedText:
@@ -5487,42 +6948,42 @@ DeckDiagnosisPokemonEnergyUnbalancedText:
 	done
 
 DeckDiagnosisTooManyEnergyThisColorText:
-	text "Parece que la proporción de"
-	line "Energía <RAMTEXT> es demasiado alta."
-	line "¿Y si quitas algunas cartas"
+	text "Parece que hay demasiada"
+	line "Energía <RAMTEXT> en proporción."
+	line "¿Qué tal si quitas unas cartas"
 	line "de Energía <RAMTEXT>?"
 	done
 
 DeckDiagnosisTooFewEnergyThisColorText:
-	text "Parece que la proporción de"
-	line "Energía <RAMTEXT> es demasiado baja."
-	line "¿Y si metes algunas cartas"
-	line "más de Energía <RAMTEXT>?"
+	text "Parece que hay muy poca"
+	line "Energía <RAMTEXT> en proporción."
+	line "¿Qué tal si añades unas cartas"
+	line "de Energía <RAMTEXT>?"
 	done
 
 DeckDiagnosisTooManyEnergyThisColorAddThatColorText:
-	text "Parece que la proporción de"
-	line "Energía <RAMTEXT> es demasiado alta."
-	line "Conviene subir la proporción"
-	line "de Energía <RAMTEXT>."
+	text "Parece que hay demasiada"
+	line "Energía <RAMTEXT> en proporción."
+	line "Te vendría bien meter más"
+	line "Energía <RAMTEXT>."
 	done
 
 DeckDiagnosisOKText:
 	text "Como mazo básico,"
-	line "esto está bien."
-	line "Prueba a jugar un duelo con él:"
-	line "probar es lo mejor."
+	line "está bien."
+	line "Échate un duelo con él."
+	line "¡Lo mejor es probarlo!"
 	done
 
 DeckDiagnosisOKButNoTrainerText:
 	text "Como mazo básico,"
-	line "esto está bien."
-	line "Prueba a jugar un duelo con él:"
-	line "probar es lo mejor."
-	line "Eso sí, parece que no hay"
+	line "está bien."
+	line "Échate un duelo con él."
+	line "¡Lo mejor es probarlo!"
+	line "Eso sí, parece que no llevas"
 	line "ni una carta de Entrenador."
-	line "Las cartas de Entrenador son"
-	line "útiles: prueba a usarlas."
+	line "Son muy útiles. ¡Prueba a usar"
+	line "alguna!"
 	done
 
 DeckDiagnosisEnergyUnbalancedText:
@@ -5535,7 +6996,7 @@ DebugDummyText:
 	done
 
 DebugKondoDebugText:
-	text "Depuración Kondo"
+	text "Pruebas Kondo"
 	done
 
 DebugMapDisplayTestText:
@@ -6318,6 +7779,7 @@ SpecialRuleLowResistanceDescriptionText:
 	line "reduce el daño en 10 en vez de 30."
 	done
 
+SECTION "Text ES 5", ROMX, BANK[$85]
 SpecialRuleEnergyReturnTitleText:
 	text " Retorno de Energía "
 	done
@@ -7423,7 +8885,6 @@ MailRonaldsScoutKanokoSubjectText:
 	text "Mazo de Kanoko"
 	done
 
-SECTION "Text ES 5", ROMX, BANK[$85]
 MailRonaldsScoutKanokoBody1Text:
 	text "¡Eh, <RAMNAME>!"
 	line "¡Te cuento lo de Kanoko,"
@@ -7925,6 +9386,7 @@ ProloguePlayerRecapLine4Text:
 	line "Pokémon legendarias..."
 	done
 
+SECTION "Text ES 6", ROMX, BANK[$86]
 ProloguePlayerRecapLine5Text:
 	text "Y, al final, logró derrotar"
 	line "a los Grandes Maestros"
@@ -9246,7 +10708,6 @@ Text086b:
 	text "¿Jugar un duelo contra Megumi?"
 	done
 
-SECTION "Text ES 6", ROMX, BANK[$86]
 Text086c:
 	text "¿Vale? ¡4 cartas de Premio!"
 	line "¡A disfrutar del duelo!"
@@ -9632,6 +11093,7 @@ Text08a6:
 	line "2 sobres!"
 	done
 
+SECTION "Text ES 7", ROMX, BANK[$87]
 Text08a7:
 	text "¿Jugar un duelo contra Tatsuro?"
 	done
@@ -10464,7 +11926,6 @@ Text0920:
 	line "el señor Bill Rich."
 	done
 
-SECTION "Text ES 7", ROMX, BANK[$87]
 Text0921:
 	text "Je, je, je... Qué pena."
 	line ""
@@ -10808,6 +12269,7 @@ Text094b:
 	line "te daré un sobre de ampliación."
 	done
 
+SECTION "Text ES 8", ROMX, BANK[$88]
 Text094c:
 	text "Ahora entiendo que las cartas"
 	line "Pokémon son para disfrutarlas."
@@ -12347,7 +13809,6 @@ OpponentGRGrassFortMemberText:
 	text "GR Planta"
 	done
 
-SECTION "Text ES 8", ROMX, BANK[$88]
 OpponentGRLightningFortLeaderText:
 	text "Líder GR Rayo"
 	done
@@ -13056,6 +14517,7 @@ Text0b18:
 	line "Cuento contigo, <RAMNAME>."
 	done
 
+SECTION "Text ES 9", ROMX, BANK[$89]
 Text0b19:
 	text "¡Tenía ganas de que vinieras!"
 	line "¿Te acuerdas, <RAMNAME>?"
@@ -13949,7 +15411,6 @@ Text0ba1:
 	line "Yo ya lo sé..."
 	done
 
-SECTION "Text ES 9", ROMX, BANK[$89]
 Text0ba2:
 	text "Yo soy..."
 	line "Rie, del Club Psíquico..."
@@ -14304,6 +15765,7 @@ Text0bd3:
 	line "por el cambio!"
 	done
 
+SECTION "Text ES 10", ROMX, BANK[$8A]
 Text0bd4:
 	text "¡Intercambio de Daño!"
 	line "¡Rayo Confuso!"
@@ -15159,7 +16621,6 @@ Text0c51:
 	line "ardería todavía más!"
 	done
 
-SECTION "Text ES 10", ROMX, BANK[$8A]
 Text0c52:
 	text "¿Estás que ardes, <RAMNAME>?"
 	line "¡Yo sí que ardo!"
@@ -15490,6 +16951,7 @@ Text0c84:
 	line "y disfrute de los duelos."
 	done
 
+SECTION "Text ES 11", ROMX, BANK[$8B]
 Text0c85:
 	text "Soy Hidero,"
 	line "líder del GR Fuego."
@@ -16463,7 +17925,6 @@ RookNotEnoughChipsText:
 	line "No tienes fichas suficientes."
 	done
 
-SECTION "Text ES 11", ROMX, BANK[$8B]
 RookDuelStartText:
 	text "<RAMNUM> fichas."
 	line "Acepto el duelo."
@@ -16817,6 +18278,7 @@ GameCenterCoinFlipAttendantStartText:
 	line "”Caras Seguidas”!"
 	done
 
+SECTION "Text ES 12", ROMX, BANK[$8C]
 GameCenterCoinFlipAttendantNotEnoughChipsText:
 	text "Lo siento mucho, pero"
 	line "parece que no tienes fichas."
@@ -17641,7 +19103,6 @@ Text0dc4:
 	line "ganas es preciosa."
 	done
 
-SECTION "Text ES 12", ROMX, BANK[$8C]
 Text0dc5:
 	text "Ah, claro, tengo que darte"
 	line "la Moneda GR Planta por ganar."
@@ -17949,6 +19410,7 @@ GRCupClerkCup1PlayerWonText:
 	line "en la próxima Copa GR."
 	done
 
+SECTION "Text ES 13", ROMX, BANK[$8D]
 GRCupClerkCup2PlayerWonText:
 	text "Quien ya ha superado el reto"
 	line "no puede volver a participar."
@@ -18926,7 +20388,6 @@ Text0e80:
 	line "¡Toma un sobre de ampliación!"
 	done
 
-SECTION "Text ES 13", ROMX, BANK[$8D]
 Text0e81:
 	text "Pues te diré dónde está"
 	line "la señora Kunimi."
@@ -19215,6 +20676,7 @@ IshiharaWantsToTrade2RepeatText:
 	line "un Clefable <Lv>34?"
 	done
 
+SECTION "Text ES 14", ROMX, BANK[$8E]
 IshiharaDoNotOwnClefableLv34Text:
 	text "No tienes ningún"
 	line "Clefable <Lv>34."
@@ -19995,7 +21457,6 @@ Text0f04:
 	text "¡Espera, <RAMNAME>!"
 	done
 
-SECTION "Text ES 14", ROMX, BANK[$8E]
 Text0f05:
 	text "Anda con ojo, <RAMNAME>."
 	line "¡El Team GR es duro de pelar!"
@@ -20284,6 +21745,7 @@ Text0f28:
 	text "¡Pues otro duelo!"
 	done
 
+SECTION "Text ES 15", ROMX, BANK[$8F]
 Text0f29:
 	text "Ya veo."
 	line "Si tienes dudas,"
@@ -21064,7 +22526,6 @@ Text0f82:
 	line "¿Por qué será...? Bueno, da igual."
 	done
 
-SECTION "Text ES 15", ROMX, BANK[$8F]
 Text0f83:
 	text "¡Anda! ¡Si todavía"
 	line "no has ganado a todos!"
@@ -21435,6 +22896,7 @@ CupHostGrandMasterCupRound2Text:
 	line "ronda del torneo!"
 	done
 
+SECTION "Text ES 16", ROMX, BANK[$90]
 CupHostGrandMasterCupRound2CallPlayerText:
 	text "El segundo duelo es entre"
 	line "<RAMNAME>, que venció al GR..."
@@ -22298,7 +23760,6 @@ PokemonDomeFatGuyGrandMasterCupInactiveText:
 	line "cuándo se celebrará!"
 	done
 
-SECTION "Text ES 16", ROMX, BANK[$90]
 PokemonDomeFatGuyGrandMasterCupActiveText:
 	text "¡Ya ha empezado en la Cúpula"
 	line "la Copa de los Grandes Maestros!"
@@ -22621,6 +24082,7 @@ Text1061:
 	line "y vuelve al Club Ciencia."
 	done
 
+SECTION "Text ES 17", ROMX, BANK[$91]
 Text1062:
 	text "¡Mira, mira, miraaa!"
 	line "¡Todo es del Team GR!"
@@ -23541,7 +25003,6 @@ Text10ef:
 	line "te regalo un sobre de ampliación!"
 	done
 
-SECTION "Text ES 17", ROMX, BANK[$91]
 Text10f0:
 	text "Si no quieres jugar, pues vale."
 	line "Yo me pongo a esculpir."
@@ -23850,6 +25311,7 @@ Text111d:
 	text "<RAMNAME>"
 	done
 
+SECTION "Text ES 18", ROMX, BANK[$92]
 Text111e:
 	text "Yo, Ryuudoo, el Gran Maestro,"
 	line "te esperaba. Tú me derrotaste."
@@ -24787,7 +26249,6 @@ Text11a9:
 	line "entenderás por qué."
 	done
 
-SECTION "Text ES 18", ROMX, BANK[$92]
 Text11aa:
 	text "¡Qué sorpresa! Has ganado a los"
 	line "Grandes Jefes y a Bill Rich..."
@@ -25109,6 +26570,7 @@ Text11d9:
 	line "Te doy la Moneda GR Rayo."
 	done
 
+SECTION "Text ES 19", ROMX, BANK[$93]
 Text11da:
 	text "Con esa moneda puedes entrar"
 	line "en las fortalezas del GR Fuego"
@@ -25958,7 +27420,6 @@ Text124a:
 	line "¡Lo más! ¡Me dejas sin aliento!"
 	done
 
-SECTION "Text ES 19", ROMX, BANK[$93]
 Text124b:
 	text "¡Gana Senta!"
 	line "Qué fuerte es, qué genial..."
@@ -26231,6 +27692,7 @@ Text126a:
 	line "para el Card Pop!"
 	done
 
+SECTION "Text ES 20", ROMX, BANK[$94]
 Text126b:
 	text "Aunque una carta más"
 	line "tampoco arregla nada..."
