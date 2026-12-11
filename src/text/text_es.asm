@@ -617,7 +617,7 @@ DuelistIsThinkingText:
 	done
 
 ClearOpponentNameText:
-	text "          "
+	text "                    "
 	done
 
 DebugComputerOpponentSelectionText:
@@ -3329,7 +3329,7 @@ DuelistDiscardPileText_2:
 	done
 
 EmptyLineText:
-	text "                  "
+	text "                                    "
 	done
 
 BoosterPackTitleText:
@@ -4254,11 +4254,11 @@ MachineDarkCharizardDeckName:
 	text "¡Charizard Oscuro!"
 	done
 
+SECTION "Text ES 3", ROMX, BANK[$83]
 MachineDarkBlastoiseDeckName:
 	text "¡Blastoise Oscuro!"
 	done
 
-SECTION "Text ES 3", ROMX, BANK[$83]
 MachineDarkVenusaurDeckName:
 	text "¡Venusaur Oscuro!"
 	done
@@ -6084,11 +6084,11 @@ PracticeDuelMasonSetupsBenchedPokemonText:
 	line "y ponlo en la Banca."
 	done
 
+SECTION "Text ES 4", ROMX, BANK[$84]
 PracticeDuelMasonSetupsBenchedPokemonIncorrectText:
 	text "Esta vez, pon a Pidgey."
 	done
 
-SECTION "Text ES 4", ROMX, BANK[$84]
 PracticeDuelMasonSetupsFinishPressBText:
 	text "Si no hay más Pokémon que poner,"
 	line "pulsa el botón B para terminar."
@@ -7828,12 +7828,12 @@ TechText:
 	text "Investigador"
 	done
 
+SECTION "Text ES 5", ROMX, BANK[$85]
 DuelistIntroLightningClubMemberText:
 	text "Miembro Club Eléctrico <RAMTEXT>"
 	line "¡Mazo <RAMTEXT>!"
 	done
 
-SECTION "Text ES 5", ROMX, BANK[$85]
 DuelistIntroPsychicClubMemberText:
 	text "Miembro Club Psíquico <RAMTEXT>"
 	line "¡Mazo <RAMTEXT>!"
@@ -9434,12 +9434,12 @@ ProloguePlayerToLabLine2Text:
 	line "fue al laboratorio del Dr. Ooyama."
 	done
 
+SECTION "Text ES 6", ROMX, BANK[$86]
 ProloguePlayerToLabLine3Text:
 	text "El Dr. Ooyama era investigador"
 	line "de cartas Pokémon..."
 	done
 
-SECTION "Text ES 6", ROMX, BANK[$86]
 IntroductionText:
 	text "Introducción"
 	done
@@ -13110,7 +13110,7 @@ MapGRFightingFortText:
 	done
 
 MapGRPsychicStrongholdText:
-	text "Fortaleza del GR Psíquico"
+	text "Fortaleza GR Psíquico"
 	done
 
 MapGRColorlessAltarText:
@@ -14321,7 +14321,7 @@ CoinsBookName:
 	done
 
 EmptyLocationNameText:
-	text "           "
+	text "                      "
 	done
 
 ErrorInvalidDataText:
