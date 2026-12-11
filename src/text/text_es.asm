@@ -29042,9 +29042,9 @@ SeedName:
 	done
 
 BulbasaurLv12Description:
-	text "Aguanta días sin comer y sigue bien."
-	line "La semilla de su lomo tiene tantos"
-	line "nutrientes que no le hace falta."
+	text "Puede pasar días sin comer gracias"
+	line "a los abundantes nutrientes de la"
+	line "semilla que lleva en el lomo."
 	done
 
 LeechSeedName:
@@ -29058,8 +29058,9 @@ LeechSeedDescription:
 	done
 
 BulbasaurLv13Description:
-	text "Desde que nace tiene una semilla en"
-	line "el lomo que crece poco a poco."
+	text "Desde que nace, lleva en el lomo la"
+	line "semilla de una planta que va"
+	line "creciendo poco a poco."
 	done
 
 FirstAidName:
@@ -29154,9 +29155,9 @@ FuryStrikesDescription:
 	done
 
 DarkIvysaurDescription:
-	text "Maneja a su antojo las enredaderas"
-	line "de su lomo y a veces tira de sus"
-	line "rivales sin motivo."
+	text "Maneja a su antojo los robustos"
+	line "zarcillos de su lomo. A veces tira"
+	line "de sus rivales sin motivo."
 	done
 
 VenusaurName:
@@ -29235,9 +29236,9 @@ HorridPollenDescription:
 	done
 
 DarkVenusaurDescription:
-	text "Al abrirse su gran flor, con una"
-	line "probabilidad de 1 entre un millón,"
-	line "esparce polen que altera al rival."
+	text "Al abrirse su gran flor, 1 vez de"
+	line "cada millón dispersa polen que"
+	line "causa un estado especial al rival."
 	done
 
 CaterpieName:
@@ -29258,8 +29259,8 @@ WormName:
 	done
 
 CaterpieDescription:
-	text "Lo cubre una piel verde. Cuando"
-	line "muda y crece, teje hilo y se"
+	text "Lo cubre una piel verde. Al mudar"
+	line "y crecer, se envuelve en hilo y se"
 	line "convierte en crisálida."
 	done
 
@@ -29407,9 +29408,9 @@ RolloutName:
 	done
 
 KakunaLv20Description:
-	text "Apenas puede moverse por sí mismo,"
-	line "pero si hay peligro se endurece"
-	line "para protegerse."
+	text "Apenas puede moverse por sí mismo."
+	line "Si corre peligro, parece que se"
+	line "endurece para protegerse."
 	done
 
 KakunaLv23Description:
@@ -29438,7 +29439,7 @@ PoisonBeeName:
 BeedrillDescription:
 	text "A veces aparecen en grupo. Vuelan a"
 	line "toda velocidad y pican sin parar con"
-	line "el aguijón venenoso de su cola."
+	line "el aguijón venenoso del abdomen."
 	done
 
 EkansName:
@@ -29582,8 +29583,8 @@ TailWhipDescription:
 	done
 
 NidoranFLv12Description:
-	text "Aunque es pequeño, tiene un aguijón"
-	line "venenoso: ¡cuidado! Las hembras"
+	text "Pese a su tamaño, tiene un aguijón"
+	line "venenoso. ¡Cuidado! Las hembras"
 	line "tienen el cuerno más pequeño."
 	done
 
@@ -29609,9 +29610,9 @@ CallForFamilyNidoranDescription:
 	done
 
 NidoranFLv13Description:
-	text "Aunque es pequeño, su aguijón es muy"
-	line "potente: ¡cuidado! Las hembras"
-	line "tienen el cuerno más pequeño."
+	text "Pese a su tamaño, su aguijón es"
+	line "muy peligroso. ¡Cuidado! Las"
+	line "hembras tienen el cuerno más corto."
 	done
 
 NidorinaName:
@@ -29725,9 +29726,9 @@ IfTailsDoNothingAltDescription:
 	done
 
 NidoranMLv22Description:
-	text "Levanta las orejas ante el peligro."
-	line "Cuanto mayores sus púas, más fuerte"
-	line "es el veneno que suelta."
+	text "Aguza el oído para detectar peligro."
+	line "Cuanto mayores son sus púas, más"
+	line "potente es el veneno que suelta."
 	done
 
 NidorinoName:
@@ -29939,9 +29940,9 @@ InflictSleepDescription:
 	done
 
 OddishLv21Description:
-	text "Dicen que, para salvar la especie,"
-	line "de noche sale a caminar y va"
-	line "esparciendo polen."
+	text "Dicen que por la noche se pasea y"
+	line "esparce polen para perpetuar su"
+	line "especie."
 	done
 
 GloomName:
@@ -30053,6 +30054,7 @@ PetalWhirlwindDescription:
 	line "Confundido."
 	done
 
+SECTION "Text ES 22", ROMX, BANK[$96]
 DarkVileplumeDescription:
 	text "Quizá por su intenso polen, ningún"
 	line "otro Pokémon puede acercarse a donde"
@@ -30067,7 +30069,6 @@ ScratchName:
 	text "Arañazo"
 	done
 
-SECTION "Text ES 22", ROMX, BANK[$96]
 SporeName:
 	text "Espora"
 	done
@@ -30094,9 +30095,9 @@ ScatterSporesDescription:
 	done
 
 ParasLv15Description:
-	text "Cava agujeros y chupa raíces. Los"
-	line "hongos de su lomo crecen gracias"
-	line "al extracto de su cuerpo."
+	text "Cava agujeros y chupa la savia de"
+	line "las raíces. Los hongos de su lomo"
+	line "se nutren de su cuerpo para crecer."
 	done
 
 ParasectName:
@@ -30109,8 +30110,8 @@ SlashName:
 
 ParasectLv28Description:
 	text "Esparce esporas tóxicas desde el"
-	line "sombrero del hongo. En China usan"
-	line "esas esporas como medicina."
+	line "sombrero del hongo. En China las"
+	line "usan en la medicina tradicional."
 	done
 
 ToxicSporeName:
@@ -30227,9 +30228,9 @@ VenomPowderDescription:
 	done
 
 VenomothLv28Description:
-	text "Sus alas tienen un polvo que, cada"
-	line "vez que aletea, esparce como"
-	line "polvo muy venenoso."
+	text "Tiene las alas cubiertas de polvo"
+	line "muy venenoso, que esparce cada vez"
+	line "que aletea."
 	done
 
 BellsproutName:
@@ -30298,7 +30299,7 @@ WeepinbellLv23Description:
 WeepinbellLv28Description:
 	text "Sus hojas cortan como cuchillas y"
 	line "desgarran al rival. Por la boca"
-	line "escupe un líquido que lo disuelve."
+	line "escupe un líquido que disuelve todo."
 	done
 
 VictreebelName:
@@ -30406,9 +30407,9 @@ SludgeMoveName:
 	done
 
 MukDescription:
-	text "Suele estar mezclado con el suelo"
-	line "y no se ve. Si lo tocas, te"
-	line "intoxica con un veneno mortal."
+	text "Suele confundirse con el suelo."
+	line "Si lo tocas, te intoxicas con un"
+	line "veneno muy potente."
 	done
 
 DarkMukName:
@@ -30451,9 +30452,9 @@ EggName:
 	done
 
 ExeggcuteDescription:
-	text "Parecen huevos de algo, pero se ha"
-	line "descubierto que son seres cercanos"
-	line "a las semillas de una planta."
+	text "Parecen huevos, pero se ha visto"
+	line "que guardan más parecido con las"
+	line "semillas de las plantas."
 	done
 
 ExeggutorName:
@@ -30495,8 +30496,8 @@ KoffingName:
 
 KoffingLv12Description:
 	text "Se descubrió en una fábrica de"
-	line "armas, pero parece que se ha"
-	line "extendido en los últimos años."
+	line "armas. Al parecer, su hábitat se ha"
+	line "ampliado en los últimos años."
 	done
 
 FoulGasName:
@@ -30520,9 +30521,9 @@ ConfusionGasName:
 	done
 
 KoffingLv14Description:
-	text "Donde hace calor, el gas de su"
-	line "cuerpo se hincha y puede estallar."
-	line "¡Cuidado!"
+	text "Con el calor, el gas que lleva"
+	line "dentro se expande y Koffing puede"
+	line "estallar. ¡Cuidado!"
 	done
 
 WeezingName:
@@ -30563,9 +30564,9 @@ GasExplosionDescription:
 	done
 
 WeezingLv26Description:
-	text "Dicen que, donde se acumulan mucho"
-	line "tiempo 2 gases tóxicos, aparecen"
-	line "Koffing gemelos."
+	text "Dicen que surgen Koffing gemelos"
+	line "donde se acumulan durante mucho"
+	line "tiempo componentes de 2 gases."
 	done
 
 SmogName:
@@ -30682,9 +30683,9 @@ SwordsDanceDescription:
 	done
 
 ScytherLv25Description:
-	text "Despedaza a sus presas con sus"
-	line "afiladas guadañas y las remata."
-	line "Muy pocas veces vuela con las alas."
+	text "Mata a sus presas rajándolas con"
+	line "sus afiladas guadañas. Muy rara"
+	line "vez usa las alas para volar."
 	done
 
 PinsirName:
@@ -30751,8 +30752,9 @@ LizardName:
 	done
 
 CharmanderLv9Description:
-	text "Es tan mono que mucha gente intenta"
-	line "abrazarlo y acaba quemándose."
+	text "Al parecer, es tan mono que mucha"
+	line "gente intenta abrazarlo y acaba"
+	line "quemándose."
 	done
 
 EmberName:
@@ -30866,9 +30868,9 @@ CharizardDescription:
 	done
 
 CharizardAltDescription:
-	text "Con sus alas puede volar hasta 1400"
-	line "metros de altura. Escupe llamas"
-	line "abrasadoras."
+	text "Con sus alas puede volar hasta"
+	line "1400 metros de altura. Escupe"
+	line "llamas abrasadoras."
 	done
 
 DarkCharizardName:
@@ -30893,9 +30895,8 @@ ContinuousFireballDescription:
 	done
 
 DarkCharizardDescription:
-	text "Como poseído, escupe bolas de fuego"
-	line "que intentan reducirlo todo a"
-	line "cenizas."
+	text "Escupe bolas de fuego como poseído"
+	line "e intenta reducirlo todo a cenizas."
 	done
 
 VulpixName:
@@ -30975,7 +30976,7 @@ DancingEmbersDescription:
 
 NinetalesLv35Description:
 	text "Es listo y rencoroso. Dicen que, si"
-	line "le tiras de la cola en broma, te"
+	line "le agarras la cola en broma, te"
 	line "maldice durante 1000 años."
 	done
 
@@ -31115,9 +31116,9 @@ Do30DamageToSelfDescription:
 	done
 
 ArcanineLv45Description:
-	text "Pokémon legendario de las leyendas"
-	line "chinas. Dicen que corre a una"
-	line "velocidad increíble."
+	text "Aparece en las leyendas de China."
+	line "Dicen que corre a una velocidad"
+	line "increíble."
 	done
 
 PonytaName:
@@ -31242,8 +31243,8 @@ FlamePillarDescription:
 	done
 
 DarkRapidashDescription:
-	text "Tiene un genio muy fuerte y, si se"
-	line "desboca, nadie lo para. Al correr"
+	text "Tiene mucho genio. Si se desboca,"
+	line "nadie lo para. A toda velocidad"
 	line "parece un cometa rojo."
 	done
 
@@ -31332,8 +31333,8 @@ RageDescription:
 
 FlareonLv22Description:
 	text "Cuando acumula fuego en su cuerpo,"
-	line "su temperatura pasa de 900 grados,"
-	line "así que es muy peligroso."
+	line "alcanza los 900 grados o más."
+	line "Es muy peligroso."
 	done
 
 FlareonLv28Description:
@@ -31409,9 +31410,9 @@ FireWingName:
 	done
 
 MoltresSharedDescription:
-	text "Conocido desde antiguo como el ave"
-	line "fénix. Cada vez que aletea, sus"
-	line "plumas arden con un brillo precioso."
+	text "Desde antiguo se habla de esta ave"
+	line "de fuego legendaria. Al aletear, sus"
+	line "alas arden con un brillo precioso."
 	done
 
 FiregiverName:
@@ -31458,9 +31459,9 @@ SkullBashName:
 	done
 
 SquirtleLv14Description:
-	text "Lanza chorros de agua desde la"
-	line "superficie para cazar. Si hay"
-	line "peligro, se esconde en el caparazón."
+	text "Caza con chorros de agua desde la"
+	line "superficie. Si hay peligro, mete"
+	line "las patas en el caparazón."
 	done
 
 WaterPowerName:
@@ -31489,8 +31490,7 @@ ShellAttackName:
 
 SquirtleLv16Description:
 	text "Sus ojos redondos son encantadores."
-	line "Al parecer, le gusta nadar en"
-	line "el agua."
+	line "Al parecer, le gusta nadar."
 	done
 
 WartortleName:
@@ -31517,6 +31517,7 @@ WartortleLv24Description:
 	line "se le queda asomando la cola!"
 	done
 
+SECTION "Text ES 23", ROMX, BANK[$97]
 DarkWartortleName:
 	text "Wartortle Oscuro"
 	done
@@ -31530,7 +31531,6 @@ Do10DamageNumberOfHeadsDescription:
 	line "de daño por cada cara."
 	done
 
-SECTION "Text ES 23", ROMX, BANK[$97]
 MirrorShellName:
 	text "Caparazón Espejo"
 	done
@@ -31583,15 +31583,15 @@ ShellfishName:
 	done
 
 BlastoiseDescription:
-	text "Es muy pesado: se echa encima del"
-	line "rival y lo deja sin sentido. En los"
-	line "apuros, se esconde en la concha."
+	text "Aprovecha su peso para aplastar"
+	line "al rival y dejarlo sin sentido."
+	line "En apuros se mete en el caparazón."
 	done
 
 BlastoiseAltDescription:
-	text "Es muy pesado: se echa encima del"
-	line "rival y lo deja sin sentido. En los"
-	line "apuros, se esconde en la concha."
+	text "Aprovecha su peso para aplastar"
+	line "al rival y dejarlo sin sentido."
+	line "En apuros se mete en el caparazón."
 	done
 
 DarkBlastoiseName:
@@ -31623,8 +31623,8 @@ RocketTackleDescription:
 	done
 
 DarkBlastoiseDescription:
-	text "Es muy belicoso: embiste a quien"
-	line "sea, sin importar el rival."
+	text "Es belicoso y embiste a cualquiera"
+	line "que se le ponga delante."
 	done
 
 PsyduckName:
@@ -31731,9 +31731,9 @@ SuperPsyName:
 	done
 
 DarkGolduckDescription:
-	text "Sus dolores de cabeza de Psyduck"
-	line "se esfumaron y, sin darse cuenta,"
-	line "adquirió poderes psíquicos."
+	text "Los dolores de cabeza de cuando era"
+	line "Psyduck se esfumaron y, sin darse"
+	line "cuenta, ganó gran poder psíquico."
 	done
 
 PoliwagName:
@@ -31752,9 +31752,9 @@ TadpoleName:
 	done
 
 PoliwagLv13Description:
-	text "Su piel negra y lisa está húmeda."
-	line "Se le transparentan parte de los"
-	line "órganos, que parecen una espiral."
+	text "Su piel negra, lisa y húmeda es tan"
+	line "fina que deja ver parte de sus"
+	line "órganos en forma de espiral."
 	done
 
 PoliwagLv15Description:
@@ -31895,9 +31895,9 @@ HeadbuttName:
 	done
 
 SeelLv12Description:
-	text "Su piel, cubierta de pelo celeste,"
-	line "es gruesa y resistente. Aguanta"
-	line "hasta 40 grados bajo cero."
+	text "Su piel, cubierta de pelo azul"
+	line "claro, es gruesa y resistente."
+	line "Sigue activo a 40 grados bajo cero."
 	done
 
 DewgongName:
@@ -31931,8 +31931,8 @@ AuroraBeamName:
 
 DewgongLv42Description:
 	text "Lo cubre un pelaje blanquísimo."
-	line "Aguanta bien el frío: cuanto más"
-	line "frío hace, más animado está."
+	line "Resiste bien el frío y cuanto más"
+	line "frío hace, más activo está."
 	done
 
 ShellderName:
@@ -32110,9 +32110,9 @@ HideDescription:
 	done
 
 HorseaLv20Description:
-	text "Dicen que dispara tinta con fuerza"
-	line "desde la superficie para derribar"
-	line "a los insectos que vuelan."
+	text "Dicen que a veces derriba insectos"
+	line "en pleno vuelo disparando tinta"
+	line "con fuerza desde la superficie."
 	done
 
 SeadraName:
@@ -32163,7 +32163,7 @@ GoldfishName:
 
 GoldeenDescription:
 	text "Al nadar, su aleta caudal ondea"
-	line "como un vestido; por eso la llaman"
+	line "como un vestido. Por eso la llaman"
 	line "la reina del agua."
 	done
 
@@ -32425,9 +32425,9 @@ LaprasLv24Description:
 	done
 
 LaprasLv31Description:
-	text "Muy inteligente: entiende el habla"
-	line "humana. Le encanta llevar personas"
-	line "sobre el mar."
+	text "Es muy inteligente y entiende el"
+	line "habla humana. Le gusta llevar"
+	line "gente a lomos por el mar."
 	done
 
 VaporeonName:
@@ -32445,15 +32445,15 @@ BubbleJetName:
 	done
 
 VaporeonLv29Description:
-	text "Vive cerca del agua, pero su cola"
-	line "conserva una aleta como de pez, y"
-	line "hay quien lo confunde con sirenas."
+	text "Vive cerca del agua. Aún tiene una"
+	line "aleta de pez en la cola y hay quien"
+	line "lo confunde con una sirena."
 	done
 
 VaporeonLv42Description:
-	text "Sus células se parecen a las"
-	line "moléculas del agua. Si se disuelve"
-	line "en ella, se vuelve invisible."
+	text "Sus células tienen una estructura"
+	line "similar a la de las moléculas de"
+	line "agua. Al disolverse, deja de verse."
 	done
 
 DarkVaporeonName:
@@ -32527,9 +32527,9 @@ RollingTackleName:
 	done
 
 OmanyteSharedDescription:
-	text "Es un Pokémon extinto, pero a veces"
-	line "se hallan fósiles con los que se"
-	line "puede devolverlo a la vida."
+	text "Se extinguió, pero en raras"
+	line "ocasiones se hallan fósiles con"
+	line "los que se le devuelve a la vida."
 	done
 
 FossilGuidanceName:
@@ -32580,8 +32580,8 @@ CorrosiveAcidDescription:
 
 OmastarLv36Description:
 	text "Pese a sus colmillos y tentáculos,"
-	line "su concha era tan grande que no"
-	line "podía cazar y se extinguió."
+	line "al parecer se extinguió porque su"
+	line "enorme concha le impedía cazar."
 	done
 
 ArticunoName:
@@ -32607,9 +32607,9 @@ FreezeName:
 	done
 
 ArticunoLv34Description:
-	text "Pokémon legendario de hielo que,"
-	line "según dicen, se aparece ante quien"
-	line "se muere de frío en la montaña."
+	text "Pokémon legendario de hielo. Dicen"
+	line "que aparece ante quien está a punto"
+	line "de morir de frío en un monte nevado."
 	done
 
 FreezeDryName:
@@ -32659,9 +32659,9 @@ IceBreathDescription:
 	done
 
 ArticunoLv37Description:
-	text "Pokémon legendario de hielo que,"
-	line "según dicen, se aparece ante quien"
-	line "se muere de frío en la montaña."
+	text "Pokémon legendario de hielo. Dicen"
+	line "que aparece ante quien está a punto"
+	line "de morir de frío en un monte nevado."
 	done
 
 MarillName:
@@ -32752,9 +32752,9 @@ Do10DamageToABenchedMonDescription:
 	done
 
 PikachuLv14Description:
-	text "Es amable, listo y simpático; entre"
-	line "los investigadores es el Pokémon"
-	line "más popular."
+	text "Es amable, listo y simpático. Es"
+	line "el Pokémon más popular incluso"
+	line "entre quienes lo investigan."
 	done
 
 FlyingPikachuName:
@@ -32839,9 +32839,9 @@ ThunderDescription:
 	done
 
 RaichuSharedDescription:
-	text "Sus descargas pueden alcanzar los"
-	line "100000 voltios. Si lo tocas, deja"
-	line "sin sentido hasta a un elefante."
+	text "Puede dar descargas de 100000"
+	line "voltios. Un mal contacto deja KO"
+	line "hasta a un elefante indio."
 	done
 
 GigashockName:
@@ -32913,9 +32913,9 @@ Selfdestruct40DamageDescription:
 	done
 
 MagnemiteLv13Description:
-	text "Se desplaza flotando en el aire y"
-	line "emite ondas electromagnéticas por"
-	line "las unidades de sus lados."
+	text "Se desplaza flotando en el aire."
+	line "Los módulos de sus lados emiten"
+	line "ondas electromagnéticas."
 	done
 
 MagneticStormName:
@@ -32954,6 +32954,7 @@ SuperconductivityName:
 	text "Superconductividad"
 	done
 
+SECTION "Text ES 24", ROMX, BANK[$98]
 SuperconductivityDescription:
 	text "Elige 1 Pokémon de tu rival en juego"
 	line "y hazle 10 de daño (sin aplicar"
@@ -32970,7 +32971,6 @@ MagnetonName:
 	text "Magneton"
 	done
 
-SECTION "Text ES 24", ROMX, BANK[$98]
 Selfdestruct80DamageDescription:
 	text "Este Pokémon también recibe 80 de"
 	line "daño. Además, hace 20 de daño a cada"
@@ -33046,9 +33046,9 @@ MagneticLinesDescription:
 	done
 
 DarkMagnetonDescription:
-	text "Dicen que abundan los casos en que"
-	line "usa sus líneas magnéticas para"
-	line "borrar datos de ordenadores."
+	text "Dicen que a menudo se usa el campo"
+	line "magnético de Magneton para destruir"
+	line "datos de ordenadores."
 	done
 
 VoltorbName:
@@ -33106,8 +33106,8 @@ EnergySpikeDescription:
 
 ElectrodeLv35Description:
 	text "Acumula una enorme cantidad de"
-	line "energía eléctrica, y el menor"
-	line "estímulo lo hace estallar."
+	line "energía electón. El menor estímulo"
+	line "provoca una gran explosión."
 	done
 
 ChainLightningName:
@@ -33145,9 +33145,9 @@ EnergyBombDescription:
 	done
 
 DarkElectrodeDescription:
-	text "Al parecer, los investigadores creen"
-	line "que Electrode podría ser una especie"
-	line "de ser hecho de energía."
+	text "Al parecer, quienes lo estudian"
+	line "creen que Electrode podría ser"
+	line "una forma de energía."
 	done
 
 ElectabuzzName:
@@ -33190,8 +33190,8 @@ ThunderpunchDescription:
 	done
 
 ElectabuzzLv35Description:
-	text "Le encanta la electricidad fuerte y"
-	line "a menudo aparece en las grandes"
+	text "Le encantan las corrientes fuertes."
+	line "Suele aparecer en grandes"
 	line "centrales eléctricas."
 	done
 
@@ -33294,8 +33294,9 @@ ThunderCrashDescription:
 	done
 
 ZapdosLv28Description:
-	text "Pájaro legendario que aparece desde"
-	line "las nubes lanzando rayos enormes."
+	text "Ave Pokémon legendaria que aparece"
+	line "lanzando enormes rayos desde lo"
+	line "alto de las nubes."
 	done
 
 ThunderstormName:
@@ -33312,9 +33313,9 @@ ThunderstormDescription:
 	done
 
 ZapdosLv40Description:
-	text "Ave divina que rige el cielo; lleva"
+	text "Ave divina que rige el cielo. Lleva"
 	line "miles de años sobre las nubes."
-	line "¿Serán los truenos su furia?"
+	line "¡¿Son los rayos la ira de Zapdos?!"
 	done
 
 ThunderboltAltDescription2:
@@ -33354,8 +33355,9 @@ BigThunderDescription:
 	done
 
 ZapdosLv68Description:
-	text "Pájaro legendario que aparece desde"
-	line "las nubes lanzando rayos enormes."
+	text "Ave Pokémon legendaria que aparece"
+	line "lanzando enormes rayos desde lo"
+	line "alto de las nubes."
 	done
 
 SandshrewName:
@@ -33384,9 +33386,9 @@ SwiftDescription:
 	done
 
 SandshrewLv15Description:
-	text "Se esconde en agujeros profundos"
-	line "en lugares secos. Sale cuando va"
-	line "a por una presa."
+	text "Cava agujeros profundos en lugares"
+	line "secos y se esconde en ellos. Sale"
+	line "cuando va a por una presa."
 	done
 
 SandslashName:
@@ -33697,8 +33699,8 @@ KickName:
 
 MachopLv24Description:
 	text "Dicen que ni en la lucha libre hay"
-	line "quien pueda hacerle una caída"
-	line "a Machop."
+	line "quien logre inmovilizar a Machop"
+	line "con los hombros contra la lona."
 	done
 
 MachokeName:
@@ -33723,8 +33725,8 @@ FocusBlastDescription:
 
 MachokeLv24Description:
 	text "Su cuerpo es tan fuerte que lleva"
-	line "un cinturón de control de potencia"
-	line "para dominar su fuerza."
+	line "un cinturón para contener su"
+	line "fuerza."
 	done
 
 MegaKickName:
@@ -33737,8 +33739,8 @@ SteadyPunchName:
 
 MachokeLv28Description:
 	text "Su cuerpo es tan fuerte que lleva"
-	line "un cinturón de control de potencia"
-	line "para dominar su fuerza."
+	line "un cinturón para contener su"
+	line "fuerza."
 	done
 
 KarateChopName:
@@ -33858,8 +33860,8 @@ FlingDescription:
 	done
 
 DarkMachampDescription:
-	text "Es casi imposible defenderse de los"
-	line "golpes de sus 4 potentes brazos."
+	text "Es casi imposible parar los ataques"
+	line "que lanza con sus 4 potentes brazos."
 	done
 
 GeodudeName:
@@ -33898,9 +33900,9 @@ StoneBarrage10DamageDescription:
 	done
 
 GeodudeLv16Description:
-	text "Es redondo y fácil de agarrar, así"
-	line "que se puede jugar a lanzarse"
-	line "Geodude como en una pelea."
+	text "Es redondo y fácil de agarrar."
+	line "Puedes cogerlo y tirárselo a otra"
+	line "persona en una guerra de Geodude."
 	done
 
 GravelerName:
@@ -33960,9 +33962,9 @@ RockThrowName:
 	done
 
 GravelerLv29Description:
-	text "Si caminas por una cuesta de la"
-	line "montaña, puede que te caiga"
-	line "rodando un Graveler."
+	text "Si vas por una cuesta de montaña,"
+	line "puede que un Graveler baje rodando"
+	line "hacia ti."
 	done
 
 GolemName:
@@ -34068,7 +34070,7 @@ LonelyName:
 	done
 
 CuboneLv13Description:
-	text "Lleva en la cabeza el cráneo de su"
+	text "Lleva en la cabeza un hueso de su"
 	line "madre muerta. Dicen que llora a"
 	line "gritos cuando se siente solo."
 	done
@@ -34147,9 +34149,9 @@ WailDescription:
 	done
 
 MarowakLv32Description:
-	text "El hueso es su arma más preciada."
-	line "Lo lanza como un bumerán contra"
-	line "su presa y la deja sin sentido."
+	text "El hueso es un arma importante."
+	line "Lo lanza como un bumerán, golpea"
+	line "a su presa y la deja sin sentido."
 	done
 
 DarkMarowakName:
@@ -34229,8 +34231,8 @@ MatchPunchDescription:
 
 HitmonchanLv23Description:
 	text "Aunque parezca que no hace nada,"
-	line "lanza puñetazos a una velocidad"
-	line "invisible. ¡Cuidado!"
+	line "lanza tantos puñetazos y tan rápido"
+	line "que ni los ves. ¡Cuidado!"
 	done
 
 JabName:
@@ -34242,9 +34244,9 @@ SpecialPunchName:
 	done
 
 HitmonchanLv33Description:
-	text "Lo posee el alma de un boxeador."
-	line "Sus puñetazos son más rápidos que"
-	line "un tren bala."
+	text "Lo posee el alma de un boxeador"
+	line "profesional. Sus puñetazos son más"
+	line "rápidos que un tren bala."
 	done
 
 RhyhornName:
@@ -34268,9 +34270,9 @@ SpikesName:
 	done
 
 RhyhornDescription:
-	text "Es torpe pero muy fuerte: hace"
-	line "añicos un rascacielos con"
-	line "un placaje."
+	text "Es poco inteligente y muy fuerte."
+	line "Es capaz de hacer añicos un"
+	line "rascacielos de una embestida."
 	done
 
 RhydonName:
@@ -34325,6 +34327,7 @@ KabutoArmorName:
 	text "Armadura Kabuto"
 	done
 
+SECTION "Text ES 25", ROMX, BANK[$99]
 KabutoArmorDescription:
 	text "El daño que recibe este Pokémon de"
 	line "los ataques se reduce a la mitad"
@@ -34345,7 +34348,6 @@ FossilizeName:
 	text "Fosilizar"
 	done
 
-SECTION "Text ES 25", ROMX, BANK[$99]
 FossilizeDescription:
 	text "Puedes usar este Poder una vez en"
 	line "cada uno de tus turnos. Elige 1 de"
@@ -34384,9 +34386,9 @@ AbsorbName:
 	done
 
 KabutopsDescription:
-	text "Nada a su antojo en el agua, caza"
-	line "sus presas con afiladas guadañas"
-	line "y les chupa los fluidos."
+	text "Nada con soltura. Atrapa a sus"
+	line "presas con sus afiladas guadañas"
+	line "y luego les succiona los fluidos."
 	done
 
 AerodactylName:
@@ -34412,9 +34414,9 @@ FossilName:
 	done
 
 AerodactylLv28Description:
-	text "Revivió de genes de dinosaurio"
-	line "conservados en ámbar. Vuela"
-	line "chillando con voz aguda."
+	text "Revivió a partir de genes de"
+	line "dinosaurio conservados en ámbar."
+	line "Emite chillidos agudos al volar."
 	done
 
 TailspinAttackName:
@@ -34428,9 +34430,9 @@ TailspinAttackDescription:
 	done
 
 AerodactylLv30Description:
-	text "Corta el cuello del rival con sus"
-	line "colmillos en forma de sierra. Es un"
-	line "violento Pokémon antiguo."
+	text "Desgarra la garganta del rival con"
+	line "sus colmillos en forma de sierra."
+	line "Es un Pokémon antiguo y violento."
 	done
 
 AbraName:
@@ -34643,9 +34645,9 @@ AfternoonNapDescription:
 	done
 
 SlowpokeLv16Description:
-	text "Es tan listo como para pescar, pero"
-	line "no se le ha visto hacer nada más"
-	line "inteligente."
+	text "Es lo bastante listo para pescar,"
+	line "pero no se le ha visto hacer nada"
+	line "más inteligente."
 	done
 
 SpacingOutName:
@@ -34699,9 +34701,9 @@ HermitcrabName:
 	done
 
 SlowbroLv26Description:
-	text "Cuando Slowpoke fue a pescar al"
-	line "mar, un Shellder le mordió la cola"
-	line "y se convirtió en Slowbro."
+	text "Slowpoke fue al mar a por comida."
+	line "Un Shellder le mordió la cola"
+	line "y Slowpoke se convirtió en Slowbro."
 	done
 
 BigYawnName:
@@ -34787,9 +34789,9 @@ GasName:
 	done
 
 GastlyLv8Description:
-	text "Ser vivo de gas muy tenue. Si su gas"
-	line "te envuelve, hasta un elefante cae"
-	line "en 2 segundos."
+	text "Ser vivo de gas muy tenue. Hasta"
+	line "un elefante indio cae en 2 segundos"
+	line "si queda envuelto en su gas."
 	done
 
 SpookifyName:
@@ -34827,9 +34829,9 @@ EnergyConversionDescription:
 	done
 
 GastlyLv17Description:
-	text "Pokémon misterioso. Unos creen que"
-	line "nació del smog fotoquímico; otros,"
-	line "que viene de otra dimensión."
+	text "Pokémon misterioso. Hay quien cree"
+	line "que nació de la niebla fotoquímica"
+	line "y quien lo cree extradimensional."
 	done
 
 HaunterName:
@@ -34960,8 +34962,8 @@ ShadowName:
 
 GengarLv38Description:
 	text "Dicen que, si te pierdes en la"
-	line "montaña, sale de la oscuridad"
-	line "para arrebatarte la vida."
+	line "montaña, a veces sale de entre las"
+	line "sombras para arrebatarte la vida."
 	done
 
 PowerOfDarknessName:
@@ -35053,8 +35055,8 @@ DrowzeeLv10Description:
 	done
 
 DrowzeeLv12Description:
-	text "Descendiente del tapir, el ser"
-	line "legendario que, dicen, come sueños."
+	text "Desciende del baku, un ser mítico"
+	line "que, según dicen, come sueños."
 	line "Se le da bien la hipnosis."
 	done
 
@@ -35185,9 +35187,9 @@ MeditateDescription:
 	done
 
 MrMimeLv28Description:
-	text "Se le da bien hacer creer cosas."
-	line "Dicen que las paredes que crea con"
-	line "su pantomima aparecen de verdad."
+	text "Se le da bien convencer a la gente."
+	line "Dicen que las paredes que crea"
+	line "con pantomima aparecen de verdad."
 	done
 
 JynxName:
@@ -35209,7 +35211,7 @@ HumanShapeName:
 JynxLv18Description:
 	text "Camina meneando las caderas. Dicen"
 	line "que, si te descuidas, acabas"
-	line "bailando con él sin querer."
+	line "imitando su baile sin querer."
 	done
 
 JynxLv23Description:
@@ -35365,9 +35367,9 @@ DarkAmplificationDescription:
 	done
 
 GRsMewtwoDescription:
-	text "Dicen que puede controlar a los"
-	line "Pokémon malvados. Es muy difícil"
-	line "llegar a verlo."
+	text "Dicen que tiene el poder de"
+	line "controlar a los Pokémon Oscuros."
+	line "Es muy difícil llegar a verlo."
 	done
 
 MewName:
@@ -35487,9 +35489,9 @@ BirdName:
 	done
 
 PidgeottoLv36Description:
-	text "Tiene las garras muy desarrolladas."
-	line "Atrapa a los Exeggcute de los que"
-	line "come y los lleva a su nido a 100 km."
+	text "Con sus garras bien desarrolladas,"
+	line "caza Exeggcute y los lleva a su"
+	line "nido, a 100 km de distancia."
 	done
 
 TwisterName:
@@ -35593,9 +35595,9 @@ TrickeryDescription:
 	done
 
 RattataLv12Description:
-	text "Le gusta comer frutos secos como"
-	line "nueces o bellotas y, de lo"
-	line "elaborado, queso, leche y demás."
+	text "Le gusta comer frutos de árboles,"
+	line "como nueces y bellotas. También"
+	line "le gustan el queso y la leche."
 	done
 
 RattataLv15Description:
@@ -35641,6 +35643,7 @@ SpearowName:
 	text "Spearow"
 	done
 
+SECTION "Text ES 26", ROMX, BANK[$9A]
 SpearowLv9Description:
 	text "No vuela bien a gran altura. Vuela"
 	line "de un lado a otro a toda velocidad"
@@ -35653,14 +35656,14 @@ FuryAttackName:
 
 SpearowLv12Description:
 	text "Come insectos de la hierba. Como"
-	line "tiene las alas cortas, siempre"
-	line "aletea con mucho ajetreo."
+	line "tiene las alas cortas, aletea"
+	line "sin parar."
 	done
 
 SpearowLv13Description:
-	text "Vuela ajetreado de aquí para allá."
-	line "Tiene poca energía, pero con"
-	line "Movimiento Espejo es temible."
+	text "Vuela sin parar de aquí para allá."
+	line "Tiene poco aguante, pero se vuelve"
+	line "temible con Movimiento Espejo."
 	done
 
 FearowName:
@@ -35675,11 +35678,10 @@ BeakName:
 	text "Pico"
 	done
 
-SECTION "Text ES 26", ROMX, BANK[$9A]
 FearowLv24Description:
-	text "Con sus grandes alas puede volar sin"
-	line "parar por el cielo. Puede pasarse"
-	line "sin bajar ni una vez."
+	text "Sus grandes alas le permiten volar"
+	line "sin descanso. Puede seguir en el"
+	line "aire sin posarse ni una sola vez."
 	done
 
 DrillPeckName:
@@ -35935,9 +35937,9 @@ ScratchCatName:
 	done
 
 MeowthLv10Description:
-	text "Con su ataque Día de Pago te gana"
-	line "algo de dinero, así que es un"
-	line "Pokémon muy agradecido."
+	text "Da gusto tenerlo cerca. Con su"
+	line "ataque Día de Pago te consigue"
+	line "algo de dinero para tus gastos."
 	done
 
 CatPunchName:
@@ -36038,9 +36040,9 @@ PoisonClawsName:
 	done
 
 DarkPersianDescription:
-	text "Por su precioso pelaje, mucha gente"
-	line "lo tiene para lucirlo. También es"
-	line "la mascota del jefe del Team Rocket."
+	text "Muchas mujeres lo tienen por su"
+	line "precioso pelaje. Es la mascota"
+	line "del jefe del Team Rocket."
 	done
 
 FarfetchdName:
@@ -36109,8 +36111,7 @@ DoduoLv8Description:
 
 DoduoLv10Description:
 	text "Pokémon de 2 cabezas descubierto"
-	line "por una mutación. Corre a"
-	line "100 km/h."
+	line "tras una mutación. Corre a 100 km/h."
 	done
 
 DodrioName:
@@ -36219,8 +36220,8 @@ ParentName:
 
 KangaskhanLv36Description:
 	text "La cría casi nunca sale de la bolsa"
-	line "de la barriga de su madre. Se"
-	line "independiza a los 3 años."
+	line "de su madre. Se independiza a los"
+	line "3 años aproximadamente."
 	done
 
 DizzyPunchName:
@@ -36229,8 +36230,8 @@ DizzyPunchName:
 
 KangaskhanLv38Description:
 	text "La cría casi nunca sale de la bolsa"
-	line "de la barriga de su madre. Se"
-	line "independiza a los 3 años."
+	line "de su madre. Se independiza a los"
+	line "3 años aproximadamente."
 	done
 
 FetchName:
@@ -36246,9 +36247,9 @@ CometPunchName:
 	done
 
 KangaskhanLv40Description:
-	text "La hembra cría a su pequeño en la"
-	line "bolsa de la barriga. Se le dan"
-	line "bien los puñetazos seguidos."
+	text "La hembra lleva a su cría en la"
+	line "bolsa del vientre. Es hábil dando"
+	line "puñetazos en rápida sucesión."
 	done
 
 TaurosName:
@@ -36332,9 +36333,9 @@ EvolutionName:
 	done
 
 EeveeLv5Description:
-	text "Tiene genes irregulares. La"
-	line "radiación de ciertas piedras le"
-	line "provoca mutaciones repentinas."
+	text "Sus genes son inestables. La"
+	line "radiación que emiten las piedras"
+	line "le provoca mutaciones."
 	done
 
 SandAttackDescription:
@@ -36539,15 +36540,15 @@ DratiniName:
 	done
 
 DratiniLv10Description:
-	text "Incluso de pequeño mide más de"
-	line "2 metros. Crece mudando la piel"
-	line "una y otra vez."
+	text "Ya de cría mide 2 metros o más."
+	line "Crece mudando la piel una y otra"
+	line "vez."
 	done
 
 DratiniLv12Description:
-	text "La captura de un Dratini fue lo que"
-	line "empezó la búsqueda del Pokémon"
-	line "legendario."
+	text "La captura de un Dratini dio pie a"
+	line "la búsqueda de los Pokémon"
+	line "legendarios."
 	done
 
 DragonairName:
@@ -36609,9 +36610,9 @@ HealingWindDescription:
 	done
 
 DragoniteLv41Description:
-	text "Pocos lo han visto, pero existe: es"
-	line "la encarnación del mar. Parece que"
-	line "es tan listo como un humano."
+	text "Pocos lo han visto, pero la"
+	line "encarnación del mar existe. Parece"
+	line "tan inteligente como una persona."
 	done
 
 SpecialDeliveryName:
@@ -36998,6 +36999,7 @@ ImposterOaksRevengeName:
 	text "Venganza de Falso Okido"
 	done
 
+SECTION "Text ES 27", ROMX, BANK[$9B]
 ImposterOaksRevengeDescription:
 	text "Para jugar esta carta, debes"
 	line "descartar 1 carta de tu mano. Tu"
@@ -37028,7 +37030,6 @@ ComputerErrorName:
 	text "¡Ordenador desbocado!"
 	done
 
-SECTION "Text ES 27", ROMX, BANK[$9B]
 ComputerErrorDescription:
 	text "[Máquina secreta Team Rocket]"
 	line "Al jugar esta carta, tu turno"
