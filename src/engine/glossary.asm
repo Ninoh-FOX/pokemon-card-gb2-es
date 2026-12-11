@@ -232,7 +232,7 @@ Glossary:
 	push hl
 	ldtx hl, GlossaryGameBasicsTitleText
 	push hl
-	lb de, 2, 0
+	lb de, 5, 0
 	jr .got_explanation_data
 
 .asm_18847
@@ -243,7 +243,7 @@ Glossary:
 	push hl
 	ldtx hl, GlossaryCardTypesAndKeywordsTitleText
 	push hl
-	lb de, 2, 0
+	lb de, 3, 0
 	jr .got_explanation_data
 
 .asm_18858
@@ -254,7 +254,7 @@ Glossary:
 	push hl
 	ldtx hl, GlossaryStatusesAndDecisionTitleText
 	push hl
-	lb de, 2, 0
+	lb de, 4, 0
 	jr .got_explanation_data
 
 .asm_18869
@@ -320,47 +320,47 @@ MACRO explanation
 ENDM
 
 .ExplanationTextData_GameBasics:
-	explanation 5, GlossaryDeckTitleText, GlossaryDeckDescriptionText
-	explanation 6, GlossaryDeckPileTitleText, GlossaryDeckPileDescriptionText
-	explanation 4, GlossaryDiscardPileTitleText, GlossaryDiscardPileDescriptionText
-	explanation 6, GlossaryHandTitleText, GlossaryHandDescriptionText
-	explanation 5, GlossaryArenaTitleText, GlossaryArenaDescriptionText
-	explanation 5, GlossaryBenchTitleText, GlossaryBenchDescriptionText
-	explanation 4, GlossaryActivePokemonTitleText, GlossaryActivePokemonDescriptionText
-	explanation 3, GlossaryBenchedPokemonTitleText, GlossaryBenchedPokemonDescriptionText
-	explanation 4, GlossaryPrizesTitleText, GlossaryPrizesDescriptionText
-	explanation 2, GlossaryDamageCountersTitleText, GlossaryDamageCountersDescriptionText
+	explanation 9, GlossaryDeckTitleText, GlossaryDeckDescriptionText
+	explanation 7, GlossaryDeckPileTitleText, GlossaryDeckPileDescriptionText
+	explanation 5, GlossaryDiscardPileTitleText, GlossaryDiscardPileDescriptionText
+	explanation 9, GlossaryHandTitleText, GlossaryHandDescriptionText
+	explanation 6, GlossaryArenaTitleText, GlossaryArenaDescriptionText
+	explanation 8, GlossaryBenchTitleText, GlossaryBenchDescriptionText
+	explanation 6, GlossaryActivePokemonTitleText, GlossaryActivePokemonDescriptionText
+	explanation 5, GlossaryBenchedPokemonTitleText, GlossaryBenchedPokemonDescriptionText
+	explanation 6, GlossaryPrizesTitleText, GlossaryPrizesDescriptionText
+	explanation 5, GlossaryDamageCountersTitleText, GlossaryDamageCountersDescriptionText
 
 .ExplanationTextData_CardTypes:
-	explanation 3, GlossaryEnergyCardsTitleText, GlossaryEnergyCardsDescriptionText
-	explanation 3, GlossaryTrainerCardsTitleText, GlossaryTrainerCardsDescriptionText
-	explanation 4, GlossaryBasicPokemonTitleText, GlossaryBasicPokemonText
-	explanation 4, GlossaryEvolutionCardsTitleText, GlossaryEvolutionCardsDescriptionText
-	explanation 3, GlossaryDarkEvolutionCardsTitleText, GlossaryDarkEvolutionCardsDescriptionText
-	explanation 6, GlossaryAttackTitleText, GlossaryAttackDescriptionText
-	explanation 5, GlossaryPokemonPowerTitleText, GlossaryPokemonPowerDescriptionText
-	explanation 6, GlossaryWeaknessTitleText, GlossaryWeaknessDescriptionText
-	explanation 5, GlossaryResistanceTitleText, GlossaryResistanceDescriptionText
-	explanation 5, GlossaryRetreatTitleText, GlossaryRetreatDescriptionText
+	explanation 5, GlossaryEnergyCardsTitleText, GlossaryEnergyCardsDescriptionText
+	explanation 5, GlossaryTrainerCardsTitleText, GlossaryTrainerCardsDescriptionText
+	explanation 6, GlossaryBasicPokemonTitleText, GlossaryBasicPokemonText
+	explanation 5, GlossaryEvolutionCardsTitleText, GlossaryEvolutionCardsDescriptionText
+	explanation 6, GlossaryDarkEvolutionCardsTitleText, GlossaryDarkEvolutionCardsDescriptionText
+	explanation 8, GlossaryAttackTitleText, GlossaryAttackDescriptionText
+	explanation 7, GlossaryPokemonPowerTitleText, GlossaryPokemonPowerDescriptionText
+	explanation 7, GlossaryWeaknessTitleText, GlossaryWeaknessDescriptionText
+	explanation 7, GlossaryResistanceTitleText, GlossaryResistanceDescriptionText
+	explanation 8, GlossaryRetreatTitleText, GlossaryRetreatDescriptionText
 
 .ExplanationTextData_StatusWinningLosing:
-	explanation 5, GlossaryPoisonedTitleText, GlossaryPoisonedDescriptionText
-	explanation 5, GlossaryParalyzedTitleText, GlossaryParalyzedDescriptionText
-	explanation 4, GlossaryAsleepTitleText, GlossaryAsleepDescriptionText
-	explanation 4, GlossaryConfusedTitleText, GlossaryConfusedDescriptionText
-	explanation 3, GlossaryDecision1TakenAllPrizesTitleText, GlossaryDecision1TakenAllPrizesDescriptionText
-	explanation 3, GlossaryDecision2DeckedOutTitleText, GlossaryDecision2DeckedOutDescriptionText
-	explanation 3, GlossaryDecision3RunOutOfPokemonTitleText, GlossaryDecision3RunOutOfPokemonDescriptionText
-	explanation 4, GlossarySuddenDeathTitleText, GlossarySuddenDeathDescriptionText
+	explanation 7, GlossaryPoisonedTitleText, GlossaryPoisonedDescriptionText
+	explanation 7, GlossaryParalyzedTitleText, GlossaryParalyzedDescriptionText
+	explanation 8, GlossaryAsleepTitleText, GlossaryAsleepDescriptionText
+	explanation 7, GlossaryConfusedTitleText, GlossaryConfusedDescriptionText
+	explanation 6, GlossaryDecision1TakenAllPrizesTitleText, GlossaryDecision1TakenAllPrizesDescriptionText
+	explanation 6, GlossaryDecision2DeckedOutTitleText, GlossaryDecision2DeckedOutDescriptionText
+	explanation 6, GlossaryDecision3RunOutOfPokemonTitleText, GlossaryDecision3RunOutOfPokemonDescriptionText
+	explanation 6, GlossarySuddenDeathTitleText, GlossarySuddenDeathDescriptionText
 
 .ExplanationTextData_SpecialDuelRules:
-	explanation 3, GlossaryChlorophyllTitleText, GlossaryChlorophyllDescriptionText
-	explanation 3, GlossaryThunderChargeTitleText, GlossaryThunderChargeDescriptionText
-	explanation 3, GlossaryFlameArmorTitleText, GlossaryFlameArmorDescriptionText
-	explanation 4, GlossarySmallBenchTitleText, GlossarySmallBenchDescriptionText
-	explanation 4, GlossaryRunningWaterTitleText, GlossaryRunningWaterDescriptionText
-	explanation 3, GlossaryEarthPowerTitleText, GlossaryEarthPowerDescriptionText
-	explanation 4, GlossaryLowResistanceTitleText, GlossaryLowResistanceDescriptionText
-	explanation 4, GlossaryEnergyReturnTitleText, GlossaryEnergyReturnDescriptionText
-	explanation 4, GlossaryToughEscapeTitleText, GlossaryToughEscapeDescriptionText
-	explanation 3, GlossaryBlackHoleTitleText, GlossaryBlackHoleDescriptionText
+	explanation 7, GlossaryChlorophyllTitleText, GlossaryChlorophyllDescriptionText
+	explanation 7, GlossaryThunderChargeTitleText, GlossaryThunderChargeDescriptionText
+	explanation 6, GlossaryFlameArmorTitleText, GlossaryFlameArmorDescriptionText
+	explanation 6, GlossarySmallBenchTitleText, GlossarySmallBenchDescriptionText
+	explanation 7, GlossaryRunningWaterTitleText, GlossaryRunningWaterDescriptionText
+	explanation 6, GlossaryEarthPowerTitleText, GlossaryEarthPowerDescriptionText
+	explanation 5, GlossaryLowResistanceTitleText, GlossaryLowResistanceDescriptionText
+	explanation 6, GlossaryEnergyReturnTitleText, GlossaryEnergyReturnDescriptionText
+	explanation 6, GlossaryToughEscapeTitleText, GlossaryToughEscapeDescriptionText
+	explanation 6, GlossaryBlackHoleTitleText, GlossaryBlackHoleDescriptionText
