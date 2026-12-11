@@ -2627,9 +2627,9 @@ Palette160::
 	db 8 ; number of palettes
 
 	rgb  0, 21,  0
-	rgb 31, 31, 31
-	rgb 28,  0,  0
-	rgb  4,  0,  0
+	rgb  7,  9, 18
+	rgb 31, 26,  0
+	rgb  0,  0,  4
 
 	rgb  0,  0,  0
 	rgb 28,  0,  0
@@ -2943,9 +2943,9 @@ Palette167::
 	rgb 31, 31, 31
 
 	rgb 31, 31, 31
-	rgb 31, 31, 31
-	rgb 31, 31, 31
-	rgb 31, 31, 31
+	rgb 31, 22,  0
+	rgb  0, 10, 27
+	rgb  0,  0,  3
 
 	rgb 31, 31, 31
 	rgb 31, 25,  0
