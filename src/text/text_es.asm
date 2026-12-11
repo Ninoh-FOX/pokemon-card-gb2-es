@@ -363,7 +363,8 @@ TransmissionErrorTryAgainText:
 	done
 
 ChooseCardToCheckText:
-	text "Elige qué carta quieres examinar."
+	text "Elige la carta"
+	line "que quieres examinar."
 	done
 
 TransmittingDataText:
@@ -594,18 +595,18 @@ HavePokemonPowerButUnableDueToStareText:
 	done
 
 MenuUseCheckText:
-	text " Usar"
-	line " Examinar"
+	text "  Usar"
+	line "  Examinar"
 	done
 
 MenuPutOutCheckText:
-	text " Jugar"
-	line " Examinar"
+	text "  Jugar"
+	line "  Examinar"
 	done
 
 MenuSelectCheckText:
-	text " Elegir"
-	line " Examinar"
+	text "  Elegir"
+	line "  Examinar"
 	done
 
 UnusedText008c:
@@ -3369,7 +3370,7 @@ Item5SkyFlyingPokemonLockedText:
 	done
 
 Item6WeAreTeamRocketText:
-	text "6.Somos Team Rocket"
+	text "6.Somos el Team Rocket"
 	done
 
 Item6WeAreTeamRocketLockedText:
@@ -8066,15 +8067,15 @@ BoosterPackPsychicBattleText:
 	done
 
 BoosterPackFlyingPokemonText:
-	text "Pokémon del Aire"
+	text "Pokémon Voladores"
 	done
 
 BoosterPackWeAreTeamRocketText:
-	text "¡Somos el Rocket!"
+	text "¡Somos el Team Rocket!"
 	done
 
 BoosterPackTeamRocketsAmbitionText:
-	text "Ambición Rocket"
+	text "Ambición Team Rocket"
 	done
 
 EnergyPackText:
