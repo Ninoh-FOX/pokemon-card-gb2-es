@@ -2665,7 +2665,7 @@ ChooseAColorlessEvolutionPokemonText:
 
 Choose1StatusToHealText:
 	text "¿Qué estado quieres curar?"
-	line "            Ven.    <RAMTEXT>"
+	line "            Veneno  <RAMTEXT>"
 	done
 
 EffectTargetSleepText:
