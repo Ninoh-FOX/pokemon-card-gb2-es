@@ -6088,7 +6088,9 @@ PrintCurDeckNumberAndName:
 .got_deck_numeral
 	ld hl, wDefaultText
 	call ConvertToNumericalDigits
-	ldfw [hl], "・"
+	ld [hl], TX_HALFWIDTH ; es: "1." with a half-width dot (was fullwidth "・")
+	inc hl
+	ld [hl], CHARVAL(".")
 	inc hl
 	ld [hl], TX_END
 	ld hl, wDefaultText
@@ -8851,7 +8853,9 @@ _HandleDeckStatusCardList:
 	inc a
 	ld hl, wDefaultText
 	call ConvertToNumericalDigits
-	ldfw [hl], "・"
+	ld [hl], TX_HALFWIDTH ; es: "1." with a half-width dot (was fullwidth "・")
+	inc hl
+	ld [hl], CHARVAL(".")
 	inc hl
 	ld [hl], TX_END
 	ld hl, wDefaultText
