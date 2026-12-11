@@ -26,7 +26,7 @@ TypeText:
 	done
 
 RetreatText:
-	text "Retirada"
+	text "Retir."
 	done
 
 WeaknessText:
@@ -28898,44 +28898,131 @@ GrassEnergyName:
 	text "Energía Planta"
 	done
 
+GrassEnergyDescription:
+	text "[Energía Básica]"
+	line "Esta carta cuenta como 1 Energía"
+	line "Planta."
+	done
+
 FireEnergyName:
 	text "Energía Fuego"
+	done
+
+FireEnergyDescription:
+	text "[Energía Básica]"
+	line "Esta carta cuenta como 1 Energía"
+	line "Fuego."
 	done
 
 WaterEnergyName:
 	text "Energía Agua"
 	done
 
+WaterEnergyDescription:
+	text "[Energía Básica]"
+	line "Esta carta cuenta como 1 Energía"
+	line "Agua."
+	done
+
 LightningEnergyName:
 	text "Energía Rayo"
+	done
+
+LightningEnergyDescription:
+	text "[Energía Básica]"
+	line "Esta carta cuenta como 1 Energía"
+	line "Rayo."
 	done
 
 FightingEnergyName:
 	text "Energía Lucha"
 	done
 
+FightingEnergyDescription:
+	text "[Energía Básica]"
+	line "Esta carta cuenta como 1 Energía"
+	line "Lucha."
+	done
+
 PsychicEnergyName:
 	text "Energía Psíquica"
+	done
+
+PsychicEnergyDescription:
+	text "[Energía Básica]"
+	line "Esta carta cuenta como 1 Energía"
+	line "Psíquica."
 	done
 
 DoubleColorlessEnergyName:
 	text "Doble Energía Incolora"
 	done
 
+DoubleColorlessEnergyDescription:
+	text "[Energía Especial]"
+	line "Esta carta cuenta como 2 Energías"
+	line "Incoloras. (La Energía Incolora no"
+	line "sustituye a la de otros colores; la"
+	line "de otros colores sí sustituye a la"
+	line "Incolora.)"
+	done
+
 PotionEnergyName:
 	text "Energía con Poción"
+	done
+
+PotionEnergyDescription:
+	text "[Energía Especial]"
+	line "Esta carta cuenta como 1 Energía"
+	line "Incolora. Cuando la juegas desde tu"
+	line "mano y la unes a un Pokémon, quita 1"
+	line "contador de daño de ese Pokémon."
+	done
+
+PotionEnergyDescriptionCont:
+	text "La Energía Incolora no sustituye a"
+	line "la de otros colores; la de otros"
+	line "colores sí sustituye a la Incolora."
 	done
 
 FullHealEnergyName:
 	text "Energía con Cura Total"
 	done
 
+FullHealEnergyDescription:
+	text "[Energía Especial]"
+	line "Esta carta cuenta como 1 Energía"
+	line "Incolora. Cuando la juegas desde tu"
+	line "mano y la unes a un Pokémon, ese"
+	line "Pokémon se cura de Veneno, Sueño,"
+	line "Parálisis y Confusión."
+	done
+
 RainbowEnergyName:
 	text "Energía Arcoíris"
 	done
 
+RainbowEnergyDescription:
+	text "[Energía Especial]"
+	line "En juego, cuenta como Energía"
+	line "Planta, Fuego, Agua, Rayo, Psíquica"
+	line "o Lucha. Al jugarla desde tu mano y"
+	line "unirla a un Pokémon, hace 10 de daño"
+	line "a ese Pokémon (sin aplicar Debilidad"
+	line "ni Resistencia)."
+	done
+
 RecycleEnergyName:
 	text "Energía Reciclaje"
+	done
+
+RecycleEnergyDescription:
+	text "[Energía Especial]"
+	line "Esta carta cuenta como 1 Energía"
+	line "Incolora. Cuando esta carta vaya de"
+	line "juego a la pila de descartes,"
+	line "devuélvela a la mano de su"
+	line "propietario."
 	done
 
 BulbasaurName:
@@ -28964,6 +29051,12 @@ LeechSeedName:
 	text "Drenadoras"
 	done
 
+LeechSeedDescription:
+	text "Si este ataque hace daño al Pokémon"
+	line "Defensor, quita 1 contador de daño"
+	line "de este Pokémon."
+	done
+
 BulbasaurLv13Description:
 	text "Desde que nace tiene una semilla en"
 	line "el lomo que crece poco a poco."
@@ -28973,8 +29066,18 @@ FirstAidName:
 	text "Curarse"
 	done
 
+FirstAidDescription:
+	text "Quita 1 contador de daño de este"
+	line "Pokémon."
+	done
+
 PoisonSeedName:
 	text "Semilla Venenosa"
+	done
+
+InflictPoisonDescription:
+	text "El Pokémon Defensor queda"
+	line "Envenenado."
 	done
 
 BulbasaurLv15Description:
@@ -29005,6 +29108,12 @@ LeechSeedAltName:
 	text "Drenadoras"
 	done
 
+IvysaursLeechSeedDescription:
+	text "Si este ataque hace daño al Pokémon"
+	line "Defensor, quita 1 contador de daño"
+	line "de este Pokémon."
+	done
+
 VineWhipAltName:
 	text "Látigo Cepa"
 	done
@@ -29023,8 +29132,25 @@ VinePullName:
 	text "Tirón de Liana"
 	done
 
+VinePullDescription:
+	text "Una vez en cada uno de tus turnos,"
+	line "este Poder se activa cuando este"
+	line "Pokémon se retira: el Pokémon"
+	line "Defensor se cambia por 1 Pokémon"
+	line "elegido al azar de la Banca rival."
+	line "Si tu rival no tiene Pokémon en la"
+	line "Banca, no se activa."
+	done
+
 FuryStrikesName:
 	text "Golpes Múltiples"
+	done
+
+FuryStrikesDescription:
+	text "Hace 10 de daño a un Pokémon de tu"
+	line "rival elegido al azar (sin aplicar"
+	line "Debilidad ni Resistencia). Repite"
+	line "esto 3 veces."
 	done
 
 DarkIvysaurDescription:
@@ -29041,8 +29167,26 @@ SolarPowerName:
 	text "Poder Solar"
 	done
 
+SolarPowerDescription:
+	text "Puedes usar este Poder una vez en"
+	line "cada uno de tus turnos. Cura el"
+	line "Veneno, el Sueño, la Parálisis y la"
+	line "Confusión de los dos Pokémon"
+	line "Activos. No puedes usarlo si este"
+	line "Pokémon está Dormido, Paralizado o"
+	line "Confundido."
+	done
+
 MegaDrainName:
 	text "Megaagotar"
+	done
+
+MegaDrainDescription:
+	text "Si este ataque hace daño al Pokémon"
+	line "Defensor, quita de este Pokémon un"
+	line "número de contadores de daño igual a"
+	line "la mitad del daño hecho (redondeando"
+	line "hacia arriba)."
 	done
 
 VenusaurLv64Description:
@@ -29053,6 +29197,16 @@ VenusaurLv64Description:
 
 EnergyTransName:
 	text "Transferencia de Energía"
+	done
+
+EnergyTransDescription:
+	text "Puedes usar este Poder todas las"
+	line "veces que quieras en tu turno. Mueve"
+	line "una Energía Planta unida a uno de"
+	line "tus Pokémon a otro de tus Pokémon."
+	line "No puedes usarlo si este Pokémon"
+	line "está Dormido, Paralizado o"
+	line "Confundido."
 	done
 
 SolarbeamName:
@@ -29073,6 +29227,13 @@ HorridPollenName:
 	text "Polen Horrible"
 	done
 
+HorridPollenDescription:
+	text "El Pokémon Defensor queda, al azar,"
+	line "Envenenado y Confundido, Envenenado"
+	line "y Dormido, o Envenenado y"
+	line "Paralizado."
+	done
+
 DarkVenusaurDescription:
 	text "Al abrirse su gran flor, con una"
 	line "probabilidad de 1 entre un millón,"
@@ -29085,6 +29246,11 @@ CaterpieName:
 
 StringShotName:
 	text "Disparo Demora"
+	done
+
+MayInflictParalysisDescription:
+	text "Lanza 1 moneda. Si sale cara, el"
+	line "Pokémon Defensor queda Paralizado."
 	done
 
 WormName:
@@ -29105,8 +29271,22 @@ GreenShieldName:
 	text "Escudo Verde"
 	done
 
+GreenShieldDescription:
+	text "Mientras este Pokémon esté en juego,"
+	line "a tus Pokémon Planta no se les"
+	line "aplica la Debilidad cuando reciben"
+	line "daño. Este Poder deja de funcionar"
+	line "si este Pokémon está Dormido,"
+	line "Paralizado o Confundido."
+	done
+
 MysteriousPowerName:
 	text "Polvo Misterioso"
+	done
+
+MayInflictConfusionDescription:
+	text "Lanza 1 moneda. Si sale cara, el"
+	line "Pokémon Defensor queda Confundido."
 	done
 
 CocoonName:
@@ -29121,6 +29301,14 @@ MetapodLv20Description:
 
 StiffenName:
 	text "Solidificarse"
+	done
+
+PreventDamageCardEffectDescription:
+	text "Lanza 1 moneda. Si sale cara,"
+	line "durante el próximo turno de tu rival"
+	line "este Pokémon no recibe daño. (Los"
+	line "efectos que no sean daño se aplican"
+	line "igual.)"
 	done
 
 StunSporeName:
@@ -29141,6 +29329,14 @@ WhirlwindName:
 	text "Remolino"
 	done
 
+WhirlwindDescription:
+	text "Cambia el Pokémon Defensor por un"
+	line "Pokémon en la Banca de tu rival, que"
+	line "elige tu rival. (Si tu rival no"
+	line "tiene Pokémon en la Banca, no hay"
+	line "cambio.)"
+	done
+
 ButterflyName:
 	text "Mariposa"
 	done
@@ -29157,6 +29353,11 @@ WeedleName:
 
 PoisonStingName:
 	text "Picotazo Veneno"
+	done
+
+MayInflictPoisonDescription:
+	text "Lanza 1 moneda. Si sale cara, el"
+	line "Pokémon Defensor queda Envenenado."
 	done
 
 HairyBugName:
@@ -29191,6 +29392,16 @@ PoisonFluidName:
 	text "Fluido Venenoso"
 	done
 
+PoisonFluidDescription:
+	text "Si este Pokémon recibe daño de un"
+	line "ataque rival (aunque quede Fuera de"
+	line "Combate), el Pokémon que le hizo el"
+	line "daño queda Envenenado. Este Poder no"
+	line "se activa si este Pokémon ya estaba"
+	line "Dormido, Paralizado o Confundido al"
+	line "recibir el daño."
+	done
+
 RolloutName:
 	text "Rodar"
 	done
@@ -29213,6 +29424,11 @@ BeedrillName:
 
 TwineedleName:
 	text "Doble Ataque"
+	done
+
+Do30DamageNumberOfHeadsDescription:
+	text "Lanza 2 monedas. Este ataque hace 30"
+	line "de daño por cada cara."
 	done
 
 PoisonBeeName:
@@ -29251,6 +29467,11 @@ BiteName:
 	text "Mordisco"
 	done
 
+MayInflictPoisonAltDescription:
+	text "Lanza 1 moneda. Si sale cara, el"
+	line "Pokémon Defensor queda Envenenado."
+	done
+
 EkansLv15Description:
 	text "Es carnívoro y se lo traga todo sin"
 	line "masticar. Le encantan los huevos de"
@@ -29263,6 +29484,14 @@ ArbokName:
 
 TerrorStrikeName:
 	text "Ataque Intimidante"
+	done
+
+TerrorStrikeDescription:
+	text "Lanza 1 moneda. Si sale cara, cambia"
+	line "el Pokémon Defensor por un Pokémon"
+	line "en la Banca de tu rival, que elige"
+	line "tu rival. (Si tu rival no tiene"
+	line "Pokémon en la Banca, no hay cambio.)"
 	done
 
 PoisonFangName:
@@ -29279,8 +29508,20 @@ ArbokLv27Description:
 	line "huyen con solo verlo."
 	done
 
+MayInflictParalysisAltDescription:
+	text "Lanza 1 moneda. Si sale cara, el"
+	line "Pokémon Defensor queda Paralizado."
+	done
+
 DeadlyPoisonName:
 	text "Veneno Mortal"
+	done
+
+DeadlyPoisonDescription:
+	text "El Pokémon Defensor queda"
+	line "Envenenado. Si ya estaba Envenenado"
+	line "antes de este ataque, hace 10 de"
+	line "daño más."
 	done
 
 ArbokLv30Description:
@@ -29297,8 +29538,25 @@ StareName:
 	text "Mirada de Impacto"
 	done
 
+StareDescription:
+	text "Elige 1 Pokémon de tu rival en juego"
+	line "y hazle 10 de daño (sin aplicar"
+	line "Debilidad ni Resistencia). Hasta el"
+	line "final del próximo turno de tu rival,"
+	line "ese Pokémon no puede usar Poké-Power"
+	line "y sus Poké-Power dejan de funcionar."
+	done
+
 PoisonVaporName:
 	text "Niebla Venenosa"
+	done
+
+PoisonVaporDescription:
+	text "El Pokémon Defensor queda"
+	line "Envenenado. Además, hace 10 de daño"
+	line "a cada Pokémon en la Banca de tu"
+	line "rival (sin aplicar Debilidad ni"
+	line "Resistencia)."
 	done
 
 DarkArbokDescription:
@@ -29315,6 +29573,14 @@ TailWhipName:
 	text "Agitacola"
 	done
 
+TailWhipDescription:
+	text "Lanza 1 moneda. Si sale cara,"
+	line "durante el próximo turno de tu rival"
+	line "el Pokémon Defensor no puede atacar"
+	line "mientras este Pokémon siga en el"
+	line "Puesto Activo."
+	done
+
 NidoranFLv12Description:
 	text "Aunque es pequeño, tiene un aguijón"
 	line "venenoso: ¡cuidado! Las hembras"
@@ -29325,8 +29591,21 @@ FurySwipesName:
 	text "Golpes Furia"
 	done
 
+FurySwipes10DamageDescription:
+	text "Lanza 3 monedas. Este ataque hace 10"
+	line "de daño por cada cara."
+	done
+
 CallForFamilyName:
 	text "Llamar a Aliados"
+	done
+
+CallForFamilyNidoranDescription:
+	text "Busca en tu mazo 1 Nidoran♂ o 1"
+	line "Nidoran♀ y ponlo en tu Banca."
+	line "Después, baraja tu mazo. (No puedes"
+	line "usar este ataque si tu Banca está"
+	line "llena.)"
 	done
 
 NidoranFLv13Description:
@@ -29343,6 +29622,18 @@ StrengthInNumbersName:
 	text "Fuerza del Grupo"
 	done
 
+StrengthInNumbersDescription:
+	text "Hace 10 de daño más por cada"
+	line "Nidoran♂, Nidoran♀, Nidorino,"
+	line "Nidorina, Nidoking y Nidoqueen que"
+	line "tengas en tu Banca."
+	done
+
+FurySwipes30DamageDescription:
+	text "Lanza 3 monedas. Este ataque hace 30"
+	line "de daño por cada cara."
+	done
+
 NidorinaLv22Description:
 	text "Al ser hembra, el cuerno le crece"
 	line "despacio. Le gusta la lucha cuerpo"
@@ -29351,6 +29642,11 @@ NidorinaLv22Description:
 
 SupersonicName:
 	text "Supersónico"
+	done
+
+MayInflictConfusionAltDescription:
+	text "Lanza 1 moneda. Si sale cara, el"
+	line "Pokémon Defensor queda Confundido."
 	done
 
 DoubleKickName:
@@ -29369,6 +29665,11 @@ NidoqueenName:
 
 BoyfriendsName:
 	text "Ataque Amoroso"
+	done
+
+BoyfriendsDescription:
+	text "Hace 20 de daño más por cada"
+	line "Nidoking que tengas en juego."
 	done
 
 MegaPunchName:
@@ -29393,6 +29694,11 @@ HornHazardName:
 	text "Picotazo de Cuerno"
 	done
 
+IfTailsDoNothingDescription:
+	text "Lanza 1 moneda. Si sale cruz, este"
+	line "ataque no hace nada."
+	done
+
 NidoranMLv20Description:
 	text "Tiene orejas grandes que agita para"
 	line "oír sonidos lejanos. Si se enfada,"
@@ -29403,8 +29709,19 @@ FocusEnergyName:
 	text "Foco Energía"
 	done
 
+FocusEnergyHornRushDescription:
+	text "En tu próximo turno, el ataque"
+	line "Embestida con Cuerno de este Pokémon"
+	line "hace el doble de daño."
+	done
+
 HornRushName:
 	text "Embestida con Cuerno"
+	done
+
+IfTailsDoNothingAltDescription:
+	text "Lanza 1 moneda. Si sale cruz, este"
+	line "ataque no hace nada."
 	done
 
 NidoranMLv22Description:
@@ -29419,6 +29736,13 @@ NidorinoName:
 
 SwiftLungeName:
 	text "Estocada Veloz"
+	done
+
+SwiftLungeDescription:
+	text "Lanza 1 moneda. Si sale cruz, este"
+	line "ataque no hace daño al Pokémon"
+	line "Defensor y hace 20 de daño a este"
+	line "Pokémon."
 	done
 
 NidorinoLv23Description:
@@ -29445,8 +29769,22 @@ ThrashName:
 	text "Saña"
 	done
 
+ThrashDescription:
+	text "Lanza 1 moneda. Si sale cara, este"
+	line "ataque hace 10 de daño más. Si sale"
+	line "cruz, también hace 10 de daño a este"
+	line "Pokémon."
+	done
+
 ToxicName:
 	text "Tóxico"
+	done
+
+ToxicDescription:
+	text "El Pokémon Defensor queda"
+	line "Envenenado. Mientras siga Envenenado"
+	line "por este ataque, recibe 20 de daño"
+	line "por Veneno en cada Revisión Pokémon."
 	done
 
 NidokingDescription:
@@ -29476,6 +29814,13 @@ LeechLifeName:
 	text "Chupavidas"
 	done
 
+LeechLifeDescription:
+	text "Quita de este Pokémon tantos"
+	line "contadores de daño como daño haya"
+	line "hecho este ataque al Pokémon"
+	line "Defensor."
+	done
+
 ZubatLv10Description:
 	text "No tiene ojos. Vuela en la oscuridad"
 	line "emitiendo ultrasonidos por la boca."
@@ -29495,8 +29840,20 @@ GolbatName:
 	text "Golbat"
 	done
 
+LeechLifeAltDescription:
+	text "Quita de este Pokémon tantos"
+	line "contadores de daño como daño haya"
+	line "hecho este ataque al Pokémon"
+	line "Defensor."
+	done
+
 NosediveName:
 	text "Picado"
+	done
+
+NosediveDescription:
+	text "Lanza 1 moneda. Si sale cruz, este"
+	line "Pokémon también recibe 40 de daño."
 	done
 
 GolbatLv25Description:
@@ -29523,8 +29880,23 @@ SneakAttackName:
 	text "Mordisco Furtivo"
 	done
 
+SneakAttackDescription:
+	text "Este Poder solo se puede usar una"
+	line "vez, cuando juegas este Pokémon"
+	line "desde tu mano. Elige 1 Pokémon de tu"
+	line "rival en juego y hazle 10 de daño"
+	line "(sin aplicar Debilidad ni"
+	line "Resistencia)."
+	done
+
 FlitterName:
 	text "Vuelo Errático"
+	done
+
+FlitterDescription:
+	text "Elige 1 Pokémon de tu rival en juego"
+	line "y hazle 20 de daño (sin aplicar"
+	line "Debilidad ni Resistencia)."
 	done
 
 DarkGolbatDescription:
@@ -29541,6 +29913,13 @@ SproutName:
 	text "Multiplicarse"
 	done
 
+SproutDescription:
+	text "Busca en tu mazo 1 Oddish y ponlo en"
+	line "tu Banca. Después, baraja tu mazo."
+	line "(No puedes usar este ataque si tu"
+	line "Banca está llena.)"
+	done
+
 WeedName:
 	text "Hierbajo"
 	done
@@ -29553,6 +29932,10 @@ OddishLv8Description:
 
 SleepPowderName:
 	text "Somnífero"
+	done
+
+InflictSleepDescription:
+	text "El Pokémon Defensor queda Dormido."
 	done
 
 OddishLv21Description:
@@ -29569,6 +29952,12 @@ FoulOdorName:
 	text "Mal Olor"
 	done
 
+FoulOdorDescription:
+	text "Después de hacer daño, este Pokémon"
+	line "y el Pokémon Defensor quedan"
+	line "Confundidos."
+	done
+
 GloomDescription:
 	text "Sus pistilos sueltan un olor tan"
 	line "horrible que llega a 2 km y hace"
@@ -29581,6 +29970,16 @@ DarkGloomName:
 
 PollenStenchName:
 	text "Polen Apestoso"
+	done
+
+PollenStenchDescription:
+	text "Puedes usar este Poder una vez en"
+	line "cada uno de tus turnos. Lanza 1"
+	line "moneda. Cara: el Pokémon Activo"
+	line "rival queda Confundido. Cruz: tu"
+	line "Pokémon Activo queda Confundido. No"
+	line "puedes usarlo si este Pokémon está"
+	line "Dormido, Paralizado o Confundido."
 	done
 
 DarkGloomDescription:
@@ -29596,8 +29995,24 @@ HealName:
 	text "Curación"
 	done
 
+HealDescription:
+	text "Puedes usar este Poder una vez en"
+	line "cada uno de tus turnos. Lanza 1"
+	line "moneda. Si sale cara, quita 1"
+	line "contador de daño de 1 de tus"
+	line "Pokémon. No puedes usarlo si este"
+	line "Pokémon está Dormido, Paralizado o"
+	line "Confundido."
+	done
+
 PetalDanceName:
 	text "Danza Pétalo"
+	done
+
+PetalDanceDescription:
+	text "Lanza 3 monedas. Este ataque hace 40"
+	line "de daño por cada cara. Después, este"
+	line "Pokémon queda Confundido."
 	done
 
 FlowerName:
@@ -29618,8 +30033,24 @@ HayFeverName:
 	text "Polen Alergénico"
 	done
 
+HayFeverDescription:
+	text "Mientras este Pokémon esté en juego,"
+	line "ningún jugador puede jugar cartas de"
+	line "Entrenador. (No afecta a las que ya"
+	line "están en juego.) Este Poder deja de"
+	line "funcionar si este Pokémon está"
+	line "Dormido, Paralizado o Confundido."
+	done
+
 PetalWhirlwindName:
 	text "Remolino de Pétalos"
+	done
+
+PetalWhirlwindDescription:
+	text "Lanza 3 monedas. Este ataque hace 30"
+	line "de daño por cada cara. Si salen 2"
+	line "caras o más, este Pokémon queda"
+	line "Confundido."
 	done
 
 DarkVileplumeDescription:
@@ -29636,6 +30067,7 @@ ScratchName:
 	text "Arañazo"
 	done
 
+SECTION "Text ES 22", ROMX, BANK[$96]
 SporeName:
 	text "Espora"
 	done
@@ -29652,6 +30084,13 @@ ParasLv8Description:
 
 ScatterSporesName:
 	text "Esparcir Esporas"
+	done
+
+ScatterSporesDescription:
+	text "Busca en tu mazo 1 Paras y ponlo en"
+	line "tu Banca. Después, baraja tu mazo."
+	line "(No puedes usar este ataque si tu"
+	line "Banca está llena.)"
 	done
 
 ParasLv15Description:
@@ -29702,6 +30141,14 @@ DisableName:
 	text "Anulación"
 	done
 
+DisableDescription:
+	text "Lanza 1 moneda. Si sale cara, elige"
+	line "1 ataque del Pokémon Defensor. Ese"
+	line "Pokémon no puede usar ese ataque"
+	line "durante el próximo turno de tu"
+	line "rival."
+	done
+
 PsybeamName:
 	text "Psicorrayo"
 	done
@@ -29720,8 +30167,23 @@ StirUpTwisterName:
 	text "Levantar un Tornado"
 	done
 
+StirUpTwisterDescription:
+	text "Cambia el Pokémon Defensor por un"
+	line "Pokémon en la Banca de tu rival, que"
+	line "elige tu rival. Después, cambia este"
+	line "Pokémon por uno de tu Banca. (Quien"
+	line "no tenga Pokémon en la Banca no hace"
+	line "cambio.)"
+	done
+
 RainbowPowderName:
 	text "Polvo Arcoíris"
+	done
+
+RainbowPowderDescription:
+	text "Lanza 1 moneda. Si sale cara, el"
+	line "Pokémon Defensor queda Paralizado;"
+	line "si sale cruz, queda Envenenado."
 	done
 
 PoisonMothName:
@@ -29738,8 +30200,30 @@ ShiftName:
 	text "Cambio de Color"
 	done
 
+ShiftDescription:
+	text "Puedes usar este Poder una vez en"
+	line "cada uno de tus turnos. Cambia el"
+	line "tipo de este Pokémon por el de"
+	line "cualquier otro Pokémon en juego. El"
+	line "cambio dura hasta que este Pokémon"
+	line "deje el juego."
+	done
+
+ShiftDescriptionCont:
+	text "Si este Pokémon está Dormido,"
+	line "Paralizado o Confundido, no puedes"
+	line "usar este Poder y este Pokémon"
+	line "vuelve a su tipo original."
+	done
+
 VenomPowderName:
 	text "Polvo de Escamas"
+	done
+
+VenomPowderDescription:
+	text "Lanza 1 moneda. Si sale cara, el"
+	line "Pokémon Defensor queda Envenenado y"
+	line "Confundido."
 	done
 
 VenomothLv28Description:
@@ -29762,6 +30246,13 @@ BellsproutLv10Description:
 	line "con las raíces de sus pies."
 	done
 
+CallForFamilyBellsproutDescription:
+	text "Busca en tu mazo 1 Bellsprout y"
+	line "ponlo en tu Banca. Después, baraja"
+	line "tu mazo. (No puedes usar este ataque"
+	line "si tu Banca está llena.)"
+	done
+
 BellsproutLv11Description:
 	text "Por su capullo con cara humana, se"
 	line "rumorea que podría ser una especie"
@@ -29776,8 +30267,22 @@ RegenerationName:
 	text "Regeneración"
 	done
 
+RegenerationDescription:
+	text "Quita todos los contadores de daño"
+	line "de este Pokémon. Después, descarta"
+	line "todas las cartas de Evolución y de"
+	line "Energía unidas a este Pokémon, que"
+	line "vuelve a ser un Pokémon Básico."
+	done
+
 DissolveName:
 	text "Disolver"
+	done
+
+DissolveDescription:
+	text "Lanza 1 moneda. Si sale cara, elige"
+	line "1 carta de Energía unida al Pokémon"
+	line "Defensor y descártala."
 	done
 
 FlycatcherName:
@@ -29804,8 +30309,23 @@ LureName:
 	text "Aroma Tentador"
 	done
 
+LureDescription:
+	text "Elige 1 Pokémon en la Banca de tu"
+	line "rival y cámbialo por el Pokémon"
+	line "Defensor. (No puedes usar este"
+	line "ataque si tu rival no tiene Pokémon"
+	line "en la Banca.)"
+	done
+
 AcidName:
 	text "Ácido"
+	done
+
+AcidDescription:
+	text "Lanza 1 moneda. Si sale cara, el"
+	line "Pokémon Defensor no puede retirarse"
+	line "durante el próximo turno de tu"
+	line "rival."
 	done
 
 VictreebelDescription:
@@ -29826,6 +30346,12 @@ StickyHandsName:
 	text "Pegarse"
 	done
 
+StickyHandsDescription:
+	text "Lanza 1 moneda. Si sale cara, este"
+	line "ataque hace 20 de daño más y el"
+	line "Pokémon Defensor queda Paralizado."
+	done
+
 SludgeCategoryName:
 	text "Lodo"
 	done
@@ -29844,6 +30370,14 @@ MinimizeName:
 	text "Reducción"
 	done
 
+MinimizeDescription:
+	text "Durante el próximo turno de tu"
+	line "rival, el daño que reciba este"
+	line "Pokémon de los ataques se reduce en"
+	line "20. (Los efectos que no sean daño se"
+	line "aplican igual.)"
+	done
+
 GrimerLv17Description:
 	text "Lodo expuesto a los rayos X de la"
 	line "Luna se convirtió en Grimer."
@@ -29856,6 +30390,15 @@ MukName:
 
 ToxicGasName:
 	text "Gas Químico"
+	done
+
+ToxicGasDescription:
+	text "Mientras este Pokémon esté en juego,"
+	line "no se pueden usar los Poké-Power"
+	line "salvo Gas Químico, y dejan de"
+	line "funcionar. Este Poder deja de"
+	line "funcionar si este Pokémon está"
+	line "Dormido, Paralizado o Confundido."
 	done
 
 SludgeMoveName:
@@ -29874,6 +30417,15 @@ DarkMukName:
 
 StickyGooName:
 	text "Fluido Pegajoso"
+	done
+
+StickyGooDescription:
+	text "Mientras este Pokémon esté en el"
+	line "Puesto Activo, el Pokémon Activo"
+	line "rival necesita descartar 2 Energías"
+	line "más para retirarse. Este Poder deja"
+	line "de funcionar si este Pokémon está"
+	line "Dormido, Paralizado o Confundido."
 	done
 
 SludgePunchName:
@@ -29912,8 +30464,19 @@ TeleportName:
 	text "Teletransporte"
 	done
 
+TeleportDescription:
+	text "Elige 1 de tus Pokémon en la Banca y"
+	line "cámbialo por este Pokémon."
+	done
+
 BigEggsplosionName:
 	text "Lanzahuevos MAX"
+	done
+
+BigEggsplosionDescription:
+	text "Lanza 1 moneda por cada Energía"
+	line "unida a este Pokémon. Este ataque"
+	line "hace 20 de daño por cada cara."
 	done
 
 CoconutName:
@@ -29940,6 +30503,12 @@ FoulGasName:
 	text "Gas Fétido"
 	done
 
+FoulGasDescription:
+	text "Lanza 1 moneda. Si sale cara, el"
+	line "Pokémon Defensor queda Envenenado;"
+	line "si sale cruz, queda Confundido."
+	done
+
 KoffingLv13Description:
 	text "Su fino cuerpo, como un globo, está"
 	line "lleno de gas muy venenoso. Si se"
@@ -29964,8 +30533,33 @@ PoisonMistName:
 	text "Niebla Tóxica"
 	done
 
+PoisonMistDescription:
+	text "Puedes usar este Poder una vez en"
+	line "cada uno de tus turnos. Lanza 1"
+	line "moneda. Si sale cara, hasta el"
+	line "inicio de tu próximo turno, los"
+	line "Pokémon Envenenados reciben 20 de"
+	line "daño por Veneno en cada Revisión"
+	line "Pokémon."
+	done
+
+PoisonMistDescriptionCont:
+	text "Si este Pokémon está Dormido,"
+	line "Paralizado o Confundido, no puedes"
+	line "usar este Poder y su efecto"
+	line "desaparece."
+	done
+
 GasExplosionName:
 	text "Explosión de Gas"
+	done
+
+GasExplosionDescription:
+	text "Este Pokémon también recibe 30 de"
+	line "daño. Si este ataque deja Fuera de"
+	line "Combate al Pokémon Defensor, el"
+	line "Pokémon que tu rival saque en su"
+	line "lugar queda Envenenado."
 	done
 
 WeezingLv26Description:
@@ -29982,6 +30576,14 @@ SelfdestructName:
 	text "Autodestrucción"
 	done
 
+Selfdestruct60DamageDescription:
+	text "Este Pokémon también recibe 60 de"
+	line "daño. Además, hace 10 de daño a cada"
+	line "Pokémon en la Banca de ambos"
+	line "jugadores (sin aplicar Debilidad ni"
+	line "Resistencia)."
+	done
+
 WeezingLv27Description:
 	text "Muy rara vez, por mutación,"
 	line "surgen 2 Koffing gemelos pequeños"
@@ -29996,8 +30598,22 @@ MassExplosionName:
 	text "Explosión en Masa"
 	done
 
+MassExplosionDescription:
+	text "Hace 20 de daño por cada Koffing,"
+	line "Weezing y Weezing Oscuro en juego"
+	line "(de ambos jugadores). Después, hace"
+	line "20 de daño a cada Koffing, Weezing y"
+	line "Weezing Oscuro en juego."
+	done
+
 StunGasName:
 	text "Gas Paralizante"
+	done
+
+StunGasDescription:
+	text "Lanza 1 moneda. Si sale cara, el"
+	line "Pokémon Defensor queda Envenenado;"
+	line "si sale cruz, queda Paralizado."
 	done
 
 DarkWeezingDescription:
@@ -30040,6 +30656,11 @@ SlashingStrikeName:
 	text "Tajo Descendente"
 	done
 
+SlashingStrikeDescription:
+	text "En tu próximo turno, este Pokémon no"
+	line "puede usar Tajo Descendente."
+	done
+
 MantisName:
 	text "Mantis"
 	done
@@ -30054,6 +30675,12 @@ SwordsDanceName:
 	text "Danza Espada"
 	done
 
+SwordsDanceDescription:
+	text "En tu próximo turno, el ataque"
+	line "Cuchillada de este Pokémon hace el"
+	line "doble de daño."
+	done
+
 ScytherLv25Description:
 	text "Despedaza a sus presas con sus"
 	line "afiladas guadañas y las remata."
@@ -30066,6 +30693,11 @@ PinsirName:
 
 SlicingThrowName:
 	text "Pinzar y Lanzar"
+	done
+
+IfHeadsDo10DamageDescription:
+	text "Lanza 1 moneda. Si sale cara, este"
+	line "ataque hace 10 de daño más."
 	done
 
 StagbeetleName:
@@ -30100,6 +30732,16 @@ GatherFireName:
 	text "Recibir Fuego"
 	done
 
+GatherFireDescription:
+	text "Puedes usar este Poder una vez en"
+	line "cada uno de tus turnos. Quita 1"
+	line "carta de Energía Fuego unida a uno"
+	line "de tus Pokémon y únela a este"
+	line "Pokémon. No puedes usarlo si este"
+	line "Pokémon está Dormido, Paralizado o"
+	line "Confundido."
+	done
+
 FireTailName:
 	text "Cola de Fuego"
 	done
@@ -30117,6 +30759,12 @@ EmberName:
 	text "Ascuas"
 	done
 
+DiscardOneFireEnergyDescription:
+	text "Descarta 1 carta de Energía Fuego"
+	line "unida a este Pokémon. Si no puedes,"
+	line "este ataque no hace daño."
+	done
+
 CharmanderLv10Description:
 	text "Desde que nace tiene una llama en la"
 	line "cola. Si la llama se apaga, su vida"
@@ -30125,6 +30773,13 @@ CharmanderLv10Description:
 
 GrowlName:
 	text "Gruñido"
+	done
+
+GrowlDescription:
+	text "Durante el próximo turno de tu"
+	line "rival, el daño que el Pokémon"
+	line "Defensor haga a este Pokémon se"
+	line "reduce en 10."
 	done
 
 CharmanderLv12Description:
@@ -30163,6 +30818,14 @@ FireballName:
 	text "Bola de Fuego"
 	done
 
+FireballDescription:
+	text "Lanza 1 moneda. Si sale cruz, este"
+	line "ataque no hace nada. Si sale cara,"
+	line "descarta 1 carta de Energía Fuego"
+	line "unida a este Pokémon; si no puedes,"
+	line "este ataque tampoco hace daño."
+	done
+
 DarkCharmeleonDescription:
 	text "Su cola es tan fuerte que podría"
 	line "levantar a 5 adultos."
@@ -30176,8 +30839,24 @@ EnergyBurnName:
 	text "Quemar Energía"
 	done
 
+EnergyBurnDescription:
+	text "Puedes usar este Poder todas las"
+	line "veces que quieras en tu turno. Toda"
+	line "la Energía unida a este Pokémon pasa"
+	line "a ser Energía Fuego hasta el final"
+	line "de tu turno. No puedes usarlo si"
+	line "este Pokémon está Dormido,"
+	line "Paralizado o Confundido."
+	done
+
 FireSpinName:
 	text "Giro Fuego"
+	done
+
+FireSpinDescription:
+	text "Descarta 2 cartas de Energía unidas"
+	line "a este Pokémon. Si no puedes, este"
+	line "ataque no hace daño."
 	done
 
 CharizardDescription:
@@ -30202,6 +30881,15 @@ NailFlickName:
 
 ContinuousFireballName:
 	text "Ráfaga de Bolas de Fuego"
+	done
+
+ContinuousFireballDescription:
+	text "Lanza 1 moneda por cada Energía"
+	line "Fuego unida a este Pokémon. Hace 50"
+	line "de daño por cada cara. Después,"
+	line "descarta de este Pokémon tantas"
+	line "Energías Fuego como caras. Si no"
+	line "puedes, este ataque no hace daño."
 	done
 
 DarkCharizardDescription:
@@ -30231,6 +30919,14 @@ FoxFireName:
 	text "Fuego de Zorro"
 	done
 
+FoxFireDescription:
+	text "Si quieres, antes de hacer daño,"
+	line "elige 1 Pokémon en la Banca de tu"
+	line "rival y cámbialo por el Pokémon"
+	line "Defensor. (El daño se hace al nuevo"
+	line "Pokémon Defensor.)"
+	done
+
 VulpixLv13Description:
 	text "Al nacer tiene una sola cola, blanca"
 	line "del todo. Al crecer, la punta se"
@@ -30258,8 +30954,23 @@ MixUpName:
 	text "Revolver"
 	done
 
+MixUpDescription:
+	text "Tu rival devuelve a su mazo todos"
+	line "los Pokémon Básicos y cartas de"
+	line "Evolución de su mano. Después, se"
+	line "eligen al azar de su mazo tantos"
+	line "Pokémon Básicos o cartas de"
+	line "Evolución como devolvió y van a su"
+	line "mano. Por último, baraja su mazo."
+	done
+
 DancingEmbersName:
 	text "Danza de Ascuas"
+	done
+
+DancingEmbersDescription:
+	text "Lanza 8 monedas. Este ataque hace 10"
+	line "de daño por cada cara."
 	done
 
 NinetalesLv35Description:
@@ -30276,8 +30987,19 @@ PerplexName:
 	text "Desconcierto"
 	done
 
+PerplexDescription:
+	text "Tu rival lanza 1 moneda. Si sale"
+	line "cruz, al comienzo de su próximo"
+	line "turno no puede robar carta."
+	done
+
 NineTailsName:
 	text "Nueve Colas"
+	done
+
+NineTailsDescription:
+	text "Lanza 9 monedas. Este ataque hace 10"
+	line "de daño por cada cara."
 	done
 
 DarkNinetalesDescription:
@@ -30307,6 +31029,19 @@ ErrandRunningName:
 	text "Recado"
 	done
 
+ErrandRunningDescription:
+	text "Lanza 1 moneda. Si sale cara, busca"
+	line "en tu mazo 1 carta de Entrenador,"
+	line "enséñasela a tu rival y ponla en tu"
+	line "mano. Después, baraja tu mazo."
+	done
+
+DiscardOneFireEnergyAltDescription:
+	text "Descarta 1 carta de Energía Fuego"
+	line "unida a este Pokémon. Si no puedes,"
+	line "este ataque no hace daño."
+	done
+
 GrowlitheLv16Description:
 	text "Es muy territorial. Si te acercas"
 	line "sin cuidado, te ladra, te muerde"
@@ -30331,8 +31066,22 @@ QuickAttackName:
 	text "Ataque Rápido"
 	done
 
+QuickAttackDescription:
+	text "Lanza 1 moneda. Si sale cara, este"
+	line "ataque hace 20 de daño más."
+	done
+
 FlamesOfRageName:
 	text "Llamas de Ira"
+	done
+
+FlamesOfRageDescription:
+	text "Descarta 2 cartas de Energía Fuego"
+	line "unidas a este Pokémon. Este ataque"
+	line "hace 10 de daño más por cada"
+	line "contador de daño de este Pokémon. Si"
+	line "no puedes descartarlas, este ataque"
+	line "no hace daño."
 	done
 
 LegendaryName:
@@ -30349,10 +31098,20 @@ TakeDownName:
 	text "Derribo"
 	done
 
+Do20DamageToSelfDescription:
+	text "Este Pokémon también recibe 20 de"
+	line "daño."
+	done
+
 ArcanineLv35Description:
 	text "Pokémon legendario en China. Mucha"
 	line "gente cae rendida ante su forma"
 	line "grácil de correr."
+	done
+
+Do30DamageToSelfDescription:
+	text "Este Pokémon también recibe 30 de"
+	line "daño."
 	done
 
 ArcanineLv45Description:
@@ -30371,6 +31130,12 @@ SmashKickName:
 
 FireworksName:
 	text "Chispas"
+	done
+
+FireworksDescription:
+	text "Lanza 1 moneda. Si sale cruz, elige"
+	line "1 carta de Energía unida a este"
+	line "Pokémon y descártala."
 	done
 
 FireHorseName:
@@ -30403,8 +31168,24 @@ FlameInfernoName:
 	text "Infierno de Llamas"
 	done
 
+FlameInfernoDescription:
+	text "Si quieres, descarta hasta 2 cartas"
+	line "de Energía Fuego unidas a este"
+	line "Pokémon. Este ataque hace 20 de daño"
+	line "más por cada Energía Fuego"
+	line "descartada."
+	done
+
 KickAwayName:
 	text "Alejar de una Patada"
+	done
+
+SwitchWithBenchedMonDescription:
+	text "Cambia el Pokémon Defensor por un"
+	line "Pokémon en la Banca de tu rival, que"
+	line "elige tu rival. (Si tu rival no"
+	line "tiene Pokémon en la Banca, no hay"
+	line "cambio.)"
 	done
 
 RapidashLv30Description:
@@ -30417,8 +31198,20 @@ StompName:
 	text "Pisotón"
 	done
 
+StompDescription:
+	text "Lanza 1 moneda. Si sale cara, este"
+	line "ataque hace 10 de daño más."
+	done
+
 AgilityName:
 	text "Agilidad"
+	done
+
+AgilityDescription:
+	text "Lanza 1 moneda. Si sale cara,"
+	line "durante el próximo turno de tu rival"
+	line "no afectan a este Pokémon ni el daño"
+	line "ni los efectos de los ataques."
 	done
 
 RapidashLv33Description:
@@ -30437,6 +31230,15 @@ RearKickName:
 
 FlamePillarName:
 	text "Columna de Fuego"
+	done
+
+FlamePillarDescription:
+	text "Si quieres, descarta 1 carta de"
+	line "Energía Fuego unida a este Pokémon"
+	line "y, después, elige 1 Pokémon en la"
+	line "Banca de tu rival y hazle 10 de daño"
+	line "(sin aplicar Debilidad ni"
+	line "Resistencia)."
 	done
 
 DarkRapidashDescription:
@@ -30473,6 +31275,15 @@ BurningFireName:
 	text "Fuego Abrasador"
 	done
 
+BurningFireDescription:
+	text "Si quieres, descarta todas las"
+	line "cartas de Energía Fuego que quieras"
+	line "unidas a este Pokémon o a tus"
+	line "Pokémon en la Banca. Este ataque"
+	line "hace 10 de daño más por cada una"
+	line "descartada."
+	done
+
 MagmaPunchName:
 	text "Puño Magma"
 	done
@@ -30485,6 +31296,14 @@ MagmarLv27Description:
 
 SmokescreenName:
 	text "Pantalla de Humo"
+	done
+
+SmokescreenDescription:
+	text "Si el Pokémon Defensor intenta"
+	line "atacar durante el próximo turno de"
+	line "tu rival, tu rival lanza 1 moneda."
+	line "Si sale cruz, ese ataque no hace"
+	line "nada."
 	done
 
 MagmarLv31Description:
@@ -30503,6 +31322,12 @@ EeveeName:
 
 RageName:
 	text "Furia"
+	done
+
+RageDescription:
+	text "Este ataque hace 10 de daño más por"
+	line "cada contador de daño de este"
+	line "Pokémon."
 	done
 
 FlareonLv22Description:
@@ -30525,6 +31350,15 @@ PlayingWithFireName:
 	text "Jugar con Fuego"
 	done
 
+PlayingWithFireDescription:
+	text "Lanza 1 moneda. Si sale cara,"
+	line "descarta 1 carta de Energía Fuego"
+	line "unida a este Pokémon y este ataque"
+	line "hace 20 de daño más. Si no puedes"
+	line "descartarla, este ataque no hace"
+	line "daño."
+	done
+
 DarkFlareonDescription:
 	text "Una vez que se enfada, no hay quien"
 	line "lo pare. Tras inspirar hondo,"
@@ -30539,11 +31373,19 @@ WildfireName:
 	text "Incendio Forestal"
 	done
 
+WildfireDescription:
+	text "Descarta todas las cartas de Energía"
+	line "Fuego que quieras unidas a este"
+	line "Pokémon. Después, descarta tantas"
+	line "cartas de la parte superior del mazo"
+	line "de tu rival como Energías hayas"
+	line "descartado."
+	done
+
 DiveBombName:
 	text "Ataque Aéreo"
 	done
 
-SECTION "Text ES 22", ROMX, BANK[$96]
 MoltresLv35Description:
 	text "Uno de los pájaros legendarios."
 	line "Sus alas anaranjadas, que parecen"
@@ -30552,6 +31394,14 @@ MoltresLv35Description:
 
 DryUpName:
 	text "Secar"
+	done
+
+DryUpDescription:
+	text "Elige 1 Pokémon de tu rival en"
+	line "juego. Lanza monedas hasta que salga"
+	line "cruz. Por cada cara, quita 1 carta"
+	line "de Energía Agua de ese Pokémon y"
+	line "descártala."
 	done
 
 FireWingName:
@@ -30566,6 +31416,20 @@ MoltresSharedDescription:
 
 FiregiverName:
 	text "Traer Fuego"
+	done
+
+FiregiverDescription:
+	text "Este Poder solo se puede usar una"
+	line "vez, cuando juegas este Pokémon"
+	line "desde tu mano (no al empezar el"
+	line "duelo). Se eligen hasta 4 cartas de"
+	line "Energía Fuego de tu mazo, si las"
+	line "hay, y van a tu mano. Su número se"
+	line "decide al azar."
+	done
+
+FiregiverDescriptionCont:
+	text "Después, baraja tu mazo."
 	done
 
 SquirtleName:
@@ -30601,6 +31465,12 @@ SquirtleLv14Description:
 
 WaterPowerName:
 	text "Poder Agua"
+	done
+
+WaterPowerDescription:
+	text "En tu próximo turno, el ataque"
+	line "Destructor de este Pokémon hace el"
+	line "triple de daño."
 	done
 
 PoundName:
@@ -30655,8 +31525,23 @@ DoubleSlapName:
 	text "Doble Bofetón"
 	done
 
+Do10DamageNumberOfHeadsDescription:
+	text "Lanza 2 monedas. Este ataque hace 10"
+	line "de daño por cada cara."
+	done
+
+SECTION "Text ES 23", ROMX, BANK[$97]
 MirrorShellName:
 	text "Caparazón Espejo"
+	done
+
+MirrorShellDescription:
+	text "Si este Pokémon recibe daño de un"
+	line "ataque durante el próximo turno de"
+	line "tu rival (aunque quede Fuera de"
+	line "Combate), el Pokémon atacante recibe"
+	line "el mismo daño. (Los demás efectos no"
+	line "se le aplican.)"
 	done
 
 DarkWartortleDescription:
@@ -30673,8 +31558,24 @@ RainDanceName:
 	text "Danza Lluvia"
 	done
 
+RainDanceDescription:
+	text "Puedes usar este Poder todas las"
+	line "veces que quieras en tu turno. Une"
+	line "una carta de Energía Agua de tu mano"
+	line "a uno de tus Pokémon Agua. No puedes"
+	line "usarlo si este Pokémon está Dormido,"
+	line "Paralizado o Confundido."
+	done
+
 HydroPumpName:
 	text "Hidrobomba"
+	done
+
+Do20DamagePlus10WaterEnergyDescription:
+	text "Hace 10 de daño más por cada Energía"
+	line "Agua unida a este Pokémon que sobre"
+	line "del coste del ataque. Se cuentan"
+	line "como máximo 2 Energías de más."
 	done
 
 ShellfishName:
@@ -30701,8 +31602,24 @@ HydrocannonName:
 	text "Hidrocañón"
 	done
 
+HydrocannonDescription:
+	text "Hace 20 de daño más por cada Energía"
+	line "Agua unida a este Pokémon que sobre"
+	line "del coste del ataque. Se cuentan"
+	line "como máximo 2 Energías de más."
+	done
+
 RocketTackleName:
 	text "Placaje Cohete"
+	done
+
+RocketTackleDescription:
+	text "Este Pokémon también recibe 10 de"
+	line "daño. Lanza 1 moneda. Si sale cara,"
+	line "este Pokémon no recibe daño durante"
+	line "el próximo turno de tu rival. (Los"
+	line "efectos que no sean daño se aplican"
+	line "igual.)"
 	done
 
 DarkBlastoiseDescription:
@@ -30718,6 +31635,12 @@ HeadacheName:
 	text "Dolor de Cabeza"
 	done
 
+HeadacheDescription:
+	text "Tu rival no puede jugar cartas de"
+	line "Entrenador hasta el final de su"
+	line "próximo turno."
+	done
+
 DuckName:
 	text "Pato"
 	done
@@ -30730,6 +31653,10 @@ PsyduckLv15Description:
 
 DizzinessName:
 	text "Mareo"
+	done
+
+DizzinessDescription:
+	text "Roba 1 carta de tu mazo."
 	done
 
 WaterGunName:
@@ -30754,6 +31681,11 @@ HyperBeamName:
 	text "Hiperrayo"
 	done
 
+HyperBeamDescription:
+	text "Elige 1 carta de Energía unida al"
+	line "Pokémon Defensor y descártala."
+	done
+
 GolduckLv27Description:
 	text "Tiene membranas en las manos y nada"
 	line "muy bien. Se le ve nadar con"
@@ -30762,6 +31694,12 @@ GolduckLv27Description:
 
 PsychicName:
 	text "Psíquico"
+	done
+
+PsychicDescription:
+	text "Este ataque hace 10 de daño más por"
+	line "cada carta de Energía unida al"
+	line "Pokémon Defensor."
 	done
 
 WaveSplashName:
@@ -30782,6 +31720,12 @@ ThirdEyeName:
 	text "Tercer Ojo"
 	done
 
+ThirdEyeDescription:
+	text "Elige 1 carta de Energía unida a"
+	line "este Pokémon y descártala. Después,"
+	line "roba 3 cartas de tu mazo."
+	done
+
 SuperPsyName:
 	text "Superconfusión"
 	done
@@ -30794,6 +31738,13 @@ DarkGolduckDescription:
 
 PoliwagName:
 	text "Poliwag"
+	done
+
+Do20DamagePlus10WaterEnergyAltDescription1:
+	text "Hace 10 de daño más por cada Energía"
+	line "Agua unida a este Pokémon que sobre"
+	line "del coste del ataque. Se cuentan"
+	line "como máximo 2 Energías de más."
 	done
 
 TadpoleName:
@@ -30820,6 +31771,13 @@ AmnesiaName:
 	text "Amnesia"
 	done
 
+AmnesiaDescription:
+	text "Elige 1 ataque del Pokémon Defensor."
+	line "Ese Pokémon no puede usar ese ataque"
+	line "durante el próximo turno de tu"
+	line "rival."
+	done
+
 PoliwhirlLv28Description:
 	text "Tiene 2 patas desarrolladas y podría"
 	line "vivir en tierra, pero por algún"
@@ -30828,6 +31786,12 @@ PoliwhirlLv28Description:
 
 TwiddleName:
 	text "Vueltas"
+	done
+
+TwiddleDescription:
+	text "Lanza 1 moneda. Si sale cara, el"
+	line "Pokémon Defensor queda Confundido;"
+	line "si sale cruz, queda Dormido."
 	done
 
 BodySlamName:
@@ -30868,6 +31832,15 @@ CowardiceName:
 	text "Cobardía"
 	done
 
+CowardiceDescription:
+	text "Puedes usar este Poder en tu turno."
+	line "Descarta todas las cartas unidas a"
+	line "este Pokémon y devuélvelo a tu mano."
+	line "No puedes usarlo el turno en que lo"
+	line "pusiste en juego, ni si está"
+	line "Dormido, Paralizado o Confundido."
+	done
+
 JellyfishName:
 	text "Medusa"
 	done
@@ -30894,6 +31867,13 @@ TentacruelDescription:
 
 SeelName:
 	text "Seel"
+	done
+
+GrowlAltDescription1:
+	text "Durante el próximo turno de tu"
+	line "rival, el daño que el Pokémon"
+	line "Defensor haga a este Pokémon se"
+	line "reduce en 10."
 	done
 
 IceBeamName:
@@ -30926,6 +31906,13 @@ DewgongName:
 
 RestName:
 	text "Descanso"
+	done
+
+RestDescription:
+	text "Quita todos los contadores de daño"
+	line "de este Pokémon y cúralo de Veneno,"
+	line "Sueño, Parálisis y Confusión."
+	line "Después, este Pokémon queda Dormido."
 	done
 
 AuroraWaveName:
@@ -30970,6 +31957,13 @@ WaterSpoutName:
 	text "Salpicar"
 	done
 
+Do20DamagePlus10WaterEnergyAltDescription2:
+	text "Hace 10 de daño más por cada Energía"
+	line "Agua unida a este Pokémon que sobre"
+	line "del coste del ataque. Se cuentan"
+	line "como máximo 2 Energías de más."
+	done
+
 ShellderLv16Description:
 	text "Su dura concha repele cualquier"
 	line "ataque, pero es débil si le atacan"
@@ -30982,6 +31976,13 @@ CloysterName:
 
 ClampName:
 	text "Tenaza"
+	done
+
+ClampDescription:
+	text "Lanza 1 moneda. Si sale cruz, este"
+	line "ataque no hace nada. Si sale cara,"
+	line "el Pokémon Defensor queda"
+	line "Paralizado."
 	done
 
 SpikeCannonName:
@@ -31012,6 +32013,13 @@ KrabbyLv17Description:
 	line "cuando anda de lado."
 	done
 
+CallForFamilyKrabbyDescription:
+	text "Busca en tu mazo 1 Krabby y ponlo en"
+	line "tu Banca. Después, baraja tu mazo."
+	line "(No puedes usar este ataque si tu"
+	line "Banca está llena.)"
+	done
+
 IrongripAltName:
 	text "Agarre"
 	done
@@ -31028,6 +32036,11 @@ KinglerName:
 
 FlailName:
 	text "Azote"
+	done
+
+FlailDescription:
+	text "Este ataque hace 10 de daño por cada"
+	line "contador de daño de este Pokémon."
 	done
 
 CrabhammerName:
@@ -31048,8 +32061,21 @@ SaltWaterName:
 	text "Llamar a la Marea"
 	done
 
+SaltWaterDescription:
+	text "Lanza 1 moneda. Si sale cara, busca"
+	line "en tu mazo 3 cartas de Energía Agua"
+	line "y únelas a este Pokémon. Después,"
+	line "baraja tu mazo."
+	done
+
 DoubleEdgedPincersName:
 	text "Pinza de Doble Filo"
+	done
+
+DoubleEdgedPincersDescription:
+	text "Durante el próximo turno de tu"
+	line "rival, este Pokémon recibe el doble"
+	line "de daño."
 	done
 
 KinglerLv33Description:
@@ -31076,6 +32102,13 @@ HideName:
 	text "Esconderse"
 	done
 
+HideDescription:
+	text "Lanza 1 moneda. Si sale cara,"
+	line "durante el próximo turno de tu rival"
+	line "no afectan a este Pokémon ni el daño"
+	line "ni los efectos de los ataques."
+	done
+
 HorseaLv20Description:
 	text "Dicen que dispara tinta con fuerza"
 	line "desde la superficie para derribar"
@@ -31094,6 +32127,20 @@ SeadraLv23Description:
 
 WaterBombName:
 	text "Bomba de Agua"
+	done
+
+WaterBombDescription:
+	text "Por cada Energía Agua unida a este"
+	line "Pokémon que sobre del coste del"
+	line "ataque, reparte como quieras 10 de"
+	line "daño entre los Pokémon en la Banca"
+	line "de tu rival."
+	done
+
+WaterBombDescriptionCont:
+	text "(Se cuentan como máximo 2 Energías"
+	line "de más. Al daño a la Banca no se le"
+	line "aplican Debilidad ni Resistencia.)"
 	done
 
 SeadraLv26Description:
@@ -31155,6 +32202,12 @@ StrangeBeamName:
 	text "Rayo Misterioso"
 	done
 
+StrangeBeamDescription:
+	text "Durante el próximo turno de tu"
+	line "rival, a tus Pokémon Agua no se les"
+	line "aplica la Debilidad."
+	done
+
 SpinningAttackName:
 	text "Ataque Giratorio"
 	done
@@ -31171,6 +32224,14 @@ StarmieName:
 
 RecoverName:
 	text "Recuperación"
+	done
+
+RecoverWaterDescription:
+	text "Descarta 1 carta de Energía Agua"
+	line "unida a este Pokémon y quita todos"
+	line "sus contadores de daño. Si no puedes"
+	line "descartarla, este ataque no tiene"
+	line "efecto."
 	done
 
 StarFreezeName:
@@ -31195,8 +32256,35 @@ RebirthName:
 	text "Renacer"
 	done
 
+RebirthDescription:
+	text "Puedes usar este Poder en tu turno."
+	line "Quita todos los contadores de daño"
+	line "de este Pokémon y descarta este"
+	line "Pokémon y todas las cartas unidas a"
+	line "él. Después, se elige"
+	line "automáticamente 1 Staryu de tu mazo"
+	line "y se pone en juego."
+	done
+
+RebirthDescriptionCont:
+	text "Si no hay ningún Staryu en tu mazo,"
+	line "Renacer falla. No puedes usar este"
+	line "Poder si no tienes Pokémon en la"
+	line "Banca o si este Pokémon está"
+	line "Dormido, Paralizado o Confundido."
+	done
+
 SpinningShowerName:
 	text "Ducha Giratoria"
+	done
+
+SpinningShowerDescription:
+	text "Lanza 1 moneda. Si sale cara, se"
+	line "eligen al azar 1 o 2 Pokémon de tu"
+	line "rival en juego: cada uno recibe 20"
+	line "de daño (sin aplicar Debilidad ni"
+	line "Resistencia) y, si tiene cartas de"
+	line "Energía, se descarta 1 al azar."
 	done
 
 DarkStarmieDescription:
@@ -31215,6 +32303,13 @@ FlopName:
 
 RapidEvolutionName:
 	text "Evolución Cascada"
+	done
+
+RapidEvolutionDescription:
+	text "Busca en tu mazo 1 carta que"
+	line "evolucione de Magikarp y únela a"
+	line "este Magikarp. Después, baraja tu"
+	line "mazo."
 	done
 
 FishName:
@@ -31237,8 +32332,18 @@ TrickleName:
 	text "Coleteo"
 	done
 
+Plus10DamagePerHeadsDescription:
+	text "Lanza 2 monedas. Este ataque hace 10"
+	line "de daño por cada cara."
+	done
+
 DragonRageName:
 	text "Furia Dragón"
+	done
+
+IfEitherTailsDoNothingDescription:
+	text "Lanza 2 monedas. Si sale alguna"
+	line "cruz, este ataque no hace nada."
 	done
 
 MagikarpLv10Description:
@@ -31273,6 +32378,23 @@ FinalBeamName:
 	text "Rayo Final"
 	done
 
+FinalBeamDescription:
+	text "Este Poder solo se puede usar una"
+	line "vez, cuando un ataque rival deja"
+	line "Fuera de Combate a este Pokémon."
+	line "Lanza 1 moneda. Si sale cara, hace"
+	line "20 de daño por cada Energía Agua"
+	line "unida a este Pokémon al Pokémon que"
+	line "lo dejó Fuera de Combate."
+	done
+
+FinalBeamDescriptionCont:
+	text "No puedes usar este Poder si este"
+	line "Pokémon queda Fuera de Combate"
+	line "estando Dormido, Paralizado o"
+	line "Confundido."
+	done
+
 DarkGyaradosDescription:
 	text "Vive en las profundidades y casi"
 	line "nunca se le veía, pero por fin ha"
@@ -31285,6 +32407,11 @@ LaprasName:
 
 SingName:
 	text "Canto"
+	done
+
+MayInflictSleepDescription:
+	text "Lanza 1 moneda. Si sale cara, el"
+	line "Pokémon Defensor queda Dormido."
 	done
 
 TransportName:
@@ -31307,6 +32434,12 @@ VaporeonName:
 	text "Vaporeon"
 	done
 
+FocusEnergyBiteDescription:
+	text "En tu próximo turno, el ataque"
+	line "Mordisco de este Pokémon hace el"
+	line "doble de daño."
+	done
+
 BubbleJetName:
 	text "Burbuja"
 	done
@@ -31327,6 +32460,11 @@ DarkVaporeonName:
 	text "Vaporeon Oscuro"
 	done
 
+WhirlpoolDescription:
+	text "Elige 1 carta de Energía unida al"
+	line "Pokémon Activo rival y descártala."
+	done
+
 DarkVaporeonDescription:
 	text "Al parecer, controla el agua a su"
 	line "antojo y puede crear torbellinos"
@@ -31345,6 +32483,15 @@ ClairvoyanceName:
 	text "Clarividencia"
 	done
 
+ClairvoyanceDescription:
+	text "Mientras este Pokémon esté en juego,"
+	line "tu rival juega con su mano a la"
+	line "vista del propietario de este"
+	line "Pokémon. Este Poder deja de"
+	line "funcionar si este Pokémon está"
+	line "Dormido, Paralizado o Confundido."
+	done
+
 SpiralName:
 	text "Espiral"
 	done
@@ -31357,6 +32504,22 @@ OmanyteLv19Description:
 
 PrehistoricDreamName:
 	text "Sueño Prehistórico"
+	done
+
+PrehistoricDreamDescription:
+	text "Puedes usar este Poder una vez en"
+	line "cada uno de tus turnos. Lanza 1"
+	line "moneda. Si sale cara, en este turno"
+	line "los ataques de tus Pokémon que"
+	line "evolucionan de Fósil Misterioso"
+	line "hacen 10 de daño más al Pokémon"
+	line "Activo rival. (No al de la Banca.)"
+	done
+
+PowerCantBeUsedIfStatusDescription:
+	text "No puedes usar este Poder si este"
+	line "Pokémon está Dormido, Paralizado o"
+	line "Confundido."
 	done
 
 RollingTackleName:
@@ -31373,6 +32536,16 @@ FossilGuidanceName:
 	text "Guía Fósil"
 	done
 
+FossilGuidanceDescription:
+	text "Puedes usar este Poder una vez en"
+	line "cada uno de tus turnos. Lanza 1"
+	line "moneda. Si sale cara, pon en tu mano"
+	line "1 Fósil Misterioso de tu pila de"
+	line "descartes. No puedes usarlo si este"
+	line "Pokémon está Dormido, Paralizado o"
+	line "Confundido."
+	done
+
 OmastarName:
 	text "Omastar"
 	done
@@ -31387,8 +32560,22 @@ TentacleGripName:
 	text "Agarre de Tentáculos"
 	done
 
+TentacleGripDescription:
+	text "Lanza 1 moneda por cada Energía Agua"
+	line "unida a este Pokémon. Roba de tu"
+	line "mazo 2 cartas por cada cara."
+	done
+
 CorrosiveAcidName:
 	text "Ácido Corrosivo"
+	done
+
+CorrosiveAcidDescription:
+	text "Lanza 1 moneda. Si sale cara, el"
+	line "Pokémon Defensor queda Paralizado."
+	line "Si sale cruz, este Pokémon no puede"
+	line "usar este ataque en tu próximo"
+	line "turno."
 	done
 
 OmastarLv36Description:
@@ -31403,6 +32590,16 @@ ArticunoName:
 
 AuroraVeilName:
 	text "Velo Aurora"
+	done
+
+AuroraVeilDescription:
+	text "Mientras este Pokémon esté en el"
+	line "Puesto Activo, a tus Pokémon en la"
+	line "Banca no les afectan ni el daño ni"
+	line "los efectos de los ataques. Este"
+	line "Poder deja de funcionar si este"
+	line "Pokémon está Dormido, Paralizado o"
+	line "Confundido."
 	done
 
 FreezeName:
@@ -31423,6 +32620,14 @@ BlizzardName:
 	text "Ventisca"
 	done
 
+BlizzardDescription:
+	text "Lanza 1 moneda. Si sale cara, hace"
+	line "10 de daño a cada Pokémon en la"
+	line "Banca de tu rival; si sale cruz, a"
+	line "cada Pokémon en tu Banca (sin"
+	line "aplicar Debilidad ni Resistencia)."
+	done
+
 ArticunoLv35Description:
 	text "Uno de los pájaros legendarios."
 	line "Verlo volar con su larga cola al"
@@ -31433,8 +32638,24 @@ QuickfreezeName:
 	text "Congelar"
 	done
 
+QuickfreezeDescription:
+	text "Este Poder solo se puede usar una"
+	line "vez, cuando juegas este Pokémon"
+	line "desde tu mano (no al empezar el"
+	line "duelo). Lanza 1 moneda. Si sale"
+	line "cara, el Pokémon Activo rival queda"
+	line "Paralizado."
+	done
+
 IceBreathName:
 	text "Aliento Helado"
+	done
+
+IceBreathDescription:
+	text "Hace 40 de daño a 1 Pokémon de tu"
+	line "rival en juego, elegido"
+	line "automáticamente (sin aplicar"
+	line "Debilidad ni Resistencia)."
 	done
 
 ArticunoLv37Description:
@@ -31483,6 +32704,11 @@ ThunderJoltName:
 	text "Electrochoque"
 	done
 
+ThunderJoltDescription:
+	text "Lanza 1 moneda. Si sale cruz, este"
+	line "Pokémon también recibe 10 de daño."
+	done
+
 PikachuSharedDescription:
 	text "Tiene una pequeña bolsa eléctrica"
 	line "en cada mejilla. En los apuros,"
@@ -31493,8 +32719,19 @@ RechargeName:
 	text "Carga"
 	done
 
+RechargeDescription:
+	text "Busca en tu mazo 1 carta de Energía"
+	line "Rayo y únela a este Pokémon."
+	line "Después, baraja tu mazo."
+	done
+
 ThunderboltName:
 	text "Rayo"
+	done
+
+ThunderboltDescription:
+	text "Descarta todas las cartas de Energía"
+	line "unidas a este Pokémon."
 	done
 
 PikachuLv13Description:
@@ -31505,6 +32742,13 @@ PikachuLv13Description:
 
 SparkName:
 	text "Chispa"
+	done
+
+Do10DamageToABenchedMonDescription:
+	text "Elige 1 Pokémon en la Banca de tu"
+	line "rival y hazle también 10 de daño"
+	line "(sin aplicar Debilidad ni"
+	line "Resistencia)."
 	done
 
 PikachuLv14Description:
@@ -31519,6 +32763,14 @@ FlyingPikachuName:
 
 FlyName:
 	text "Vuelo"
+	done
+
+FlyDescription:
+	text "Lanza 1 moneda. Si sale cruz, este"
+	line "ataque no hace nada. Si sale cara,"
+	line "durante el próximo turno de tu rival"
+	line "no afectan a este Pokémon ni el daño"
+	line "ni los efectos de los ataques."
 	done
 
 FlyingPikachuDescription:
@@ -31544,6 +32796,13 @@ ShortCircuitName:
 	text "Fuga Eléctrica"
 	done
 
+ShortCircuitDescription:
+	text "Elige 1 Pokémon de tu rival en juego"
+	line "y hazle 10 de daño por cada Energía"
+	line "Agua unida a él (sin aplicar"
+	line "Debilidad ni Resistencia)."
+	done
+
 SparkingKickName:
 	text "Patada Eléctrica"
 	done
@@ -31552,6 +32811,16 @@ RaichuLv32Description:
 	text "Su larga cola le hace de toma de"
 	line "tierra y lo protege, así que ni el"
 	line "alto voltaje lo paraliza."
+	done
+
+QuickAttackAltDescription1:
+	text "Lanza 1 moneda. Si sale cara, este"
+	line "ataque hace 20 de daño más."
+	done
+
+ThunderboltAltDescription1:
+	text "Descarta todas las cartas de Energía"
+	line "unidas a este Pokémon."
 	done
 
 RaichuLv33Description:
@@ -31564,6 +32833,11 @@ ThunderName:
 	text "Trueno"
 	done
 
+ThunderDescription:
+	text "Lanza 1 moneda. Si sale cruz, este"
+	line "Pokémon también recibe 30 de daño."
+	done
+
 RaichuSharedDescription:
 	text "Sus descargas pueden alcanzar los"
 	line "100000 voltios. Si lo tocas, deja"
@@ -31574,12 +32848,26 @@ GigashockName:
 	text "Gigachispa"
 	done
 
+GigashockDescription:
+	text "Elige 3 Pokémon en la Banca de tu"
+	line "rival y hazles también 10 de daño a"
+	line "cada uno (sin aplicar Debilidad ni"
+	line "Resistencia)."
+	done
+
 DarkRaichuName:
 	text "Raichu Oscuro"
 	done
 
 SurpriseThunderName:
 	text "Trueno Sorpresa"
+	done
+
+SurpriseThunderDescription:
+	text "Hace al azar 0, 10 o 20 de daño a"
+	line "cada Pokémon en la Banca de tu rival"
+	line "(sin aplicar Debilidad ni"
+	line "Resistencia)."
 	done
 
 DarkRaichuDescription:
@@ -31596,6 +32884,12 @@ MagnetismName:
 	text "Magnetismo en Serie"
 	done
 
+MagnetismDescription:
+	text "Hace 10 de daño más por cada"
+	line "Magnemite, Magneton y Magneton"
+	line "Oscuro que tengas en tu Banca."
+	done
+
 MagnetCategoryName:
 	text "Imán"
 	done
@@ -31610,6 +32904,14 @@ ThunderWaveName:
 	text "Onda Trueno"
 	done
 
+Selfdestruct40DamageDescription:
+	text "Este Pokémon también recibe 40 de"
+	line "daño. Además, hace 10 de daño a cada"
+	line "Pokémon en la Banca de ambos"
+	line "jugadores (sin aplicar Debilidad ni"
+	line "Resistencia)."
+	done
+
 MagnemiteLv13Description:
 	text "Se desplaza flotando en el aire y"
 	line "emite ondas electromagnéticas por"
@@ -31618,6 +32920,14 @@ MagnemiteLv13Description:
 
 MagneticStormName:
 	text "Tormenta Magnética"
+	done
+
+MagneticStormDescription:
+	text "Se quitan todas las cartas de"
+	line "Energía unidas a tus Pokémon y se"
+	line "vuelven a unir a tus Pokémon. Qué"
+	line "carta va a qué Pokémon se decide"
+	line "automáticamente."
 	done
 
 MagnemiteLv14Description:
@@ -31630,8 +32940,24 @@ MagnetMoveName:
 	text "Imán"
 	done
 
+MagnetMoveDescription:
+	text "Una vez en cada uno de tus turnos,"
+	line "lanza 1 moneda. Si sale cara, pon en"
+	line "tu Banca 1 Magnemite de tu mazo y"
+	line "baraja tu mazo. No puedes usar este"
+	line "Poder con la Banca llena o si este"
+	line "Pokémon está Dormido, Paralizado o"
+	line "Confundido."
+	done
+
 SuperconductivityName:
 	text "Superconductividad"
+	done
+
+SuperconductivityDescription:
+	text "Elige 1 Pokémon de tu rival en juego"
+	line "y hazle 10 de daño (sin aplicar"
+	line "Debilidad ni Resistencia)."
 	done
 
 MagnemiteLv15Description:
@@ -31644,6 +32970,15 @@ MagnetonName:
 	text "Magneton"
 	done
 
+SECTION "Text ES 24", ROMX, BANK[$98]
+Selfdestruct80DamageDescription:
+	text "Este Pokémon también recibe 80 de"
+	line "daño. Además, hace 20 de daño a cada"
+	line "Pokémon en la Banca de ambos"
+	line "jugadores (sin aplicar Debilidad ni"
+	line "Resistencia)."
+	done
+
 MagnetonSharedDescription:
 	text "Varios Magnemite unidos emiten"
 	line "potentes líneas magnéticas y"
@@ -31652,6 +32987,15 @@ MagnetonSharedDescription:
 
 MicrowaveName:
 	text "Microondas"
+	done
+
+MicrowaveDescription:
+	text "Elige 1 Pokémon de tu rival en juego"
+	line "y hazle 20 de daño (sin aplicar"
+	line "Debilidad ni Resistencia). Lanza 1"
+	line "moneda. Si sale cara, elige 1 carta"
+	line "de Energía unida a ese Pokémon y"
+	line "descártala."
 	done
 
 MagnetonLv30Description:
@@ -31664,12 +33008,41 @@ SonicboomName:
 	text "Bomba Sónica"
 	done
 
+SonicboomDescription:
+	text "Al daño de este ataque no se le"
+	line "aplican la Debilidad ni la"
+	line "Resistencia del Pokémon Defensor."
+	done
+
+Selfdestruct100DamageDescription:
+	text "Este Pokémon también recibe 100 de"
+	line "daño. Además, hace 20 de daño a cada"
+	line "Pokémon en la Banca de ambos"
+	line "jugadores (sin aplicar Debilidad ni"
+	line "Resistencia)."
+	done
+
 DarkMagnetonName:
 	text "Magneton Oscuro"
 	done
 
+SonicboomAltDescription:
+	text "Al daño de este ataque no se le"
+	line "aplican la Debilidad ni la"
+	line "Resistencia del Pokémon Defensor."
+	done
+
 MagneticLinesName:
 	text "Líneas Magnéticas"
+	done
+
+MagneticLinesDescription:
+	text "Quita 1 carta de Energía Básica"
+	line "unida al Pokémon Defensor. Después,"
+	line "elige 1 Pokémon en la Banca de tu"
+	line "rival y únesela. Si tu rival no"
+	line "tiene Pokémon en la Banca, la"
+	line "Energía no se mueve."
 	done
 
 DarkMagnetonDescription:
@@ -31684,6 +33057,11 @@ VoltorbName:
 
 GroupSparkName:
 	text "Chispa en Grupo"
+	done
+
+GroupSparkDescription:
+	text "Hace 10 de daño más por cada Voltorb"
+	line "en juego (de ambos jugadores)."
 	done
 
 BallName:
@@ -31720,6 +33098,12 @@ EnergySpikeName:
 	text "Control de Energía"
 	done
 
+EnergySpikeDescription:
+	text "Busca en tu mazo 1 carta de Energía"
+	line "Básica y únela a uno de tus Pokémon."
+	line "Después, baraja tu mazo."
+	done
+
 ElectrodeLv35Description:
 	text "Acumula una enorme cantidad de"
 	line "energía eléctrica, y el menor"
@@ -31728,6 +33112,14 @@ ElectrodeLv35Description:
 
 ChainLightningName:
 	text "Chisporroteo"
+	done
+
+ChainLightningDescription:
+	text "Hace 10 de daño a cada Pokémon en la"
+	line "Banca de ambos jugadores que sea del"
+	line "mismo tipo que el Pokémon Defensor"
+	line "(sin aplicar Debilidad ni"
+	line "Resistencia)."
 	done
 
 ElectrodeLv42Description:
@@ -31744,6 +33136,14 @@ EnergyBombName:
 	text "Bomba de Energía"
 	done
 
+EnergyBombDescription:
+	text "Quita todas las cartas de Energía"
+	line "unidas a este Pokémon y únelas como"
+	line "quieras a tus Pokémon en la Banca."
+	line "(Si no tienes Pokémon en la Banca,"
+	line "descarta esas cartas de Energía.)"
+	done
+
 DarkElectrodeDescription:
 	text "Al parecer, los investigadores creen"
 	line "que Electrode podría ser una especie"
@@ -31756,6 +33156,14 @@ ElectabuzzName:
 
 LightScreenName:
 	text "Pantalla de Luz"
+	done
+
+LightScreenDescription:
+	text "Durante el próximo turno de tu"
+	line "rival, este Pokémon recibe la mitad"
+	line "de daño (redondeando hacia abajo)."
+	line "(Los efectos que no sean daño se"
+	line "aplican igual.)"
 	done
 
 ElectabuzzLv20Description:
@@ -31774,6 +33182,13 @@ ThunderpunchName:
 	text "Puño Trueno"
 	done
 
+ThunderpunchDescription:
+	text "Lanza 1 moneda. Si sale cara, este"
+	line "ataque hace 10 de daño más. Si sale"
+	line "cruz, este Pokémon también recibe 10"
+	line "de daño."
+	done
+
 ElectabuzzLv35Description:
 	text "Le encanta la electricidad fuerte y"
 	line "a menudo aparece en las grandes"
@@ -31782,6 +33197,11 @@ ElectabuzzLv35Description:
 
 JolteonName:
 	text "Jolteon"
+	done
+
+Do20DamageNumberOfHeadsDescription:
+	text "Lanza 2 monedas. Este ataque hace 20"
+	line "de daño por cada cara."
 	done
 
 StunNeedleName:
@@ -31794,8 +33214,18 @@ JolteonLv24Description:
 	line "que atraviesan al rival."
 	done
 
+QuickAttackAltDescription2:
+	text "Lanza 1 moneda. Si sale cara, este"
+	line "ataque hace 20 de daño más."
+	done
+
 PinMissileName:
 	text "Pin Misil"
+	done
+
+PinMissileDescription:
+	text "Lanza 4 monedas. Este ataque hace 20"
+	line "de daño por cada cara."
 	done
 
 JolteonLv29Description:
@@ -31812,8 +33242,23 @@ LightningFlashName:
 	text "Destello Trueno"
 	done
 
+LightningFlashDescription:
+	text "Si el Pokémon Defensor intenta"
+	line "atacar durante el próximo turno de"
+	line "tu rival, tu rival lanza 1 moneda."
+	line "Si sale cruz, ese ataque no hace"
+	line "nada."
+	done
+
 ThunderAttackName:
 	text "Ataque Trueno"
+	done
+
+ThunderAttackDescription:
+	text "Lanza 1 moneda. Si sale cara, el"
+	line "Pokémon Defensor queda Paralizado."
+	line "Si sale cruz, este Pokémon recibe 10"
+	line "de daño."
 	done
 
 DarkJolteonDescription:
@@ -31830,8 +33275,22 @@ RagingThunderName:
 	text "Caída de un Rayo"
 	done
 
+RagingThunderDescription:
+	text "Lanza 1 moneda. Si sale cruz, elige"
+	line "1 de tus Pokémon y hazle también 30"
+	line "de daño (sin aplicar Debilidad ni"
+	line "Resistencia)."
+	done
+
 ThunderCrashName:
 	text "Choque Trueno"
+	done
+
+ThunderCrashDescription:
+	text "Lanza 1 moneda. Si sale cara, este"
+	line "ataque hace 20 de daño más. Si sale"
+	line "cruz, este Pokémon también recibe 20"
+	line "de daño."
 	done
 
 ZapdosLv28Description:
@@ -31843,10 +33302,24 @@ ThunderstormName:
 	text "Tormenta Eléctrica"
 	done
 
+ThunderstormDescription:
+	text "Por cada Pokémon en la Banca de tu"
+	line "rival, lanza 1 moneda: si sale cara,"
+	line "hazle 20 de daño (sin aplicar"
+	line "Debilidad ni Resistencia). Después,"
+	line "este Pokémon recibe 10 de daño por"
+	line "cada cruz que haya salido."
+	done
+
 ZapdosLv40Description:
 	text "Ave divina que rige el cielo; lleva"
 	line "miles de años sobre las nubes."
 	line "¿Serán los truenos su furia?"
+	done
+
+ThunderboltAltDescription2:
+	text "Descarta todas las cartas de Energía"
+	line "unidas a este Pokémon."
 	done
 
 ZapdosLv64Description:
@@ -31859,8 +33332,25 @@ PealOfThunderName:
 	text "Trueno Inminente"
 	done
 
+PealOfThunderDescription:
+	text "Este Poder solo se puede usar una"
+	line "vez, cuando juegas este Pokémon"
+	line "desde tu mano (no al empezar el"
+	line "duelo). Hace 30 de daño a 1 Pokémon"
+	line "en juego elegido automáticamente,"
+	line "salvo este (sin aplicar Debilidad ni"
+	line "Resistencia)."
+	done
+
 BigThunderName:
 	text "Gran Trueno"
+	done
+
+BigThunderDescription:
+	text "Hace 70 de daño a 1 Pokémon en juego"
+	line "elegido automáticamente, salvo este"
+	line "(sin aplicar Debilidad ni"
+	line "Resistencia)."
 	done
 
 ZapdosLv68Description:
@@ -31886,6 +33376,13 @@ SwiftName:
 	text "Meteoros"
 	done
 
+SwiftDescription:
+	text "Al daño de este ataque no le afectan"
+	line "la Debilidad, la Resistencia, los"
+	line "Poké-Power ni otros efectos del"
+	line "Pokémon Defensor."
+	done
+
 SandshrewLv15Description:
 	text "Se esconde en agujeros profundos"
 	line "en lugares secos. Sale cuando va"
@@ -31894,6 +33391,11 @@ SandshrewLv15Description:
 
 SandslashName:
 	text "Sandslash"
+	done
+
+FurySwipes20DamageDescription:
+	text "Lanza 3 monedas. Este ataque hace 20"
+	line "de daño por cada cara."
 	done
 
 SandslashLv33Description:
@@ -31908,6 +33410,13 @@ SandVeilName:
 
 RollingNeedleName:
 	text "Aguja Rodante"
+	done
+
+RollingNeedleDescription:
+	text "Lanza 3 monedas. Este ataque hace 10"
+	line "de daño más por cada cara. Después,"
+	line "este Pokémon también recibe 10 de"
+	line "daño por cada cara."
 	done
 
 SandslashLv35Description:
@@ -31942,6 +33451,12 @@ DigUnderName:
 	text "Meterse Bajo Tierra"
 	done
 
+DigUnderDescription:
+	text "Elige 1 Pokémon de tu rival en juego"
+	line "y hazle 10 de daño (sin aplicar"
+	line "Debilidad ni Resistencia)."
+	done
+
 DiglettLv15Description:
 	text "A veces aparece tras el paso de un"
 	line "Onix, en busca de sus sobras."
@@ -31965,6 +33480,12 @@ EarthquakeName:
 	text "Terremoto"
 	done
 
+EarthquakeDescription:
+	text "Además, hace 10 de daño a cada uno"
+	line "de tus Pokémon en la Banca (sin"
+	line "aplicar Debilidad ni Resistencia)."
+	done
+
 DugtrioLv36Description:
 	text "Cava bajo tierra y, cuando el rival"
 	line "se descuida, ataca desde otro"
@@ -31975,8 +33496,21 @@ GoUndergroundName:
 	text "Enterrarse"
 	done
 
+GoUndergroundDescription:
+	text "Mientras esté en la Banca, este"
+	line "Pokémon no recibe daño de los"
+	line "ataques."
+	done
+
 EarthWaveName:
 	text "Onda Terrestre"
+	done
+
+EarthWaveDescription:
+	text "Elige 2 Pokémon en la Banca de tu"
+	line "rival y hazles 10 de daño a cada uno"
+	line "(sin aplicar Debilidad ni"
+	line "Resistencia)."
 	done
 
 DugtrioLv40Description:
@@ -31993,8 +33527,24 @@ SinkholeName:
 	text "Trampa de Foso"
 	done
 
+SinkholeDescription:
+	text "Si el Pokémon Activo rival se"
+	line "retira, tu rival lanza 1 moneda: si"
+	line "sale cruz, recibe 20 de daño (sin"
+	line "aplicar Debilidad ni Resistencia),"
+	line "pero se retira. No puedes usar este"
+	line "Poder si este Pokémon está Dormido,"
+	line "Paralizado o Confundido."
+	done
+
 KnockDownName:
 	text "Derribar"
+	done
+
+KnockDownDescription:
+	text "Tu rival lanza 1 moneda. Si sale"
+	line "cruz, este ataque hace 20 de daño"
+	line "más."
 	done
 
 DarkDugtrioDescription:
@@ -32011,6 +33561,16 @@ PeekName:
 	text "Espiar"
 	done
 
+PeekDescription:
+	text "Una vez en cada uno de tus turnos,"
+	line "puedes mirar la primera carta de un"
+	line "mazo, 1 carta de Premio de cualquier"
+	line "jugador o 1 carta de la mano rival,"
+	line "y devolverla a su sitio. No puedes"
+	line "usar este Poder si este Pokémon está"
+	line "Dormido, Paralizado o Confundido."
+	done
+
 PigMonkeyName:
 	text "Mono Cerdo"
 	done
@@ -32023,6 +33583,10 @@ MankeyLv7Description:
 
 MischiefName:
 	text "Diablura"
+	done
+
+MischiefDescription:
+	text "Baraja el mazo de tu rival."
 	done
 
 AngerName:
@@ -32043,6 +33607,11 @@ TantrumName:
 	text "Rabieta"
 	done
 
+TantrumDescription:
+	text "Lanza 1 moneda. Si sale cruz, este"
+	line "Pokémon queda Confundido."
+	done
+
 PrimeapeDescription:
 	text "Siempre está furioso y, por mucho"
 	line "que huyas, te persigue hasta el"
@@ -32057,8 +33626,19 @@ FrenzyName:
 	text "Ferocidad"
 	done
 
+FrenzyDescription:
+	text "Mientras este Pokémon esté"
+	line "Confundido, el daño que hace a los"
+	line "Pokémon aumenta en 30."
+	done
+
 FrenziedAttackName:
 	text "Frenesí"
+	done
+
+FrenziedAttackDescription:
+	text "Después de hacer daño, este Pokémon"
+	line "queda Confundido."
 	done
 
 DarkPrimeapeDescription:
@@ -32073,6 +33653,14 @@ MachopName:
 
 FocusedOneShotName:
 	text "Todo a un Golpe"
+	done
+
+FocusedOneShotDescription:
+	text "Lanza 1 moneda. Si sale cara, en tu"
+	line "próximo turno el ataque Tortazo de"
+	line "este Pokémon hace el doble de daño."
+	line "Si sale cruz, en tu próximo turno"
+	line "este Pokémon no puede usar Tortazo."
 	done
 
 CorkscrewPunchName:
@@ -32125,6 +33713,14 @@ FocusBlastName:
 	text "Onda Certera"
 	done
 
+FocusBlastDescription:
+	text "Lanza 1 moneda. Si sale cara, elige"
+	line "1 Pokémon de tu rival en juego y"
+	line "hazle 20 de daño. (Al daño a la"
+	line "Banca de este ataque se le aplican"
+	line "la Debilidad y la Resistencia.)"
+	done
+
 MachokeLv24Description:
 	text "Su cuerpo es tan fuerte que lleva"
 	line "un cinturón de control de potencia"
@@ -32149,6 +33745,12 @@ KarateChopName:
 	text "Golpe Kárate"
 	done
 
+KarateChopDescription:
+	text "El daño de este ataque se reduce en"
+	line "10 por cada contador de daño de este"
+	line "Pokémon."
+	done
+
 SubmissionName:
 	text "Sumisión"
 	done
@@ -32165,6 +33767,15 @@ DarkMachokeName:
 
 DragOffName:
 	text "Arrastrar"
+	done
+
+DragOffDescription:
+	text "Antes de hacer daño, elige 1 Pokémon"
+	line "en la Banca de tu rival y cámbialo"
+	line "por el Pokémon Defensor. (El daño se"
+	line "hace al nuevo Pokémon Defensor. No"
+	line "puedes usar este ataque si tu rival"
+	line "no tiene Pokémon en la Banca.)"
 	done
 
 KnockBackName:
@@ -32185,6 +33796,12 @@ SeethingAngerName:
 	text "Estallido de Ira"
 	done
 
+SeethingAngerDescription:
+	text "Lanza 1 moneda por cada contador de"
+	line "daño de este Pokémon. Este ataque"
+	line "hace 10 de daño más por cada cara."
+	done
+
 FlingName:
 	text "Lanzar Lejos"
 	done
@@ -32197,6 +33814,21 @@ MachampLv54Description:
 
 StrikesBackName:
 	text "Contraataque"
+	done
+
+StrikesBackDescription:
+	text "Si este Pokémon recibe daño de un"
+	line "ataque rival (aunque quede Fuera de"
+	line "Combate), el Pokémon que le hizo el"
+	line "daño recibe 10 de daño (sin aplicar"
+	line "Debilidad ni Resistencia)."
+	done
+
+StrikesBackDescriptionCont:
+	text "Este Poder no se activa si este"
+	line "Pokémon ya estaba Dormido,"
+	line "Paralizado o Confundido al recibir"
+	line "el daño."
 	done
 
 SeismicTossName:
@@ -32217,6 +33849,14 @@ FlingAltName:
 	text "Echar Fuera"
 	done
 
+FlingDescription:
+	text "Devuelve el Pokémon Defensor y todas"
+	line "las cartas unidas a él al mazo de tu"
+	line "rival, y barájalo. (No puedes usar"
+	line "este ataque si tu rival no tiene"
+	line "Pokémon en la Banca.)"
+	done
+
 DarkMachampDescription:
 	text "Es casi imposible defenderse de los"
 	line "golpes de sus 4 potentes brazos."
@@ -32228,6 +33868,13 @@ GeodudeName:
 
 HardenName:
 	text "Fortaleza"
+	done
+
+Harden20DamageDescription:
+	text "Durante el próximo turno de tu"
+	line "rival, este Pokémon no recibe daño"
+	line "de 20 o menos. (Los efectos que no"
+	line "sean daño se aplican igual.)"
 	done
 
 RockName:
@@ -32244,6 +33891,12 @@ StoneBarrageName:
 	text "Lluvia de Piedras"
 	done
 
+StoneBarrage10DamageDescription:
+	text "Lanza monedas hasta que salga cruz."
+	line "Este ataque hace 10 de daño por cada"
+	line "cara."
+	done
+
 GeodudeLv16Description:
 	text "Es redondo y fácil de agarrar, así"
 	line "que se puede jugar a lanzarse"
@@ -32258,6 +33911,14 @@ BoulderSmashName:
 	text "Romper Rocas"
 	done
 
+BoulderSmashDescription:
+	text "Lanza 2 monedas. Reparte como"
+	line "quieras 10 de daño por cada cara"
+	line "entre los Pokémon en la Banca de tu"
+	line "rival. (Al daño a la Banca no se le"
+	line "aplican Debilidad ni Resistencia.)"
+	done
+
 GravelerLv27Description:
 	text "Se desplaza rodando cuesta abajo."
 	line "Avanza aplastando todo lo que le"
@@ -32268,10 +33929,30 @@ StoneBarrageAltName:
 	text "Lluvia de Rocas"
 	done
 
+StoneBarrage20DamageDescription:
+	text "Lanza monedas hasta que salga cruz."
+	line "Este ataque hace 20 de daño por cada"
+	line "cara."
+	done
+
+EarthquakeAltDescription:
+	text "Además, hace 10 de daño a cada uno"
+	line "de tus Pokémon en la Banca (sin"
+	line "aplicar Debilidad ni Resistencia)."
+	done
+
 GravelerLv28Description:
 	text "Se desplaza rodando cuesta abajo."
 	line "Avanza aplastando todo lo que le"
 	line "estorba."
+	done
+
+Harden30DamageDescription:
+	text "Durante el próximo turno de tu"
+	line "rival, si este Pokémon fuera a"
+	line "recibir 30 de daño o menos, no"
+	line "recibe daño. (Los efectos que no"
+	line "sean daño se aplican igual.)"
 	done
 
 RockThrowName:
@@ -32306,6 +33987,22 @@ RockBlastName:
 	text "Pedrada"
 	done
 
+RockBlastDescription:
+	text "Descarta hasta 5 cartas de Energía"
+	line "Lucha unidas a este Pokémon y elige"
+	line "tantos Pokémon de tu rival en juego"
+	line "como cartas hayas descartado."
+	line "(Puedes elegir el mismo Pokémon más"
+	line "de una vez.)"
+	done
+
+RockBlastDescriptionCont:
+	text "Después, cada Pokémon elegido recibe"
+	line "20 de daño por cada vez que lo hayas"
+	line "elegido (sin aplicar Debilidad ni"
+	line "Resistencia)."
+	done
+
 GolemLv37Description:
 	text "Su cuerpo es duro como la roca."
 	line "Ni siquiera la dinamita le hace"
@@ -32314,6 +34011,14 @@ GolemLv37Description:
 
 OnixName:
 	text "Onix"
+	done
+
+Harden30DamageAltDescription:
+	text "Durante el próximo turno de tu"
+	line "rival, si este Pokémon fuera a"
+	line "recibir 30 de daño o menos, no"
+	line "recibe daño. (Los efectos que no"
+	line "sean daño se aplican igual.)"
 	done
 
 RockSnakeName:
@@ -32330,6 +34035,13 @@ RockSealName:
 	text "Sello Roca"
 	done
 
+RockSealDescription:
+	text "Lanza 1 moneda. Si sale cara, el"
+	line "Pokémon Defensor no puede retirarse"
+	line "durante el próximo turno de tu"
+	line "rival."
+	done
+
 OnixLv25Description:
 	text "Al crecer, los minerales de su"
 	line "cuerpo cambian y se vuelve como"
@@ -32344,6 +34056,13 @@ SnivelName:
 	text "Lloriquear"
 	done
 
+SnivelDescription:
+	text "Durante el próximo turno de tu"
+	line "rival, el daño que el Pokémon"
+	line "Defensor haga a este Pokémon se"
+	line "reduce en 20."
+	done
+
 LonelyName:
 	text "Solitario"
 	done
@@ -32356,6 +34075,15 @@ CuboneLv13Description:
 
 BoneTossName:
 	text "Lanzar Hueso"
+	done
+
+BoneTossDescription:
+	text "Lanza 1 moneda. Si sale cara, hace"
+	line "30 de daño al Pokémon Defensor. Si"
+	line "sale cruz, elige 1 Pokémon en la"
+	line "Banca de tu rival y hazle 10 de daño"
+	line "(sin aplicar Debilidad ni"
+	line "Resistencia)."
 	done
 
 CuboneLv14Description:
@@ -32376,6 +34104,14 @@ CallForFriendName:
 	text "Pedir Ayuda"
 	done
 
+CallForFriendDescription:
+	text "Busca en tu mazo 1 Pokémon Básico de"
+	line "tipo Lucha y ponlo en tu Banca."
+	line "Después, baraja tu mazo. (No puedes"
+	line "usar este ataque si tu Banca está"
+	line "llena.)"
+	done
+
 BoneKeeperName:
 	text "Apilahueso"
 	done
@@ -32390,8 +34126,24 @@ BoneAttackName:
 	text "Ataque Hueso"
 	done
 
+BoneAttackDescription:
+	text "Lanza 1 moneda. Si sale cara, el"
+	line "Pokémon Defensor no puede atacar"
+	line "durante el próximo turno de tu"
+	line "rival."
+	done
+
 WailName:
 	text "Berrear"
+	done
+
+WailDescription:
+	text "Se eligen automáticamente Pokémon"
+	line "Básicos del mazo de cada jugador y"
+	line "se ponen en su Banca hasta que esté"
+	line "llena o no queden Pokémon Básicos en"
+	line "el mazo. Después, cada jugador"
+	line "baraja su mazo."
 	done
 
 MarowakLv32Description:
@@ -32406,6 +34158,16 @@ DarkMarowakName:
 
 BoneHeadbuttName:
 	text "Cabezazo Hueso"
+	done
+
+BoneHeadbuttDescription:
+	text "Se elige automáticamente 1 Pokémon"
+	line "en la Banca de tu rival, que recibe"
+	line "al azar 0, 10 o 20 de daño (sin"
+	line "aplicar Debilidad ni Resistencia)."
+	line "Después, se elige al azar 1 Pokémon"
+	line "de la Banca rival, que se cambia por"
+	line "el Pokémon Defensor."
 	done
 
 DarkMarowakDescription:
@@ -32432,6 +34194,14 @@ StretchKickName:
 	text "Patada Elástica"
 	done
 
+StretchKickDescription:
+	text "Elige 1 Pokémon en la Banca de tu"
+	line "rival y hazle 20 de daño (sin"
+	line "aplicar Debilidad ni Resistencia)."
+	line "(No puedes usar este ataque si tu"
+	line "rival no tiene Pokémon en la Banca.)"
+	done
+
 HighJumpKick:
 	text "Patada Salto Alta"
 	done
@@ -32448,6 +34218,13 @@ HitmonchanName:
 
 MatchPunchName:
 	text "Ultrapuño"
+	done
+
+MatchPunchDescription:
+	text "Lanza 1 moneda. Si sale cara, elige"
+	line "1 Pokémon en la Banca de tu rival y"
+	line "hazle también 10 de daño (sin"
+	line "aplicar Debilidad ni Resistencia)."
 	done
 
 HitmonchanLv23Description:
@@ -32478,6 +34255,14 @@ LeerName:
 	text "Malicioso"
 	done
 
+LeerDescription:
+	text "Lanza 1 moneda. Si sale cara,"
+	line "durante el próximo turno de tu rival"
+	line "el Pokémon Defensor no puede atacar"
+	line "mientras este Pokémon siga en el"
+	line "Puesto Activo."
+	done
+
 SpikesName:
 	text "Pinchos"
 	done
@@ -32496,6 +34281,13 @@ MountainBreakName:
 	text "Derrumbe"
 	done
 
+MountainBreakDescription:
+	text "Descarta las 5 primeras cartas de tu"
+	line "mazo. Si entre ellas hay cartas de"
+	line "Energía Lucha, ponlas todas de tu"
+	line "pila de descartes en tu mano."
+	done
+
 OneTwoStrikeName:
 	text "Doble Estocada"
 	done
@@ -32508,6 +34300,15 @@ RhydonLv37Description:
 
 RamAltName:
 	text "Choque"
+	done
+
+RamDescription:
+	text "Cambia el Pokémon Defensor por un"
+	line "Pokémon en la Banca de tu rival, que"
+	line "elige tu rival. (Si tu rival no"
+	line "tiene Pokémon en la Banca, no hay"
+	line "cambio.) Después, este Pokémon"
+	line "también recibe 20 de daño."
 	done
 
 RhydonLv48Description:
@@ -32524,6 +34325,16 @@ KabutoArmorName:
 	text "Armadura Kabuto"
 	done
 
+KabutoArmorDescription:
+	text "El daño que recibe este Pokémon de"
+	line "los ataques se reduce a la mitad"
+	line "(redondeando hacia abajo). (Los"
+	line "efectos que no sean daño se aplican"
+	line "igual.) Este Poder no se activa si"
+	line "este Pokémon ya estaba Dormido,"
+	line "Paralizado o Confundido."
+	done
+
 KabutoLv9Description:
 	text "Pokémon regenerado a partir del"
 	line "fósil de un ser antiguo. Se"
@@ -32534,11 +34345,26 @@ FossilizeName:
 	text "Fosilizar"
 	done
 
+SECTION "Text ES 25", ROMX, BANK[$99]
+FossilizeDescription:
+	text "Puedes usar este Poder una vez en"
+	line "cada uno de tus turnos. Elige 1 de"
+	line "tus Pokémon en juego que haya"
+	line "evolucionado de Fósil Misterioso."
+	line "Lanza 1 moneda. Si sale cara,"
+	line "devuelve a tu mano todas las cartas"
+	line "de Evolución unidas a ese Pokémon."
+	done
+
 SharpClawsName:
 	text "Garras Afiladas"
 	done
 
-SECTION "Text ES 23", ROMX, BANK[$97]
+SharpClawsDescription:
+	text "Lanza 1 moneda. Si sale cara, este"
+	line "ataque hace 30 de daño más."
+	done
+
 KabutoLv22Description:
 	text "Pokémon resucitado de un fósil"
 	line "hallado en estratos que fueron"
@@ -32571,6 +34397,16 @@ PrehistoricPowerName:
 	text "Poder Pasado"
 	done
 
+PrehistoricPowerDescription:
+	text "Mientras este Pokémon esté en juego,"
+	line "ningún jugador puede evolucionar"
+	line "Pokémon. (Sí con ataques o"
+	line "Poké-Power; no afecta a los ya"
+	line "evolucionados.) Este Poder deja de"
+	line "funcionar si este Pokémon está"
+	line "Dormido, Paralizado o Confundido."
+	done
+
 FossilName:
 	text "Fósil"
 	done
@@ -32585,6 +34421,12 @@ TailspinAttackName:
 	text "Ataque en Barrena"
 	done
 
+TailspinAttackDescription:
+	text "Este Pokémon también recibe 10 de"
+	line "daño (sin aplicar Debilidad ni"
+	line "Resistencia)."
+	done
+
 AerodactylLv30Description:
 	text "Corta el cuello del rival con sus"
 	line "colmillos en forma de sierra. Es un"
@@ -32597,6 +34439,12 @@ AbraName:
 
 PsychicBeamName:
 	text "Rayo Psíquico"
+	done
+
+PsychicBeamDescription:
+	text "Elige 1 Pokémon de tu rival en juego"
+	line "y hazle 10 de daño (sin aplicar"
+	line "Debilidad ni Resistencia)."
 	done
 
 AbraLv8Description:
@@ -32615,6 +34463,14 @@ VanishName:
 	text "Desaparecer"
 	done
 
+VanishDescription:
+	text "Quita todos los contadores de daño"
+	line "de este Pokémon y descarta todas las"
+	line "cartas unidas a él. Después,"
+	line "devuelve este Pokémon a tu mazo y"
+	line "barájalo."
+	done
+
 AbraLv14Description:
 	text "Si hay peligro, se teletransporta,"
 	line "así que aunque lo encuentres, a"
@@ -32623,6 +34479,14 @@ AbraLv14Description:
 
 KadabraName:
 	text "Kadabra"
+	done
+
+RecoverPsychicDescription:
+	text "Descarta 1 carta de Energía Psíquica"
+	line "unida a este Pokémon y quita todos"
+	line "sus contadores de daño. Si no puedes"
+	line "descartarla, este ataque no tiene"
+	line "efecto."
 	done
 
 KadabraLv38Description:
@@ -32635,8 +34499,23 @@ PsychoPanicName:
 	text "Pánico Psíquico"
 	done
 
+PsychoPanicDescription:
+	text "Si el Pokémon Defensor es un Pokémon"
+	line "Psíquico, el daño de este ataque"
+	line "pasa a ser 60."
+	done
+
 BlinkName:
 	text "Parpadeo"
+	done
+
+BlinkDescription:
+	text "Durante el próximo turno de tu"
+	line "rival, si este Pokémon fuera a"
+	line "recibir daño de un ataque, lanza 1"
+	line "moneda. Si sale cara, no recibe ese"
+	line "daño. (Los demás efectos sí se"
+	line "aplican.)"
 	done
 
 KadabraLv39Description:
@@ -32653,8 +34532,23 @@ MatterExchangeName:
 	text "Intercambio de Materia"
 	done
 
+MatterExchangeDescription:
+	text "Puedes usar este Poder una vez en"
+	line "cada uno de tus turnos. Elige 1"
+	line "carta de tu mano y descártala."
+	line "Después, roba 1 carta de tu mazo. No"
+	line "puedes usarlo si este Pokémon está"
+	line "Dormido, Paralizado o Confundido."
+	done
+
 MindShockName:
 	text "Choque Mental"
+	done
+
+MindShockDescription:
+	text "Al daño de este ataque no se le"
+	line "aplican la Debilidad ni la"
+	line "Resistencia del Pokémon Defensor."
 	done
 
 DarkKadabraDescription:
@@ -32671,6 +34565,16 @@ DamageSwapName:
 	text "Intercambio de Daño"
 	done
 
+DamageSwapDescription:
+	text "Todas las veces que quieras en tu"
+	line "turno, puedes mover 1 contador de"
+	line "daño de uno de tus Pokémon a otro,"
+	line "si no lo deja Fuera de Combate. No"
+	line "puedes usar este Poder si este"
+	line "Pokémon está Dormido, Paralizado o"
+	line "Confundido."
+	done
+
 AlakazamLv42Description:
 	text "No le gusta mucho usar la fuerza:"
 	line "vence al rival dominando sus"
@@ -32679,6 +34583,13 @@ AlakazamLv42Description:
 
 TransDamageName:
 	text "Transferir Daño"
+	done
+
+TransDamageDescription:
+	text "Descarta todas las cartas de Energía"
+	line "unidas a este Pokémon. Después,"
+	line "mueve todos los contadores de daño"
+	line "de este Pokémon al Pokémon Defensor."
 	done
 
 AlakazamLv45Description:
@@ -32693,6 +34604,12 @@ DarkAlakazamName:
 
 TeleportBlastName:
 	text "Teletransp. Explosivo"
+	done
+
+TeleportBlastDescription:
+	text "Si quieres, después de hacer daño,"
+	line "elige 1 de tus Pokémon en la Banca y"
+	line "cámbialo por este Pokémon."
 	done
 
 DarkAlakazamDescription:
@@ -32719,6 +34636,12 @@ AfternoonNapName:
 	text "Siesta al Sol"
 	done
 
+AfternoonNapDescription:
+	text "Busca en tu mazo 1 carta de Energía"
+	line "Psíquica y únela a este Pokémon."
+	line "Después, baraja tu mazo."
+	done
+
 SlowpokeLv16Description:
 	text "Es tan listo como para pescar, pero"
 	line "no se le ha visto hacer nada más"
@@ -32729,8 +34652,22 @@ SpacingOutName:
 	text "Embobarse"
 	done
 
+SpacingOutDescription:
+	text "Lanza 1 moneda. Si sale cara, quita"
+	line "1 contador de daño de este Pokémon."
+	done
+
 ScavengeName:
 	text "Rebuscar en la Basura"
+	done
+
+ScavengeDescription:
+	text "Descarta 1 carta de Energía Psíquica"
+	line "unida a este Pokémon. Después, pon"
+	line "en tu mano 1 carta de Entrenador de"
+	line "tu pila de descartes. Si no puedes"
+	line "descartar la Energía, este ataque no"
+	line "tiene efecto."
 	done
 
 SlowpokeLv18Description:
@@ -32747,6 +34684,16 @@ StrangeBehaviorName:
 	text "Conducta Extraña"
 	done
 
+StrangeBehaviorDescription:
+	text "Todas las veces que quieras en tu"
+	line "turno, puedes mover a este Pokémon"
+	line "contadores de daño de tus otros"
+	line "Pokémon, si no lo deja Fuera de"
+	line "Combate. No puedes usar este Poder"
+	line "si este Pokémon está Dormido,"
+	line "Paralizado o Confundido."
+	done
+
 HermitcrabName:
 	text "Ermitaño"
 	done
@@ -32761,8 +34708,18 @@ BigYawnName:
 	text "Gran Bostezo"
 	done
 
+BigYawnDescription:
+	text "Este Pokémon y el Pokémon Defensor"
+	line "quedan Dormidos."
+	done
+
 BigSnoreName:
 	text "Gran Ronquido"
+	done
+
+BigSnoreDescription:
+	text "Solo puedes usar este ataque si este"
+	line "Pokémon está Dormido."
 	done
 
 SlowbroLv35Description:
@@ -32777,6 +34734,15 @@ DarkSlowbroName:
 
 ReelInName:
 	text "Pescar"
+	done
+
+ReelInDescription:
+	text "Este Poder solo se puede usar una"
+	line "vez, cuando juegas este Pokémon"
+	line "desde tu mano. Elige 3 Pokémon"
+	line "Básicos o cartas de Evolución de tu"
+	line "pila de descartes, enséñaselos a tu"
+	line "rival y ponlos en tu mano."
 	done
 
 FickleAttackName:
@@ -32797,8 +34763,23 @@ SleepingGasName:
 	text "Gas Somnífero"
 	done
 
+MayInflictSleepAltDescription:
+	text "Lanza 1 moneda. Si sale cara, el"
+	line "Pokémon Defensor queda Dormido."
+	done
+
 DestinyBondName:
 	text "Mismo Destino"
+	done
+
+DestinyBondDescription:
+	text "Descarta 1 carta de Energía Psíquica"
+	line "unida a este Pokémon. Si este"
+	line "Pokémon queda Fuera de Combate en el"
+	line "Puesto Activo durante el próximo"
+	line "turno de tu rival, el Pokémon"
+	line "Defensor también. Si no puedes"
+	line "descartarla, no tiene efecto."
 	done
 
 GasName:
@@ -32813,6 +34794,12 @@ GastlyLv8Description:
 
 SpookifyName:
 	text "Asustar"
+	done
+
+SpookifyDescription:
+	text "Tu rival no puede jugar cartas de"
+	line "Entrenador hasta el final de su"
+	line "próximo turno."
 	done
 
 FadeToBlackName:
@@ -32833,6 +34820,12 @@ EnergyConversionName:
 	text "Conversión de Energía"
 	done
 
+EnergyConversionDescription:
+	text "Pon en tu mano 2 cartas de Energía"
+	line "de tu pila de descartes. Después,"
+	line "este Pokémon recibe 10 de daño."
+	done
+
 GastlyLv17Description:
 	text "Pokémon misterioso. Unos creen que"
 	line "nació del smog fotoquímico; otros,"
@@ -32845,6 +34838,16 @@ HaunterName:
 
 TransparencyName:
 	text "Transparencia"
+	done
+
+TransparencyDescription:
+	text "Cuando este Pokémon fuera a recibir"
+	line "daño o efectos de un ataque, lanza 1"
+	line "moneda. Si sale cara, no recibe ese"
+	line "daño ni esos efectos. Este Poder"
+	line "deja de funcionar si este Pokémon"
+	line "está Dormido, Paralizado o"
+	line "Confundido."
 	done
 
 NightmareName:
@@ -32861,12 +34864,23 @@ DreamEaterName:
 	text "Comesueños"
 	done
 
+DreamEaterDescription:
+	text "Solo puedes usar este ataque si el"
+	line "Pokémon Defensor está Dormido."
+	done
+
 EerieLightName:
 	text "Luz Siniestra"
 	done
 
 GrudgeName:
 	text "Rabia"
+	done
+
+GrudgeDescription:
+	text "Este ataque hace 10 de daño más por"
+	line "cada carta de Premio que tu rival ya"
+	line "haya cogido."
 	done
 
 HaunterSharedDescription2:
@@ -32879,8 +34893,21 @@ PoltergeistName:
 	text "Poltergeist"
 	done
 
+PoltergeistDescription:
+	text "Mira la mano de tu rival. Este"
+	line "ataque hace 10 de daño por cada"
+	line "carta de Entrenador que haya en"
+	line "ella."
+	done
+
 BadDreamsName:
 	text "Mal Sueño"
+	done
+
+BadDreamsDescription:
+	text "Lanza 1 moneda. Si sale cara, el"
+	line "Pokémon Defensor queda Dormido; si"
+	line "sale cruz, queda Confundido."
 	done
 
 DarkHaunterName:
@@ -32889,6 +34916,14 @@ DarkHaunterName:
 
 BotherName:
 	text "Fastidiar"
+	done
+
+BotherDescription:
+	text "Lanza 1 moneda. Si sale cara, se"
+	line "elige automáticamente 1 carta de"
+	line "Entrenador de la mano de tu rival y"
+	line "vuelve a su mazo. Después, baraja"
+	line "ese mazo."
 	done
 
 DarkHaunterDescription:
@@ -32903,6 +34938,16 @@ GengarName:
 
 CurseName:
 	text "Maldición"
+	done
+
+CurseDescription:
+	text "Puedes usar este Poder una vez en"
+	line "cada uno de tus turnos. Mueve 1"
+	line "contador de daño de uno de los"
+	line "Pokémon de tu rival a otro de sus"
+	line "Pokémon. No puedes usarlo si este"
+	line "Pokémon está Dormido, Paralizado o"
+	line "Confundido."
 	done
 
 DarkMindName:
@@ -32923,6 +34968,16 @@ PowerOfDarknessName:
 	text "Poder Oscuro"
 	done
 
+PowerOfDarknessDescription:
+	text "Este Poder solo se puede usar una"
+	line "vez, cuando juegas este Pokémon"
+	line "desde tu mano. Lanza 1 moneda. Si"
+	line "sale cara, elige 1 Pokémon de tu"
+	line "rival en juego: esa carta y todas"
+	line "las unidas a ella vuelven a la mano"
+	line "de su propietario."
+	done
+
 PsyHorrorName:
 	text "Horror Psíquico"
 	done
@@ -32941,8 +34996,26 @@ PlayTricksName:
 	text "Juguetear"
 	done
 
+PlayTricksDescription:
+	text "Puedes usar este Poder una vez en tu"
+	line "turno. Los contadores de daño de los"
+	line "Pokémon de tu rival se redistribuyen"
+	line "al azar, sin dejar a ninguno Fuera"
+	line "de Combate. No puedes usarlo si este"
+	line "Pokémon está Dormido, Paralizado o"
+	line "Confundido."
+	done
+
 PushAsideName:
 	text "Desaparición"
+	done
+
+PushAsideDescription:
+	text "Lanza 1 moneda. Si sale cara, se"
+	line "elige automáticamente 1 Pokémon de"
+	line "tu rival en juego, que vuelve a su"
+	line "mazo con todas las cartas unidas a"
+	line "él."
 	done
 
 DarkGengarDescription:
@@ -32957,6 +35030,16 @@ DrowzeeName:
 
 LongDistanceHypnosisName:
 	text "Hipnosis a Distancia"
+	done
+
+LongDistanceHypnosisDescription:
+	text "Una vez en cada uno de tus turnos,"
+	line "lanza 1 moneda. Cara: el Pokémon"
+	line "Activo rival queda Dormido. Cruz: tu"
+	line "Pokémon Activo queda Dormido. No"
+	line "puedes usar este Poder si este"
+	line "Pokémon está Dormido, Paralizado o"
+	line "Confundido."
 	done
 
 HypnosisCategoryName:
@@ -32983,6 +35066,15 @@ PuppetMasterName:
 	text "Titiritero"
 	done
 
+PuppetMasterDescription:
+	text "Tu Muñeco de Clefairy en el Puesto"
+	line "Activo puede usar los ataques de"
+	line "este Pokémon, siempre que este"
+	line "Pokémon tenga unida la Energía"
+	line "necesaria. (El Muñeco de Clefairy no"
+	line "necesita tener esa Energía.)"
+	done
+
 HypnoLv30Description:
 	text "Dicen que, al cruzar la mirada con"
 	line "el rival, usa la hipnosis y otros"
@@ -32991,6 +35083,13 @@ HypnoLv30Description:
 
 ProphecyName:
 	text "Premonición"
+	done
+
+ProphecyDescription:
+	text "Mira las 3 primeras cartas de tu"
+	line "mazo o del de tu rival y vuelve a"
+	line "ponerlas encima del mazo en el orden"
+	line "que quieras."
 	done
 
 HypnoLv36Description:
@@ -33011,6 +35110,15 @@ BenchManipulationName:
 	text "Manipular Banca"
 	done
 
+BenchManipulationDescription:
+	text "Tu rival lanza 1 moneda por cada"
+	line "Pokémon que tenga en la Banca. Este"
+	line "ataque hace 20 de daño por cada"
+	line "cruz. (Al daño de este ataque no se"
+	line "le aplican la Debilidad ni la"
+	line "Resistencia del Pokémon Defensor.)"
+	done
+
 DarkHypnoDescription:
 	text "Lleva consigo algo como un péndulo."
 	line "Al parecer, aparece en calles poco"
@@ -33025,8 +35133,21 @@ DampeningShieldName:
 	text "Daño Neutral"
 	done
 
+DampeningShieldDescription:
+	text "Mientras este Pokémon esté en la"
+	line "Banca, a ninguno de los Pokémon"
+	line "Activos se le aplican la Debilidad"
+	line "ni la Resistencia cuando recibe"
+	line "daño."
+	done
+
 JugglingName:
 	text "Malabares"
+	done
+
+JugglingDescription:
+	text "Lanza 4 monedas. Este ataque hace 10"
+	line "de daño por cada cara."
 	done
 
 BarrierName:
@@ -33043,8 +35164,24 @@ InvisibleWallName:
 	text "Muro Misterioso"
 	done
 
+InvisibleWallDescription:
+	text "Si este Pokémon fuera a recibir 30"
+	line "de daño o más de un ataque, no"
+	line "recibe daño. (Los efectos que no"
+	line "sean daño se aplican igual.) Este"
+	line "Poder no se activa si este Pokémon"
+	line "ya estaba Dormido, Paralizado o"
+	line "Confundido."
+	done
+
 MeditateName:
 	text "Meditación"
+	done
+
+MeditateDescription:
+	text "Este ataque hace 10 de daño más por"
+	line "cada contador de daño del Pokémon"
+	line "Defensor."
 	done
 
 MrMimeLv28Description:
@@ -33091,8 +35228,22 @@ MewtwoName:
 	text "Mewtwo"
 	done
 
+EnergyControlDescription:
+	text "Lanza 1 moneda. Si sale cruz, este"
+	line "ataque no hace nada. Quita 1 carta"
+	line "de Energía Básica de un Pokémon de"
+	line "tu rival en juego y únela a otro"
+	line "Pokémon de tu rival que elijas."
+	done
+
 TelekinesisName:
 	text "Telequinesis"
+	done
+
+TelekinesisDescription:
+	text "Elige 1 Pokémon de tu rival en juego"
+	line "y hazle 30 de daño (sin aplicar"
+	line "Debilidad ni Resistencia)."
 	done
 
 GeneticName:
@@ -33105,6 +35256,16 @@ MewtwoLv30Description:
 	line "un científico."
 	done
 
+BarrierDescription:
+	text "Descarta 1 carta de Energía Psíquica"
+	line "unida a este Pokémon. Durante el"
+	line "próximo turno de tu rival, no"
+	line "afectan a este Pokémon ni el daño ni"
+	line "los efectos de los ataques. Si no"
+	line "puedes descartarla, este ataque no"
+	line "tiene efecto."
+	done
+
 MewtwoLv53Description:
 	text "Tras recombinar sus genes una y"
 	line "otra vez para investigar, se volvió"
@@ -33115,6 +35276,12 @@ PsycrushName:
 	text "Psicochoque"
 	done
 
+PsycrushDescription:
+	text "Este ataque hace 10 de daño por cada"
+	line "carta de Energía Psíquica unida a"
+	line "los Pokémon de tu rival en juego."
+	done
+
 MewtwoLv54Description:
 	text "Nació tras años de terribles"
 	line "investigaciones genéticas de"
@@ -33123,6 +35290,12 @@ MewtwoLv54Description:
 
 EnergyAbsorptionName:
 	text "Absorber Energía"
+	done
+
+EnergyAbsorptionDescription:
+	text "Elige 2 cartas de Energía de tu pila"
+	line "de descartes y únelas a este"
+	line "Pokémon."
 	done
 
 PsyburnName:
@@ -33139,8 +35312,22 @@ CompleteRecoveryName:
 	text "Recuperación Total"
 	done
 
+CompleteRecoveryDescription:
+	text "Descarta todas las cartas de Energía"
+	line "unidas a este Pokémon. Después,"
+	line "quita todos sus contadores de daño y"
+	line "marcadores, y cúralo de Veneno y"
+	line "Confusión."
+	done
+
 PsychoBlastName:
 	text "Psicoexplosión"
+	done
+
+PsychoBlastDescription:
+	text "Lanza 1 moneda. Si sale cara, elige"
+	line "1 carta de Energía unida al Pokémon"
+	line "Defensor y descártala."
 	done
 
 MewtwoLv67Description:
@@ -33157,8 +35344,24 @@ DarkWaveName:
 	text "Onda Oscura"
 	done
 
+DarkWaveDescription:
+	text "Mientras este Pokémon esté en juego,"
+	line "el daño que hacen los ataques de tus"
+	line "Pokémon Oscuros aumenta al azar en"
+	line "0, 10 o 20. Este Poder deja de"
+	line "funcionar si este Pokémon está"
+	line "Dormido, Paralizado o Confundido."
+	done
+
 DarkAmplificationName:
 	text "Amplificación Oscura"
+	done
+
+DarkAmplificationDescription:
+	text "Lanza 1 moneda por cada Pokémon"
+	line "Oscuro que tengas en la Banca. Este"
+	line "ataque hace 20 de daño más por cada"
+	line "cara."
 	done
 
 GRsMewtwoDescription:
@@ -33175,6 +35378,16 @@ NeutralShieldName:
 	text "Escudo Neutral"
 	done
 
+NeutralShieldDescription:
+	text "A este Pokémon no le afectan ni el"
+	line "daño ni los efectos de los ataques"
+	line "de Pokémon evolucionados rivales."
+	line "Este Poder no se activa si este"
+	line "Pokémon ya estaba Dormido,"
+	line "Paralizado o Confundido cuando el"
+	line "rival ataca."
+	done
+
 NewSpeciesName:
 	text "Nueva Especie"
 	done
@@ -33189,6 +35402,12 @@ MysteryAttackName:
 	text "Poder Desconocido"
 	done
 
+MysteryAttackDescription:
+	text "Hace algún tipo de daño o efecto al"
+	line "Pokémon Defensor. (A veces no hace"
+	line "nada.)"
+	done
+
 MewLv15Description:
 	text "Pokémon de Sudamérica que se creía"
 	line "extinto. Es muy inteligente y lo"
@@ -33199,8 +35418,23 @@ PsywaveName:
 	text "Psicoonda"
 	done
 
+PsywaveDescription:
+	text "Este ataque hace 10 de daño por cada"
+	line "carta de Energía unida al Pokémon"
+	line "Defensor."
+	done
+
 DevolutionBeamName:
 	text "Rayo Involución"
+	done
+
+DevolutionBeamDescription:
+	text "Elige 1 Pokémon evolucionado en"
+	line "juego (tuyo o de tu rival). Quita la"
+	line "carta de Evolución de encima,"
+	line "devuélvela a la mano de su"
+	line "propietario y ese Pokémon"
+	line "involuciona."
 	done
 
 MewLv23Description:
@@ -33241,6 +35475,13 @@ MirrorMoveName:
 	text "Espejo"
 	done
 
+MirrorMoveDescription:
+	text "Este ataque hace al Pokémon Defensor"
+	line "el mismo daño y efectos que recibió"
+	line "este Pokémon de un ataque en el"
+	line "último turno de tu rival."
+	done
+
 BirdName:
 	text "Pájaro"
 	done
@@ -33253,6 +35494,23 @@ PidgeottoLv36Description:
 
 TwisterName:
 	text "Ciclón"
+	done
+
+TwisterDescription:
+	text "Si el Pokémon Defensor no queda"
+	line "Fuera de Combate, lanza 1 moneda. Si"
+	line "sale cara, todas las cartas de"
+	line "Energía y de Entrenador unidas a él"
+	line "vuelven a la mano de su propietario."
+	done
+
+FlyAltDescription:
+	text "Lanza 1 moneda. Si sale cruz, este"
+	line "ataque no hace nada. Si sale cara,"
+	line "durante el próximo turno de tu rival"
+	line "no afectan a este Pokémon ni el daño"
+	line "ni los efectos de los ataques"
+	line "rivales."
 	done
 
 PidgeottoLv38Description:
@@ -33269,8 +35527,23 @@ SlicingWingName:
 	text "Viento Cortante"
 	done
 
+SlicingWingDescription:
+	text "Hace 30 de daño a 1 Pokémon de tu"
+	line "rival en juego, elegido"
+	line "automáticamente (sin aplicar"
+	line "Debilidad ni Resistencia)."
+	done
+
 GaleName:
 	text "Vendaval"
+	done
+
+GaleDescription:
+	text "Cambia este Pokémon y el Pokémon"
+	line "Defensor por Pokémon de sus Bancas,"
+	line "elegidos automáticamente. (Quien no"
+	line "tenga Pokémon en la Banca no hace"
+	line "cambio.)"
 	done
 
 PidgeotLv38Description:
@@ -33281,6 +35554,13 @@ PidgeotLv38Description:
 
 HurricaneName:
 	text "Huracán"
+	done
+
+HurricaneDescription:
+	text "Si el Pokémon Defensor no queda"
+	line "Fuera de Combate, vuelve a la mano"
+	line "de su propietario con todas las"
+	line "cartas unidas a él."
 	done
 
 PidgeotLv40Description:
@@ -33303,6 +35583,15 @@ TrickeryName:
 	text "Travesura"
 	done
 
+TrickeryDescription:
+	text "Puedes usar este Poder una vez en"
+	line "cada uno de tus turnos. Cambia 1 de"
+	line "tus cartas de Premio por la primera"
+	line "carta de tu mazo. No puedes usarlo"
+	line "si este Pokémon está Dormido,"
+	line "Paralizado o Confundido."
+	done
+
 RattataLv12Description:
 	text "Le gusta comer frutos secos como"
 	line "nueces o bellotas y, de lo"
@@ -33320,6 +35609,12 @@ RaticateName:
 
 SuperFangName:
 	text "Superdiente"
+	done
+
+SuperFangDescription:
+	text "Hace un daño igual a la mitad de los"
+	line "PS que le quedan al Pokémon Defensor"
+	line "(redondeando hacia arriba)."
 	done
 
 RaticateDescription:
@@ -33380,6 +35675,7 @@ BeakName:
 	text "Pico"
 	done
 
+SECTION "Text ES 26", ROMX, BANK[$9A]
 FearowLv24Description:
 	text "Con sus grandes alas puede volar sin"
 	line "parar por el cielo. Puede pasarse"
@@ -33404,8 +35700,19 @@ FlyHighName:
 	text "Volar Alto"
 	done
 
+FlyHighDescription:
+	text "En tu próximo turno, el ataque"
+	line "Picado Taladro de este Pokémon hace"
+	line "el doble de daño."
+	done
+
 DrillDiveName:
 	text "Picado Taladro"
+	done
+
+DrillDiveDescription:
+	text "En tu próximo turno, este Pokémon no"
+	line "puede atacar ni retirarse."
 	done
 
 DarkFearowDescription:
@@ -33420,6 +35727,13 @@ ClefairyName:
 
 MetronomeName:
 	text "Metrónomo"
+	done
+
+MetronomeDescription:
+	text "Elige 1 ataque del Pokémon Defensor"
+	line "y úsalo como si fuera de este"
+	line "Pokémon. (No hace falta tener unida"
+	line "la Energía necesaria.)"
 	done
 
 FairyName:
@@ -33450,6 +35764,14 @@ ClefableName:
 	text "Clefable"
 	done
 
+MinimizeAltDescription:
+	text "Durante el próximo turno de tu"
+	line "rival, el daño que reciba este"
+	line "Pokémon de los ataques se reduce en"
+	line "20. (Los efectos que no sean daño se"
+	line "aplican igual.)"
+	done
+
 ClefableDescription:
 	text "Tiene muy buen oído: distingue sin"
 	line "problemas el ruido de una aguja que"
@@ -33464,8 +35786,27 @@ DarknessVeilName:
 	text "Velo Oscuro"
 	done
 
+DarknessVeiDescription:
+	text "Mientras este Pokémon esté en juego,"
+	line "en el turno rival se reduce al azar"
+	line "en 0, 10 o 20 el daño que recibe de"
+	line "los ataques tu Pokémon Oscuro del"
+	line "Puesto Activo. Este Poder deja de"
+	line "funcionar si este Pokémon está"
+	line "Dormido, Paralizado o Confundido."
+	done
+
 DarkSongName:
 	text "Canción Oscura"
+	done
+
+DarkSongDescription:
+	text "Lanza 1 moneda. Si sale cara, el"
+	line "Pokémon Defensor queda Dormido y"
+	line "cada Pokémon en la Banca de tu rival"
+	line "que no sea Oscuro recibe 10 de daño"
+	line "(sin aplicar Debilidad ni"
+	line "Resistencia)."
 	done
 
 DarkClefableDescription:
@@ -33496,8 +35837,23 @@ FriendshipSongName:
 	text "Canción de la Amistad"
 	done
 
+FriendshipSongDescription:
+	text "Lanza 1 moneda. Si sale cara, se"
+	line "elige automáticamente 1 Pokémon"
+	line "Básico de tu mazo y se pone en tu"
+	line "Banca. Después, baraja tu mazo. (No"
+	line "puedes usar este ataque si tu Banca"
+	line "está llena.)"
+	done
+
 ExpandName:
 	text "Inflarse"
+	done
+
+ExpandDescription:
+	text "Durante el próximo turno de tu"
+	line "rival, el daño que reciba este"
+	line "Pokémon se reduce en 10."
 	done
 
 JigglypuffLv13Description:
@@ -33523,6 +35879,11 @@ DoTheWaveName:
 	text "Círculo de Amigos"
 	done
 
+DoTheWaveDescription:
+	text "Este ataque hace 10 de daño más por"
+	line "cada Pokémon que tengas en la Banca."
+	done
+
 WigglytuffLv36Description:
 	text "Su pelaje fino y suave es una"
 	line "maravilla. Su piel es un artículo"
@@ -33531,6 +35892,21 @@ WigglytuffLv36Description:
 
 HelpingHandName:
 	text "Refuerzo"
+	done
+
+HelpingHandDescription:
+	text "Una vez en cada uno de tus turnos,"
+	line "si este Pokémon está en la Banca,"
+	line "lanza 1 moneda. Si sale cara, cura a"
+	line "tu Pokémon Activo de 1 de estos"
+	line "estados: Envenenado, Dormido,"
+	line "Paralizado o Confundido."
+	done
+
+ExpandAltDescription:
+	text "Durante el próximo turno de tu"
+	line "rival, el daño que reciba este"
+	line "Pokémon se reduce en 10."
 	done
 
 WigglytuffLv40Description:
@@ -33547,6 +35923,13 @@ CoinHurlName:
 	text "Lanzar Monedas"
 	done
 
+CoinHurlDescription:
+	text "Lanza 1 moneda. Si sale cara, elige"
+	line "1 Pokémon de tu rival en juego y"
+	line "hazle 20 de daño (sin aplicar"
+	line "Debilidad ni Resistencia)."
+	done
+
 ScratchCatName:
 	text "Gato Araña"
 	done
@@ -33561,6 +35944,13 @@ CatPunchName:
 	text "Puño Gato"
 	done
 
+CatPunchDescription:
+	text "Hace 20 de daño a 1 Pokémon de tu"
+	line "rival en juego, elegido"
+	line "automáticamente (sin aplicar"
+	line "Debilidad ni Resistencia)."
+	done
+
 MeowthLv13Description:
 	text "Sale todas las noches y vuelve con"
 	line "las monedas que encuentra tiradas."
@@ -33568,6 +35958,11 @@ MeowthLv13Description:
 
 ClearProfitName:
 	text "Puro Beneficio"
+	done
+
+ClearProfitDescription:
+	text "Lanza monedas hasta que salga cruz."
+	line "Roba 1 carta por cada cara."
 	done
 
 MeowthLv14Description:
@@ -33578,6 +35973,11 @@ MeowthLv14Description:
 
 PayDayName:
 	text "Día de Pago"
+	done
+
+PayDayDescription:
+	text "Lanza 1 moneda. Si sale cara, roba 1"
+	line "carta de tu mazo."
 	done
 
 MeowthLv15Description:
@@ -33600,6 +36000,13 @@ PounceName:
 	text "Mordisco Repentino"
 	done
 
+PounceDescription:
+	text "Durante el próximo turno de tu"
+	line "rival, el daño que el Pokémon"
+	line "Defensor haga a este Pokémon se"
+	line "reduce en 10."
+	done
+
 ClassyCatName:
 	text "Gato Fino"
 	done
@@ -33616,6 +36023,14 @@ DarkPersianName:
 
 FascinateName:
 	text "Seducción"
+	done
+
+FascinateDescription:
+	text "Lanza 1 moneda. Si sale cara, elige"
+	line "1 Pokémon en la Banca de tu rival y"
+	line "cámbialo por el Pokémon Defensor."
+	line "(No puedes usar este ataque si tu"
+	line "rival no tiene Pokémon en la Banca.)"
 	done
 
 PoisonClawsName:
@@ -33636,6 +36051,14 @@ LeekSlapName:
 	text "Puerrazo"
 	done
 
+LeekSlapDescription:
+	text "Solo puedes usar este ataque una vez"
+	line "mientras este Pokémon esté en juego."
+	line "Lanza 1 moneda. Si sale cruz, este"
+	line "ataque no hace nada. (Aun así,"
+	line "cuenta como usado.)"
+	done
+
 PotSmashName:
 	text "Cacerolazo"
 	done
@@ -33649,6 +36072,14 @@ FarfetchdLv20Description:
 	line "planta para hacer su nido."
 	done
 
+LeekSlapAltDescription:
+	text "Solo puedes usar este ataque una vez"
+	line "mientras este Pokémon esté en juego."
+	line "Lanza 1 moneda. Si sale cruz, este"
+	line "ataque no hace daño. (Aun así,"
+	line "cuenta como usado.)"
+	done
+
 FarfetchdAltDescription:
 	text "El tallo que lleva es su arma más"
 	line "preciada: corta de todo con él"
@@ -33657,6 +36088,13 @@ FarfetchdAltDescription:
 
 DoduoName:
 	text "Doduo"
+	done
+
+GrowlAltDescription2:
+	text "Durante el próximo turno de tu"
+	line "rival, el daño que el Pokémon"
+	line "Defensor haga a este Pokémon se"
+	line "reduce en 10."
 	done
 
 TwinBirdName:
@@ -33695,6 +36133,13 @@ DodrioLv25Description:
 
 RetreatAidName:
 	text "Ayuda en Retirada"
+	done
+
+RetreatAidDescription:
+	text "Mientras este Pokémon esté en tu"
+	line "Banca, tu Pokémon Activo necesita"
+	line "descartar 1 Energía menos para"
+	line "retirarse."
 	done
 
 DodrioLv28Description:
@@ -33749,6 +36194,11 @@ ScrunchName:
 	text "Enroscarse"
 	done
 
+Do80DamageToSelfDescription:
+	text "Este Pokémon también recibe 80 de"
+	line "daño."
+	done
+
 ChanseyLv55Description:
 	text "Pone varios huevos al día. Al"
 	line "parecer, son muy nutritivos y"
@@ -33787,6 +36237,10 @@ FetchName:
 	text "Recado Infantil"
 	done
 
+FetchDescription:
+	text "Roba 1 carta de tu mazo."
+	done
+
 CometPunchName:
 	text "Puño Cometa"
 	done
@@ -33805,6 +36259,14 @@ RampageName:
 	text "Desenfreno"
 	done
 
+RampageDescription:
+	text "Este ataque hace 10 de daño más por"
+	line "cada contador de daño de este"
+	line "Pokémon. Después, lanza 1 moneda. Si"
+	line "sale cruz, este Pokémon queda"
+	line "Confundido."
+	done
+
 WildBullName:
 	text "Toro Bravo"
 	done
@@ -33816,6 +36278,15 @@ TaurosLv32Description:
 
 KickingAndStampingName:
 	text "Patadas y Pisotones"
+	done
+
+KickingAndStampingDescription:
+	text "Lanza 1 moneda. Si sale cara, este"
+	line "ataque hace 10 de daño más. Si sale"
+	line "cruz, cambia el Pokémon Defensor por"
+	line "un Pokémon en la Banca de tu rival,"
+	line "que elige tu rival. (Si no tiene"
+	line "Pokémon en la Banca, no hay cambio.)"
 	done
 
 TaurosLv35Description:
@@ -33830,6 +36301,20 @@ DittoName:
 
 MorphName:
 	text "Transformación Continua"
+	done
+
+MorphDescription:
+	text "Quita todos los contadores de daño"
+	line "de este Pokémon. Después, se elige"
+	line "automáticamente 1 Pokémon Básico de"
+	line "tu mazo (salvo Ditto) y, hasta que"
+	line "acabe el duelo, este Pokémon cuenta"
+	line "como esa carta."
+	done
+
+MorphDescriptionCont:
+	text "(Si no hay Pokémon Básicos, este"
+	line "ataque falla.)"
 	done
 
 TransformName:
@@ -33852,6 +36337,14 @@ EeveeLv5Description:
 	line "provoca mutaciones repentinas."
 	done
 
+SandAttackDescription:
+	text "Si el Pokémon Defensor intenta"
+	line "atacar durante el próximo turno de"
+	line "tu rival, tu rival lanza 1 moneda."
+	line "Si sale cruz, ese ataque no hace"
+	line "nada."
+	done
+
 EeveeLv9Description:
 	text "Pokémon especial del que hay muy"
 	line "pocas capturas y que cuesta"
@@ -33872,8 +36365,25 @@ Conversion1Name:
 	text "Conversión 1"
 	done
 
+Conversion1Description:
+	text "Si el Pokémon Defensor tiene"
+	line "Debilidad, cámbiala al tipo que"
+	line "quieras: Planta, Fuego, Agua, Rayo,"
+	line "Psíquico o Lucha. (El efecto"
+	line "desaparece si ese Pokémon deja el"
+	line "Puesto Activo.)"
+	done
+
 Conversion2Name:
 	text "Conversión 2"
+	done
+
+Conversion2Description:
+	text "Cambia la Resistencia de este"
+	line "Pokémon al tipo que quieras: Planta,"
+	line "Fuego, Agua, Rayo, Psíquico o Lucha."
+	line "(El efecto desaparece si este"
+	line "Pokémon deja el Puesto Activo.)"
 	done
 
 VirtualName:
@@ -33890,10 +36400,24 @@ Porygon3DAttackName:
 	text "Ataque 3D"
 	done
 
+Porygon3DAttack10DamageDescription:
+	text "Lanza 3 monedas. Este ataque hace 10"
+	line "de daño por cada cara."
+	done
+
 PorygonSharedDescription:
 	text "Su cuerpo está hecho de programas."
 	line "Puede moverse a su antojo por el"
 	line "espacio electrónico."
+	done
+
+Conversion1AltDescription:
+	text "Si el Pokémon Defensor tiene"
+	line "Debilidad, cámbiala al tipo que"
+	line "quieras: Planta, Fuego, Agua, Rayo,"
+	line "Psíquico o Lucha. (El efecto"
+	line "desaparece si ese Pokémon deja el"
+	line "Puesto Activo.)"
 	done
 
 PorygonLv20Description:
@@ -33910,12 +36434,36 @@ TextureMagicName:
 	text "Magia de Texturas"
 	done
 
+TextureMagicDescription:
+	text "Si el Pokémon Defensor tiene"
+	line "Debilidad, cámbiala al tipo que"
+	line "quieras (Planta, Fuego, Agua, Rayo,"
+	line "Psíquico o Lucha). Cambia también la"
+	line "Resistencia de este Pokémon a uno de"
+	line "esos tipos. Desaparece al dejar el"
+	line "Puesto Activo."
+	done
+
+Porygon3DAttack20DamageDescription:
+	text "Lanza 3 monedas. Este ataque hace 20"
+	line "de daño por cada cara."
+	done
+
 SnorlaxName:
 	text "Snorlax"
 	done
 
 ThickSkinnedName:
 	text "Inmunidad"
+	done
+
+ThickSkinnedDescription:
+	text "Los efectos que intenten dejar a"
+	line "este Pokémon Envenenado, Dormido,"
+	line "Paralizado o Confundido no se"
+	line "aplican. Este Poder deja de"
+	line "funcionar si este Pokémon está"
+	line "Dormido, Paralizado o Confundido."
 	done
 
 SleepingName:
@@ -33932,8 +36480,24 @@ GuardName:
 	text "Bloqueo"
 	done
 
+GuardDescription:
+	text "Mientras este Pokémon esté en el"
+	line "Puesto Activo, el Pokémon Activo"
+	line "rival no puede retirarse. Este Poder"
+	line "deja de funcionar si este Pokémon"
+	line "está Dormido, Paralizado o"
+	line "Confundido."
+	done
+
 RollOverName:
 	text "Tumbarse"
+	done
+
+RollOverDescription:
+	text "Después de hacer daño, este Pokémon"
+	line "queda Dormido. Lanza 1 moneda. Si"
+	line "sale cara, el Pokémon Defensor"
+	line "también queda Dormido."
 	done
 
 SnorlaxLv35Description:
@@ -33948,6 +36512,20 @@ HungrySnorlaxName:
 
 EatName:
 	text "Comer"
+	done
+
+EatDescription:
+	text "Pon 1 contador de comida sobre este"
+	line "Pokémon. (No puedes usar este ataque"
+	line "si este Pokémon tiene 2 o más"
+	line "contadores de comida.)"
+	done
+
+RolloutDescription:
+	text "Si quieres, quita los contadores de"
+	line "comida que quieras de este Pokémon."
+	line "Este ataque hace 30 de daño más por"
+	line "cada uno que quites."
 	done
 
 HungrySnorlaxDescription:
@@ -33994,6 +36572,16 @@ EvolutionaryLightName:
 	text "Luz Evolutiva"
 	done
 
+EvolutionaryLightDescription:
+	text "Puedes usar este Poder una vez en"
+	line "cada uno de tus turnos. Busca en tu"
+	line "mazo 1 carta de Evolución,"
+	line "enséñasela a tu rival y ponla en tu"
+	line "mano. Después, baraja tu mazo. No"
+	line "puedes usarlo si este Pokémon está"
+	line "Dormido, Paralizado o Confundido."
+	done
+
 TailStrikeName:
 	text "Golpe de Cola"
 	done
@@ -34012,6 +36600,14 @@ HealingWindName:
 	text "Viento Curativo"
 	done
 
+HealingWindDescription:
+	text "Este Poder solo se puede usar una"
+	line "vez, cuando juegas este Pokémon"
+	line "desde tu mano. Puedes quitar 2"
+	line "contadores de daño de cada uno de"
+	line "tus Pokémon."
+	done
+
 DragoniteLv41Description:
 	text "Pocos lo han visto, pero existe: es"
 	line "la encarnación del mar. Parece que"
@@ -34020,6 +36616,16 @@ DragoniteLv41Description:
 
 SpecialDeliveryName:
 	text "Transporte"
+	done
+
+SpecialDeliveryDescription:
+	text "Puedes usar este Poder una vez en"
+	line "cada uno de tus turnos. Roba 1 carta"
+	line "de tu mazo. Después, elige 1 carta"
+	line "de tu mano y ponla encima de tu"
+	line "mazo. No puedes usarlo si este"
+	line "Pokémon está Dormido, Paralizado o"
+	line "Confundido."
 	done
 
 SupersonicFlightName:
@@ -34036,12 +36642,32 @@ StepInName:
 	text "Acudir"
 	done
 
+StepInDescription:
+	text "Una vez en cada uno de tus turnos,"
+	line "si este Pokémon está en la Banca,"
+	line "puedes cambiarlo por tu Pokémon"
+	line "Activo."
+	done
+
+SlamDescription:
+	text "Lanza 2 monedas. Este ataque hace 40"
+	line "de daño por cada cara."
+	done
+
 DarkDragoniteName:
 	text "Dragonite Oscuro"
 	done
 
 SummonMinionsName:
 	text "Llamar a Secuaces"
+	done
+
+SummonMinionsDescription:
+	text "Este Poder solo se puede usar una"
+	line "vez, cuando juegas este Pokémon"
+	line "desde tu mano. Busca en tu mazo 2"
+	line "Pokémon Básicos y ponlos en tu"
+	line "Banca. Después, baraja tu mazo."
 	done
 
 GiantTailName:
@@ -34056,6 +36682,21 @@ DarkDragoniteDescription:
 
 TogepiName:
 	text "Togepi"
+	done
+
+SnivelAltDescription:
+	text "Durante el próximo turno de tu"
+	line "rival, el daño que el Pokémon"
+	line "Defensor haga a este Pokémon se"
+	line "reduce en 20."
+	done
+
+MetronomeCoinTossDescription:
+	text "Lanza 1 moneda. Si sale cara, elige"
+	line "1 ataque del Pokémon Defensor y"
+	line "úsalo como si fuera de este Pokémon."
+	line "(No hace falta tener unida la"
+	line "Energía necesaria.)"
 	done
 
 SpikeBallName:
@@ -34076,6 +36717,11 @@ AeroblastName:
 	text "Aerochorro"
 	done
 
+AeroblastDescription:
+	text "Lanza 2 monedas. Este ataque hace 20"
+	line "de daño más por cada cara."
+	done
+
 DivingName:
 	text "Buceo"
 	done
@@ -34090,207 +36736,628 @@ SuperPotionName:
 	text "Superpoción"
 	done
 
+SuperPotionDescription:
+	text "Elige 1 de tus Pokémon que tenga"
+	line "Energía unida. Descarta 1 carta de"
+	line "Energía unida a él y quítale 4"
+	line "contadores de daño."
+	done
+
 ImakuniCardName:
 	text "Imakuni?"
+	done
+
+ImakuniCardDescription:
+	text "Tu Pokémon Activo queda Confundido."
+	line "(No puedes poner en juego esta carta"
+	line "como Pokémon.)"
 	done
 
 EnergyRemovalName:
 	text "Eliminación de Energía"
 	done
 
+EnergyRemovalDescription:
+	text "Elige 1 carta de Energía unida a un"
+	line "Pokémon de tu rival y descártala."
+	done
+
 EnergyRetrievalName:
 	text "Recuperación de Energía"
+	done
+
+EnergyRetrievalDescription:
+	text "Para jugar esta carta, debes"
+	line "descartar 1 carta de tu mano. Pon en"
+	line "tu mano 2 cartas de Energía Básica"
+	line "de tu pila de descartes. No puedes"
+	line "elegir la carta que has descartado"
+	line "para jugar esta."
 	done
 
 EnergySearchName:
 	text "Transfer. de Energía"
 	done
 
+EnergySearchDescription:
+	text "Busca en tu mazo 1 carta de Energía"
+	line "Básica, enséñasela a tu rival y"
+	line "ponla en tu mano. Después, baraja tu"
+	line "mazo."
+	done
+
 ProfessorOakName:
 	text "Profesor Okido"
+	done
+
+ProfessorOakDescription:
+	text "Descarta tu mano y roba 7 cartas de"
+	line "tu mazo."
 	done
 
 FossilExcavationName:
 	text "Excavación de Fósiles"
 	done
 
+FossilExcavationDescription:
+	text "Elige tu mazo o tu pila de"
+	line "descartes. Busca allí 1 Fósil"
+	line "Misterioso, enséñaselo a tu rival y"
+	line "ponlo en tu mano. (Si miras el mazo,"
+	line "barájalo después.)"
+	done
+
 PotionName:
 	text "Poción"
+	done
+
+PotionDescription:
+	text "Quita 2 contadores de daño de 1 de"
+	line "tus Pokémon."
 	done
 
 GamblerName:
 	text "Apostador"
 	done
 
+GamblerDescription:
+	text "Baraja tu mano en tu mazo. Lanza 1"
+	line "moneda. Si sale cara, roba 8 cartas;"
+	line "si sale cruz, roba 1."
+	done
+
 ReviveName:
 	text "Revivir"
+	done
+
+ReviveDescription:
+	text "Pon en tu Banca 1 Pokémon Básico de"
+	line "tu pila de descartes y ponle tantos"
+	line "contadores de daño como la mitad de"
+	line "sus PS (redondeando hacia abajo)."
+	line "(No puedes jugar esta carta si tu"
+	line "Banca está llena.)"
 	done
 
 MaxReviveName:
 	text "Revivir Máximo"
 	done
 
+MaxReviveDescription:
+	text "Para jugar esta carta, debes"
+	line "descartar 2 cartas de Energía de tu"
+	line "mano. Pon en tu Banca 1 Pokémon"
+	line "Básico de tu pila de descartes."
+	done
+
+MaxReviveDescriptionCont:
+	text "(No puedes jugar esta carta si no"
+	line "hay Pokémon Básicos en tu pila de"
+	line "descartes o si tu Banca está llena.)"
+	done
+
 SuperScoopUpName:
 	text "Superrecogida Pokémon"
+	done
+
+SuperScoopUpDescription:
+	text "Lanza 1 moneda. Si sale cara, elige"
+	line "1 de tus Pokémon en juego y"
+	line "devuélvelo a tu mano con todas las"
+	line "cartas unidas a él."
 	done
 
 DevolutionSprayName:
 	text "Espray de Involución"
 	done
 
+DevolutionSprayDescription:
+	text "Elige 1 de tus Pokémon en juego."
+	line "Descarta las cartas de Evolución que"
+	line "quieras de ese Pokémon para que"
+	line "involucione."
+	done
+
 ItemFinderName:
 	text "Máquina Zahorí"
+	done
+
+ItemFinderDescription:
+	text "Para jugar esta carta, debes"
+	line "descartar 2 cartas de tu mano. Busca"
+	line "en tu pila de descartes 1 carta de"
+	line "Entrenador, enséñasela a tu rival y"
+	line "ponla en tu mano."
 	done
 
 ChallengeName:
 	text "¡Lanza el desafío!"
 	done
 
+ChallengeDescription:
+	text "Pregunta a tu rival si acepta tu"
+	line "reto. Si no lo acepta, robas 2"
+	line "cartas. Si lo acepta, cada jugador"
+	line "busca en su mazo los Pokémon Básicos"
+	line "que quiera y los pone en su Banca."
+	done
+
+ChallengeDescriptionCont:
+	text "(Las cartas se ponen boca abajo"
+	line "hasta que los dos terminen.)"
+	line "Después, cada jugador baraja su"
+	line "mazo."
+	done
+
 SuperEnergyRetrievalName:
 	text "Superrecup. de Energía"
+	done
+
+SuperEnergyRetrievalDescription:
+	text "Para jugar esta carta, debes"
+	line "descartar 2 cartas de tu mano. Pon"
+	line "en tu mano 4 cartas de Energía"
+	line "Básica de tu pila de descartes. No"
+	line "puedes elegir las cartas que has"
+	line "descartado para jugar esta."
 	done
 
 SuperEnergyRemovalName:
 	text "Superelim. de Energía"
 	done
 
+SuperEnergyRemovalDescription:
+	text "Para jugar esta carta, debes"
+	line "descartar 1 carta de Energía unida a"
+	line "uno de tus Pokémon. Elige 1 Pokémon"
+	line "de tu rival y descarta 2 cartas de"
+	line "Energía unidas a él."
+	done
+
 MoonStoneName:
 	text "Piedra Lunar"
+	done
+
+MoonStoneDescription:
+	text "Busca en tu mazo 1 carta de"
+	line "Evolución de un Pokémon Incoloro,"
+	line "enséñasela a tu rival y ponla en tu"
+	line "mano. Después, baraja tu mazo."
 	done
 
 DefenderName:
 	text "Defensor"
 	done
 
+DefenderDescription:
+	text "Une esta carta a 1 de tus Pokémon."
+	line "Descártala al final del próximo"
+	line "turno de tu rival. El daño que"
+	line "reciba de los ataques el Pokémon con"
+	line "esta carta se reduce en 20."
+	done
+
 GustOfWindName:
 	text "Ráfaga de Viento"
+	done
+
+GustOfWindDescription:
+	text "Elige 1 Pokémon en la Banca de tu"
+	line "rival y cámbialo por el Pokémon"
+	line "Activo rival."
+	done
+
+MysteriousFossilDescription:
+	text "Puedes poner en juego esta carta"
+	line "como un Pokémon, y cuenta como tal"
+	line "mientras esté en juego. Puede"
+	line "evolucionar con cartas de Evolución"
+	line "que digan ”Evoluciona de Fósil"
+	line "Misterioso”. No puede retirarse ni"
+	line "sufrir estados especiales."
+	done
+
+MysteriousFossilDescriptionCont:
+	text "Además, si queda Fuera de Combate,"
+	line "tu rival no coge carta de Premio. En"
+	line "tu turno, puedes descartar esta"
+	line "carta cuando quieras. (Descartarla"
+	line "no cuenta como Poké-Power.)"
 	done
 
 FullHealName:
 	text "Cura Total"
 	done
 
+FullHealDescription:
+	text "Tu Pokémon Activo se cura de Veneno,"
+	line "Sueño, Parálisis y Confusión."
+	done
+
 ImposterOaksRevengeName:
 	text "Venganza de Falso Okido"
+	done
+
+ImposterOaksRevengeDescription:
+	text "Para jugar esta carta, debes"
+	line "descartar 1 carta de tu mano. Tu"
+	line "rival baraja su mano en su mazo y"
+	line "roba 4 cartas nuevas."
 	done
 
 ImposterProfessorOakName:
 	text "Falso Profesor Okido"
 	done
 
+ImposterProfessorOakDescription:
+	text "Tu rival baraja su mano en su mazo."
+	line "Después, roba 7 cartas de su mazo."
+	done
+
 SleepName:
 	text "¡Duerme! ¡Duerme!"
+	done
+
+SleepDescription:
+	text "[Máquina secreta Team Rocket]"
+	line "Lanza 1 moneda. Si sale cara, el"
+	line "Pokémon Activo rival queda Dormido."
 	done
 
 ComputerErrorName:
 	text "¡Ordenador desbocado!"
 	done
 
+SECTION "Text ES 27", ROMX, BANK[$9B]
+ComputerErrorDescription:
+	text "[Máquina secreta Team Rocket]"
+	line "Al jugar esta carta, tu turno"
+	line "termina. Cada jugador puede robar"
+	line "hasta 5 cartas, si quiere. (Primero"
+	line "robas tú y después tu rival.)"
+	done
+
 ComputerSearchName:
 	text "Conexión por Ordenador"
+	done
+
+ComputerSearchDescription:
+	text "Para jugar esta carta, debes"
+	line "descartar 2 cartas de tu mano. Busca"
+	line "en tu mazo 1 carta cualquiera y"
+	line "ponla en tu mano. Después, baraja tu"
+	line "mazo."
 	done
 
 DiggerName:
 	text "Hoyos en Puesto Activo"
 	done
 
+DiggerDescription:
+	text "[Máquina secreta Team Rocket]"
+	line "Los jugadores lanzan 1 moneda por"
+	line "turnos; el Pokémon Activo del"
+	line "primero al que le salga cruz recibe"
+	line "10 de daño (sin aplicar Debilidad ni"
+	line "Resistencia). (Empieza quien juega"
+	line "esta carta.)"
+	done
+
 ClefairyDollName:
 	text "Muñeco de Clefairy"
+	done
+
+ClefairyDollDescription:
+	text "Puedes poner en juego esta carta"
+	line "como un Pokémon, y cuenta como tal"
+	line "mientras esté en juego. No puede"
+	line "retirarse ni sufrir estados"
+	line "especiales. Si queda Fuera de"
+	line "Combate, tu rival no coge carta de"
+	line "Premio."
+	done
+
+ClefairyDollDescriptionCont:
+	text "En tu turno, puedes descartar esta"
+	line "carta cuando quieras. (Descartarla"
+	line "no cuenta como Poké-Power.)"
 	done
 
 MrFujiName:
 	text "Anciano Fuji"
 	done
 
+MrFujiDescription:
+	text "Elige 1 de tus Pokémon en la Banca y"
+	line "devuélvelo a tu mazo con todas las"
+	line "cartas unidas a él. Después, baraja"
+	line "tu mazo."
+	done
+
 PlusPowerName:
 	text "Poder Plus"
+	done
+
+PlusPowerDescription:
+	text "Une esta carta a tu Pokémon Activo."
+	line "Descártala al final de tu turno. Si"
+	line "los ataques del Pokémon con esta"
+	line "carta hacen daño al Pokémon Activo"
+	line "rival, el daño aumenta en 10."
 	done
 
 SwitchName:
 	text "Cambio Pokémon"
 	done
 
+SwitchDescription:
+	text "Cambia 1 de tus Pokémon en la Banca"
+	line "por tu Pokémon Activo."
+	done
+
 ScoopUpName:
 	text "Recogida Pokémon"
+	done
+
+ScoopUpDescription:
+	text "Elige 1 de tus Pokémon en juego y"
+	line "devuelve a tu mano solo la carta de"
+	line "Pokémon Básico. (Descarta las cartas"
+	line "de Evolución y todas las demás"
+	line "cartas unidas a él.)"
 	done
 
 PokemonTraderName:
 	text "Tratante de Pokémon"
 	done
 
+PokemonTraderDescription:
+	text "Elige 1 Pokémon Básico o carta de"
+	line "Evolución de tu mano, enséñasela a"
+	line "tu rival y devuélvela a tu mazo. Si"
+	line "no puedes, no puedes jugar esta"
+	line "carta."
+	done
+
+PokemonTraderDescriptionCont:
+	text "Busca en tu mazo 1 Pokémon Básico o"
+	line "carta de Evolución, enséñasela a tu"
+	line "rival y ponla en tu mano. Después,"
+	line "baraja tu mazo."
+	done
+
 PokemonRecallName:
 	text "Reenvío de Pokémon"
+	done
+
+PokemonRecallDescription:
+	text "Elige 1 carta de Evolución de tu"
+	line "pila de descartes, enséñasela a tu"
+	line "rival y ponla encima de tu mazo."
 	done
 
 PokedexName:
 	text "Pokédex"
 	done
 
+PokedexDescription:
+	text "Mira las 5 primeras cartas de tu"
+	line "mazo y vuelve a ponerlas encima en"
+	line "el orden que quieras."
+	done
+
 PokemonCenterName:
 	text "Centro Pokémon"
+	done
+
+PokemonCenterDescription:
+	text "Quita todos los contadores de daño y"
+	line "todas las cartas de Energía de cada"
+	line "uno de tus Pokémon que tenga"
+	line "contadores de daño. (Descarta esas"
+	line "cartas de Energía.)"
 	done
 
 PokemonBreederName:
 	text "Criadora Pokémon"
 	done
 
+PokemonBreederDescription:
+	text "Solo puedes jugar esta carta al"
+	line "hacer evolucionar a uno de tus"
+	line "Pokémon. Pon sobre él una carta de"
+	line "Fase 2, saltándote la Fase 1, para"
+	line "que evolucione a Fase 2."
+	done
+
 PokemonFluteName:
 	text "Poké Flauta"
+	done
+
+PokemonFluteDescription:
+	text "Elige 1 Pokémon Básico de la pila de"
+	line "descartes de tu rival y ponlo en su"
+	line "Banca. (No puedes jugar esta carta"
+	line "si la Banca rival está llena.)"
 	done
 
 TheBosssWayName:
 	text "El Estilo del Jefe"
 	done
 
+TheBosssWayDescription:
+	text "Busca en tu mazo 1 carta de"
+	line "Evolución Oscura, enséñasela a tu"
+	line "rival y ponla en tu mano. Después,"
+	line "baraja tu mazo."
+	done
+
 GoopGasAttackName:
 	text "¡Esparce gas pegajoso!"
+	done
+
+GoopGasAttackDescription:
+	text "Hasta el final del próximo turno de"
+	line "tu rival, ningún Pokémon puede usar"
+	line "Poké-Power y todos dejan de"
+	line "funcionar."
 	done
 
 BillName:
 	text "Masaki"
 	done
 
+BillDescription:
+	text "Roba 2 cartas de tu mazo."
+	done
+
 BillsTeleporterName:
 	text "Teletransp. de Masaki"
+	done
+
+BillsTeleporterDescription:
+	text "Lanza 1 moneda. Si sale cara, roba 4"
+	line "cartas de tu mazo."
 	done
 
 BillsComputerName:
 	text "Ordenador de Masaki"
 	done
 
+BillsComputerDescription:
+	text "Hace falta para cambiar Omanyte,"
+	line "Haunter, Machoke, Graveler o Kadabra"
+	line "por su carta de Evolución en el"
+	line "rincón Ordenador de Masaki del salón"
+	line "recreativo del Team GR."
+	done
+
+BillsComputerDescriptionCont:
+	text "Para más información, pregunta al"
+	line "personal del salón recreativo. (Esta"
+	line "carta no se puede usar en el juego.)"
+	done
+
 MasterBallName:
 	text "Master Ball"
+	done
+
+MasterBallDescription:
+	text "Mira las 7 primeras cartas de tu"
+	line "mazo. Si hay algún Pokémon Básico o"
+	line "carta de Evolución, elige 1,"
+	line "enséñasela a tu rival y ponla en tu"
+	line "mano. Después, devuelve las demás al"
+	line "mazo y barájalo."
 	done
 
 LassName:
 	text "Chica con Minifalda"
 	done
 
+LassDescription:
+	text "Los dos jugadores enseñan su mano y"
+	line "devuelven a su mazo todas las cartas"
+	line "de Entrenador que tengan en ella."
+	line "Después, cada uno baraja su mazo."
+	done
+
 MaintenanceName:
 	text "Mantenimiento"
+	done
+
+MaintenanceDescription:
+	text "Elige 2 cartas de tu mano y"
+	line "devuélvelas a tu mazo. Después,"
+	line "baraja tu mazo y roba 1 carta."
 	done
 
 PokeballName:
 	text "Poké Ball"
 	done
 
+PokeballDescription:
+	text "Lanza 1 moneda. Si sale cara, busca"
+	line "en tu mazo 1 Pokémon Básico o carta"
+	line "de Evolución, enséñasela a tu rival"
+	line "y ponla en tu mano. Después, baraja"
+	line "tu mazo."
+	done
+
 NightlyGarbageRunName:
 	text "Recog. Noct. de Trastos"
+	done
+
+NightlyGarbageRunDescription:
+	text "[Máquina secreta Team Rocket]"
+	line "Elige 3 cartas entre los Pokémon"
+	line "Básicos, las cartas de Evolución y"
+	line "las de Energía Básica de tu pila de"
+	line "descartes, enséñaselas a tu rival y"
+	line "devuélvelas a tu mazo. Después,"
+	line "barájalo."
 	done
 
 RecycleName:
 	text "Reciclaje"
 	done
 
+RecycleDescription:
+	text "Lanza 1 moneda. Si sale cara, elige"
+	line "1 carta de tu pila de descartes y"
+	line "ponla encima de tu mazo."
+	done
+
 RocketsSneakAttackName:
 	text "Chica del Team Rocket"
+	done
+
+RocketsSneakAttackDescription:
+	text "Mira la mano de tu rival. Si hay"
+	line "alguna carta de Entrenador, elige 1"
+	line "y devuélvela a su mazo. Después,"
+	line "baraja ese mazo."
 	done
 
 HereComesTeamRocketName:
 	text "¡Llega el Team Rocket!"
 	done
 
+HereComesTeamRocketDescription:
+	text "Los dos jugadores ponen boca arriba"
+	line "todas sus cartas de Premio, a la"
+	line "vista de ambos. (Siguen boca arriba"
+	line "hasta el final del duelo.)"
+	done
+
 TheRocketsTrapName:
 	text "Trampa del Team Rocket"
+	done
+
+TheRocketsTrapDescription:
+	text "Lanza 1 moneda. Si sale cara, elige"
+	line "sin mirar 3 cartas de la mano de tu"
+	line "rival y devuélvelas a su mazo."
+	line "Después, baraja ese mazo."
 	done
 

@@ -2578,9 +2578,13 @@ InitSaveData:
 .PrintName:
 	ld de, wDuelTempList
 	call CopyText
-	ld c, $0f
 	ld hl, wDuelTempList
 	ld de, wDefaultText
+	; ES: half-width names (TX_HALFWIDTH, letters, TX_END) are copied as they are
+	ld a, [hl]
+	cp TX_HALFWIDTH
+	jr z, .copy_half_width
+	ld c, $0f
 .loop_chars
 	ld a, [hl]
 	or a
@@ -2617,6 +2621,14 @@ InitSaveData:
 
 .terminating_byte
 	ld [de], a
+	ret
+
+.copy_half_width
+	ld a, [hli]
+	ld [de], a
+	inc de
+	or a
+	jr nz, .copy_half_width
 	ret
 
 INCLUDE "engine/link/ir_functions.asm"
