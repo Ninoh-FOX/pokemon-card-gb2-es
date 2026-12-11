@@ -140,7 +140,7 @@ ReceivedXDamageDueToPoisonText:
 
 ReceivedXDamageDueToToxicText:
 	text "<RAMTEXT>"
-	line "Veneno grave: <RAMNUM> de daño."
+	line "Envenenamiento doble: <RAMNUM> de daño."
 	done
 
 IsStillAsleepText:
@@ -1485,7 +1485,7 @@ ForEachHeads10DamageToBenchInAnyWayYouLikeText:
 	done
 
 PoisonMistCheckText:
-	text "Cara: 20 de daño por veneno"
+	text "Con cara, el veneno hará 20 de daño"
 	line "hasta que empiece tu próximo turno."
 	done
 
@@ -6512,8 +6512,8 @@ DeckDiagnosisDialogStep2Advice2Text:
 	done
 
 DeckDiagnosisDialogStep2Advice3Text:
-	text "¡Veneno, Parálisis, Sueño,"
-	line "Confusión y Cura Total!"
+	text "¡Cura Total contra Envenenamiento,"
+	line "Parálisis, Sueño y Confusión!"
 	done
 
 DeckDiagnosisDialogStep3Advice1Text:
@@ -8782,12 +8782,12 @@ MailRonaldsScoutMorinoSubjectText:
 	done
 
 MailRonaldsScoutMorinoBody1Text:
-	text "¡Eh, <RAMNAME>!"
-	line "¡Ya sé cómo juega Morino!"
-	line "¡Con el líder del GR Planta,"
-	line "los Pokémon Planta son inmunes"
-	line "al Veneno, la Parálisis,"
-	line "el Sueño y la Confusión!"
+	text "¡Eh, <RAMNAME>! Tengo noticias"
+	line "de Morino, líder del GR Planta."
+	line "¡En sus duelos, los Pokémon Planta"
+	line "son inmunes a estos estados!"
+	line "Envenenamiento, Parálisis,"
+	line "Sueño y Confusión."
 	done
 
 MailRonaldsScoutMorinoBody2Text:
@@ -9439,6 +9439,7 @@ ProloguePlayerToLabLine3Text:
 	line "de cartas Pokémon..."
 	done
 
+SECTION "Text ES 6", ROMX, BANK[$86]
 IntroductionText:
 	text "Introducción"
 	done
@@ -9447,7 +9448,6 @@ ConfigTitleText_2:
 	text "Ajustes"
 	done
 
-SECTION "Text ES 6", ROMX, BANK[$86]
 ConfigFrameColorText:
 	text " Color del marco "
 	done
