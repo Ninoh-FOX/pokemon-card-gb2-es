@@ -9,9 +9,6 @@ DiglettLv15Description:
 	linefw "通り過ぎた後に現れることがある。"
 	done
 
-TripOverName:
-	textfw "ころばす"
-	done
 
 DiglettLv16Description:
 	textfw "地中の浅い所を移動。掘り進んでいった"
@@ -20,9 +17,6 @@ DiglettLv16Description:
 	done
 
 
-EarthquakeName:
-	textfw "じしん"
-	done
 
 EarthquakeDescription:
 	textfw "自分の控えポケモン全員にも、「弱点・"
@@ -36,18 +30,12 @@ DugtrioLv36Description:
 	linefw "別の場所から攻擊する。"
 	done
 
-GoUndergroundName:
-	textfw "もぐる"
-	done
 
 GoUndergroundDescription:
 	textfw "ベンチにいる限り、このカードは、"
 	linefw "ワザによるダメージを受けない。"
 	done
 
-EarthWaveName:
-	textfw "アースウェイブ"
-	done
 
 EarthWaveDescription:
 	textfw "相手の控えポケモンから2匹を選び、"
@@ -61,9 +49,6 @@ DugtrioLv40Description:
 	done
 
 
-SinkholeName:
-	textfw "おとしあな"
-	done
 
 SinkholeDescription:
 	textfw "相手の対戦ポケモンが「にげる」とき、"
@@ -75,9 +60,6 @@ SinkholeDescription:
 	linefw "らん」状態のとき、この力は使えない。"
 	done
 
-KnockDownName:
-	textfw "つきおとす"
-	done
 
 KnockDownDescription:
 	textfw "相手プレイヤーにコインを投げさせ、"
@@ -91,9 +73,6 @@ DarkDugtrioDescription:
 	done
 
 
-PeekName:
-	textfw "スパイ"
-	done
 
 PeekDescription:
 	textfw "この力は、自分の番ごとに1回使える。"
@@ -105,26 +84,17 @@ PeekDescription:
 	linefw "」状態のとき、この力は使えない。"
 	done
 
-PigMonkeyName:
-	textfw "ぶたざる"
-	done
 
 MankeyLv7Description:
 	textfw "身のこなしが軽く、凶暴な性格。"
 	linefw "怒って暴れると手がつけられなくなる。"
 	done
 
-MischiefName:
-	textfw "いたずら"
-	done
 
 MischiefDescription:
 	textfw "相手の山札をよく切る。"
 	done
 
-AngerName:
-	textfw "おこる"
-	done
 
 MankeyLv14Description:
 	textfw "普段は機嫌がよいのだが、"
@@ -133,9 +103,6 @@ MankeyLv14Description:
 	done
 
 
-TantrumName:
-	textfw "あばれまわる"
-	done
 
 TantrumDescription:
 	textfw "コインを投げて「うら」なら、[自分]"
@@ -149,9 +116,6 @@ PrimeapeDescription:
 	done
 
 
-FrenzyName:
-	textfw "きょうぼう"
-	done
 
 FrenzyDescription:
 	textfw "このカードが「こんらん」状態のとき、"
@@ -159,9 +123,6 @@ FrenzyDescription:
 	linefw "は「+30」される。"
 	done
 
-FrenziedAttackName:
-	textfw "あれくるう"
-	done
 
 FrenziedAttackDescription:
 	textfw "ダメージを与えた後、"
@@ -175,9 +136,6 @@ DarkPrimeapeDescription:
 	done
 
 
-FocusedOneShotName:
-	textfw "きあいいっぱつ"
-	done
 
 FocusedOneShotDescription:
 	textfw "コインを投げて「おもて」なら、"
@@ -187,13 +145,7 @@ FocusedOneShotDescription:
 	linefw "このカードは「どつく」を使えない。"
 	done
 
-CorkscrewPunchName:
-	textfw "どつく"
-	done
 
-SuperpowerName:
-	textfw "かいりき"
-	done
 
 MachopLv18Description:
 	textfw "筋肉をきたえるのが大好きで、"
@@ -201,9 +153,6 @@ MachopLv18Description:
 	linefw "育っていく。"
 	done
 
-LowKickName:
-	textfw "けたぐり"
-	done
 
 MachopLv20Description:
 	textfw "全身が筋肉になっており、"
@@ -211,13 +160,7 @@ MachopLv20Description:
 	linefw "大人100人を投げ飛ばせる。"
 	done
 
-PunchName:
-	textfw "パンチ"
-	done
 
-KickName:
-	textfw "キック"
-	done
 
 MachopLv24Description:
 	textfw "プロレス界でもワンリキーをフォール"
@@ -225,13 +168,7 @@ MachopLv24Description:
 	done
 
 
-WickedJabName:
-	textfw "じごくづき"
-	done
 
-FocusBlastName:
-	textfw "きあいだま"
-	done
 
 FocusBlastDescription:
 	textfw "コインを投げて「おもて」なら、"
@@ -247,13 +184,7 @@ MachokeLv24Description:
 	linefw "制ぎょしている。"
 	done
 
-MegaKickName:
-	textfw "メガトンキック"
-	done
 
-SteadyPunchName:
-	textfw "ワンツーパンチ"
-	done
 
 MachokeLv28Description:
 	textfw "すごくきょうじんな肉体なので、"
@@ -261,9 +192,6 @@ MachokeLv28Description:
 	linefw "制ぎょしている。"
 	done
 
-KarateChopName:
-	textfw "からてチョップ"
-	done
 
 KarateChopDescription:
 	textfw "このワザのダメージは、[自分]にのって"
@@ -271,9 +199,6 @@ KarateChopDescription:
 	linefw "小さくなる。"
 	done
 
-SubmissionName:
-	textfw "じごくぐるま"
-	done
 
 MachokeLv40Description:
 	textfw "疲れることのない強靱な肉体を持つ。"
@@ -281,9 +206,6 @@ MachokeLv40Description:
 	done
 
 
-DragOffName:
-	textfw "ひきずりだす"
-	done
 
 DragOffDescription:
 	textfw "ダメージを与える前に、"
@@ -294,9 +216,6 @@ DragOffDescription:
 	linefw "このワザは使えない)"
 	done
 
-KnockBackName:
-	textfw "なぐりとばす"
-	done
 
 DarkMachokeDescription:
 	textfw "人には従順なはずのゴーリキーが、"
@@ -304,9 +223,6 @@ DarkMachokeDescription:
 	done
 
 
-SeethingAngerName:
-	textfw "いかりばくはつ"
-	done
 
 SeethingAngerDescription:
 	textfw "[自分]にのっているダメージカウンター"
@@ -314,9 +230,6 @@ SeethingAngerDescription:
 	linefw "×10のダメージを追加する。"
 	done
 
-FlingName:
-	textfw "なげとばす"
-	done
 
 MachampLv54Description:
 	textfw "スーパーパワフルなパンチをくらった"
@@ -324,9 +237,6 @@ MachampLv54Description:
 	linefw "しまうという。"
 	done
 
-StrikesBackName:
-	textfw "はんげき"
-	done
 
 StrikesBackDescription:
 	textfw "このカードが相手のワザによってダメー"
@@ -342,9 +252,6 @@ StrikesBackDescriptionCont:
 	linefw "だったなら、この力は、はたらかない。"
 	done
 
-SeismicTossName:
-	textfw "ちきゅうなげ"
-	done
 
 MachampLv67Description:
 	textfw "発達した4本の腕は、"
@@ -353,9 +260,6 @@ MachampLv67Description:
 	done
 
 
-FlingAltName:
-	textfw "つまみだす"
-	done
 
 FlingDescription:
 	textfw "[相手]と[相手]についているすべての"
@@ -370,9 +274,6 @@ DarkMachampDescription:
 	done
 
 
-HardenName:
-	textfw "かたくなる"
-	done
 
 Harden20DamageDescription:
 	textfw "次の相手の番、このカードは「20」"
@@ -380,18 +281,12 @@ Harden20DamageDescription:
 	linefw "(ダメージ以外の効果はそのまま)"
 	done
 
-RockName:
-	textfw "がんせき"
-	done
 
 GeodudeLv15Description:
 	textfw "石ころに似ているので、気がつかずに"
 	linefw "踏んだり、つまづいたりしてしまう。"
 	done
 
-StoneBarrageName:
-	textfw "れんぞくいしなげ"
-	done
 
 StoneBarrage10DamageDescription:
 	textfw "「うら」が出るまでコインを投げ続け、"
@@ -406,9 +301,6 @@ GeodudeLv16Description:
 	done
 
 
-BoulderSmashName:
-	textfw "がんせきくだき"
-	done
 
 BoulderSmashDescription:
 	textfw "コインを2枚投げ、「おもて」の数"
@@ -424,9 +316,6 @@ GravelerLv27Description:
 	linefw "進んでいく。"
 	done
 
-StoneBarrageAltName:
-	textfw "れんぞくいわなげ"
-	done
 
 StoneBarrage20DamageDescription:
 	textfw "「うら」が出るまでコインを投げ続け、"
@@ -453,9 +342,6 @@ Harden30DamageDescription:
 	linefw "(ダメージ以外の効果は、そのまま)"
 	done
 
-RockThrowName:
-	textfw "いわおとし"
-	done
 
 GravelerLv29Description:
 	textfw "山の中の坂道を歩いていると"
@@ -463,22 +349,13 @@ GravelerLv29Description:
 	done
 
 
-AvalancheName:
-	textfw "いわころがり"
-	done
 
-MegatonName:
-	textfw "メガトン"
-	done
 
 GolemLv36Description:
 	textfw "岩盤のような固い殻で覆われている。"
 	linefw "1年に1回脱皮して大きくなる。"
 	done
 
-RockBlastName:
-	textfw "ロックブラスト"
-	done
 
 RockBlastDescription:
 	textfw "[自分]についている「闘」エネルギーカ"
@@ -508,9 +385,6 @@ Harden30DamageAltDescription:
 	linefw "(ダメージ以外の効果は、そのまま)"
 	done
 
-RockSnakeName:
-	textfw "いわへび"
-	done
 
 OnixLv12Description:
 	textfw "普段は土の中に住んでいる。"
@@ -518,9 +392,6 @@ OnixLv12Description:
 	linefw "エサをさがす。"
 	done
 
-RockSealName:
-	textfw "いわふうじ"
-	done
 
 RockSealDescription:
 	textfw "コインを投げて「おもて」なら、"
@@ -534,9 +405,6 @@ OnixLv25Description:
 	done
 
 
-SnivelName:
-	textfw "なきつく"
-	done
 
 SnivelDescription:
 	textfw "次の相手の番、このワザを受けた[相手]"
@@ -544,18 +412,12 @@ SnivelDescription:
 	linefw "「-20」される。"
 	done
 
-LonelyName:
-	textfw "こどく"
-	done
 
 CuboneLv13Description:
 	textfw "死に別れた母親の骨を頭にかぶっている"
 	linefw "寂しい時に大声で泣くという。"
 	done
 
-BoneTossName:
-	textfw "ほねをなげる"
-	done
 
 BoneTossDescription:
 	textfw "コインを投げて「おもて」なら、"
@@ -571,13 +433,7 @@ CuboneLv14Description:
 	done
 
 
-BonemerangName:
-	textfw "ほねブーメラン"
-	done
 
-CallForFriendName:
-	textfw "たすけをよぶ"
-	done
 
 CallForFriendDescription:
 	textfw "自分の山札から「闘」タイプの"
@@ -587,18 +443,12 @@ CallForFriendDescription:
 	linefw "ないとき、このワザは使えない)"
 	done
 
-BoneKeeperName:
-	textfw "ほねずき"
-	done
 
 MarowakLv26Description:
 	textfw "体も小さく、もともと弱かった。"
 	linefw "骨を使うようになり、性格が狂暴化した"
 	done
 
-BoneAttackName:
-	textfw "ホネでたたく"
-	done
 
 BoneAttackDescription:
 	textfw "コインを投げて「おもて」なら、"
@@ -606,9 +456,6 @@ BoneAttackDescription:
 	linefw "[相手]はワザを使えない。"
 	done
 
-WailName:
-	textfw "なきわめく"
-	done
 
 WailDescription:
 	textfw "それぞれの山札から「たねポケモン」が"
@@ -625,9 +472,6 @@ MarowakLv32Description:
 	done
 
 
-BoneHeadbuttName:
-	textfw "ほねずつき"
-	done
 
 BoneHeadbuttDescription:
 	textfw "相手のベンチのポケモン1匹が自動的に"
@@ -644,18 +488,12 @@ DarkMarowakDescription:
 	done
 
 
-RollingKickName:
-	textfw "まわしげり"
-	done
 
 HitmonleeLv23Description:
 	textfw "急いで走る時、だんだん足が伸びて"
 	linefw "いって、ものすごい大またになって進む"
 	done
 
-StretchKickName:
-	textfw "のびるキック"
-	done
 
 StretchKickDescription:
 	textfw "相手の控えポケモンを1匹選び、"
@@ -665,9 +503,6 @@ StretchKickDescription:
 	linefw "使えない)"
 	done
 
-HighJumpKick:
-	textfw "とびひざげり"
-	done
 
 HitmonleeLv30Description:
 	textfw "足が自由に伸び縮みし、"
@@ -676,9 +511,6 @@ HitmonleeLv30Description:
 	done
 
 
-MatchPunchName:
-	textfw "マッハパンチ"
-	done
 
 MatchPunchDescription:
 	textfw "コインを投げて「おもて」なら、"
@@ -693,13 +525,7 @@ HitmonchanLv23Description:
 	linefw "から気をつけろ。"
 	done
 
-JabName:
-	textfw "ジャブ"
-	done
 
-SpecialPunchName:
-	textfw "スペシャルパンチ"
-	done
 
 HitmonchanLv33Description:
 	textfw "プロボクサーの魂がのり移っている。"
@@ -707,9 +533,6 @@ HitmonchanLv33Description:
 	done
 
 
-LeerName:
-	textfw "にらみつける"
-	done
 
 LeerDescription:
 	textfw "コインを投げて「おもて」なら、"
@@ -718,9 +541,6 @@ LeerDescription:
 	linefw "ワザを使えない。"
 	done
 
-SpikesName:
-	textfw "とげとげ"
-	done
 
 RhyhornDescription:
 	textfw "頭は悪いが力は強く、"
@@ -729,9 +549,6 @@ RhyhornDescription:
 	done
 
 
-MountainBreakName:
-	textfw "やまくずし"
-	done
 
 MountainBreakDescription:
 	textfw "自分の山札の上からカードを5枚"
@@ -741,9 +558,6 @@ MountainBreakDescription:
 	linefw "手札に加える。"
 	done
 
-OneTwoStrikeName:
-	textfw "にだんづき"
-	done
 
 RhydonLv37Description:
 	textfw "全身を、よろいのような皮膚で守って"
@@ -751,9 +565,6 @@ RhydonLv37Description:
 	linefw "生きられる。"
 	done
 
-RamAltName:
-	textfw "げきとつ"
-	done
 
 RamDescription:
 	textfw "[相手]を、控えポケモンと入れ替える。"
@@ -770,9 +581,6 @@ RhydonLv48Description:
 	done
 
 
-KabutoArmorName:
-	textfw "カブトアーマー"
-	done
 
 KabutoArmorDescription:
 	textfw "このカードがワザによって受ける"
@@ -788,9 +596,6 @@ KabutoLv9Description:
 	linefw "硬いからで身を護っている。"
 	done
 
-FossilizeName:
-	textfw "かせきか"
-	done
 
 FossilizeDescription:
 	textfw "この力は、自分の番ごとに1回使える。"
@@ -801,9 +606,6 @@ FossilizeDescription:
 	linefw "「進化カード」を手札にもどす。"
 	done
 
-SharpClawsName:
-	textfw "するどいツメ"
-	done
 
 SharpClawsDescription:
 	textfw "コインを投げて「おもて」なら、"
@@ -816,13 +618,7 @@ KabutoLv22Description:
 	done
 
 
-SharpSickleName:
-	textfw "するどいかま"
-	done
 
-AbsorbName:
-	textfw "すいとる"
-	done
 
 KabutopsDescription:
 	textfw "水中を自由に泳ぎ、"
@@ -831,9 +627,6 @@ KabutopsDescription:
 	done
 
 
-PrehistoricPowerName:
-	textfw "げんしのちから"
-	done
 
 PrehistoricPowerDescription:
 	textfw "このカードが場にある限り、おたがいの"
@@ -845,18 +638,12 @@ PrehistoricPowerDescription:
 	linefw "」状態のとき、この力は消える。"
 	done
 
-FossilName:
-	textfw "かせき"
-	done
 
 AerodactylLv28Description:
 	textfw "コハクに残された恐竜の遺伝子から"
 	linefw "復活させた。高い声で鳴きながら飛ぶ。"
 	done
 
-TailspinAttackName:
-	textfw "きりもみアタック"
-	done
 
 TailspinAttackDescription:
 	textfw "[自分]にも、「弱点・抵抗力」に"
@@ -870,9 +657,6 @@ AerodactylLv30Description:
 	done
 
 
-PsychicBeamName:
-	textfw "サイキックビーム"
-	done
 
 PsychicBeamDescription:
 	textfw "相手の場のポケモン1匹を選び、"
@@ -892,9 +676,6 @@ AbraLv10Description:
 	linefw "さまざまな超能力をつかう。"
 	done
 
-VanishName:
-	textfw "いなくなる"
-	done
 
 VanishDescription:
 	textfw "[自分]にのっているダメージカウンター"
@@ -925,9 +706,6 @@ KadabraLv38Description:
 	linefw "ユンゲラーに変身していた。"
 	done
 
-PsychoPanicName:
-	textfw "サイコパニック"
-	done
 
 PsychoPanicDescription:
 	textfw "このワザを受ける[相手]が「超」ポケモ"
@@ -935,9 +713,6 @@ PsychoPanicDescription:
 	linefw "になる。"
 	done
 
-BlinkName:
-	textfw "ブリンク"
-	done
 
 BlinkDescription:
 	textfw "次の相手の番、このカードがワザによる"
@@ -953,9 +728,6 @@ KadabraLv39Description:
 	done
 
 
-MatterExchangeName:
-	textfw "ぶっしつこうかん"
-	done
 
 MatterExchangeDescription:
 	textfw "自分の番ごとに1回使える。手札からカ"
@@ -965,9 +737,6 @@ MatterExchangeDescription:
 	linefw "は使えない。"
 	done
 
-MindShockName:
-	textfw "マインドショック"
-	done
 
 MindShockDescription:
 	textfw "このワザのダメージは、相手の「弱点・"
@@ -981,9 +750,6 @@ DarkKadabraDescription:
 	done
 
 
-DamageSwapName:
-	textfw "ダメージスワップ"
-	done
 
 DamageSwapDescription:
 	textfw "この力は、自分の番の中で何度でも使え"
@@ -1000,9 +766,6 @@ AlakazamLv42Description:
 	linefw "超能力を自在にあやつって相手を倒す。"
 	done
 
-TransDamageName:
-	textfw "トランスダメージ"
-	done
 
 TransDamageDescription:
 	textfw "[自分]についている「エネルギーカード"
@@ -1018,9 +781,6 @@ AlakazamLv45Description:
 	done
 
 
-TeleportBlastName:
-	textfw "テレポートブラスト"
-	done
 
 TeleportBlastDescription:
 	textfw "のぞむなら、ダメージを与えた後、"
@@ -1035,9 +795,6 @@ DarkAlakazamDescription:
 	done
 
 
-DopeyName:
-	textfw "まぬけ"
-	done
 
 SlowpokeLv9Description:
 	textfw "いつもボーっとして、なにを考えている"
@@ -1045,9 +802,6 @@ SlowpokeLv9Description:
 	linefw "得意。"
 	done
 
-AfternoonNapName:
-	textfw "ひなたぼっこ"
-	done
 
 AfternoonNapDescription:
 	textfw "自分の山札から「超」エネルギーカード"
@@ -1060,9 +814,6 @@ SlowpokeLv16Description:
 	linefw "それ以上の知的な行動はみられない。"
 	done
 
-SpacingOutName:
-	textfw "ぼーっとする"
-	done
 
 SpacingOutDescription:
 	textfw "コインを投げて「おもて」なら、"
@@ -1070,9 +821,6 @@ SpacingOutDescription:
 	linefw "を、1個とりのぞく。"
 	done
 
-ScavengeName:
-	textfw "ゴミあさり"
-	done
 
 ScavengeDescription:
 	textfw "[自分]についている「超」エネルギー"
@@ -1091,9 +839,6 @@ SlowpokeLv18Description:
 	done
 
 
-StrangeBehaviorName:
-	textfw "へんなこうどう"
-	done
 
 StrangeBehaviorDescription:
 	textfw "この力は、自分の番の中で何度でも使え"
@@ -1105,9 +850,6 @@ StrangeBehaviorDescription:
 	linefw "状態のとき、この力は使えない。"
 	done
 
-HermitcrabName:
-	textfw "やどかり"
-	done
 
 SlowbroLv26Description:
 	textfw "ヤドンが海にエサをとりに行ったとき、"
@@ -1115,18 +857,12 @@ SlowbroLv26Description:
 	linefw "ヤドランになった。"
 	done
 
-BigYawnName:
-	textfw "おおあくび"
-	done
 
 BigYawnDescription:
 	textfw "[自分]と[相手]を、それぞれ「ねむり」"
 	linefw "状態にする。"
 	done
 
-BigSnoreName:
-	textfw "おおいびき"
-	done
 
 BigSnoreDescription:
 	textfw "このカードが「ねむり」状態でなければ"
@@ -1140,9 +876,6 @@ SlowbroLv35Description:
 	done
 
 
-ReelInName:
-	textfw "つりあげる"
-	done
 
 ReelInDescription:
 	textfw "この力は、このカードを手札から場に"
@@ -1153,9 +886,6 @@ ReelInDescription:
 	linefw "加える。"
 	done
 
-FickleAttackName:
-	textfw "きまぐれこうげき"
-	done
 
 DarkSlowbroDescription:
 	textfw "ぼーっとしているのが好きなだけに、"
@@ -1163,18 +893,12 @@ DarkSlowbroDescription:
 	done
 
 
-SleepingGasName:
-	textfw "さいみんガス"
-	done
 
 MayInflictSleepAltDescription:
 	textfw "コインを投げて「おもて」なら、[相手]"
 	linefw "を「ねむり」状態にする。"
 	done
 
-DestinyBondName:
-	textfw "みちづれ"
-	done
 
 DestinyBondDescription:
 	textfw "[自分]についている「超」エネルギーカ"
@@ -1186,9 +910,6 @@ DestinyBondDescription:
 	linefw "なる。"
 	done
 
-GasName:
-	textfw "ガスじょう"
-	done
 
 GastlyLv8Description:
 	textfw "うすいガス状の生命体。"
@@ -1196,9 +917,6 @@ GastlyLv8Description:
 	linefw "2秒でたおれる。"
 	done
 
-SpookifyName:
-	textfw "こわがらせる"
-	done
 
 SpookifyDescription:
 	textfw "次の相手の番が終わるまで、"
@@ -1206,22 +924,13 @@ SpookifyDescription:
 	linefw "を使うことができない。"
 	done
 
-FadeToBlackName:
-	textfw "あんこく"
-	done
 
 GastlyLv13Description:
 	textfw "姿がほとんど見えない。知らない間に"
 	linefw "ガスにおかされて気を失う。"
 	done
 
-LickName:
-	textfw "したでなめる"
-	done
 
-EnergyConversionName:
-	textfw "エナジーへんかん"
-	done
 
 EnergyConversionDescription:
 	textfw "自分のトラッシュから、「エネルギーカ"
@@ -1236,9 +945,6 @@ GastlyLv17Description:
 	done
 
 
-TransparencyName:
-	textfw "とうめい"
-	done
 
 TransparencyDescription:
 	textfw "このカードがワザによってダメージや"
@@ -1249,9 +955,6 @@ TransparencyDescription:
 	linefw "」状態のとき、この力は消える。"
 	done
 
-NightmareName:
-	textfw "あくむ"
-	done
 
 HaunterSharedDescription1:
 	textfw "暗闇で誰もいないのに、"
@@ -1259,22 +962,13 @@ HaunterSharedDescription1:
 	linefw "そこにゴーストがいるのだ。"
 	done
 
-DreamEaterName:
-	textfw "ゆめくい"
-	done
 
 DreamEaterDescription:
 	textfw "[相手]が「ねむり」状態でなければ、"
 	linefw "このワザは使えない。"
 	done
 
-EerieLightName:
-	textfw "ぶきみなひかり"
-	done
 
-GrudgeName:
-	textfw "おんねん"
-	done
 
 GrudgeDescription:
 	textfw "相手プレイヤーがすでに取りおえた"
@@ -1288,9 +982,6 @@ HaunterSharedDescription2:
 	linefw "なっている。"
 	done
 
-PoltergeistName:
-	textfw "ポルターガイスト"
-	done
 
 PoltergeistDescription:
 	textfw "相手の手札を見て、その中にある"
@@ -1298,9 +989,6 @@ PoltergeistDescription:
 	linefw "ダメージ。"
 	done
 
-BadDreamsName:
-	textfw "ナイトメア"
-	done
 
 BadDreamsDescription:
 	textfw "コインを投げて「おもて」なら、"
@@ -1309,9 +997,6 @@ BadDreamsDescription:
 	done
 
 
-BotherName:
-	textfw "いやがらせ"
-	done
 
 BotherDescription:
 	textfw "コインを投げて「おもて」なら、相手の"
@@ -1327,9 +1012,6 @@ DarkHaunterDescription:
 	done
 
 
-CurseName:
-	textfw "のろい"
-	done
 
 CurseDescription:
 	textfw "この力は、自分の番ごとに1回使える。"
@@ -1340,13 +1022,7 @@ CurseDescription:
 	linefw "この力は使えない。"
 	done
 
-DarkMindName:
-	textfw "ナイトヘッド"
-	done
 
-ShadowName:
-	textfw "シャドー"
-	done
 
 GengarLv38Description:
 	textfw "山で遭難したときに、"
@@ -1354,9 +1030,6 @@ GengarLv38Description:
 	linefw "あるという。"
 	done
 
-PowerOfDarknessName:
-	textfw "やみのちから"
-	done
 
 PowerOfDarknessDescription:
 	textfw "この力は、このカードを手札から場に"
@@ -1367,9 +1040,6 @@ PowerOfDarknessDescription:
 	linefw "手札にもどす。"
 	done
 
-PsyHorrorName:
-	textfw "サイコホラー"
-	done
 
 GengarLv40Description:
 	textfw "満月の夜、影が勝手に動きだして笑う"
@@ -1377,9 +1047,6 @@ GengarLv40Description:
 	done
 
 
-PlayTricksName:
-	textfw "もてあそぶ"
-	done
 
 PlayTricksDescription:
 	textfw "この力は、自分の番に1度だけ使える。"
@@ -1390,9 +1057,6 @@ PlayTricksDescription:
 	linefw "」状態のとき、この力は使えない。"
 	done
 
-PushAsideName:
-	textfw "かみかくし"
-	done
 
 PushAsideDescription:
 	textfw "コインを投げて「おもて」なら、"
@@ -1407,9 +1071,6 @@ DarkGengarDescription:
 	done
 
 
-LongDistanceHypnosisName:
-	textfw "えんかくさいみん"
-	done
 
 LongDistanceHypnosisDescription:
 	textfw "この力は、自分の番ごとに1回使える。"
@@ -1421,9 +1082,6 @@ LongDistanceHypnosisDescription:
 	linefw "この力は使えない。"
 	done
 
-HypnosisCategoryName:
-	textfw "さいみん"
-	done
 
 DrowzeeLv10Description:
 	textfw "その風貌から女性たちの人気は低い。"
@@ -1436,9 +1094,6 @@ DrowzeeLv12Description:
 	done
 
 
-PuppetMasterName:
-	textfw "にんぎょうつかい"
-	done
 
 PuppetMasterDescription:
 	textfw "自分のバトル場にいる「ピッピ人形」は"
@@ -1455,9 +1110,6 @@ HypnoLv30Description:
 	linefw "数々の超能力を使うという。"
 	done
 
-ProphecyName:
-	textfw "みらいよち"
-	done
 
 ProphecyDescription:
 	textfw "自分または相手の山札の上から3枚のカ"
@@ -1473,13 +1125,7 @@ HypnoLv36Description:
 	done
 
 
-PsypunchName:
-	textfw "サイコパンチ"
-	done
 
-BenchManipulationName:
-	textfw "ベンチをあやつる"
-	done
 
 BenchManipulationDescription:
 	textfw "相手プレイヤーは、相手の控えポケモン"
@@ -1496,9 +1142,6 @@ DarkHypnoDescription:
 	done
 
 
-DampeningShieldName:
-	textfw "ニュートラルダメージ"
-	done
 
 DampeningShieldDescription:
 	textfw "このカードがベンチにいる限り、"
@@ -1507,18 +1150,12 @@ DampeningShieldDescription:
 	linefw "受けない。"
 	done
 
-JugglingName:
-	textfw "ジャグリング"
-	done
 
 JugglingDescription:
 	textfw "コインを4枚投げ、「おもて」の数"
 	linefw "×10のダメージ。"
 	done
 
-BarrierName:
-	textfw "バリアー"
-	done
 
 MrMimeLv20Description:
 	textfw "パントマイムの邪魔をすると、"
@@ -1526,9 +1163,6 @@ MrMimeLv20Description:
 	linefw "くるという。"
 	done
 
-InvisibleWallName:
-	textfw "なぞのかべ"
-	done
 
 InvisibleWallDescription:
 	textfw "このカードがワザによってダメージを"
@@ -1540,9 +1174,6 @@ InvisibleWallDescription:
 	linefw "だったなら、この力は、はたらかない。"
 	done
 
-MeditateName:
-	textfw "ヨガのポーズ"
-	done
 
 MeditateDescription:
 	textfw "[相手]にのっているダメージカウンター"
@@ -1556,17 +1187,8 @@ MrMimeLv28Description:
 	done
 
 
-IcePunchName:
-	textfw "れいとうパンチ"
-	done
 
-ColdBreathName:
-	textfw "コールドブレス"
-	done
 
-HumanShapeName:
-	textfw "ひとがた"
-	done
 
 JynxLv18Description:
 	textfw "腰を振るように歩いている。"
@@ -1594,18 +1216,12 @@ EnergyControlDescription:
 	linefw "たエネルギーをそのポケモンにつける。"
 	done
 
-TelekinesisName:
-	textfw "テレキネシス"
-	done
 
 TelekinesisDescription:
 	textfw "相手の場のポケモン1匹を選び、「弱点"
 	linefw "・抵抗力」に関係なく、30ダメージ。"
 	done
 
-GeneticName:
-	textfw "いでんし"
-	done
 
 MewtwoLv30Description:
 	textfw "一人の科学者が何年も恐ろしい遺伝子"
@@ -1627,9 +1243,6 @@ MewtwoLv53Description:
 	linefw "狂暴なポケモンになった。"
 	done
 
-PsycrushName:
-	textfw "サイコクラッシュ"
-	done
 
 PsycrushDescription:
 	textfw "相手の場のポケモンについている"
@@ -1642,18 +1255,12 @@ MewtwoLv54Description:
 	linefw "遺伝子研究を続けた結果、誕生した。"
 	done
 
-EnergyAbsorptionName:
-	textfw "エネルギーきゅうしゅう"
-	done
 
 EnergyAbsorptionDescription:
 	textfw "自分のトラッシュから、「エネルギーカ"
 	linefw "ード」を2枚選び出し、[自分]につける"
 	done
 
-PsyburnName:
-	textfw "サイコバーン"
-	done
 
 MewtwoLv60Description:
 	textfw "ポケモンの遺伝子を組み替えていった"
@@ -1661,9 +1268,6 @@ MewtwoLv60Description:
 	linefw "誕生させた。"
 	done
 
-CompleteRecoveryName:
-	textfw "かんぜんかいふく"
-	done
 
 CompleteRecoveryDescription:
 	textfw "[自分]についている「エネルギーカード"
@@ -1674,9 +1278,6 @@ CompleteRecoveryDescription:
 	linefw "せる。"
 	done
 
-PsychoBlastName:
-	textfw "サイコブラスト"
-	done
 
 PsychoBlastDescription:
 	textfw "コインを投げて「おもて」なら、"
@@ -1690,9 +1291,6 @@ MewtwoLv67Description:
 	done
 
 
-DarkWaveName:
-	textfw "わるいはどう"
-	done
 
 DarkWaveDescription:
 	textfw "このカードが場にいる限り、自分の場"
@@ -1704,9 +1302,6 @@ DarkWaveDescription:
 	linefw "は消える。"
 	done
 
-DarkAmplificationName:
-	textfw "わるいぞうふく"
-	done
 
 DarkAmplificationDescription:
 	textfw "自分のベンチにいる「わるいポケモン」"
@@ -1721,9 +1316,6 @@ GRsMewtwoDescription:
 	done
 
 
-NeutralShieldName:
-	textfw "ニュートラルシールド"
-	done
 
 NeutralShieldDescription:
 	textfw "このカードは、相手の「進化ポケモン」"
@@ -1733,9 +1325,6 @@ NeutralShieldDescription:
 	linefw "だったなら、この力は、はたらかない。"
 	done
 
-NewSpeciesName:
-	textfw "しんしゅ"
-	done
 
 MewLv8Description:
 	textfw "今でも幻のポケモンといわれる。"
@@ -1743,9 +1332,6 @@ MewLv8Description:
 	linefw "いない。"
 	done
 
-MysteryAttackName:
-	textfw "みちのちから"
-	done
 
 MysteryAttackDescription:
 	textfw "[相手]に、なんらかのダメージや効果を"
@@ -1758,18 +1344,12 @@ MewLv15Description:
 	linefw "知能が高く、何でも覚える。"
 	done
 
-PsywaveName:
-	textfw "サイコウェーブ"
-	done
 
 PsywaveDescription:
 	textfw "[相手]についているエネルギーカード"
 	linefw "×10のダメージ。"
 	done
 
-DevolutionBeamName:
-	textfw "たいかビーム"
-	done
 
 DevolutionBeamDescription:
 	textfw "自分または相手の場にいる"
@@ -1787,9 +1367,6 @@ MewLv23Description:
 	done
 
 
-TinyBirdName:
-	textfw "ことり"
-	done
 
 PidgeyLv8Description:
 	textfw "戦いは好きではない。"
@@ -1797,9 +1374,6 @@ PidgeyLv8Description:
 	linefw "とらえる。"
 	done
 
-GustName:
-	textfw "かぜおこし"
-	done
 
 PidgeyLv10Description:
 	textfw "森や林に多く分布。地上でも激しく"
@@ -1807,9 +1381,6 @@ PidgeyLv10Description:
 	done
 
 
-MirrorMoveName:
-	textfw "オウムがえし"
-	done
 
 MirrorMoveDescription:
 	textfw "前の相手の番に、このカードがワザに"
@@ -1817,9 +1388,6 @@ MirrorMoveDescription:
 	linefw "[相手]に与える。"
 	done
 
-BirdName:
-	textfw "とり"
-	done
 
 PidgeottoLv36Description:
 	textfw "足のツメが発達している。"
@@ -1827,9 +1395,6 @@ PidgeottoLv36Description:
 	linefw "100キロ先の巣まで運ぶ。"
 	done
 
-TwisterName:
-	textfw "ツイスター"
-	done
 
 TwisterDescription:
 	textfw "[相手]が「きぜつ」しなかったなら、"
@@ -1854,9 +1419,6 @@ PidgeottoLv38Description:
 	done
 
 
-SlicingWingName:
-	textfw "かまいたち"
-	done
 
 SlicingWingDescription:
 	textfw "相手の場にいるポケモン1匹に、"
@@ -1865,9 +1427,6 @@ SlicingWingDescription:
 	linefw "自動的に選ばれる。"
 	done
 
-GaleName:
-	textfw "トルネード"
-	done
 
 GaleDescription:
 	textfw "[自分]と[相手]を、それぞれ控えポケモ"
@@ -1881,9 +1440,6 @@ PidgeotLv38Description:
 	linefw "マッハ2で空を飛び回る。"
 	done
 
-HurricaneName:
-	textfw "ハリケーン"
-	done
 
 HurricaneDescription:
 	textfw "[相手]が「きぜつ」しなかったなら、"
@@ -1903,9 +1459,6 @@ RattataLv9Description:
 	linefw "固いモノをかじってけずる。"
 	done
 
-TrickeryName:
-	textfw "わるふざけ"
-	done
 
 TrickeryDescription:
 	textfw "この力は、自分の番ごとに1回使える。"
@@ -1928,9 +1481,6 @@ RattataLv15Description:
 	done
 
 
-SuperFangName:
-	textfw "いかりのまえば"
-	done
 
 SuperFangDescription:
 	textfw "[相手]の残りHPの半分(切り上げ)の"
@@ -1944,9 +1494,6 @@ RaticateDescription:
 	done
 
 
-HyperFangName:
-	textfw "ひっさつまえば"
-	done
 
 DarkRaticateDescription:
 	textfw "ラッタの前歯は強力で、2階建ての"
@@ -1960,9 +1507,6 @@ SpearowLv9Description:
 	linefw "飛び回っている。"
 	done
 
-FuryAttackName:
-	textfw "みだれづき"
-	done
 
 SpearowLv12Description:
 	textfw "草むらの虫などを食べる。羽が短い"
@@ -1976,22 +1520,13 @@ SpearowLv13Description:
 	done
 
 
-DrillDescentName:
-	textfw "ドリルこうか"
-	done
 
-BeakName:
-	textfw "くちばし"
-	done
 
 FearowLv24Description:
 	textfw "大きな翼で大空を飛び続けることが"
 	linefw "できる。1回も降りなくても平気だ。"
 	done
 
-DrillPeckName:
-	textfw "ドリルくちばし"
-	done
 
 FearowLv27Description:
 	textfw "大きな翼で大空を飛び続けることが"
@@ -2000,9 +1535,6 @@ FearowLv27Description:
 	done
 
 
-FlyHighName:
-	textfw "たかくとぶ"
-	done
 
 FlyHighDescription:
 	textfw "次の自分の番、このカードが使う"
@@ -2010,9 +1542,6 @@ FlyHighDescription:
 	linefw "なる。"
 	done
 
-DrillDiveName:
-	textfw "ドリルダイブ"
-	done
 
 DrillDiveDescription:
 	textfw "次の自分の番、このカードはワザを"
@@ -2025,9 +1554,6 @@ DarkFearowDescription:
 	done
 
 
-MetronomeName:
-	textfw "ゆびをふる"
-	done
 
 MetronomeDescription:
 	textfw "[相手]のワザを1つ選び、それを、"
@@ -2036,22 +1562,13 @@ MetronomeDescription:
 	linefw "いなくても、かまわない)"
 	done
 
-FairyName:
-	textfw "ようせい"
-	done
 
 ClefairyLv14Description:
 	textfw "愛くるしい姿からペット用に人気がある"
 	linefw "ただし、なかなか見つけられない。"
 	done
 
-FollowMeName:
-	textfw "このゆびとまれ"
-	done
 
-ShiningFingersName:
-	textfw "ひかるゆび"
-	done
 
 ClefairyLv15Description:
 	textfw "不思議でかわいいので多くのファンが"
@@ -2073,9 +1590,6 @@ ClefableDescription:
 	done
 
 
-DarknessVeilName:
-	textfw "ダークヴェール"
-	done
 
 DarknessVeiDescription:
 	textfw "このカードが場にいる限り、自分のバト"
@@ -2086,9 +1600,6 @@ DarknessVeiDescription:
 	linefw "」状態のとき、この力は消える。"
 	done
 
-DarkSongName:
-	textfw "わるいうた"
-	done
 
 DarkSongDescription:
 	textfw "コインを投げて「おもて」なら、"
@@ -2104,22 +1615,13 @@ DarkClefableDescription:
 	done
 
 
-DoubleEdgeName:
-	textfw "すてみタックル"
-	done
 
-BalloonName:
-	textfw "ふうせん"
-	done
 
 JigglypuffLv12Description:
 	textfw "丸くて大きい瞳で誘いこみ、心地よい"
 	linefw "歌をうたい、相手を眠らせる。"
 	done
 
-FriendshipSongName:
-	textfw "ともだちのうた"
-	done
 
 FriendshipSongDescription:
 	textfw "コインを投げて「おもて」なら、"
@@ -2130,9 +1632,6 @@ FriendshipSongDescription:
 	linefw "使えない)"
 	done
 
-ExpandName:
-	textfw "ふくらむ"
-	done
 
 ExpandDescription:
 	textfw "次の相手の番、このカードが受けるダメ"
@@ -2144,9 +1643,6 @@ JigglypuffLv13Description:
 	linefw "ような不思議で気持ちいい歌を歌う。"
 	done
 
-LullabyName:
-	textfw "こもりうた"
-	done
 
 JigglypuffLv14Description:
 	textfw "気に食わないことがあると"
@@ -2154,9 +1650,6 @@ JigglypuffLv14Description:
 	done
 
 
-DoTheWaveName:
-	textfw "ともだちのわ"
-	done
 
 DoTheWaveDescription:
 	textfw "自分の控えポケモンの数×10のダメー"
@@ -2169,9 +1662,6 @@ WigglytuffLv36Description:
 	linefw "毛皮は高級品だ。"
 	done
 
-HelpingHandName:
-	textfw "てだすけ"
-	done
 
 HelpingHandDescription:
 	textfw "この力は、自分の番ごとに1回、この"
@@ -2193,9 +1683,6 @@ WigglytuffLv40Description:
 	done
 
 
-CoinHurlName:
-	textfw "こばんなげ"
-	done
 
 CoinHurlDescription:
 	textfw "コインを投げて「おもて」なら、"
@@ -2204,9 +1691,6 @@ CoinHurlDescription:
 	linefw "20ダメージ。"
 	done
 
-ScratchCatName:
-	textfw "ばけねこ"
-	done
 
 MeowthLv10Description:
 	textfw "「ねこにこばん」というワザで、"
@@ -2214,9 +1698,6 @@ MeowthLv10Description:
 	linefw "ポケモンでもある。"
 	done
 
-CatPunchName:
-	textfw "ねこパンチ"
-	done
 
 CatPunchDescription:
 	textfw "相手の場のポケモン1匹に、「弱点・抵"
@@ -2230,9 +1711,6 @@ MeowthLv13Description:
 	linefw "拾い集めて帰ってくる。"
 	done
 
-ClearProfitName:
-	textfw "まるもうけ"
-	done
 
 ClearProfitDescription:
 	textfw "「うら」が出るまでコインを投げつづけ"
@@ -2246,9 +1724,6 @@ MeowthLv14Description:
 	linefw "くる。"
 	done
 
-PayDayName:
-	textfw "ねこにこばん"
-	done
 
 PayDayDescription:
 	textfw "コインを投げて「おもて」なら、山札か"
@@ -2268,9 +1743,6 @@ MeowthLv17Description:
 	done
 
 
-PounceName:
-	textfw "いきなりかみつく"
-	done
 
 PounceDescription:
 	textfw "次の相手の番、このワザを受けた[相手]"
@@ -2278,9 +1750,6 @@ PounceDescription:
 	linefw "「-10」される。"
 	done
 
-ClassyCatName:
-	textfw "シャムネコ"
-	done
 
 PersianDescription:
 	textfw "気性が激しく、"
@@ -2289,9 +1758,6 @@ PersianDescription:
 	done
 
 
-FascinateName:
-	textfw "ゆうわく"
-	done
 
 FascinateDescription:
 	textfw "コインを投げて「おもて」なら、"
@@ -2301,9 +1767,6 @@ FascinateDescription:
 	linefw "使えない)"
 	done
 
-PoisonClawsName:
-	textfw "どくのつめ"
-	done
 
 DarkPersianDescription:
 	textfw "毛並の美しさから、鑑賞用として飼う"
@@ -2312,8 +1775,5 @@ DarkPersianDescription:
 	done
 
 
-LeekSlapName:
-	textfw "ネギでたたく"
-	done
 
 	ds $34

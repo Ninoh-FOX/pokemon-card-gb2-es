@@ -54,7 +54,7 @@ WeightText:
 	done
 
 PokemonText:
-	text " "
+	text "Pokémon "
 	done
 
 LengthUnitMetresText:
@@ -70,11 +70,11 @@ AllCardsOwnedText:
 	done
 
 TotalCardsCountText:
-	text "Total de cartas                     "
+	text "Total de cartas"
 	done
 
 TotalUniqueCardsCountText:
-	text "Tipos de carta                      "
+	text "Tipos de carta"
 	done
 
 GrassPokemonText:
@@ -106,7 +106,7 @@ ColorlessPokemonText:
 	done
 
 TrainerCardText:
-	text "Carta de Entrenador"
+	text "C. de Entrenador"
 	done
 
 EnergyCardText:
@@ -134,13 +134,13 @@ UnableDueToParalysisText:
 	done
 
 ReceivedXDamageDueToPoisonText:
-	text "<RAMTEXT> está Envenenado:"
-	line "recibe <RAMNUM> de daño."
+	text "<RAMTEXT>"
+	line "Envenenado: <RAMNUM> de daño."
 	done
 
 ReceivedXDamageDueToToxicText:
-	text "<RAMTEXT> está Gravemente"
-	line "Envenenado: recibe <RAMNUM> de daño."
+	text "<RAMTEXT>"
+	line "Veneno grave: <RAMNUM> de daño."
 	done
 
 IsStillAsleepText:
@@ -183,7 +183,7 @@ DiscardActionName:
 	done
 
 IncompleteText:
-	text "Inacabado"
+	text "Inc."
 	done
 
 DamageText:
@@ -205,23 +205,23 @@ PokemonsAttackText:
 	done
 
 ResistanceLessDamageText:
-	text "Por su Resistencia, <RAMTEXT>"
-	line "recibe <RAMNUM> de daño."
+	text "<RAMTEXT>"
+	line "Resistencia: <RAMNUM> de daño."
 	done
 
 WeaknessMoreDamageText:
-	text "Por su Debilidad, <RAMTEXT>"
-	line "recibe <RAMNUM> de daño."
+	text "<RAMTEXT>"
+	line "Debilidad: <RAMNUM> de daño."
 	done
 
 WeaknessResistanceMixedDamageText:
-	text "Por su Debilidad u otros, <RAMTEXT>"
-	line "recibe <RAMNUM> de daño."
+	text "<RAMTEXT>"
+	line "Debilidad u otros: <RAMNUM> de daño."
 	done
 
 ResistanceNoDamageText:
-	text "¡Por su Resistencia, <RAMTEXT>"
-	line "no recibe daño!"
+	text "<RAMTEXT>"
+	line "¡Sin daño por su Resistencia!"
 	done
 
 AttackDamageText:
@@ -235,7 +235,7 @@ NoDamageText:
 	done
 
 NoSelectableAttacksText:
-	text "No hay ataques que elegir."
+	text "No hay ataques disponibles."
 	done
 
 UnableToRetreatText:
@@ -252,16 +252,16 @@ UseThisPokemonPowerPromptText:
 	done
 
 PokemonPowerSelectNotRequiredText:
-	text "Este Poké-Power no hace"
-	line "falta elegirlo."
+	text "No hace falta elegir"
+	line "este Poké-Power."
 	done
 
 DiscardActionDescription:
 	text "En tu turno puedes descartar"
-	line "esta carta. No cuenta como"
-	line "Fuera de Combate."
-	line "(Descartar no es un"
-	line "Poké-Power.)"
+	line "esta carta."
+	line "Hacerlo no cuenta como"
+	line "quedar Fuera de Combate."
+	line "(Descartar no es un Poké-Power.)"
 	done
 
 WillDrawXPrizesText:
@@ -275,8 +275,8 @@ DrewXPrizesText:
 	done
 
 DuelistPlacedACardInArenaText:
-	text "<RAMNAME> pone en el Puesto"
-	line "Activo a <RAMTEXT>."
+	text "<RAMNAME> saca al Puesto Activo"
+	line "a <RAMTEXT>."
 	done
 
 UnableToSelectText:
@@ -284,12 +284,12 @@ UnableToSelectText:
 	done
 
 ColorListText:
-	text "Planta"
-	line "Fuego"
-	line "Agua"
-	line "Rayo"
-	line "Lucha"
-	line "Psíquico"
+	text "Pl"
+	line "Fu"
+	line "Ag"
+	line "Ra"
+	line "Lu"
+	line "Ps"
 	done
 
 GrassSymbolText:
@@ -325,27 +325,28 @@ KnockOutText:
 	done
 
 DamageToSelfDueToConfusionText:
-	text "¡Se ataca a sí mismo sin querer!"
+	text "¡La Confusión hace que se ataque"
+	line "a sí mismo!"
 	done
 
 ChooseEnergyCardToRemoveText:
-	text "Elige la carta de Energía"
-	line "que quitarás."
+	text "Elige qué carta de Energía"
+	line "quieres quitar."
 	done
 
 ChooseEnergyCardToDiscardText:
-	text "Elige la carta de Energía"
-	line "que descartarás."
+	text "Elige qué carta de Energía"
+	line "quieres descartar."
 	done
 
 ChooseNextActivePokemonText:
-	text "El Pokémon Activo está K.O."
-	line "Elige el Pokémon que sacarás."
+	text "El Activo está Fuera de Combate."
+	line "Elige qué Pokémon sacar."
 	done
 
 PressStartWhenReadyText:
-	text "Cuando todo esté listo, que uno"
-	line "de los dos pulse START."
+	text "Cuando todo esté listo, pulsad"
+	line "START en una de las consolas."
 	done
 
 YouPlayFirstText:
@@ -362,8 +363,7 @@ TransmissionErrorTryAgainText:
 	done
 
 ChooseCardToCheckText:
-	text "Elige la carta"
-	line "que examinarás."
+	text "Elige qué carta quieres examinar."
 	done
 
 TransmittingDataText:
@@ -381,18 +381,18 @@ SelectingBenchPokemonSubmenuHandCheckBackText:
 	done
 
 RetreatedToTheBenchText:
-	text "<RAMTEXT> se ha"
-	line "retirado a la Banca."
+	text "<RAMTEXT>"
+	line "se ha retirado a la Banca."
 	done
 
 RetreatWasUnsuccessfulText:
-	text "<RAMTEXT> no ha"
-	line "podido retirarse."
+	text "<RAMTEXT>"
+	line "no ha podido retirarse."
 	done
 
 UsePokemonPowerText:
-	text "<RAMTEXT> usa el"
-	line "Poké-Power <RAMTEXT>."
+	text "<RAMTEXT> usa el poder"
+	line "<RAMTEXT>."
 	done
 
 FinishedTurnWithoutAttackingText:
@@ -405,27 +405,28 @@ DuelistsTurnText:
 	done
 
 AttachedEnergyToPokemonText:
-	text "Has unido <RAMTEXT>"
+	text "Has unido"
+	line "<RAMTEXT>"
 	line "a <RAMTEXT>."
 	done
 
 PokemonEvolvedIntoPokemonText:
-	text "¡<RAMTEXT> ha evolucionado"
-	line "a <RAMTEXT>!"
+	text "<RAMTEXT> evoluciona"
+	line "a <RAMTEXT>."
 	done
 
 PlacedOnBenchText:
-	text "Has puesto a <RAMTEXT>"
-	line "en la Banca."
+	text "Has sacado a la Banca a"
+	line "<RAMTEXT>."
 	done
 
 PlacedInArenaText:
-	text "Has puesto a <RAMTEXT>"
-	line "en el Puesto Activo."
+	text "Pones en el Puesto Activo a"
+	line "<RAMTEXT>."
 	done
 
 ShufflesTheDeckText:
-	text "Se baraja el mazo de <RAMNAME>."
+	text "Barajando el mazo de <RAMNAME>..."
 	done
 
 PracticeDuelNoShufflesText:
@@ -433,7 +434,7 @@ PracticeDuelNoShufflesText:
 	done
 
 EachPlayerShuffleOpponentsDeckText:
-	text "Se barajan los dos mazos."
+	text "Cada cual baraja el mazo rival."
 	done
 
 EachPlayerDraw7CardsText:
@@ -470,7 +471,7 @@ ReturnCardsToDeckAndDrawAgainText:
 	done
 
 ChooseUpToXBasicPokemonToPlaceOnBenchText:
-	text "Puedes elegir hasta <RAMNUM> Pokémon"
+	text "Elige hasta <RAMNUM> Pokémon"
 	line "Básicos para la Banca."
 	done
 
@@ -485,7 +486,8 @@ ChooseBenchedPokemonText:
 	done
 
 YouDrewText:
-	text "Has robado <RAMTEXT>."
+	text "Has robado"
+	line "<RAMTEXT>."
 	done
 
 YouCannotSelectThisCardText:
@@ -552,7 +554,7 @@ CardsUnitText:
 	done
 
 DrewFromPrizesText:
-	text "<RAMNAME> roba de sus Premios"
+	text "<RAMNAME> roba como Premio"
 	line "<RAMTEXT>."
 	done
 
@@ -567,7 +569,8 @@ NoPokemonInPlayAreaText:
 	done
 
 WasKnockedOutText:
-	text "<RAMTEXT> está Fuera de Combate."
+	text "<RAMTEXT>"
+	line "ha quedado Fuera de Combate."
 	done
 
 HavePokemonPowerText:
@@ -576,18 +579,18 @@ HavePokemonPowerText:
 	done
 
 HavePokemonPowerButUnableDueToToxicGasText:
-	text "Pero, por el efecto de Gas Químico,"
-	line "no puede usar Poké-Power."
+	text "Pero Gas Químico impide"
+	line "que use su Poké-Power."
 	done
 
 HavePokemonPowerButUnableDueToGoopGasAttackText:
-	text "Pero, por ¡Esparce Gas Viscoso!,"
-	line "no puede usar Poké-Power."
+	text "Pero ¡Esparce gas pegajoso! impide"
+	line "que use su Poké-Power."
 	done
 
 HavePokemonPowerButUnableDueToStareText:
-	text "Pero, por Mirada Paralizante,"
-	line "no puede usar Poké-Power."
+	text "Pero Mirada Paralizante impide"
+	line "que use su Poké-Power."
 	done
 
 MenuUseCheckText:
@@ -610,7 +613,7 @@ UnusedText008c:
 	done
 
 DuelistIsThinkingText:
-	text "<RAMNAME> está pensando"
+	text "<RAMNAME> está pensando..."
 	done
 
 ClearOpponentNameText:
@@ -622,87 +625,87 @@ DebugComputerOpponentSelectionText:
 	done
 
 NumberOfPrizesText:
-	text "Nº de Premios"
+	text "Nº Premios"
 	done
 
 DebugRandom1Text:
-	text "Aleatorio 1"
+	text "Al azar 1"
 	done
 
 DebugRandom2Text:
-	text "Aleatorio 2"
+	text "Al azar 2"
 	done
 
 DebugRandom3Text:
-	text "Aleatorio 3"
+	text "Al azar 3"
 	done
 
 DebugRandom4Text:
-	text "Aleatorio 4"
+	text "Al azar 4"
 	done
 
 DebugTrainingComputerOpponentText:
-	text "CPU didáct."
+	text "CPU entr."
 	done
 
 Player1Text:
-	text "Jugador 1"
+	text "J1"
 	done
 
 Player2Text:
-	text "Player2"
+	text "J2"
 	done
 
 DebugDirectionLeftToRightText:
-	text "Izq. a der."
+	text "Izq.>Der"
 	done
 
 DebugDirectionRightToLeftText:
-	text "Der. a izq."
+	text "Der.>Izq"
 	done
 
 DebugChangeExecuteEndText:
-	text "START:Cambiar"
-	line "    A:Ejecutar"
-	line "    B:Salir"
+	text "START:Cambio"
+	line "    A:Ir"
+	line "    B:Fin"
 	done
 
 DebugDuelMenu1Text:
 	text "Otros"
-	line "Veneno"
+	line "Ven."
 	line "Sueño"
-	line "Parálisis"
-	line "Confusión"
-	line "Tóxico"
+	line "Par."
+	line "Confus."
+	line "Ven. grave"
 	line "Borrar"
 	line "Humo"
 	line "Mano rival"
 	line "Mano a descartes"
-	line "Elegir mazo"
-	line "Elegir descartes"
+	line "Sel. mazo"
+	line "Sel. descartes"
 	line "Mano a mazo"
-	line "Robar Premio"
+	line "Roba Prem."
 	line "Cambiar jugador"
 	line "Barajar mazo"
-	line "Banca a descartes"
-	line "Cambiar carta"
+	line "Descartar Banca"
+	line "Cambio carta"
 	done
 
 DebugDuelMenu2Text:
-	text "Ganar partida"
-	line "Perder partida"
-	line "Empatar partida"
-	line "Entorno limitado"
+	text "Ganar"
+	line "Perder"
+	line "Empatar"
+	line "Límites"
 	line "Modo pausa"
-	line "Cambiar duelo CPU"
+	line "Alternar duelo CPU"
 	line "Jugador 2 = CPU"
-	line "Lanzar moneda x20"
+	line "20 tiradas"
 	line "Guardar estado"
 	line "Cargar archivo"
 	done
 
 DebugSaveFileText:
-	text "Guardar archivo"
+	text "Guardar"
 	done
 
 DebugLoadFileLastSavedFileText:
@@ -761,23 +764,23 @@ DebugBoosterPackListText:
 DebugSpecialDuelRuleListText:
 	text "Borrar"
 	line "Planta sin estados"
-	line "Rayo: ataque +10"
-	line "Fuego sin Debil. Agua"
+	line "Rayo: daño +10"
+	line "Fuego sin Debilidad a Agua"
 	line "Banca de 3"
-	line "Agua: retirada -1"
-	line "Lucha ignora Resist."
-	line "Resistencia -30 a -10"
-	line "Energía Básica a mano"
+	line "Agua: Retirada -1"
+	line "Lucha ignora Resistencia"
+	line "Resistencia de -30 a -10"
+	line "E. Básica a mano al descartar"
 	line "Retirada +1"
-	line "Descartes inservibles"
+	line "Sin acceso a los descartes"
 	done
 
 DebugCardListText:
-	text "Lista de cartas"
+	text "Lista cartas"
 	done
 
 DebugTestCoinFlipText:
-	text "Probar lanzar moneda."
+	text "Prueba de lanzamiento de moneda."
 	done
 
 DebugEndWithoutPrizesText:
@@ -785,7 +788,7 @@ DebugEndWithoutPrizesText:
 	done
 
 ResetBackUpRamPromptText:
-	text "¿Reiniciar la RAM de guardado?"
+	text "¿Borrar la RAM de guardado?"
 	done
 
 DebugIncidentAbortPleaseSubmitRomText:
@@ -829,13 +832,12 @@ PleaseSelectHandText:
 	done
 
 EnergyCardsAttachedToPokemonText:
-	text "Cartas de Energía unidas"
-	line "al Pokémon"
+	text "Lista de cartas de Energía"
+	line "unidas al Pokémon"
 	done
 
 PleaseSelectCardText:
-	text "Elige una"
-	line "carta."
+	text "Elige una carta."
 	done
 
 NoPokemonWithDamageCountersText:
@@ -885,7 +887,7 @@ NotAffectedByStatusText:
 	done
 
 NotEnoughCardsInHandText:
-	text "No tienes cartas suficientes."
+	text "Te faltan cartas en la mano."
 	done
 
 EffectNoBenchedPokemonText:
@@ -908,7 +910,8 @@ ConditionsForEvolvingToStage2NotFulfilledText:
 	done
 
 NoExchangeableCardsInHandText:
-	text "No hay cartas que cambiar."
+	text "No tienes cartas en la mano"
+	line "que puedas intercambiar."
 	done
 
 NoCardsInDiscardPileText:
@@ -916,7 +919,8 @@ NoCardsInDiscardPileText:
 	done
 
 NoEvolvedPokemonText:
-	text "No hay Pokémon evolucionados."
+	text "No hay Pokémon evolucionados"
+	line "en juego."
 	done
 
 NoEnergyCardsAttachedToPokemonInYourPlayAreaText:
@@ -943,7 +947,7 @@ NotEnoughFireEnergyText:
 	done
 
 NotEnoughPsychicEnergyText:
-	text "No hay Energía Psíquica suficiente."
+	text "Falta Energía Psíquica."
 	done
 
 NotEnoughWaterEnergyText:
@@ -956,17 +960,17 @@ NoTrainerCardsInDiscardPileText:
 	done
 
 NoAttacksMayBeChosenText:
-	text "No hay ataques que elegir."
+	text "No hay ataques disponibles."
 	done
 
 YouDidNotReceiveAnAttackToMirrorMoveText:
-	text "En el turno rival no has recibido"
-	line "un ataque para Movimiento Espejo."
+	text "Movimiento Espejo no puede copiar"
+	line "ningún ataque del turno rival."
 	done
 
 CannotBeUsedTwiceText:
-	text "Ya se ha usado, así que"
-	line "no se puede usar."
+	text "Ya se ha usado."
+	line "No se puede volver a usar."
 	done
 
 NoWeaknessText:
@@ -1005,7 +1009,8 @@ NoGrassEnergyText:
 	done
 
 CannotUseSinceTheresOnly1PokemonText:
-	text "Solo hay 1, así que no se puede."
+	text "Solo hay 1 Pokémon en juego."
+	line "No se puede usar."
 	done
 
 CannotUseBecauseItWillBeKnockedOutText:
@@ -1066,7 +1071,8 @@ CannotUseDueToNotAsleepText:
 	done
 
 NoCardsInOpponentsHandText:
-	text "El rival no tiene cartas en la mano."
+	text "El rival no tiene cartas"
+	line "en la mano."
 	done
 
 NoEvolutionCardsInDiscardPileText:
@@ -1075,8 +1081,8 @@ NoEvolutionCardsInDiscardPileText:
 	done
 
 NoPokemonEvolvingFromFossilText:
-	text "No hay Pokémon evolucionados"
-	line "de Fósil Misterioso."
+	text "No hay Pokémon que hayan"
+	line "evolucionado de Fósil Misterioso."
 	done
 
 CannotUseSinceItAlreadyHas2FoodCountersText:
@@ -1093,11 +1099,13 @@ CannotUseText:
 	done
 
 NotEnoughEnergyCardsInHandText:
-	text "Falta Energía en la mano."
+	text "Faltan cartas de Energía"
+	line "en la mano."
 	done
 
 NoWaterEnergyInOppPlayAreaText:
-	text "El rival no tiene Energía Agua."
+	text "El rival no tiene Energía Agua"
+	line "en juego."
 	done
 
 CannotUseThisAttackText:
@@ -1119,7 +1127,7 @@ PrinterNotConnectedErrorText:
 
 PrinterLowBatteryErrorText:
 	text "Error <No>0<RAMNUM>"
-	line "A la impresora le queda poca pila."
+	line "Queda poca pila en la impresora."
 	done
 
 PrinterPaperJamErrorText:
@@ -1143,7 +1151,7 @@ PrintingWasInterruptedText:
 
 CardPopUnavailableOnSGBText:
 	text "En Super Game Boy no se puede"
-	line "jugar a Card Pop!."
+	line "jugar a Card Pop."
 	line "Juega en Game Boy"
 	line "o Game Boy Color."
 	done
@@ -1181,7 +1189,7 @@ SleepInflictionCheckText:
 	done
 
 PoisonInflictionCheckText:
-	text "¡Tirada de Veneno!"
+	text "¡Tirada de Envenenamiento!"
 	line "Cara: el Defensor, Envenenado."
 	done
 
@@ -1201,7 +1209,7 @@ ConfusionInflictionCheckText:
 	done
 
 VenomPowderCheckText:
-	text "¡Tirada de Polvo Venenoso! Cara:"
+	text "¡Polvo Venenoso! Si sale cara:"
 	line "Defensor Envenenado y Confundido."
 	done
 
@@ -1231,8 +1239,8 @@ IfHeadPlus10IfTails10ToYourselfText:
 	done
 
 DamageToOppBenchIfHeadsDamageToYoursIfTailsText:
-	text "Cara: Banca rival; cruz: tu Banca."
-	line "¡10 de daño a todos!"
+	text "Cara: Banca rival. Cruz: tu Banca."
+	line "¡10 de daño a cada Pokémon!"
 	done
 
 IfHeadsSwitchOutOpponentsActivePokemonText:
@@ -1241,8 +1249,7 @@ IfHeadsSwitchOutOpponentsActivePokemonText:
 	done
 
 HealSuccessCheckText:
-	text "Cara: ¡Curación"
-	line "conseguida!"
+	text "Cara: ¡funciona Curación!"
 	done
 
 IfTailsDamageToYourselfTooText:
@@ -1261,8 +1268,8 @@ TrainerCardSuccessCheckText:
 	done
 
 GamblerQuantityCheckText:
-	text "¡Tirada de cartas!"
-	line "¡Cara: 8! ¡Cruz: 1!"
+	text "¡Tirada para ver cuántas robas!"
+	line "¡Cara: 8 cartas! ¡Cruz: 1 carta!"
 	done
 
 IfHeadsNoDamageNextTurnText:
@@ -1290,8 +1297,8 @@ DamageCheckPlusXDamageForEachHeadsText:
 	done
 
 AcidCheckText:
-	text "¡Tirada de Ácido!"
-	line "Cara: no podrá retirarse."
+	text "¡Tirada de Ácido! Cara: no podrá"
+	line "retirarse en su próximo turno."
 	done
 
 TransparencyCheckText:
@@ -1310,8 +1317,8 @@ ConfusionCheckRetreatText:
 	done
 
 PokemonsSleepCheckText:
-	text "¡Comprueba si <RAMTEXT>"
-	line "sigue Dormido!"
+	text "<RAMTEXT>"
+	line "¿Sigue Dormido?"
 	done
 
 PoisonedIfHeadsConfusedIfTailsText:
@@ -1320,8 +1327,8 @@ PoisonedIfHeadsConfusedIfTailsText:
 	done
 
 IfHeadsDoNotReceiveDamageOrEffectText:
-	text "Cara: ¡en el próximo turno rival"
-	line "no le afectan los ataques!"
+	text "Cara: el próximo turno rival,"
+	line "¡ignora daño y efectos de ataques!"
 	done
 
 IfHeadsOpponentCannotAttackText:
@@ -1330,8 +1337,7 @@ IfHeadsOpponentCannotAttackText:
 	done
 
 FinalBeamSuccessCheckText:
-	text "Cara: ¡Rayo Final"
-	line "acierta!"
+	text "Cara: ¡funciona Rayo Final!"
 	done
 
 ConfuseOppIfHeadsConfuseYourselfIfTailsText:
@@ -1395,8 +1401,8 @@ IfHeadsOpponentCannotRetreatText:
 	done
 
 IfHeads10DamageToBenchText:
-	text "Cara: ¡10 de daño a"
-	line "los Pokémon en la Banca!"
+	text "Cara: ¡10 de daño a un Pokémon"
+	line "de la Banca rival!"
 	done
 
 IfTails30DamageTo1OfYourPokemonText:
@@ -1410,8 +1416,8 @@ Plus20DamageIfHeads20DamageToYourselfIfTailsText:
 	done
 
 IfTailsNoDamageToOppAnd20ToYourselfText:
-	text "Cruz: no hace daño y recibe"
-	line "20 de daño él mismo."
+	text "Cruz: no hace daño y se inflige"
+	line "20 de daño a sí mismo."
 	done
 
 BlinkCheckText:
@@ -1464,23 +1470,23 @@ ClearProfitCheckText:
 	done
 
 FocusedOneShotCheckText:
-	text "Cara: Tortazo hará el doble el"
-	line "próximo turno. Cruz: no se podrá."
+	text "Cara: Tortazo x2 el próximo turno."
+	line "Cruz: no podrá usarlo ese turno."
 	done
 
 ParalyzedIfHeadsUnableToAttackNextTurnIfTailsText:
-	text "Cara: el Defensor, Paralizado."
-	line "Cruz: no podrá usarlo el próximo."
+	text "Cara: paraliza al Defensor."
+	line "Cruz: no lo usará el próximo turno."
 	done
 
 ForEachHeads10DamageToBenchInAnyWayYouLikeText:
-	text "Reparte como quieras 10 de daño"
-	line "por cara entre la Banca."
+	text "Reparte 10 de daño por cara"
+	line "como quieras en la Banca rival."
 	done
 
 PoisonMistCheckText:
-	text "Cara: el Veneno hará 20 hasta el"
-	line "inicio de tu próximo turno."
+	text "Cara: 20 de daño por veneno"
+	line "hasta que empiece tu próximo turno."
 	done
 
 DryUpCheckText:
@@ -28023,6 +28029,871 @@ Text128f:
 	line "<RAMNAME>."
 	done
 
+CombosBookText:
+	text "¡Si usas 2 cartas juntas,"
+	line "se forma un ”combo” potente!"
+	line "¡Los Poké-Power y las cartas de"
+	line "Entrenador ayudan a los combos!"
+	line "Busca combinaciones de cartas"
+	line "que creen combos."
+	done
+
+EnergyTransBookText:
+	text "Has sacado a Exeggutor al Puesto"
+	line "Activo, ¿pero no tiene Energía?"
+	line "En ese caso, ¡usa Energía Trans"
+	line "de Venusaur!"
+	line "Mueve Energía Planta y usa"
+	line "Lanzahuevos MAX."
+	line "Por ejemplo, con 8 Energías unidas,"
+	line "¡hace hasta 160 de daño al rival!"
+	done
+
+ToxicGasBookText:
+	text "¡El Gas Químico de Muk"
+	line "es muy potente!"
+	line "¡Bloquea todos los Poké-Power"
+	line "de los Pokémon!"
+	line "Pero tampoco podrás usar los"
+	line "Poké-Power de tus Pokémon: ¡ojo!"
+	done
+
+RainDanceBookText:
+	text "¡La Danza Lluvia de Blastoise"
+	line "es muy útil para Pokémon Agua!"
+	line "En tu turno puedes unir todas las"
+	line "Energías Agua que quieras a"
+	line "Pokémon Agua. ¡Únelas todas de"
+	line "golpe y ataca por sorpresa!"
+	line "Si no tienes Energía Agua en la"
+	line "mano, usa cartas de Entrenador."
+	line "Roba cartas del mazo con Profesor"
+	line "Okido y consigue Energía Agua."
+	done
+
+SelfdestructBookText:
+	text "¡Antes de usar Autodestrucción,"
+	line "conviene unir Defensor!"
+	line "Así, aunque uses Autodestrucción,"
+	line "tu Pokémon no queda K.O."
+	line "¡Solo el Pokémon Activo rival y"
+	line "la Banca reciben mucho daño!"
+	done
+
+DamageSwapBookText:
+	text "Con Intercambio de Daño de"
+	line "Alakazam mueves contadores de daño."
+	line "Puedes pasar los contadores de un"
+	line "Pokémon a punto de quedar K.O.,"
+	line "o hacer un combo con Chansey"
+	line "y Recogida Pokémon."
+	line "Mueve a Chansey los contadores"
+	line "de daño de tus Pokémon."
+	line "Devuelve a la mano a Chansey con"
+	line "Recogida Pokémon, y si vuelves a"
+	line "jugar a Chansey, ¡los contadores"
+	line "de daño desaparecen!"
+	done
+
+RemoveEnergiesBookText:
+	text "¡Usa Superelim. de Energía"
+	line "o Eliminación de Energía"
+	line "para quitar la Energía"
+	line "de los Pokémon rivales!"
+	line "Sin Energía, los Pokémon"
+	line "no pueden atacar"
+	line "ni retirarse"
+	line "del Puesto Activo."
+	line "¡El ataque Hiperrayo"
+	line "también quita Energía al rival!"
+	done
+
+PrehistoricPowerBookText:
+	text "Bloquea la evolución rival con el"
+	line "Poder Prehistórico de Aerodactyl."
+	line "¿Tus Pokémon tampoco evolucionan?"
+	line "En ese caso..."
+	line "Con Espray de Involución, devuelve a"
+	line "Aerodactyl a Fósil Misterioso."
+	line "Así tus Pokémon podrán"
+	line "evolucionar sin parar."
+	line "Cuando tus Pokémon terminen de"
+	line "evolucionar, vuelve a Aerodactyl."
+	line "¡Así, con Poder Prehistórico, los"
+	line "Pokémon rivales no evolucionan!"
+	done
+
+WeaknessResistanceBookText:
+	text "Si atacas con el color de la"
+	line "Debilidad rival, el daño se dobla."
+	line "Si un Pokémon Agua ataca"
+	line "a un Pokémon Fuego, ¡doble daño!"
+	line "Si atacas con el color de su"
+	line "Resistencia, el daño baja 30."
+	line "Con un ataque de 30 de daño,"
+	line "¡el daño desaparece!"
+	line "¡Ten cuidado con la Debilidad"
+	line "y la Resistencia!"
+	done
+
+TeamGRBookText:
+	text "El nombre real del Team GR"
+	line "es ”Team Great Rocket”."
+	line "El Team GR cree que las cartas"
+	line "valen por usarlas."
+	line "Dicen que luchan para salvar"
+	line "las cartas que no se usan."
+	line "Sus duelos tienen reglas especiales"
+	line "y se juegan con todo tipo de cartas."
+	line "Ellos también aman, sin duda,"
+	line "las cartas Pokémon."
+	done
+
+GameCenterBookText:
+	text "En la isla del Team GR hay"
+	line "un salón recreativo."
+	line "Si reúnes fichas en el salón,"
+	line "consigues cartas y monedas."
+	line "Dicen que algunas cartas solo se"
+	line "consiguen en el salón recreativo."
+	done
+
+SamePokemonBookText:
+	text "Hay muchas cartas del mismo"
+	line "Pokémon con niveles distintos."
+	line "Si el nivel cambia, también"
+	line "cambian sus PS y sus ataques."
+	line "Pikachu tiene 5: <Lv>5, <Lv>12,"
+	line "<Lv>13, <Lv>14 y <Lv>16."
+	line "La regla dice que solo puedes"
+	line "meter 4 cartas iguales, así que"
+	line "cuando hay muchas del mismo,"
+	line "piensa bien cuáles meter."
+	done
+
+RockGroundPokemonBookText:
+	text "Cómo son las cartas de"
+	line "Pokémon Roca y Tierra:"
+	line "Fuertes contra los"
+	line "Pokémon Rayo, débiles"
+	line "ante los Planta. Para atacar"
+	line "necesitan Energía Lucha."
+	done
+
+FightingPokemonSurefireMethodBookText:
+	text "A las cartas de Pokémon Lucha"
+	line "les cuestan los Fase 2."
+	line "Muchos Fase 2 tienen"
+	line "Resistencia a Lucha."
+	line "El truco para ganar es derrotarlos"
+	line "pronto, antes de que evolucionen."
+	done
+
+FightingPokemonFormidableOpponentsBookText:
+	text "A los Pokémon Lucha les cuestan"
+	line "mucho los pájaros Incoloros,"
+	line "porque los pájaros tienen"
+	line "Resistencia a Lucha."
+	line "Conviene meter Pokémon Rayo,"
+	line "la Debilidad de los pájaros."
+	done
+
+FightingPokemonBookText:
+	text "Cómo son las cartas de"
+	line "Pokémon de combate:"
+	line "Fuertes contra los"
+	line "Pokémon Rayo, débiles"
+	line "ante los Psíquicos. Para atacar"
+	line "necesitan Energía Lucha."
+	done
+
+FightingPokemonCombosBookText:
+	text "Con los Pokémon de combate"
+	line "cuesta hacer combos,"
+	line "porque tienen pocos"
+	line "Poké-Power."
+	line "Pero tienen muchos ataques fuertes,"
+	line "así que no les hacen falta."
+	done
+
+FightingPokemonDeckBuildingBookText:
+	text "Los Pokémon de combate"
+	line "tienen Debilidad a Psíquico."
+	line "Conviene meter Pokémon con"
+	line "Resistencia a Psíquico, como"
+	line "Kangaskhan, Tauros o Clefairy,"
+	line "que son Pokémon Incoloros."
+	done
+
+PlantlikePokemonBookText:
+	text "Cómo son las cartas de"
+	line "Pokémon vegetales:"
+	line "Fuertes contra los Pokémon"
+	line "Roca y Tierra, débiles ante"
+	line "los Fuego. A veces son fuertes"
+	line "contra los Pokémon Agua."
+	line "Para atacar"
+	line "necesitan Energía Planta."
+	done
+
+GrassPokemonBreederBookText:
+	text "Muchos Pokémon Planta"
+	line "llegan a Fase 2."
+	line "Usa bien"
+	line "Criadora Pokémon."
+	line "Si llegas pronto a Fase 2,"
+	line "usarás pronto ataques fuertes."
+	line "¡Arrasa a los Pokémon rivales"
+	line "con Venusaur o Vileplume!"
+	done
+
+GrassPokemonDeckBuildingBookText:
+	text "Los Pokémon Planta tienen"
+	line "Debilidad a Fuego."
+	line "Conviene meter Pokémon Agua,"
+	line "la Debilidad de los Fuego."
+	line "Si el rival saca un Pokémon"
+	line "Fuego, ¡ataca con uno Agua!"
+	done
+
+SciencePokemonBookText:
+	text "Cómo son las cartas de"
+	line "Pokémon científicos:"
+	line "Fuertes contra los Pokémon"
+	line "Roca y Tierra, débiles ante"
+	line "los Psíquicos. Muchas cartas"
+	line "envenenan, confunden o duermen."
+	line "Para atacar"
+	line "necesitan Energía Planta."
+	done
+
+SciencePokemonSurefireMethodBookText:
+	text "Los Pokémon científicos atacan"
+	line "mucho con Veneno, Sueño y"
+	line "Confusión. Por eso, mete Cura"
+	line "Total, que cura esos estados."
+	line "Así, aunque te envenenen o te"
+	line "confundan, ¡no hay problema!"
+	done
+
+SciencePokemonDeckBuildingBookText:
+	text "Los Pokémon científicos tienen"
+	line "Debilidad a Psíquico."
+	line "Conviene meter Pokémon con"
+	line "Resistencia a Psíquico."
+	line "Jigglypuff, Lickitung"
+	line "o Snorlax van bien."
+	done
+
+WaterPokemonBookText:
+	text "Cómo son las cartas de"
+	line "Pokémon Agua:"
+	line "Fuertes contra los"
+	line "Pokémon Fuego, débiles"
+	line "ante los Rayo. Algunas son"
+	line "débiles ante los Planta."
+	line "Para atacar"
+	line "necesitan Energía Agua."
+	done
+
+WaterPokemonAttacksBookText:
+	text "Pistola Agua e Hidrobomba son"
+	line "ataques cuyo poder cambia:"
+	line "cuantas más Energías Agua unes,"
+	line "¡más fuerte es el ataque!"
+	line "Se puede aumentar hasta"
+	line "2 Energías Agua de más."
+	done
+
+PsyduckGolduckBookText:
+	text "Psyduck y Golduck tienen"
+	line "ataques de Energía Psíquica."
+	line "Al crear el mazo, conviene"
+	line "combinarlos con Psíquicos."
+	line "También puedes meter Psyduck o"
+	line "Golduck en un mazo Psíquico."
+	done
+
+FirePokemonBookText:
+	text "Cómo son las cartas de"
+	line "Pokémon Fuego:"
+	line "Fuertes contra los"
+	line "Pokémon Planta, débiles"
+	line "ante los Agua. ¡Pero algún Planta"
+	line "no es débil ante el Fuego!"
+	done
+
+FirePokemonAttacksBookText:
+	text "Muchos ataques de Pokémon Fuego"
+	line "quitan Energía Fuego."
+	line "En mazos de Pokémon Fuego,"
+	line "mete mucha Energía Fuego."
+	line "También puedes meter cartas de"
+	line "Recuperación de Energía."
+	done
+
+FirePokemonDeckBuildingBookText:
+	text "Los Pokémon Fuego tienen"
+	line "Debilidad a Agua."
+	line "Conviene meter Pokémon Rayo,"
+	line "la Debilidad de los Agua."
+	line "Si el rival saca un Pokémon"
+	line "Agua, ¡ataca con uno Rayo!"
+	done
+
+LightningPokemonBookText:
+	text "Cómo son las cartas de"
+	line "Pokémon Rayo:"
+	line "Fuertes contra los"
+	line "Pokémon Agua, débiles"
+	line "ante los Lucha. Para atacar"
+	line "necesitan Energía Rayo."
+	done
+
+LightningPokemonDeckBuildingBookText:
+	text "Los Pokémon Rayo tienen"
+	line "Debilidad a Lucha."
+	line "Conviene meter pájaros con"
+	line "Resistencia a Lucha."
+	line "Además, Pikachu Volador es un"
+	line "Pokémon Rayo con Resistencia Lucha."
+	line "Si sale un Pokémon Lucha,"
+	line "¡defiéndete con ellos!"
+	done
+
+BirdPokemonBookText:
+	text "Cartas de Pokémon"
+	line "pájaro Incoloros:"
+	line "Resistencia a los Pokémon"
+	line "Lucha, débiles ante los Rayo."
+	line "Pueden atacar con Energía"
+	line "de cualquier color."
+	line "Como vuelan, también se"
+	line "retiran con facilidad."
+	done
+
+PsychicPokemonBookText:
+	text "Cómo son las cartas de"
+	line "Pokémon Psíquicos:"
+	line "La Debilidad de los Psíquicos"
+	line "son también los Psíquicos."
+	line "Pero algunos Pokémon Incoloros"
+	line "son fuertes contra los Psíquicos."
+	line "Para atacar"
+	line "necesitan Energía Psíquica."
+	done
+
+PsychicPokemonPokemonPowerBookText:
+	text "Muchas cartas de Pokémon Psíquico"
+	line "tienen Poké-Power:"
+	line "Intercambio de Daño, Muro"
+	line "Misterioso, Conducta Extraña..."
+	line "Dominar estos Poké-Power es"
+	line "dominar a los Pokémon Psíquicos."
+	done
+
+UsefulButtonsBookText:
+	text "Botones útiles en el duelo:"
+	line "¡Mantén B y pulsa la cruceta!"
+	line "¡Verás fácilmente tu lado, el del"
+	line "rival y las pilas de descartes!"
+	line "B+Abajo: tu lado"
+	line "B+Izquierda: tus descartes"
+	line "B+Arriba: lado rival"
+	line "B+Derecha: descartes rivales"
+	line "Si te lo aprendes,"
+	line "¡es muy práctico!"
+	done
+
+ColorlessPokemonBookText:
+	text "Los Pokémon Incoloros son"
+	line "muy fáciles de usar:"
+	line "pueden atacar con Energía"
+	line "de cualquier color."
+	line "Por eso caben en mazos"
+	line "de cualquier color."
+	line "Hay Pokémon de todo tipo:"
+	line "mira bien sus cartas."
+	done
+
+CardPopBookText:
+	text "Al derrotar a un rival consigues"
+	line "sobres de ampliación, pero también"
+	line "consigues cartas si haces"
+	line "Card Pop! con un amigo."
+	line "Pero con la misma persona solo"
+	line "consigues la misma carta."
+	line "Haz Card Pop! con mucha gente"
+	line "y reúne muchas cartas."
+	done
+
+EnergyCardColorsBookText:
+	text "La Energía tiene 6 colores:"
+	line "¡Planta, Fuego, Agua, Rayo, Lucha"
+	line "y Psíquica! Además de estas 6"
+	line "Básicas, hay Energía Especial."
+	line "De Energía Básica puedes meter"
+	line "las que quieras en el mazo,"
+	line "pero de cada Energía Especial"
+	line "solo puedes meter 4."
+	done
+
+LegendaryPokemonCardsVol1BookText:
+	text "Carta Pokémon legendaria n.º 1:"
+	line "Moltres <Lv>40."
+	line "¡Con Traer Fuego, la Energía"
+	line "Fuego va a tu mano!"
+	line "¡Ataque Celeste también"
+	line "es un ataque potente!"
+	line "¡La tiene Hiroko, la Gran"
+	line "Maestra reina del fuego!"
+	done
+
+LegendaryPokemonCardsVol2BookText:
+	text "Carta Pokémon legendaria n.º 2:"
+	line "Zapdos <Lv>68."
+	line "Trueno Entrante hace daño solo"
+	line "con ponerlo en juego."
+	line "Gran Trueno hace 70 de daño a"
+	line "un Pokémon cualquiera en juego."
+	line "¡La tiene Steve, el Gran"
+	line "Maestro del rayo!"
+	done
+
+LegendaryPokemonCardsVol3BookText:
+	text "Carta Pokémon legendaria n.º 3:"
+	line "Articuno <Lv>37."
+	line "¡Con Congelar, solo con entrar"
+	line "Paraliza a un Pokémon rival!"
+	line "¡Aliento Helado también"
+	line "es un ataque muy fuerte!"
+	line "¡La tiene Kanekouji, el Gran"
+	line "Maestro del hielo!"
+	done
+
+LegendaryPokemonCardsVol4BookText:
+	text "Carta Pokémon legendaria n.º 4:"
+	line "Dragonite <Lv>41."
+	line "¡Viento Curativo cura el daño de"
+	line "los Pokémon solo con entrar!"
+	line "¡Y ataca con Atizar!"
+	line "¡Fortísimo!"
+	line "¡La tiene Ryuudoo, el líder"
+	line "de los Grandes Maestros!"
+	done
+
+GrandMastersBookText:
+	text "Los 4 Grandes Maestros que"
+	line "protegen las cartas legendarias:"
+	line "Hiroko, Steve,"
+	line "Kanekouji y Ryuudoo."
+	line "¡Todos juegan a las cartas"
+	line "Pokémon de maravilla!"
+	done
+
+CoinsBookText:
+	text "Hay monedas que se lanzan"
+	line "para decidir los ataques,"
+	line "y dicen que en este mundo hay"
+	line "24 monedas en total."
+	line "Se consiguen de muchas formas:"
+	line "¡esfuérzate y reúnelas todas!"
+	done
+
+PhantomCardsBookText:
+	text "Dicen que hay cartas fantasma"
+	line "que solo salen con Card Pop!."
+	line "Venusaur <Lv>64 y Mew <Lv>15"
+	line "lo eran, pero dicen que"
+	line "además hay otras 2"
+	line "cartas fantasma."
+	line "No se sabe cómo son."
+	line "¿Qué cartas serán?"
+	line "¡Conseguiré las cartas fantasma!"
+	line "          Mr. Ishihara"
+	done
+
+DarkPokemonBookText:
+	text "Al Team GR se le da muy bien"
+	line "usar cartas de Evolución Oscura."
+	line "Las cartas de Evolución Oscura"
+	line "tienen ataques y Poké-Power"
+	line "potentes, pero menos PS que"
+	line "los Pokémon evolucionados normales."
+	done
+
+AugmentBasicPokemonBookText:
+	text "Quieres meter Vaporeon, Jolteon"
+	line "y Flareon en el mazo, pero"
+	line "4 Eevee no bastan."
+	line "En ese caso, ¡usa Ditto <Lv>19!"
+	line "La Transformación Continua de"
+	line "Ditto lo vuelve un Pokémon Básico."
+	line "Haz que se transforme en Eevee,"
+	line "¡y lucha con más Eevee!"
+	done
+
+GRKingCardsBookText:
+	text "Bill Rich, el Rey del Team GR,"
+	line "tiene una carta especial."
+	line "Esa carta, que solo tiene el Rey,"
+	line "¡es Mewtwo del Team GR!"
+	line "Tiene el Poké-Power Onda Oscura"
+	line "y el ataque Amplificación Oscura."
+	line "No se sabe qué hacen, pero"
+	line "seguro que es una carta increíble."
+	done
+
+SpecialEnergyBookText:
+	text "Además de las 6 Energías Básicas,"
+	line "hay 5 Energías Especiales,"
+	line "como Doble Energía Incolora"
+	line "o Energía Arcoíris."
+	line "También hay Energías con"
+	line "Poción o Cura Total."
+	line "De cada Energía Especial solo"
+	line "puedes meter 4 en el mazo."
+	line "Piensa en el equilibrio con"
+	line "la Energía Básica al meterlas."
+	done
+
+GetCoinsBookText:
+	text "Se pueden conseguir"
+	line "24 monedas en total."
+	line "Los líderes de clubes y fortalezas"
+	line "las dan de formas distintas."
+	line "También se consiguen en la Copa"
+	line "Reto y en el salón recreativo."
+	line "¡Algunas solo se consiguen tras"
+	line "derrotar al Rey del Team GR!"
+	line "Prueba cosas distintas"
+	line "¡y completa las monedas!"
+	done
+
+ImakuniBlackCardlessFirstCardPopText:
+	text "¿Eh?"
+	line "¿Y tú quién eres?"
+	line "¿Cómo? ¿Que quién soy yo?"
+	line "¿No me conoces?"
+	line "¡Soy la superestrella musical,"
+	line "Imakuni?!"
+	line "Pero ahora estoy triste..."
+	line "No tengo cartas Pokémon, ninguna."
+	line "¡Eh, tú!"
+	line "¡Haz Card Pop! conmigo!"
+	line "¡Aunque no quieras, lo haré yo!"
+	line "¡Prepara el Card Pop!"
+	done
+
+ImakuniBlackCardlessAfterFirstCardPopSaveText:
+	text "¡Carta conseguida!"
+	line "¡Te guardo los datos!"
+	done
+
+ImakuniBlackCardlessAfterFirstCardPopResultText:
+	text "Mi carta es..."
+	line "¡<RAMTEXT>!"
+	line "Y tu carta es... ¡Imakuni?!"
+	line "¡Qué suerte tienes! ¡Alégrate!"
+	line "Bueno, ya hemos hecho Card Pop!,"
+	line "¡así que ya no te necesito!"
+	done
+
+ImakuniBlackCardlessAfterFirstCardPopRepeatText:
+	text "¡Soy la superestrella musical,"
+	line "Imakuni?!"
+	line "¿Eh? ¿Qué pasa?"
+	line "¿Otra vez tú?"
+	line "Ya hemos hecho Card Pop! una vez,"
+	line "¡así que ya no te necesito!"
+	line "¡Tú corre a recuperar las cartas!"
+	line "¡Hasta luego!"
+	done
+
+ImakuniBlackWantsToDuelFirstEncounterText:
+	text "¿Eh?"
+	line "¿Y tú quién eres?"
+	line "¿Cómo? ¿Que quién soy yo?"
+	line "¿No me conoces?"
+	line "¡Soy la superestrella musical,"
+	line "Imakuni?!"
+	line "¿Eh? ¿Cartas?"
+	line "¿Quieres un duelo de cartas?"
+	done
+
+SECTION "Text ES 21", ROMX, BANK[$95]
+ImakuniBlackWantsToDuelRepeatText:
+	text "¡Soy la superestrella musical,"
+	line "Imakuni?!"
+	line "¿Eh? ¿Qué pasa?"
+	line "¿Otra vez tú? ¡Qué pesadez!"
+	line "¿Y ahora qué? ¿Cartas?"
+	line "¿Quieres un duelo de cartas?"
+	line "Retarme a mí..."
+	line "¡vaya agallas!, ¿eh?"
+	line "¿Te doy una lección?"
+	line "¡Venga, adelante!"
+	done
+
+ImakuniBlackDuelPromptText:
+	text "¿Duelo con Imakuni??"
+	done
+
+ImakuniBlackDuelStartText:
+	text "¡6 cartas de Premio!"
+	line "¡Un duelo en serio!"
+	done
+
+ImakuniBlackDeclinedDuelText:
+	text "Vaya, qué pena..."
+	line "¿No íbamos a echar un duelo?"
+	line "Qué poca gracia tienes,"
+	line "¡eh, tú!"
+	done
+
+ImakuniBlackPlayerLostText:
+	text "Anda..."
+	line "¡He ganado yo!"
+	line "¡Es que soy yo!"
+	line "¡Pero tú también eras fuerte!"
+	done
+
+ImakuniBlackByeText:
+	text "Bueno, me vuelvo a mi vida"
+	line "errante. ¡Hasta luego!"
+	done
+
+ImakuniBlackPlayerWonNormalText:
+	text "Pero bueno, tú..."
+	line "Qué fuerte eres, ¿eh?"
+	line "Te doy un sobre de ampliación,"
+	line "pero no cuentes que he perdido."
+	done
+
+ImakuniBlackPlayerWon3Text:
+	text "Me has ganado ya 3 veces."
+	line "¿Te alegras? Di, ¿te alegras?"
+	done
+
+ImakuniBlackPlayerWon6Text:
+	text "Perder yo 6 veces..."
+	line "¡Qué rabia... en serio!"
+	line "De la rabia que me da,"
+	line "¡te voy a dar esto!"
+	done
+
+ImakuniBlackPlayerWon9Text:
+	text "¿Cómo puede ser que yo"
+	line "pierda contigo 9 veces?"
+	line "¡Estoy decepcionado conmigo!"
+	line "¡Mecachis!"
+	done
+
+ImakuniBlackPlayerWonManyText:
+	text "Vaya, ¿has vuelto a ganar...?"
+	line "Tienes bastante maña, ¿eh?"
+	line "Ya no me veo capaz"
+	line "de ganarte."
+	line "Te doy esto, así que"
+	line "pierde alguna vez, ¿eh?"
+	done
+
+Text12d3:
+	text "¡Soy algo así como rojo:"
+	line "Imakuni? Red!"
+	line "Ese que va de negro en tu isla"
+	line "y dice que es Imakuni?..."
+	line "¡Es un impostor!"
+	line "¡Ten cuidado, tú!"
+	line "¡Hoy, tú y yo"
+	line "vamos a hacer Card Pop!!"
+	line "¡Aunque no quieras, lo haré yo!"
+	line "¡Prepara el Card Pop!"
+	done
+
+Text12d4:
+	text "¡He conseguido una carta *!"
+	line "¡Te guardo también los datos!"
+	done
+
+Text12d5:
+	text "Oye, déjame darte las gracias."
+	line "Quería tener esta carta."
+	line "Te estoy agradecido,"
+	line "¡mi alma gemela!"
+	done
+
+Text12d6:
+	text "¿Eh?"
+	line "¿Y tú quién eres?"
+	line "¿Cómo? ¿Que quién soy yo?"
+	line "¿No me conoces?"
+	line "¡Soy la superestrella musical,"
+	line "soy Imakuni?!"
+	line "¿Qué? ¿Que Imakuni? va de negro?"
+	line "¡No tienes ni idea!"
+	line "Yo soy rojo sin remedio:"
+	line "¡Imakuni? Red!"
+	line "¡Soy tan rojo que"
+	line "ese de negro"
+	line "no me llega ni a la suela!"
+	line "No puedes ocultar la sorpresa, ¿eh?"
+	line "¿Qué?"
+	line "¿Quieres un duelo de cartas?"
+	line "¡Ni pedido por encargo!"
+	line "¡Te voy a hacer papilla!"
+	done
+
+Text12d7:
+	text "¡Soy rojo hasta la locura:"
+	line "Imakuni? Red!"
+	line "¿Qué pasa? ¡Anda!"
+	line "¿Has vuelto a venir"
+	line "a verme?"
+	line "¿Quieres un recuerdo de verano?"
+	line "¿Eh? ¿Que no?"
+	line "¿Quieres un duelo de cartas?"
+	line "¡Pues te voy a"
+	line "hacer papilla!"
+	done
+
+Text12d8:
+	text "¿Duelo con Imakuni? Red?"
+	done
+
+Text12d9:
+	text "¡6 cartas de Premio!"
+	line "¡O sea, un duelo a 6 Premios!"
+	done
+
+Text12da:
+	text "¿Qué? ¿No hay duelo?"
+	line "¿Pero por qué?"
+	line "Y yo que pensaba"
+	line "hacerte papilla..."
+	line "Con lo rojo que me he puesto,"
+	line "qué aburrimiento..."
+	done
+
+Text12db:
+	text "¡Toma ya! ¡He ganado!"
+	line "N-no es que me alegre tanto..."
+	line "Gano a menudo, la verdad..."
+	line "N-no me alegro nada..."
+	line "Bueno, ¡hasta otra!"
+	line "¡Ponte tú también rojo como yo!"
+	done
+
+Text12dc:
+	text "Uf, por los pelos."
+	line "Esta vez creía que perdía."
+	line "¿Eh? ¿Qué?"
+	line "¿Que he perdido? ¿Ya van 3?"
+	line "Vaya, no me había dado cuenta."
+	line "Qué remedio, toma esto."
+	done
+
+Text12dd:
+	text "Bueno, volveré a salir"
+	line "cada vez que me ponga rojo."
+	done
+
+Text12de:
+	text "Vaya, con esas vienes..."
+	line "Pues ¿qué hago yo ahora...?"
+	line "¿Eh? ¿Qué? ¿He perdido?"
+	line "¿Otra vez? ¿Ya van 6?"
+	line "¿Cómo he perdido? ¡No lo entiendo!"
+	line "Bueno, eso es otra cosa. Toma esto."
+	done
+
+Text12df:
+	text "Bueno, volveré a salir"
+	line "cada vez que me ponga más rojo."
+	done
+
+Text12e0:
+	text "Oye, ¿no parece que esta vez"
+	line "he ganado yo?"
+	line "¿Eh? ¿Otra derrota? ¿Por qué?"
+	line "¿Que ya he perdido 9 veces?"
+	line "Primero tengo que aprender"
+	line "cómo es que se pierde..."
+	done
+
+Text12e1:
+	text "Bueno, volveré a salir"
+	line "cada vez que me ponga rojísimo."
+	done
+
+Text12e2:
+	text "Me has puesto contra las cuerdas."
+	line "Casi pierdo, de verdad."
+	line "¿Eh? ¿Que he perdido?"
+	line "Vaya... Pues toma esto."
+	done
+
+Text12e3:
+	text "La próxima vez que nos veamos"
+	line "seré todavía más rojo."
+	line "¡Será un día que no olvidarás!"
+	line "¡Adiós! ¡Me voy de viaje!"
+	done
+
+BattleCenterWelcomeText:
+	text "¡Hola! ¡Te damos la bienvenida"
+	line "al Centro de Batalla!"
+	line "¡Gana sobres en duelos por cable!"
+	line "Si ganas, 3 sobres; si no, 1."
+	done
+
+BattleCenterBeginPromptText:
+	text "¿Empezar un duelo con alguien?"
+	done
+
+BattleCenterThankYouText:
+	text "Gracias por usar"
+	line "el Centro de Batalla."
+	done
+
+BattleCenterComeAgainText:
+	text "Esperamos"
+	line "volver a verte."
+	done
+
+BattleCenterWinRewardsText:
+	text "¡Enhorabuena!"
+	line "Has ganado el duelo."
+	line "A <RAMNAME>, por ganar,"
+	line "¡le regalamos 3 sobres!"
+	done
+
+BattleCenterLoseRewardsText:
+	text "Qué lástima..."
+	line " "
+	line "A <RAMNAME>"
+	line "¡le regalamos 1 sobre!"
+	done
+
+BattleCenter50WinsRewardsText:
+	text "¡Enhorabuena!"
+	line "¡50 victorias por cable!"
+	line "A <RAMNAME>"
+	line "¡le damos una moneda de recuerdo!"
+	done
+
+BattleCenterAppreciateContinuedSupportText:
+	text "Seguimos a tu disposición"
+	line "en el Centro de Batalla."
+	done
+
+BattleCenter100WinsRewardsText:
+	text "¡Enhorabuena!"
+	line "¡Nada menos que 100 victorias!"
+	line "A <RAMNAME>"
+	line "¡le damos una moneda de recuerdo!"
+	done
+
 GrassEnergyName:
 	text "Energía Planta"
 	done
@@ -28071,240 +28942,936 @@ BulbasaurName:
 	text "Bulbasaur"
 	done
 
+TackleName:
+	text "Placaje"
+	done
+
+RazorLeafName:
+	text "Hoja Afilada"
+	done
+
+SeedName:
+	text "Semilla"
+	done
+
+LeechSeedName:
+	text "Drenadoras"
+	done
+
+FirstAidName:
+	text "Primeros Auxilios"
+	done
+
+PoisonSeedName:
+	text "Semilla Venenosa"
+	done
+
 IvysaurName:
 	text "Ivysaur"
+	done
+
+VineWhipName:
+	text "Látigo Cepa"
+	done
+
+PoisonPowderName:
+	text "Polvo Veneno"
+	done
+
+LeechSeedAltName:
+	text "Drenadoras"
+	done
+
+VineWhipAltName:
+	text "Látigo Cepa"
 	done
 
 DarkIvysaurName:
 	text "Ivysaur Oscuro"
 	done
 
+VinePullName:
+	text "Tirón de Liana"
+	done
+
+FuryStrikesName:
+	text "Golpes Múltiples"
+	done
+
 VenusaurName:
 	text "Venusaur"
+	done
+
+SolarPowerName:
+	text "Energía Solar"
+	done
+
+MegaDrainName:
+	text "Megaagotar"
+	done
+
+EnergyTransName:
+	text "Energía Trans"
+	done
+
+SolarbeamName:
+	text "Rayo Solar"
 	done
 
 DarkVenusaurName:
 	text "Venusaur Oscuro"
 	done
 
+HorridPollenName:
+	text "Polen Horrible"
+	done
+
 CaterpieName:
 	text "Caterpie"
+	done
+
+StringShotName:
+	text "Disparo Demora"
+	done
+
+WormName:
+	text "Gusano"
 	done
 
 MetapodName:
 	text "Metapod"
 	done
 
+GreenShieldName:
+	text "Escudo Verde"
+	done
+
+MysteriousPowerName:
+	text "Polvo Misterioso"
+	done
+
+CocoonName:
+	text "Capullo"
+	done
+
+StiffenName:
+	text "Fortaleza"
+	done
+
+StunSporeName:
+	text "Paralizador"
+	done
+
 ButterfreeName:
 	text "Butterfree"
+	done
+
+WhirlwindName:
+	text "Remolino"
+	done
+
+ButterflyName:
+	text "Mariposa"
 	done
 
 WeedleName:
 	text "Weedle"
 	done
 
+PoisonStingName:
+	text "Picotazo Veneno"
+	done
+
+HairyBugName:
+	text "Oruga"
+	done
+
+PeckName:
+	text "Picotazo"
+	done
+
+PoisonHornName:
+	text "Cuerno Veneno"
+	done
+
 KakunaName:
 	text "Kakuna"
+	done
+
+PoisonFluidName:
+	text "Fluido Venenoso"
+	done
+
+RolloutName:
+	text "Rodar"
 	done
 
 BeedrillName:
 	text "Beedrill"
 	done
 
+TwineedleName:
+	text "Doble Ataque"
+	done
+
+PoisonBeeName:
+	text "Abeja Veneno"
+	done
+
 EkansName:
 	text "Ekans"
+	done
+
+SpitPoisonName:
+	text "Escupir Veneno"
+	done
+
+WrapName:
+	text "Constricción"
+	done
+
+SnakeName:
+	text "Serpiente"
+	done
+
+BiteName:
+	text "Mordisco"
 	done
 
 ArbokName:
 	text "Arbok"
 	done
 
+TerrorStrikeName:
+	text "Ataque Intimidante"
+	done
+
+PoisonFangName:
+	text "Colmillo Veneno"
+	done
+
+CobraName:
+	text "Cobra"
+	done
+
+DeadlyPoisonName:
+	text "Veneno Mortal"
+	done
+
 DarkArbokName:
 	text "Arbok Oscuro"
+	done
+
+StareName:
+	text "Mirada Paralizante"
+	done
+
+PoisonVaporName:
+	text "Niebla Venenosa"
 	done
 
 NidoranFName:
 	text "Nidoran♀"
 	done
 
+TailWhipName:
+	text "Mover la Cola"
+	done
+
+FurySwipesName:
+	text "Golpes Furia"
+	done
+
+CallForFamilyName:
+	text "Llamar a la Familia"
+	done
+
 NidorinaName:
 	text "Nidorina"
+	done
+
+StrengthInNumbersName:
+	text "Fuerza del Grupo"
+	done
+
+SupersonicName:
+	text "Supersónico"
+	done
+
+DoubleKickName:
+	text "Doble Patada"
 	done
 
 NidoqueenName:
 	text "Nidoqueen"
 	done
 
+BoyfriendsName:
+	text "Ataque Amoroso"
+	done
+
+MegaPunchName:
+	text "Megapuño"
+	done
+
+DrillName:
+	text "Taladro"
+	done
+
 NidoranMName:
 	text "Nidoran♂"
+	done
+
+HornHazardName:
+	text "Peligro Cuerno"
+	done
+
+FocusEnergyName:
+	text "Foco Energía"
+	done
+
+HornRushName:
+	text "Embestida con Cuerno"
 	done
 
 NidorinoName:
 	text "Nidorino"
 	done
 
+SwiftLungeName:
+	text "Estocada Veloz"
+	done
+
+HornDrillName:
+	text "Perforador"
+	done
+
 NidokingName:
 	text "Nidoking"
+	done
+
+ThrashName:
+	text "Saña"
+	done
+
+ToxicName:
+	text "Tóxico"
 	done
 
 ZubatName:
 	text "Zubat"
 	done
 
+RamName:
+	text "Embestir"
+	done
+
+BatName:
+	text "Murciélago"
+	done
+
+LeechLifeName:
+	text "Chupavidas"
+	done
+
+SuspiciousSoundwaveName:
+	text "Onda Sospechosa"
+	done
+
 GolbatName:
 	text "Golbat"
+	done
+
+NosediveName:
+	text "Picado"
+	done
+
+WingAttackName:
+	text "Ataque Ala"
 	done
 
 DarkGolbatName:
 	text "Golbat Oscuro"
 	done
 
+SneakAttackName:
+	text "Mordisco Furtivo"
+	done
+
+FlitterName:
+	text "Vuelo Errático"
+	done
+
 OddishName:
 	text "Oddish"
+	done
+
+SproutName:
+	text "Brotar"
+	done
+
+WeedName:
+	text "Hierbajo"
+	done
+
+SleepPowderName:
+	text "Somnífero"
 	done
 
 GloomName:
 	text "Gloom"
 	done
 
+FoulOdorName:
+	text "Mal Olor"
+	done
+
 DarkGloomName:
 	text "Gloom Oscuro"
+	done
+
+PollenStenchName:
+	text "Polen Apestoso"
 	done
 
 VileplumeName:
 	text "Vileplume"
 	done
 
+HealName:
+	text "Curación"
+	done
+
+PetalDanceName:
+	text "Danza Pétalo"
+	done
+
+FlowerName:
+	text "Flor"
+	done
+
 DarkVileplumeName:
 	text "Vileplume Oscuro"
+	done
+
+HayFeverName:
+	text "Fiebre del Heno"
+	done
+
+PetalWhirlwindName:
+	text "Remolino de Pétalos"
 	done
 
 ParasName:
 	text "Paras"
 	done
 
+ScratchName:
+	text "Arañazo"
+	done
+
+SporeName:
+	text "Espora"
+	done
+
+MushroomName:
+	text "Hongo"
+	done
+
+ScatterSporesName:
+	text "Esparcir Esporas"
+	done
+
 ParasectName:
 	text "Parasect"
+	done
+
+SlashName:
+	text "Cuchillada"
+	done
+
+ToxicSporeName:
+	text "Espora Tóxica"
 	done
 
 VenonatName:
 	text "Venonat"
 	done
 
+InsectName:
+	text "Insecto"
+	done
+
+DisableName:
+	text "Anulación"
+	done
+
+PsybeamName:
+	text "Psicorrayo"
+	done
+
 VenomothName:
 	text "Venomoth"
+	done
+
+StirUpTwisterName:
+	text "Levantar Tornado"
+	done
+
+RainbowPowderName:
+	text "Polvo Arcoíris"
+	done
+
+PoisonMothName:
+	text "Polilla Venenosa"
+	done
+
+ShiftName:
+	text "Cambio de Color"
+	done
+
+VenomPowderName:
+	text "Polvo Venenoso"
 	done
 
 BellsproutName:
 	text "Bellsprout"
 	done
 
+SwayName:
+	text "Balanceo"
+	done
+
 WeepinbellName:
 	text "Weepinbell"
+	done
+
+RegenerationName:
+	text "Regeneración"
+	done
+
+DissolveName:
+	text "Disolver"
+	done
+
+FlycatcherName:
+	text "Matamoscas"
 	done
 
 VictreebelName:
 	text "Victreebel"
 	done
 
+LureName:
+	text "Aroma Tentador"
+	done
+
+AcidName:
+	text "Ácido"
+	done
+
 GrimerName:
 	text "Grimer"
+	done
+
+PoisonGasName:
+	text "Gas Venenoso"
+	done
+
+StickyHandsName:
+	text "Manos Pegajosas"
+	done
+
+SludgeCategoryName:
+	text "Lodo"
+	done
+
+NastyGooName:
+	text "Pringue"
+	done
+
+MinimizeName:
+	text "Reducción"
 	done
 
 MukName:
 	text "Muk"
 	done
 
+ToxicGasName:
+	text "Gas Químico"
+	done
+
+SludgeMoveName:
+	text "Residuos"
+	done
+
 DarkMukName:
 	text "Muk Oscuro"
+	done
+
+StickyGooName:
+	text "Fluido Pegajoso"
+	done
+
+SludgePunchName:
+	text "Puño Lodo"
 	done
 
 ExeggcuteName:
 	text "Exeggcute"
 	done
 
+HypnosisMoveName:
+	text "Hipnosis"
+	done
+
+EggName:
+	text "Huevo"
+	done
+
 ExeggutorName:
 	text "Exeggutor"
+	done
+
+TeleportName:
+	text "Teletransporte"
+	done
+
+BigEggsplosionName:
+	text "Lanzahuevos MAX"
+	done
+
+CoconutName:
+	text "Coco"
 	done
 
 KoffingName:
 	text "Koffing"
 	done
 
+FoulGasName:
+	text "Gas Fétido"
+	done
+
+ConfusionGasName:
+	text "Gas Confusor"
+	done
+
 WeezingName:
 	text "Weezing"
+	done
+
+PoisonMistName:
+	text "Niebla Tóxica"
+	done
+
+GasExplosionName:
+	text "Explosión de Gas"
+	done
+
+SmogName:
+	text "Polución"
+	done
+
+SelfdestructName:
+	text "Autodestrucción"
 	done
 
 DarkWeezingName:
 	text "Weezing Oscuro"
 	done
 
+MassExplosionName:
+	text "Explosión en Masa"
+	done
+
+StunGasName:
+	text "Gas Paralizante"
+	done
+
 TangelaName:
 	text "Tangela"
+	done
+
+BindName:
+	text "Atadura"
+	done
+
+VineName:
+	text "Enredadera"
+	done
+
+PoisonWhipName:
+	text "Látigo Venenoso"
 	done
 
 ScytherName:
 	text "Scyther"
 	done
 
+SlashingStrikeName:
+	text "Tajo Descendente"
+	done
+
+MantisName:
+	text "Mantis"
+	done
+
+SwordsDanceName:
+	text "Danza Espada"
+	done
+
 PinsirName:
 	text "Pinsir"
+	done
+
+SlicingThrowName:
+	text "Pinzar y Lanzar"
+	done
+
+StagbeetleName:
+	text "Escarabajo"
+	done
+
+IrongripName:
+	text "Pinza Férrea"
+	done
+
+GuillotineName:
+	text "Guillotina"
 	done
 
 CharmanderName:
 	text "Charmander"
 	done
 
+GatherFireName:
+	text "Recibir Fuego"
+	done
+
+FireTailName:
+	text "Cola de Fuego"
+	done
+
+LizardName:
+	text "Lagartija"
+	done
+
+EmberName:
+	text "Ascuas"
+	done
+
+GrowlName:
+	text "Gruñido"
+	done
+
 CharmeleonName:
 	text "Charmeleon"
+	done
+
+FlamethrowerName:
+	text "Lanzallamas"
+	done
+
+FlameName:
+	text "Llama"
 	done
 
 DarkCharmeleonName:
 	text "Charmeleon Oscuro"
 	done
 
+TailSlapName:
+	text "Coletazo"
+	done
+
+FireballName:
+	text "Bola de Fuego"
+	done
+
 CharizardName:
 	text "Charizard"
+	done
+
+EnergyBurnName:
+	text "Quemar Energía"
+	done
+
+FireSpinName:
+	text "Giro Fuego"
 	done
 
 DarkCharizardName:
 	text "Charizard Oscuro"
 	done
 
+NailFlickName:
+	text "Toque de Uña"
+	done
+
+ContinuousFireballName:
+	text "Bolas de Fuego"
+	done
+
 VulpixName:
 	text "Vulpix"
+	done
+
+ConfuseRayName:
+	text "Rayo Confuso"
+	done
+
+FoxName:
+	text "Zorro"
+	done
+
+FoxFireName:
+	text "Fuego Fatuo"
 	done
 
 NinetalesName:
 	text "Ninetales"
 	done
 
+LureAltName:
+	text "Seducir"
+	done
+
+FireBlastName:
+	text "Llamarada"
+	done
+
+MixUpName:
+	text "Revolver"
+	done
+
+DancingEmbersName:
+	text "Danza de Ascuas"
+	done
+
 DarkNinetalesName:
 	text "Ninetales Oscuro"
+	done
+
+PerplexName:
+	text "Desconcierto"
+	done
+
+NineTailsName:
+	text "Nueve Colas"
 	done
 
 GrowlitheName:
 	text "Growlithe"
 	done
 
+LungeName:
+	text "Abalanzarse"
+	done
+
+PuppyName:
+	text "Perrito"
+	done
+
+ErrandRunningName:
+	text "Recado"
+	done
+
+FlareName:
+	text "Llama"
+	done
+
 ArcanineName:
 	text "Arcanine"
+	done
+
+QuickAttackName:
+	text "Ataque Rápido"
+	done
+
+FlamesOfRageName:
+	text "Llamas de Ira"
+	done
+
+LegendaryName:
+	text "Legendario"
+	done
+
+TakeDownName:
+	text "Derribo"
 	done
 
 PonytaName:
 	text "Ponyta"
 	done
 
+SmashKickName:
+	text "Patada"
+	done
+
+FireworksName:
+	text "Pavesas"
+	done
+
+FireHorseName:
+	text "Caballo de Fuego"
+	done
+
 RapidashName:
 	text "Rapidash"
+	done
+
+FlameInfernoName:
+	text "Infierno de Llamas"
+	done
+
+KickAwayName:
+	text "Mandar a Patadas"
+	done
+
+StompName:
+	text "Pisotón"
+	done
+
+AgilityName:
+	text "Agilidad"
 	done
 
 DarkRapidashName:
 	text "Rapidash Oscuro"
 	done
 
+RearKickName:
+	text "Coz"
+	done
+
+FlamePillarName:
+	text "Columna de Fuego"
+	done
+
 MagmarName:
 	text "Magmar"
+	done
+
+FirePunchName:
+	text "Puño Fuego"
+	done
+
+SpitfireName:
+	text "Escupefuego"
+	done
+
+BurningFireName:
+	text "Fuego Abrasador"
+	done
+
+MagmaPunchName:
+	text "Puño Magma"
+	done
+
+SmokescreenName:
+	text "Pantalla de Humo"
 	done
 
 FlareonName:
@@ -28315,136 +29882,480 @@ EeveeName:
 	text "Eevee"
 	done
 
+RageName:
+	text "Furia"
+	done
+
 DarkFlareonName:
 	text "Flareon Oscuro"
+	done
+
+PlayingWithFireName:
+	text "Jugar con Fuego"
 	done
 
 MoltresName:
 	text "Moltres"
 	done
 
+WildfireName:
+	text "Incendio Forestal"
+	done
+
+DiveBombName:
+	text "Ataque Celeste"
+	done
+
+DryUpName:
+	text "Secar"
+	done
+
+FireWingName:
+	text "Ala de Fuego"
+	done
+
+FiregiverName:
+	text "Traer Fuego"
+	done
+
 SquirtleName:
 	text "Squirtle"
+	done
+
+BubbleName:
+	text "Burbuja"
+	done
+
+WithdrawName:
+	text "Refugio"
+	done
+
+TinyTurtleName:
+	text "Tortuguita"
+	done
+
+SkullBashName:
+	text "Cabezazo"
+	done
+
+WaterPowerName:
+	text "Poder Agua"
+	done
+
+PoundName:
+	text "Destructor"
+	done
+
+ShellAttackName:
+	text "Ataque Caparazón"
 	done
 
 WartortleName:
 	text "Wartortle"
 	done
 
+TurtleName:
+	text "Tortuga"
+	done
+
+SurfName:
+	text "Surf"
+	done
+
 DarkWartortleName:
 	text "Wartortle Oscuro"
+	done
+
+DoubleSlapName:
+	text "Doble Bofetón"
+	done
+
+MirrorShellName:
+	text "Caparazón Espejo"
 	done
 
 BlastoiseName:
 	text "Blastoise"
 	done
 
+RainDanceName:
+	text "Danza Lluvia"
+	done
+
+HydroPumpName:
+	text "Hidrobomba"
+	done
+
+ShellfishName:
+	text "Marisco"
+	done
+
 DarkBlastoiseName:
 	text "Blastoise Oscuro"
+	done
+
+HydrocannonName:
+	text "Hidrocañón"
+	done
+
+RocketTackleName:
+	text "Placaje Cohete"
 	done
 
 PsyduckName:
 	text "Psyduck"
 	done
 
+HeadacheName:
+	text "Dolor de Cabeza"
+	done
+
+DuckName:
+	text "Pato"
+	done
+
+DizzinessName:
+	text "Mareo"
+	done
+
+WaterGunName:
+	text "Pistola Agua"
+	done
+
 GolduckName:
 	text "Golduck"
+	done
+
+PsyshockName:
+	text "Confusión"
+	done
+
+HyperBeamName:
+	text "Hiperrayo"
+	done
+
+PsychicName:
+	text "Psíquico"
+	done
+
+WaveSplashName:
+	text "Salpicadura"
 	done
 
 DarkGolduckName:
 	text "Golduck Oscuro"
 	done
 
+ThirdEyeName:
+	text "Tercer Ojo"
+	done
+
+SuperPsyName:
+	text "Superconfusión"
+	done
+
 PoliwagName:
 	text "Poliwag"
+	done
+
+TadpoleName:
+	text "Renacuajo"
 	done
 
 PoliwhirlName:
 	text "Poliwhirl"
 	done
 
+AmnesiaName:
+	text "Amnesia"
+	done
+
+TwiddleName:
+	text "Vueltas"
+	done
+
+BodySlamName:
+	text "Golpe Cuerpo"
+	done
+
 PoliwrathName:
 	text "Poliwrath"
+	done
+
+WhirlpoolName:
+	text "Torbellino"
 	done
 
 TentacoolName:
 	text "Tentacool"
 	done
 
+CowardiceName:
+	text "Cobardía"
+	done
+
+JellyfishName:
+	text "Medusa"
+	done
+
 TentacruelName:
 	text "Tentacruel"
+	done
+
+JellyfishStingName:
+	text "Aguijón Medusa"
 	done
 
 SeelName:
 	text "Seel"
 	done
 
+IceBeamName:
+	text "Rayo Hielo"
+	done
+
+SeaLionName:
+	text "León Marino"
+	done
+
+HeadbuttName:
+	text "Golpe Cabeza"
+	done
+
 DewgongName:
 	text "Dewgong"
+	done
+
+RestName:
+	text "Descanso"
+	done
+
+AuroraWaveName:
+	text "Onda Aurora"
+	done
+
+AuroraBeamName:
+	text "Rayo Aurora"
 	done
 
 ShellderName:
 	text "Shellder"
 	done
 
+HideInShellName:
+	text "Cerrar Concha"
+	done
+
+BivalveName:
+	text "Bivalvo"
+	done
+
+WaterSpoutName:
+	text "Chorro de Agua"
+	done
+
 CloysterName:
 	text "Cloyster"
+	done
+
+ClampName:
+	text "Tenaza"
+	done
+
+SpikeCannonName:
+	text "Clavo Cañón"
 	done
 
 KrabbyName:
 	text "Krabby"
 	done
 
+GuillotineAltName:
+	text "Guillotina"
+	done
+
+RiverCrabName:
+	text "Cangrejo"
+	done
+
+IrongripAltName:
+	text "Agarre"
+	done
+
 KinglerName:
 	text "Kingler"
+	done
+
+FlailName:
+	text "Azote"
+	done
+
+CrabhammerName:
+	text "Martillazo"
+	done
+
+PincerName:
+	text "Tenaza"
+	done
+
+SaltWaterName:
+	text "Violinista"
+	done
+
+DoubleEdgedPincersName:
+	text "Pinza de Doble Filo"
 	done
 
 HorseaName:
 	text "Horsea"
 	done
 
+DragonName:
+	text "Dragón"
+	done
+
+HideName:
+	text "Esconderse"
+	done
+
 SeadraName:
 	text "Seadra"
+	done
+
+WaterBombName:
+	text "Bomba de Agua"
 	done
 
 GoldeenName:
 	text "Goldeen"
 	done
 
+HornAttackName:
+	text "Cornada"
+	done
+
+GoldfishName:
+	text "Pez Color"
+	done
+
 SeakingName:
 	text "Seaking"
+	done
+
+WaterfallName:
+	text "Cascada"
 	done
 
 StaryuName:
 	text "Staryu"
 	done
 
+SlapName:
+	text "Palmada"
+	done
+
+StarshapeName:
+	text "Estrellada"
+	done
+
+StrangeBeamName:
+	text "Rayo Misterioso"
+	done
+
+SpinningAttackName:
+	text "Ataque Giratorio"
+	done
+
 StarmieName:
 	text "Starmie"
+	done
+
+RecoverName:
+	text "Recuperación"
+	done
+
+StarFreezeName:
+	text "Congelación Estelar"
+	done
+
+MysteriousName:
+	text "Misterioso"
 	done
 
 DarkStarmieName:
 	text "Starmie Oscuro"
 	done
 
+RebirthName:
+	text "Renacer"
+	done
+
+SpinningShowerName:
+	text "Ducha Giratoria"
+	done
+
 MagikarpName:
 	text "Magikarp"
+	done
+
+FlopName:
+	text "Brincar"
+	done
+
+RapidEvolutionName:
+	text "Evolución Cascada"
+	done
+
+FishName:
+	text "Pez"
+	done
+
+TrickleName:
+	text "Chapoteo"
+	done
+
+DragonRageName:
+	text "Furia Dragón"
 	done
 
 GyaradosName:
 	text "Gyarados"
 	done
 
+BubblebeamName:
+	text "Rayo Burbuja"
+	done
+
+AtrociousName:
+	text "Atrocidad"
+	done
+
 DarkGyaradosName:
 	text "Gyarados Oscuro"
+	done
+
+FinalBeamName:
+	text "Rayo Final"
 	done
 
 LaprasName:
 	text "Lapras"
 	done
 
+SingName:
+	text "Canto"
+	done
+
+TransportName:
+	text "Transporte"
+	done
+
 VaporeonName:
 	text "Vaporeon"
+	done
+
+BubbleJetName:
+	text "Burbuja"
 	done
 
 DarkVaporeonName:
@@ -28459,24 +30370,112 @@ MysteriousFossilName:
 	text "Fósil Misterioso"
 	done
 
+ClairvoyanceName:
+	text "Clarividencia"
+	done
+
+SpiralName:
+	text "Espiral"
+	done
+
+PrehistoricDreamName:
+	text "Sueño Prehistórico"
+	done
+
+RollingTackleName:
+	text "Placaje Rodante"
+	done
+
+FossilGuidanceName:
+	text "Guía Fósil"
+	done
+
 OmastarName:
 	text "Omastar"
+	done
+
+TentacleGripName:
+	text "Agarre de Tentáculos"
+	done
+
+CorrosiveAcidName:
+	text "Ácido Corrosivo"
 	done
 
 ArticunoName:
 	text "Articuno"
 	done
 
+AuroraVeilName:
+	text "Velo Aurora"
+	done
+
+FreezeName:
+	text "Congelar"
+	done
+
+FreezeDryName:
+	text "Liofilizar"
+	done
+
+BlizzardName:
+	text "Ventisca"
+	done
+
+QuickfreezeName:
+	text "Congelar"
+	done
+
+IceBreathName:
+	text "Aliento Helado"
+	done
+
 MarillName:
 	text "Marill"
+	done
+
+AquamouseName:
+	text "Ratón Agua"
 	done
 
 PikachuName:
 	text "Pikachu"
 	done
 
+ThundershockName:
+	text "Impactrueno"
+	done
+
+MouseName:
+	text "Ratón"
+	done
+
+GnawName:
+	text "Roer"
+	done
+
+ThunderJoltName:
+	text "Electrochoque"
+	done
+
+RechargeName:
+	text "Carga"
+	done
+
+ThunderboltName:
+	text "Rayo"
+	done
+
+SparkName:
+	text "Chispa"
+	done
+
 FlyingPikachuName:
 	text "Pikachu Volador"
+	done
+
+FlyName:
+	text "Vuelo"
 	done
 
 SurfingPikachuName:
@@ -28487,280 +30486,1080 @@ RaichuName:
 	text "Raichu"
 	done
 
+ShortCircuitName:
+	text "Cortocircuito"
+	done
+
+SparkingKickName:
+	text "Patada Eléctrica"
+	done
+
+ThunderName:
+	text "Trueno"
+	done
+
+GigashockName:
+	text "Gigachispa"
+	done
+
 DarkRaichuName:
 	text "Raichu Oscuro"
+	done
+
+SurpriseThunderName:
+	text "Trueno Sorpresa"
 	done
 
 MagnemiteName:
 	text "Magnemite"
 	done
 
+MagnetismName:
+	text "Magnetismo en Serie"
+	done
+
+MagnetCategoryName:
+	text "Imán"
+	done
+
+ThunderWaveName:
+	text "Onda Trueno"
+	done
+
+MagneticStormName:
+	text "Tormenta Magnética"
+	done
+
+MagnetMoveName:
+	text "Imán"
+	done
+
+SuperconductivityName:
+	text "Superconductividad"
+	done
+
 MagnetonName:
 	text "Magneton"
+	done
+
+MicrowaveName:
+	text "Microondas"
+	done
+
+SonicboomName:
+	text "Bomba Sónica"
 	done
 
 DarkMagnetonName:
 	text "Magneton Oscuro"
 	done
 
+MagneticLinesName:
+	text "Líneas Magnéticas"
+	done
+
 VoltorbName:
 	text "Voltorb"
+	done
+
+GroupSparkName:
+	text "Chispa en Grupo"
+	done
+
+BallName:
+	text "Bola"
+	done
+
+SpeedBallName:
+	text "Bola Veloz"
 	done
 
 ElectrodeName:
 	text "Electrode"
 	done
 
+EnergySpikeName:
+	text "Control de Energía"
+	done
+
+ChainLightningName:
+	text "Chisporroteo"
+	done
+
 DarkElectrodeName:
 	text "Electrode Oscuro"
+	done
+
+EnergyBombName:
+	text "Bomba de Energía"
 	done
 
 ElectabuzzName:
 	text "Electabuzz"
 	done
 
+LightScreenName:
+	text "Pantalla de Luz"
+	done
+
+ThunderpunchName:
+	text "Puño Trueno"
+	done
+
 JolteonName:
 	text "Jolteon"
+	done
+
+StunNeedleName:
+	text "Aguja Paralizante"
+	done
+
+PinMissileName:
+	text "Pin Misil"
 	done
 
 DarkJolteonName:
 	text "Jolteon Oscuro"
 	done
 
+LightningFlashName:
+	text "Destello Trueno"
+	done
+
+ThunderAttackName:
+	text "Ataque Trueno"
+	done
+
 ZapdosName:
 	text "Zapdos"
+	done
+
+RagingThunderName:
+	text "Rayo Caído"
+	done
+
+ThunderCrashName:
+	text "Choque Trueno"
+	done
+
+ThunderstormName:
+	text "Tormenta Eléctrica"
+	done
+
+PealOfThunderName:
+	text "Trueno Entrante"
+	done
+
+BigThunderName:
+	text "Gran Trueno"
 	done
 
 SandshrewName:
 	text "Sandshrew"
 	done
 
+SandAttackName:
+	text "Ataque Arena"
+	done
+
+SwiftName:
+	text "Meteoros"
+	done
+
 SandslashName:
 	text "Sandslash"
+	done
+
+SandVeilName:
+	text "Velo Arena"
+	done
+
+RollingNeedleName:
+	text "Aguja Rodante"
 	done
 
 DiglettName:
 	text "Diglett"
 	done
 
+DigName:
+	text "Excavar"
+	done
+
+MudSlapName:
+	text "Bofetón Lodo"
+	done
+
+MoleName:
+	text "Topo"
+	done
+
+DigUnderName:
+	text "Bajo Tierra"
+	done
+
+TripOverName:
+	text "Zancadilla"
+	done
+
 DugtrioName:
 	text "Dugtrio"
+	done
+
+EarthquakeName:
+	text "Terremoto"
+	done
+
+GoUndergroundName:
+	text "Enterrarse"
+	done
+
+EarthWaveName:
+	text "Onda Terrestre"
 	done
 
 DarkDugtrioName:
 	text "Dugtrio Oscuro"
 	done
 
+SinkholeName:
+	text "Socavón"
+	done
+
+KnockDownName:
+	text "Derribar"
+	done
+
 MankeyName:
 	text "Mankey"
+	done
+
+PeekName:
+	text "Espiar"
+	done
+
+PigMonkeyName:
+	text "Mono Cerdo"
+	done
+
+MischiefName:
+	text "Diablura"
+	done
+
+AngerName:
+	text "Enfadarse"
 	done
 
 PrimeapeName:
 	text "Primeape"
 	done
 
+TantrumName:
+	text "Rabieta"
+	done
+
 DarkPrimeapeName:
 	text "Primeape Oscuro"
+	done
+
+FrenzyName:
+	text "Ferocidad"
+	done
+
+FrenziedAttackName:
+	text "Frenesí"
 	done
 
 MachopName:
 	text "Machop"
 	done
 
+FocusedOneShotName:
+	text "Puño Certero"
+	done
+
+CorkscrewPunchName:
+	text "Tortazo"
+	done
+
+SuperpowerName:
+	text "Superpoder"
+	done
+
+LowKickName:
+	text "Patada Baja"
+	done
+
+PunchName:
+	text "Puñetazo"
+	done
+
+KickName:
+	text "Patada"
+	done
+
 MachokeName:
 	text "Machoke"
+	done
+
+WickedJabName:
+	text "Golpe Infernal"
+	done
+
+FocusBlastName:
+	text "Esfera Aural"
+	done
+
+MegaKickName:
+	text "Megapatada"
+	done
+
+SteadyPunchName:
+	text "Puño Uno-Dos"
+	done
+
+KarateChopName:
+	text "Golpe Kárate"
+	done
+
+SubmissionName:
+	text "Sumisión"
 	done
 
 DarkMachokeName:
 	text "Machoke Oscuro"
 	done
 
+DragOffName:
+	text "Arrastrar"
+	done
+
+KnockBackName:
+	text "Mandar a Golpes"
+	done
+
 MachampName:
 	text "Machamp"
+	done
+
+SeethingAngerName:
+	text "Estallido de Ira"
+	done
+
+FlingName:
+	text "Lanzar Lejos"
+	done
+
+StrikesBackName:
+	text "Contraataque"
+	done
+
+SeismicTossName:
+	text "Sísmico"
 	done
 
 DarkMachampName:
 	text "Machamp Oscuro"
 	done
 
+FlingAltName:
+	text "Echar Fuera"
+	done
+
 GeodudeName:
 	text "Geodude"
+	done
+
+HardenName:
+	text "Endurecerse"
+	done
+
+RockName:
+	text "Roca"
+	done
+
+StoneBarrageName:
+	text "Lluvia de Piedras"
 	done
 
 GravelerName:
 	text "Graveler"
 	done
 
+BoulderSmashName:
+	text "Rompepiedras"
+	done
+
+StoneBarrageAltName:
+	text "Lluvia de Rocas"
+	done
+
+RockThrowName:
+	text "Caída de Rocas"
+	done
+
 GolemName:
 	text "Golem"
+	done
+
+AvalancheName:
+	text "Avalancha"
+	done
+
+MegatonName:
+	text "Megatón"
+	done
+
+RockBlastName:
+	text "Lanzarrocas"
 	done
 
 OnixName:
 	text "Onix"
 	done
 
+RockSnakeName:
+	text "Serpiente Roca"
+	done
+
+RockSealName:
+	text "Sello Roca"
+	done
+
 CuboneName:
 	text "Cubone"
+	done
+
+SnivelName:
+	text "Lloriquear"
+	done
+
+LonelyName:
+	text "Solitario"
+	done
+
+BoneTossName:
+	text "Lanzar Hueso"
 	done
 
 MarowakName:
 	text "Marowak"
 	done
 
+BonemerangName:
+	text "Huesomerang"
+	done
+
+CallForFriendName:
+	text "Pedir Ayuda"
+	done
+
+BoneKeeperName:
+	text "Apilahueso"
+	done
+
+BoneAttackName:
+	text "Ataque Hueso"
+	done
+
+WailName:
+	text "Berrear"
+	done
+
 DarkMarowakName:
 	text "Marowak Oscuro"
+	done
+
+BoneHeadbuttName:
+	text "Cabezazo Hueso"
 	done
 
 HitmonleeName:
 	text "Hitmonlee"
 	done
 
+RollingKickName:
+	text "Patada Giro"
+	done
+
+StretchKickName:
+	text "Patada Elástica"
+	done
+
+HighJumpKick:
+	text "Patada Salto Alta"
+	done
+
 HitmonchanName:
 	text "Hitmonchan"
+	done
+
+MatchPunchName:
+	text "Ultrapuño"
+	done
+
+JabName:
+	text "Directo"
+	done
+
+SpecialPunchName:
+	text "Puño Especial"
 	done
 
 RhyhornName:
 	text "Rhyhorn"
 	done
 
+LeerName:
+	text "Malicioso"
+	done
+
+SpikesName:
+	text "Pinchos"
+	done
+
 RhydonName:
 	text "Rhydon"
+	done
+
+MountainBreakName:
+	text "Derrumbe"
+	done
+
+OneTwoStrikeName:
+	text "Doble Estocada"
+	done
+
+RamAltName:
+	text "Choque"
 	done
 
 KabutoName:
 	text "Kabuto"
 	done
 
+KabutoArmorName:
+	text "Armadura Kabuto"
+	done
+
+FossilizeName:
+	text "Fosilizar"
+	done
+
+SharpClawsName:
+	text "Garra Afilada"
+	done
+
 KabutopsName:
 	text "Kabutops"
+	done
+
+SharpSickleName:
+	text "Hoz Afilada"
+	done
+
+AbsorbName:
+	text "Absorber"
 	done
 
 AerodactylName:
 	text "Aerodactyl"
 	done
 
+PrehistoricPowerName:
+	text "Poder Prehistórico"
+	done
+
+FossilName:
+	text "Fósil"
+	done
+
+TailspinAttackName:
+	text "Ataque en Barrena"
+	done
+
 AbraName:
 	text "Abra"
+	done
+
+PsychicBeamName:
+	text "Rayo Psíquico"
+	done
+
+VanishName:
+	text "Desaparecer"
 	done
 
 KadabraName:
 	text "Kadabra"
 	done
 
+PsychoPanicName:
+	text "Pánico Psíquico"
+	done
+
+BlinkName:
+	text "Parpadeo"
+	done
+
 DarkKadabraName:
 	text "Kadabra Oscuro"
+	done
+
+MatterExchangeName:
+	text "Intercambio de Materia"
+	done
+
+MindShockName:
+	text "Choque Mental"
 	done
 
 AlakazamName:
 	text "Alakazam"
 	done
 
+DamageSwapName:
+	text "Intercambio de Daño"
+	done
+
+TransDamageName:
+	text "Transferir Daño"
+	done
+
 DarkAlakazamName:
 	text "Alakazam Oscuro"
+	done
+
+TeleportBlastName:
+	text "Teletransp. Explosivo"
 	done
 
 SlowpokeName:
 	text "Slowpoke"
 	done
 
+DopeyName:
+	text "Atontado"
+	done
+
+AfternoonNapName:
+	text "Siesta al Sol"
+	done
+
+SpacingOutName:
+	text "Embobarse"
+	done
+
+ScavengeName:
+	text "Rebuscar"
+	done
+
 SlowbroName:
 	text "Slowbro"
+	done
+
+StrangeBehaviorName:
+	text "Conducta Extraña"
+	done
+
+HermitcrabName:
+	text "Ermitaño"
+	done
+
+BigYawnName:
+	text "Gran Bostezo"
+	done
+
+BigSnoreName:
+	text "Gran Ronquido"
 	done
 
 DarkSlowbroName:
 	text "Slowbro Oscuro"
 	done
 
+ReelInName:
+	text "Pescar"
+	done
+
+FickleAttackName:
+	text "Ataque Caprichoso"
+	done
+
 GastlyName:
 	text "Gastly"
+	done
+
+SleepingGasName:
+	text "Gas Somnífero"
+	done
+
+DestinyBondName:
+	text "Mismo Destino"
+	done
+
+GasName:
+	text "Gas"
+	done
+
+SpookifyName:
+	text "Asustar"
+	done
+
+FadeToBlackName:
+	text "Oscuridad"
+	done
+
+LickName:
+	text "Lengüetazo"
+	done
+
+EnergyConversionName:
+	text "Conversión de Energía"
 	done
 
 HaunterName:
 	text "Haunter"
 	done
 
+TransparencyName:
+	text "Transparencia"
+	done
+
+NightmareName:
+	text "Pesadilla"
+	done
+
+DreamEaterName:
+	text "Comesueños"
+	done
+
+EerieLightName:
+	text "Luz Siniestra"
+	done
+
+GrudgeName:
+	text "Rencor"
+	done
+
+PoltergeistName:
+	text "Poltergeist"
+	done
+
+BadDreamsName:
+	text "Mal Sueño"
+	done
+
 DarkHaunterName:
 	text "Haunter Oscuro"
+	done
+
+BotherName:
+	text "Fastidiar"
 	done
 
 GengarName:
 	text "Gengar"
 	done
 
+CurseName:
+	text "Maldición"
+	done
+
+DarkMindName:
+	text "Mente Oscura"
+	done
+
+ShadowName:
+	text "Sombra"
+	done
+
+PowerOfDarknessName:
+	text "Poder Oscuro"
+	done
+
+PsyHorrorName:
+	text "Horror Psíquico"
+	done
+
 DarkGengarName:
 	text "Gengar Oscuro"
+	done
+
+PlayTricksName:
+	text "Juguetear"
+	done
+
+PushAsideName:
+	text "Desaparición"
 	done
 
 DrowzeeName:
 	text "Drowzee"
 	done
 
+LongDistanceHypnosisName:
+	text "Hipnosis a Distancia"
+	done
+
+HypnosisCategoryName:
+	text "Hipnosis"
+	done
+
 HypnoName:
 	text "Hypno"
+	done
+
+PuppetMasterName:
+	text "Titiritero"
+	done
+
+ProphecyName:
+	text "Profecía"
 	done
 
 DarkHypnoName:
 	text "Hypno Oscuro"
 	done
 
+PsypunchName:
+	text "Psicopuño"
+	done
+
+BenchManipulationName:
+	text "Manipular Banca"
+	done
+
 MrMimeName:
 	text "Mr. Mime"
+	done
+
+DampeningShieldName:
+	text "Daño Neutral"
+	done
+
+JugglingName:
+	text "Malabares"
+	done
+
+BarrierName:
+	text "Barrera"
+	done
+
+InvisibleWallName:
+	text "Muro Misterioso"
+	done
+
+MeditateName:
+	text "Postura de Yoga"
 	done
 
 JynxName:
 	text "Jynx"
 	done
 
+IcePunchName:
+	text "Puño Hielo"
+	done
+
+ColdBreathName:
+	text "Aliento Frío"
+	done
+
+HumanShapeName:
+	text "Forma Humana"
+	done
+
 MewtwoName:
 	text "Mewtwo"
+	done
+
+TelekinesisName:
+	text "Telequinesis"
+	done
+
+GeneticName:
+	text "Genético"
+	done
+
+PsycrushName:
+	text "Psicochoque"
+	done
+
+EnergyAbsorptionName:
+	text "Absorber Energía"
+	done
+
+PsyburnName:
+	text "Psicoquemadura"
+	done
+
+CompleteRecoveryName:
+	text "Recuperación Total"
+	done
+
+PsychoBlastName:
+	text "Psicoexplosión"
 	done
 
 GRsMewtwoName:
 	text "Mewtwo del Team GR"
 	done
 
+DarkWaveName:
+	text "Onda Oscura"
+	done
+
+DarkAmplificationName:
+	text "Amplificación Oscura"
+	done
+
 MewName:
 	text "Mew"
+	done
+
+NeutralShieldName:
+	text "Escudo Neutral"
+	done
+
+NewSpeciesName:
+	text "Nueva Especie"
+	done
+
+MysteryAttackName:
+	text "Poder Desconocido"
+	done
+
+PsywaveName:
+	text "Psicoonda"
+	done
+
+DevolutionBeamName:
+	text "Rayo Involución"
 	done
 
 PidgeyName:
 	text "Pidgey"
 	done
 
+TinyBirdName:
+	text "Pajarito"
+	done
+
+GustName:
+	text "Tornado"
+	done
+
 PidgeottoName:
 	text "Pidgeotto"
+	done
+
+MirrorMoveName:
+	text "Movimiento Espejo"
+	done
+
+BirdName:
+	text "Pájaro"
+	done
+
+TwisterName:
+	text "Ciclón"
 	done
 
 PidgeotName:
 	text "Pidgeot"
 	done
 
+SlicingWingName:
+	text "Viento Cortante"
+	done
+
+GaleName:
+	text "Vendaval"
+	done
+
+HurricaneName:
+	text "Huracán"
+	done
+
 RattataName:
 	text "Rattata"
+	done
+
+TrickeryName:
+	text "Travesura"
 	done
 
 RaticateName:
 	text "Raticate"
 	done
 
+SuperFangName:
+	text "Superdiente"
+	done
+
 DarkRaticateName:
 	text "Raticate Oscuro"
+	done
+
+HyperFangName:
+	text "Hipercolmillo"
 	done
 
 SpearowName:
 	text "Spearow"
 	done
 
+FuryAttackName:
+	text "Ataque Furia"
+	done
+
 FearowName:
 	text "Fearow"
+	done
+
+DrillDescentName:
+	text "Descenso Taladro"
+	done
+
+BeakName:
+	text "Pico"
+	done
+
+DrillPeckName:
+	text "Pico Taladro"
 	done
 
 DarkFearowName:
 	text "Fearow Oscuro"
 	done
 
+FlyHighName:
+	text "Volar Alto"
+	done
+
+DrillDiveName:
+	text "Picado Taladro"
+	done
+
 ClefairyName:
 	text "Clefairy"
+	done
+
+MetronomeName:
+	text "Metrónomo"
+	done
+
+FairyName:
+	text "Hada"
+	done
+
+FollowMeName:
+	text "Señuelo"
+	done
+
+ShiningFingersName:
+	text "Dedos Brillantes"
 	done
 
 ClefableName:
@@ -28771,72 +31570,276 @@ DarkClefableName:
 	text "Clefable Oscuro"
 	done
 
+DarknessVeilName:
+	text "Velo Oscuro"
+	done
+
+DarkSongName:
+	text "Canción Oscura"
+	done
+
 JigglypuffName:
 	text "Jigglypuff"
+	done
+
+DoubleEdgeName:
+	text "Doble Filo"
+	done
+
+BalloonName:
+	text "Globo"
+	done
+
+FriendshipSongName:
+	text "Canción Amistosa"
+	done
+
+ExpandName:
+	text "Inflarse"
+	done
+
+LullabyName:
+	text "Nana"
 	done
 
 WigglytuffName:
 	text "Wigglytuff"
 	done
 
+DoTheWaveName:
+	text "Círculo de Amigos"
+	done
+
+HelpingHandName:
+	text "Refuerzo"
+	done
+
 MeowthName:
 	text "Meowth"
+	done
+
+CoinHurlName:
+	text "Lanzar Monedas"
+	done
+
+ScratchCatName:
+	text "Gato Araña"
+	done
+
+CatPunchName:
+	text "Puño Gato"
+	done
+
+ClearProfitName:
+	text "Pura Ganancia"
+	done
+
+PayDayName:
+	text "Día de Pago"
 	done
 
 PersianName:
 	text "Persian"
 	done
 
+PounceName:
+	text "Mordisco Repentino"
+	done
+
+ClassyCatName:
+	text "Gato Fino"
+	done
+
 DarkPersianName:
 	text "Persian Oscuro"
+	done
+
+FascinateName:
+	text "Seducción"
+	done
+
+PoisonClawsName:
+	text "Garra Venenosa"
 	done
 
 FarfetchdName:
 	text "Farfetch'd"
 	done
 
+LeekSlapName:
+	text "Puerrazo"
+	done
+
+PotSmashName:
+	text "Cacerolazo"
+	done
+
+WildDuckName:
+	text "Pato Salvaje"
+	done
+
 DoduoName:
 	text "Doduo"
+	done
+
+TwinBirdName:
+	text "Ave Gemela"
 	done
 
 DodrioName:
 	text "Dodrio"
 	done
 
+TriAttackName:
+	text "Triataque"
+	done
+
+TripleBirdName:
+	text "Ave Triple"
+	done
+
+RetreatAidName:
+	text "Ayuda en Retirada"
+	done
+
 LickitungName:
 	text "Lickitung"
+	done
+
+LickAltName:
+	text "Lametón"
+	done
+
+LickingName:
+	text "Lametazo"
+	done
+
+TongueWrapName:
+	text "Lengua Atrapadora"
 	done
 
 ChanseyName:
 	text "Chansey"
 	done
 
+DoubleSlapAltName:
+	text "Doble Bofetón"
+	done
+
+ScrunchName:
+	text "Enroscarse"
+	done
+
 KangaskhanName:
 	text "Kangaskhan"
+	done
+
+TailDropName:
+	text "Caída de Cola"
+	done
+
+ParentName:
+	text "Padres"
+	done
+
+DizzyPunchName:
+	text "Puño Mareo"
+	done
+
+FetchName:
+	text "Recado Infantil"
+	done
+
+CometPunchName:
+	text "Puño Cometa"
 	done
 
 TaurosName:
 	text "Tauros"
 	done
 
+RampageName:
+	text "Desenfreno"
+	done
+
+WildBullName:
+	text "Toro Bravo"
+	done
+
+KickingAndStampingName:
+	text "Patadas y Pisotones"
+	done
+
 DittoName:
 	text "Ditto"
+	done
+
+MorphName:
+	text "Transformación Continua"
+	done
+
+TransformName:
+	text "Transformación"
+	done
+
+EvolutionName:
+	text "Evolución"
 	done
 
 PorygonName:
 	text "Porygon"
 	done
 
+Conversion1Name:
+	text "Conversión 1"
+	done
+
+Conversion2Name:
+	text "Conversión 2"
+	done
+
+VirtualName:
+	text "Virtual"
+	done
+
+Porygon3DAttackName:
+	text "Ataque 3D"
+	done
+
 CoolPorygonName:
 	text "Porygon Guay"
+	done
+
+TextureMagicName:
+	text "Magia Textura"
 	done
 
 SnorlaxName:
 	text "Snorlax"
 	done
 
+ThickSkinnedName:
+	text "Inmunidad"
+	done
+
+SleepingName:
+	text "Dormir"
+	done
+
+GuardName:
+	text "Bloqueo"
+	done
+
+RollOverName:
+	text "Tumbarse"
+	done
+
 HungrySnorlaxName:
 	text "Snorlax Glotón"
+	done
+
+EatName:
+	text "Comer"
 	done
 
 DratiniName:
@@ -28847,24 +31850,72 @@ DragonairName:
 	text "Dragonair"
 	done
 
+SlamName:
+	text "Atizar"
+	done
+
 DarkDragonairName:
 	text "Dragonair Oscuro"
+	done
+
+EvolutionaryLightName:
+	text "Luz Evolutiva"
+	done
+
+TailStrikeName:
+	text "Golpe de Cola"
 	done
 
 DragoniteName:
 	text "Dragonite"
 	done
 
+HealingWindName:
+	text "Viento Curativo"
+	done
+
+SpecialDeliveryName:
+	text "Transporte"
+	done
+
+SupersonicFlightName:
+	text "Vuelo Supersónico"
+	done
+
+StepInName:
+	text "Acudir"
+	done
+
 DarkDragoniteName:
 	text "Dragonite Oscuro"
+	done
+
+SummonMinionsName:
+	text "Llamar Secuaces"
+	done
+
+GiantTailName:
+	text "Cola Gigante"
 	done
 
 TogepiName:
 	text "Togepi"
 	done
 
+SpikeBallName:
+	text "Bola de Púas"
+	done
+
 LugiaName:
 	text "Lugia"
+	done
+
+AeroblastName:
+	text "Aerochorro"
+	done
+
+DivingName:
+	text "Buceo"
 	done
 
 SuperPotionName:

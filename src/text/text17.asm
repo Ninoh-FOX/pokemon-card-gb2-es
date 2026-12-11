@@ -5,13 +5,7 @@ LeekSlapDescription:
 	linefw "その場合も、ワザは使ったことになる)"
 	done
 
-PotSmashName:
-	textfw "ナベでたたく"
-	done
 
-WildDuckName:
-	textfw "かるがも"
-	done
 
 FarfetchdLv20Description:
 	textfw "自分の巣を作るための"
@@ -40,9 +34,6 @@ GrowlAltDescription2:
 	linefw "ダメージは「-10」される。"
 	done
 
-TwinBirdName:
-	textfw "ふたごどり"
-	done
 
 DoduoLv8Description:
 	textfw "飛ぶのは苦手だが走るのは速い。"
@@ -56,22 +47,13 @@ DoduoLv10Description:
 	done
 
 
-TriAttackName:
-	textfw "トライアタック"
-	done
 
-TripleBirdName:
-	textfw "みつごどり"
-	done
 
 DodrioLv25Description:
 	textfw "3つの頭で高度な作戦をねる。寝る時も"
 	linefw "どれか、1つは起きているという。"
 	done
 
-RetreatAidName:
-	textfw "にげるサポート"
-	done
 
 RetreatAidDescription:
 	textfw "このカードが自分のベンチにいる限り、"
@@ -87,13 +69,7 @@ DodrioLv28Description:
 	done
 
 
-LickAltName:
-	textfw "なめる"
-	done
 
-LickingName:
-	textfw "なめまわし"
-	done
 
 LickitungLv20Description:
 	textfw "ベロがカメレオンみたいにぐんぐん"
@@ -101,9 +77,6 @@ LickitungLv20Description:
 	linefw "ピリピリしびれてくる。"
 	done
 
-TongueWrapName:
-	textfw "まきつくベロ"
-	done
 
 LickitungLv26Description:
 	textfw "舌が身長の2倍もある。"
@@ -112,18 +85,12 @@ LickitungLv26Description:
 	done
 
 
-DoubleSlapAltName:
-	textfw "おうふくビンタ"
-	done
 
 ChanseyLv40Description:
 	textfw "生息数がとても少ない。捕まえた人には"
 	linefw "幸せをもたらすといわれている。"
 	done
 
-ScrunchName:
-	textfw "まるまる"
-	done
 
 Do80DamageToSelfDescription:
 	textfw "[自分]にも80ダメージ。"
@@ -136,13 +103,7 @@ ChanseyLv55Description:
 	done
 
 
-TailDropName:
-	textfw "テールドロップ"
-	done
 
-ParentName:
-	textfw "おやこ"
-	done
 
 KangaskhanLv36Description:
 	textfw "子どもは母親のおなかにある袋から"
@@ -150,9 +111,6 @@ KangaskhanLv36Description:
 	linefw "する。"
 	done
 
-DizzyPunchName:
-	textfw "ピヨピヨパンチ"
-	done
 
 KangaskhanLv38Description:
 	textfw "子どもは、母親のおなかにある袋から"
@@ -160,18 +118,12 @@ KangaskhanLv38Description:
 	linefw "する。"
 	done
 
-FetchName:
-	textfw "こどものおつかい"
-	done
 
 FetchDescription:
 	textfw "山札からカードを1枚引いて、手札に加"
 	linefw "える。"
 	done
 
-CometPunchName:
-	textfw "れんぞくパンチ"
-	done
 
 KangaskhanLv40Description:
 	textfw "メスはおなかの袋に"
@@ -180,9 +132,6 @@ KangaskhanLv40Description:
 	done
 
 
-RampageName:
-	textfw "いかりくるう"
-	done
 
 RampageDescription:
 	textfw "[自分]にのっているダメージカウンター"
@@ -191,9 +140,6 @@ RampageDescription:
 	linefw "[自分]を「こんらん」状態にする。"
 	done
 
-WildBullName:
-	textfw "あばれうし"
-	done
 
 TaurosLv32Description:
 	textfw "体当たりしてくるとき"
@@ -201,9 +147,6 @@ TaurosLv32Description:
 	linefw "ピシピシとたたく。"
 	done
 
-KickingAndStampingName:
-	textfw "ふんだりけったり"
-	done
 
 KickingAndStampingDescription:
 	textfw "コインを投げて「おもて」なら、10"
@@ -221,9 +164,6 @@ TaurosLv35Description:
 	done
 
 
-MorphName:
-	textfw "ずっとへんしん"
-	done
 
 MorphDescription:
 	textfw "[自分]にのっているダメージカウンター"
@@ -240,18 +180,12 @@ MorphDescriptionCont:
 	linefw "このワザは失敗する)"
 	done
 
-TransformName:
-	textfw "へんしん"
-	done
 
 DittoDescription:
 	textfw "細胞組織を一瞬でコピーして、"
 	linefw "相手そっくりに変身する能力がある。"
 	done
 
-EvolutionName:
-	textfw "しんか"
-	done
 
 EeveeLv5Description:
 	textfw "不規則な遺伝子を持つ。石からでる"
@@ -277,9 +211,6 @@ EeveeLv12Description:
 	done
 
 
-Conversion1Name:
-	textfw "テクスチャー1"
-	done
 
 Conversion1Description:
 	textfw "[相手]に「弱点」があれば、それを"
@@ -289,9 +220,6 @@ Conversion1Description:
 	linefw "このワザの効果は消える)"
 	done
 
-Conversion2Name:
-	textfw "テクスチャー2"
-	done
 
 Conversion2Description:
 	textfw "[自分]の「抵抗力」を、"
@@ -301,9 +229,6 @@ Conversion2Description:
 	linefw "このワザの効果は消える)"
 	done
 
-VirtualName:
-	textfw "シージー"
-	done
 
 PorygonLv12Description:
 	textfw "最高の科学力をつかい、"
@@ -311,9 +236,6 @@ PorygonLv12Description:
 	linefw "成功した。"
 	done
 
-Porygon3DAttackName:
-	textfw "3Dアタック"
-	done
 
 Porygon3DAttack10DamageDescription:
 	textfw "コインを3枚投げて「おもて」の数"
@@ -340,9 +262,6 @@ PorygonLv20Description:
 	done
 
 
-TextureMagicName:
-	textfw "テクスチャーマジック"
-	done
 
 TextureMagicDescription:
 	textfw "[相手]に弱点があれば、それを「草・炎"
@@ -360,9 +279,6 @@ Porygon3DAttack20DamageDescription:
 	done
 
 
-ThickSkinnedName:
-	textfw "めんえき"
-	done
 
 ThickSkinnedDescription:
 	textfw "このカードを「どく・ねむり・マヒ・"
@@ -372,9 +288,6 @@ ThickSkinnedDescription:
 	linefw "この力は消える。"
 	done
 
-SleepingName:
-	textfw "いねむり"
-	done
 
 SnorlaxLv20Description:
 	textfw "1日に食べ物を400キロ"
@@ -382,9 +295,6 @@ SnorlaxLv20Description:
 	linefw "食べおわると眠ってしまう。"
 	done
 
-GuardName:
-	textfw "とおせんぼ"
-	done
 
 GuardDescription:
 	textfw "このカードがバトル場にいる限り、"
@@ -394,9 +304,6 @@ GuardDescription:
 	linefw "消える。"
 	done
 
-RollOverName:
-	textfw "ねころぶ"
-	done
 
 RollOverDescription:
 	textfw "ダメージを与えた後、[自分]を"
@@ -411,9 +318,6 @@ SnorlaxLv35Description:
 	done
 
 
-EatName:
-	textfw "たべる"
-	done
 
 EatDescription:
 	textfw "「たべものカウンター」を1つ、この"
@@ -447,9 +351,6 @@ DratiniLv12Description:
 	done
 
 
-SlamName:
-	textfw "たたきつける"
-	done
 
 DragonairDescription:
 	textfw "海や湖などに住むという。"
@@ -458,9 +359,6 @@ DragonairDescription:
 	done
 
 
-EvolutionaryLightName:
-	textfw "しんかのひかり"
-	done
 
 EvolutionaryLightDescription:
 	textfw "この力は、自分の番ごとに1回使える。"
@@ -472,9 +370,6 @@ EvolutionaryLightDescription:
 	linefw "ない。"
 	done
 
-TailStrikeName:
-	textfw "しっぽでつく"
-	done
 
 DarkDragonairDescription:
 	textfw "自由に雨や雪を降らせたり、"
@@ -483,9 +378,6 @@ DarkDragonairDescription:
 	done
 
 
-HealingWindName:
-	textfw "いやしのかぜ"
-	done
 
 HealingWindDescription:
 	textfw "この力は、このカードを手札から場に出"
@@ -499,9 +391,6 @@ DragoniteLv41Description:
 	linefw "知能も人間に匹敵するらしい。"
 	done
 
-SpecialDeliveryName:
-	textfw "トランスポート"
-	done
 
 SpecialDeliveryDescription:
 	textfw "この力は、自分の番ごとに1回使える。"
@@ -512,18 +401,12 @@ SpecialDeliveryDescription:
 	linefw "」状態のとき、この力は使えない。"
 	done
 
-SupersonicFlightName:
-	textfw "マッハひこう"
-	done
 
 DragoniteSharedDescription:
 	textfw "大きな体格で空を飛ぶ。"
 	linefw "地球を約16時間で1周してしまう。"
 	done
 
-StepInName:
-	textfw "かけつける"
-	done
 
 StepInDescription:
 	textfw "この力は、自分の番ごとに1回、"
@@ -538,9 +421,6 @@ SlamDescription:
 	done
 
 
-SummonMinionsName:
-	textfw "てしたをよぶ"
-	done
 
 SummonMinionsDescription:
 	textfw "この力は、このカードを手札から場に出"
@@ -550,9 +430,6 @@ SummonMinionsDescription:
 	linefw "その後、その山札をよく切る。"
 	done
 
-GiantTailName:
-	textfw "きょだいなしっぽ"
-	done
 
 DarkDragoniteDescription:
 	textfw "「破壊の神」の化身。200kgを"
@@ -575,9 +452,6 @@ MetronomeCoinTossDescription:
 	linefw "いなくてもかまわない)"
 	done
 
-SpikeBallName:
-	textfw "とげたま"
-	done
 
 TogepiDescription:
 	textfw "赤んぼうなので、もしものときは、"
@@ -586,18 +460,12 @@ TogepiDescription:
 	done
 
 
-AeroblastName:
-	textfw "エアロブラスト"
-	done
 
 AeroblastDescription:
 	textfw "コインを2枚投げて、「おもて」の数"
 	linefw "×20のダメージを追加する"
 	done
 
-DivingName:
-	textfw "せんすい"
-	done
 
 LugiaDescription:
 	textfw "強すぎる能力を持つため、深い海の底で"

@@ -3878,12 +3878,10 @@ DisplayCardPage_PokemonDescription:
 	call WriteOneByteNumberInTxSymbol_PadSpace
 	; print the Pokemon's category at 1,10 (just above the length and weight texts)
 	lb de, 1, 10
-	ld hl, wLoadedCard1Category
-	call InitTextPrinting_ProcessTextFromPointerToID
-	ld a, TX_KATAKANA
-	call ProcessSpecialTextCharacter
 	ldtx hl, PokemonText
-	call ProcessTextFromID
+	call InitTextPrinting_ProcessTextFromID
+	ld hl, wLoadedCard1Category
+	call ProcessTextFromPointerToID
 	; print the length at 3, 11
 	lb bc, 3, 11
 	ld a, [wLoadedCard1Length]

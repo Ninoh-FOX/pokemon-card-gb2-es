@@ -1,503 +1,60 @@
-UsefulButtonsBookText:
-	textfw "対戦画面での べんりなボタン"
-	linefw "Bボタンをおしながら 十字ボタン!"
-	linefw "じぶんや あいての場とトラッシュが"
-	linefw "かんたんに みられるぞ!"
-	linefw "B+下ボタンで じぶんの場"
-	linefw "B+左ボタンで じぶんのトラッシュ"
-	linefw "B+上ボタンで あいての場"
-	linefw "B+右ボタンで あいてのトラッシュ"
-	linefw "おぼえておくと"
-	linefw "とっても べんりだよ"
-	done
 
-ColorlessPokemonBookText:
-	textfw "無色のポケモンは"
-	linefw "とても つかいやすい"
-	linefw "どの色の エネルギーカードでも"
-	linefw "「ワザ」をつかうことが できるのだ"
-	linefw "だから どんな色のデッキにも"
-	linefw "いれておくことが できるんだ"
-	linefw "いろいろな ポケモンがいるから"
-	linefw "よく カードをしらべて おぼえよう"
-	done
 
-CardPopBookText:
-	textfw "対戦あいてを たおすと"
-	linefw "拡張パックを ゲットできるが"
-	linefw "「カードポン!」で ともだちと"
-	linefw "交信しても カードをゲットできる"
-	linefw "でも おなじひとからは"
-	linefw "おなじカードしか ゲットできない"
-	linefw "いろんなひとと 交信して"
-	linefw "たくさん カードをあつめよう"
-	done
 
-EnergyCardColorsBookText:
-	textfw "エネルギーカードは 6つの色"
-	linefw "草・炎・水・雷・闘・超!"
-	linefw "これらの 6つの基本エネルギーほかに"
-	linefw "特殊エネルギーカードが ある"
-	linefw "基本エネルギーカードは"
-	linefw "デッキに なん枚でも いれられる"
-	linefw "でも 特殊エネルギーカードだけは"
-	linefw "デッキに 4枚までしか いれられない"
-	done
 
-LegendaryPokemonCardsVol1BookText:
-	textfw "伝説のポケモンカード"
-	linefw "1枚目は 「ファイヤー<Lv>40」"
-	linefw "「ほのおをもたらす」で"
-	linefw "炎エネルギーが 手札にはいる!"
-	linefw "「ゴットバード」も"
-	linefw "きょうりょくな ワザだ!"
-	linefw "グランドマスター 炎のクイーン"
-	linefw "「ヒロコ」が もつカードだ!"
-	done
 
-LegendaryPokemonCardsVol2BookText:
-	textfw "伝説のポケモンカード"
-	linefw "2枚目は 「サンダー<Lv>68」"
-	linefw "「カミングサンダー」は"
-	linefw "場にだすだけで ダメージはっせい"
-	linefw "「ビッグサンダー」は 場のポケモンの"
-	linefw "どれかに 70ダメージあたえるんだ"
-	linefw "イナズマのグランドマスター"
-	linefw "「スティーブ」が もつカードだ!"
-	done
 
-LegendaryPokemonCardsVol3BookText:
-	textfw "伝説のポケモンカード"
-	linefw "3枚目は 「フリーザー<Lv>37」"
-	linefw "「こおりつかせる」で 場にでるだけで"
-	linefw "あいてのポケモンを マヒさせる!"
-	linefw "「こおりのいき」も"
-	linefw "かなり つよいワザだ!"
-	linefw "こおりのグランドマスター"
-	linefw "「カネコウジ」が もつカードだ!"
-	done
 
-LegendaryPokemonCardsVol4BookText:
-	textfw "伝説のポケモンカード"
-	linefw "4枚目は 「カイリュー<Lv>41」"
-	linefw "「いやしのかぜ」は 場にでるだけで"
-	linefw "ポケモンのダメージを かいふくする!"
-	linefw "「たたきつける」で こうげき!"
-	linefw "バッチリ つよい!"
-	linefw "グランドマスターのリーダー"
-	linefw "「リュウドー」が もつカードだ!"
-	done
 
-GrandMastersBookText:
-	textfw "伝説のポケモンカードを まもる"
-	linefw "4人の グランドマスター"
-	linefw "「ヒロコ」「スティーブ」"
-	linefw "「カネコウジ」「リュウドー」"
-	linefw "それぞれ かなりの"
-	linefw "ポケモンカードの つかいてだ!"
-	done
 
-CoinsBookText:
-	textfw "コインをなげて ワザのはんていに"
-	linefw "つかう コインが ありますが"
-	linefw "このせかいには ぜんぶで 24枚の"
-	linefw "コインが あるといわれている"
-	linefw "さまざまなことで ゲットできるから"
-	linefw "ガンバッテ ぜんぶ あつめてみよう"
-	done
 
-PhantomCardsBookText:
-	textfw "カードポン!でしか ゲットできない"
-	linefw "まぼろしのカードが あるらしい"
-	linefw "「フシギバナ<Lv>64」「ミュウ<Lv>15」"
-	linefw "この2枚も そうだったが"
-	linefw "このほかに もう2枚"
-	linefw "まぼろしのカードが あるらしい"
-	linefw "どんなカードなのかは ふめいだそうだ"
-	linefw "いったい どんなカードなのだろう"
-	linefw "まぼろしのカードを てにいれるぞ"
-	linefw "          Mr.イシハラ"
-	done
 
-DarkPokemonBookText:
-	textfw "GR団は わるい進化カードを"
-	linefw "つかうのを とくいに している"
-	linefw "わるい進化カードは"
-	linefw "ワザや特殊能力が きょうりょくだが"
-	linefw "ふつうの 進化ポケモンより"
-	linefw "HPが すくないのが とくちょうだ"
-	done
 
-AugmentBasicPokemonBookText:
-	textfw "「シャワーズ」「サンダース」"
-	linefw "「ブースター」を デッキにいれたい"
-	linefw "イーブイが 4枚じゃあ たりない"
-	linefw "そんなときには 「メタモン<Lv>19」だ"
-	linefw "メタモンの 「ずっとへんしん」は"
-	linefw "たねポケモンに へんしんする"
-	linefw "これで イーブイに へんしんさせて"
-	linefw "イーブイを ふやして たたかおう"
-	done
 
-GRKingCardsBookText:
-	textfw "GR団のキング ビルリッチは"
-	linefw "とくべつなカードを もっている"
-	linefw "キングだけが もつ そのカードは"
-	linefw "「GR団のミュウツー」だ!"
-	linefw "特殊能力「わるいはどう」と ワザは"
-	linefw "「わるいぞうふく」を もっている"
-	linefw "どんな能力なのかは ふめいだが"
-	linefw "すごいカードに ちがいない"
-	done
 
-SpecialEnergyBookText:
-	textfw "6つの 基本エネルギーのほかに"
-	linefw "5つの 特殊エネルギーが ある"
-	linefw "「無色2個エネルギー」や"
-	linefw "「レインボーエネルギー」が そうだ"
-	linefw "「きずぐすり」「なんでもなおし」を"
-	linefw "配合したエネルギーも ある"
-	linefw "特殊エネルギーは おなじカードは"
-	linefw "デッキに 4枚しか いれられない"
-	linefw "基本エネルギーとの バランスを"
-	linefw "かんがえて いれるようにしよう"
-	done
 
-GetCoinsBookText:
-	textfw "ゲットできる コインは"
-	linefw "ぜんぶで 24枚だ"
-	linefw "クラブや トリデのリーダーから"
-	linefw "いろんな ほうほうで ゲットできる"
-	linefw "チャレンジカップの大会や"
-	linefw "ゲームセンターでも ゲットできる"
-	linefw "GR団キングを たおしたあとにしか"
-	linefw "ゲットできないコインも ある!"
-	linefw "いろんなことを ためして"
-	linefw "コインを コンプリートしよう!"
-	done
 
-ImakuniBlackCardlessFirstCardPopText:
-	textfw "んっ?"
-	linefw "なんだ オマエは?"
-	linefw "えっ オレは だれだ?って"
-	linefw "オレを しらないのか?"
-	linefw "オレは スーパーミュージカルスター!"
-	linefw "イマクニ?だ!"
-	linefw "でも オレは いま かなしい・・・"
-	linefw "ポケモンカードが ないないないない"
-	linefw "オマエ!"
-	linefw "オレと 「カードポン!」しろ!!"
-	linefw "オマエが イヤでも オレがやる!"
-	linefw "「カードポン!」の じゅんびしろ!"
-	done
 
-ImakuniBlackCardlessAfterFirstCardPopSaveText:
-	textfw "カード ゲットだ!"
-	linefw "オマエの データをセーブしてやる!!"
-	done
 
-ImakuniBlackCardlessAfterFirstCardPopResultText:
-	textfw "オレの カードは"
-	linefw "「<RAMTEXT>」だ!"
-	linefw "オマエのカードは・・・「イマクニ?」"
-	linefw "オマエ ラッキーだな! よろこべ!"
-	linefw "じゃぁ 「カードポン!」したから"
-	linefw "オマエには もう ようはない!"
-	done
 
-ImakuniBlackCardlessAfterFirstCardPopRepeatText:
-	textfw "オレは スーパーミュージカルスター!"
-	linefw "イマクニ?だ!"
-	linefw "んっ なんだ?"
-	linefw "また オマエか!"
-	linefw "いちど 「カードポン!」したから"
-	linefw "オマエには もう ようはない!"
-	linefw "いいから はやく カードとりもどせ!"
-	linefw "じゃあなっ!"
-	done
 
-ImakuniBlackWantsToDuelFirstEncounterText:
-	textfw "んっ?"
-	linefw "なんだ オマエは?"
-	linefw "えっ オレは だれだ?って"
-	linefw "オレを しらないのか?"
-	linefw "オレは スーパーミュージカルスター!"
-	linefw "イマクニ?だ!"
-	linefw "んっ? カード?"
-	linefw "カードで しょうぶが したいのか?"
-	done
 
-ImakuniBlackWantsToDuelRepeatText:
-	textfw "オレは スーパーミュージカルスター!"
-	linefw "イマクニ?だ!"
-	linefw "んっ なんだ?"
-	linefw "また オマエか! しつこいぞ!"
-	linefw "こんどは なんだ カード?"
-	linefw "カードで 対戦したいのか?"
-	linefw "オレに しょうぶを いどむとは"
-	linefw "いい どきょうだな?"
-	linefw "いっちょう もんでやるか?"
-	linefw "さあ こい!"
-	done
 
-ImakuniBlackDuelPromptText:
-	textfw "イマクニ?と 対戦しますか?"
-	done
 
-ImakuniBlackDuelStartText:
-	textfw "サイドカード6枚!"
-	linefw "しんけん しょうぶだ!!"
-	done
 
-ImakuniBlackDeclinedDuelText:
-	textfw "なんだよ さびしいなぁ"
-	linefw "カードで対戦すんじゃ ないのかよ"
-	linefw "つまんねーやつだな"
-	linefw "オマエ!"
-	done
 
-ImakuniBlackPlayerLostText:
-	textfw "アララ・・・"
-	linefw "オレ かっちゃったよ!"
-	linefw "さすが オレだ!"
-	linefw "でも オマエも つよかったな!"
-	done
 
-ImakuniBlackByeText:
-	textfw "じゃあ オレは また"
-	linefw "ほうろうのたびに でるぜ じゃあな"
-	done
 
-ImakuniBlackPlayerWonNormalText:
-	textfw "なんだよ オマエ"
-	linefw "けっこう つよいんだな"
-	linefw "拡張パックを あげちゃうからさ"
-	linefw "オレが まけたこと ひとにいうなよ"
-	done
 
-ImakuniBlackPlayerWon3Text:
-	textfw "オマエ このオレに3かいも 勝ったよ"
-	linefw "うれしい? ねぇ うれしい?"
-	done
 
-ImakuniBlackPlayerWon6Text:
-	textfw "オレが 6かいも まけるなんて"
-	linefw "くやしいなあ・・・マジでさ!"
-	linefw "くやしいから オマエに"
-	linefw "これを やるぜ!"
-	done
 
-ImakuniBlackPlayerWon9Text:
-	textfw "なんでだよ オレが 9かいも"
-	linefw "オマエに まけちゃうんだよ!!"
-	linefw "オレは オレに ガッカリだぜ!"
-	linefw "くそ~っ!"
-	done
 
-ImakuniBlackPlayerWonManyText:
-	textfw "なんだよ また オマエ勝ちか・・・"
-	linefw "なかなかの ウデまえだなぁ"
-	linefw "なんだか オレ オマエに"
-	linefw "勝てるきが しなくなってきたよ"
-	linefw "これを やるからさ"
-	linefw "たまには まけてくれよな"
-	done
 
-Text12d3:
-	textfw "オレは なんとなくアカい"
-	linefw "イマクニ? レッドだ!"
-	linefw "おまえのしまにいる クロいかっこで"
-	linefw "「イマクニ?」と いってるヤツ!"
-	linefw "アイツは ニセモノだからな"
-	linefw "きを つけろ! オマエ!"
-	linefw "きょうは オマエ!"
-	linefw "オレと 「カードポン!」しろ!!"
-	linefw "オマエが イヤでも オレがやる!"
-	linefw "「カードポン!」の じゅんびしろ!"
-	done
 
-Text12d4:
-	textfw "オレは ★カード ゲットだ!"
-	linefw "オマエのデータも セーブしてやる!"
-	done
 
-Text12d5:
-	textfw "なあ ありがとうっていわせてくれ"
-	linefw "このカード オレ ほしかったんだ"
-	linefw "オレは オマエに かんしゃしよう"
-	linefw "こころのとも オマエよ!"
-	done
 
-Text12d6:
-	textfw "んっ?"
-	linefw "なんだ オマエは?"
-	linefw "えっ 「オレは だれだ?」って"
-	linefw "オレを しらないのか?"
-	linefw "オレは スーパーミュージカルスター!"
-	linefw "オレは イマクニ?だ!"
-	linefw "なに? イマクニ?は クロいって?"
-	linefw "なんにも しらないんだな!"
-	linefw "オレは どうしようもなくアカい"
-	linefw "イマクニ? レッドだぞ!"
-	linefw "あの クロいやつなんか"
-	linefw "めじゃないくらい"
-	linefw "アカいんだ!"
-	linefw "おどろきを かくせない かんじだな"
-	linefw "なに?"
-	linefw "オレとカード対戦が したい?"
-	linefw "ねがったり かなったりの"
-	linefw "ケチョン ケチョンの パーだ!"
-	done
 
-Text12d7:
-	textfw "オレは くるおしいほどアカい"
-	linefw "イマクニ? レッドだ!"
-	linefw "なんだ? おっ"
-	linefw "オマエ また オレに"
-	linefw "あいにきちゃったの?"
-	linefw "ひとなつの おもいでを つくりたい?"
-	linefw "え? ちがう?"
-	linefw "オレと カード対戦が したい?"
-	linefw "そんな オマエを"
-	linefw "ケチョン ケチョンの パーだ!"
-	done
 
-Text12d8:
-	textfw "イマクニ?レッドと 対戦しますか?"
-	done
 
-Text12d9:
-	textfw "サイドカード6枚!"
-	linefw "りゃくして サイカろく しょうぶだ!"
-	done
 
-Text12da:
-	textfw "なんだ 対戦しないのか?"
-	linefw "なんでだよ!"
-	linefw "ケチョン ケチョンのパーに"
-	linefw "してやろうと おもったのによ"
-	linefw "せっかく アカくなったのに"
-	linefw "なんか つまんねーぞ オレ・・・"
-	done
 
-Text12db:
-	textfw "じょばーーん かっちゃったぞ!"
-	linefw "べ べつにそんなに うれしくないぞ"
-	linefw "いつも ちょくちょくかってたからな"
-	linefw "う うれしくなんか・・"
-	linefw "じゃあ またな"
-	linefw "オマエも オレみたいに アカくなれよ"
-	done
 
-Text12dc:
-	textfw "ああ あぶなかった"
-	linefw "こんかいは まけるかもっておもったね"
-	linefw "え? なに?"
-	linefw "オレが まけたの? これで3かいめ?"
-	linefw "なんだよ しらなかったよ"
-	linefw "しょうがない コレやるよ"
-	done
 
-Text12dd:
-	textfw "じゃあ また オレは"
-	linefw "アカく そまるたびに でるぜ"
-	done
 
-Text12de:
-	textfw "おお そうきたか・・"
-	linefw "じゃあ オレは どうすっかな・・・"
-	linefw "え? なに? オレのまけ?"
-	linefw "また まけたの? これで6かいめ?"
-	linefw "どうしてまけたんだ? わからんよ!"
-	linefw "まあ それはソレ コレはやらあ"
-	done
 
-Text12df:
-	textfw "じゃあ オレは また さらに"
-	linefw "アカく そまるたびに でるぜ"
-	done
 
-Text12e0:
-	textfw "なんかさあ こんかいは オレ"
-	linefw "かったっぽくない?"
-	linefw "え? また まけ? どうして!"
-	linefw "もう 9かいも まけたって?"
-	linefw "まず どうなったら まけるのか"
-	linefw "おぼえないと ダメだな"
-	done
 
-Text12e1:
-	textfw "じゃあ また オレは スゲー"
-	linefw "アカく そまるたびに でるぜ"
-	done
 
-Text12e2:
-	textfw "オレ だいぶ おいつめられたな"
-	linefw "もうすこしで まけるところだったよ"
-	linefw "え? オレが まけたの?"
-	linefw "なんだよ・・ じゃあこれやるよ"
-	done
 
-Text12e3:
-	textfw "こんど あったときは"
-	linefw "もっと アカくなってやる"
-	linefw "そのときが オマエの きねんびだ!"
-	linefw "じゃあな! オレは たびにでるぜ"
-	done
 
-BattleCenterWelcomeText:
-	textfw "いらっしゃいませ"
-	linefw "バトルセンターへ ようこそ!!"
-	linefw "通信対戦で 拡張パックを ゲット!"
-	linefw "勝てば3パック まけると1パックです"
-	done
 
-BattleCenterBeginPromptText:
-	textfw "おともだちとの対戦を はじめますか?"
-	done
 
-BattleCenterThankYouText:
-	textfw "バトルセンターの ごりよう"
-	linefw "ありがとうございました"
-	done
 
-BattleCenterComeAgainText:
-	textfw "またの ごりようを"
-	linefw "おまちしております"
-	done
 
-BattleCenterWinRewardsText:
-	textfw "おめでとうございます!"
-	linefw "みごと対戦に 勝ちましたね"
-	linefw "勝った <RAMNAME>さんには"
-	linefw "拡張パックを 3つプレゼント!"
-	done
 
-BattleCenterLoseRewardsText:
-	textfw "ざんねんでしたね・・・"
-	linefw " "
-	linefw "<RAMNAME>さんには"
-	linefw "拡張パックを 1つプレゼントします!"
-	done
 
-BattleCenter50WinsRewardsText:
-	textfw "おめでとうございます"
-	linefw "通信対戦 50勝めです!"
-	linefw "<RAMNAME>さんには"
-	linefw "きねんのコインを さしあげます!"
-	done
 
-BattleCenterAppreciateContinuedSupportText:
-	textfw "これからも バトルセンターを"
-	linefw "よろしく おねがいします"
-	done
 
-BattleCenter100WinsRewardsText:
-	textfw "おめでとうございます"
-	linefw "なんと 通信対戦 100勝めです!"
-	linefw "<RAMNAME>さんには"
-	linefw "きねんのコインを さしあげます!"
-	done
 
 
 GrassEnergyDescription:
@@ -600,17 +157,8 @@ RecycleEnergyDescription:
 	done
 
 
-TackleName:
-	textfw "たいあたり"
-	done
 
-RazorLeafName:
-	textfw "はっぱカッター"
-	done
 
-SeedName:
-	textfw "たね"
-	done
 
 BulbasaurLv12Description:
 	textfw "何日だって、何も食べなくても元気。"
@@ -618,9 +166,6 @@ BulbasaurLv12Description:
 	linefw "平気だ。"
 	done
 
-LeechSeedName:
-	textfw "やどりぎのタネ"
-	done
 
 LeechSeedDescription:
 	textfw "[相手]にダメージを与えたら、[自分]に"
@@ -633,18 +178,12 @@ BulbasaurLv13Description:
 	linefw "タネがあって少しづつ大きく育つ。"
 	done
 
-FirstAidName:
-	textfw "かいふく"
-	done
 
 FirstAidDescription:
 	textfw "[自分]にのっているダメージカウンター"
 	linefw "を、1個とりのぞく。"
 	done
 
-PoisonSeedName:
-	textfw "どくのたね"
-	done
 
 InflictPoisonDescription:
 	textfw "[相手]を「どく」状態にする。"
@@ -656,22 +195,13 @@ BulbasaurLv15Description:
 	done
 
 
-VineWhipName:
-	textfw "つるのむち"
-	done
 
-PoisonPowderName:
-	textfw "どくのこな"
-	done
 
 IvysaurLv20Description:
 	textfw "つぼみが背中についていて養分を"
 	linefw "吸収していくと、大きな花が咲くという"
 	done
 
-LeechSeedAltName:
-	textfw "やどりぎのたね"
-	done
 
 IvysaursLeechSeedDescription:
 	textfw "[相手]にダメージを与えたら、[自分]に"
@@ -679,9 +209,6 @@ IvysaursLeechSeedDescription:
 	linefw "1個とりのぞく。"
 	done
 
-VineWhipAltName:
-	textfw "つるのムチ"
-	done
 
 IvysaurLv26Description:
 	textfw "養分をとって大きくなったつぼみから、"
@@ -690,9 +217,6 @@ IvysaurLv26Description:
 	done
 
 
-VinePullName:
-	textfw "つるでひっぱる"
-	done
 
 VinePullDescription:
 	textfw "この力は、自分の番ごとに1回、この"
@@ -703,9 +227,6 @@ VinePullDescription:
 	linefw "はたらかない。"
 	done
 
-FuryStrikesName:
-	textfw "みだれうち"
-	done
 
 FuryStrikesDescription:
 	textfw "自動的にえらばれた相手の場のポケモン"
@@ -720,9 +241,6 @@ DarkIvysaurDescription:
 	done
 
 
-SolarPowerName:
-	textfw "ソーラーパワー"
-	done
 
 SolarPowerDescription:
 	textfw "この力は、自分の番ごとに1回使える。"
@@ -733,9 +251,6 @@ SolarPowerDescription:
 	linefw "使えない。"
 	done
 
-MegaDrainName:
-	textfw "メガドレイン"
-	done
 
 MegaDrainDescription:
 	textfw "[相手]にダメージを与えたら、その半分"
@@ -749,9 +264,6 @@ VenusaurLv64Description:
 	linefw "動する。"
 	done
 
-EnergyTransName:
-	textfw "エナジートランス"
-	done
 
 EnergyTransDescription:
 	textfw "この力は、自分の番の中で何度でも使え"
@@ -762,9 +274,6 @@ EnergyTransDescription:
 	linefw "この力は使えない。"
 	done
 
-SolarbeamName:
-	textfw "ソーラービーム"
-	done
 
 VenusaurLv67Description:
 	textfw "花からうっとりする香りがただよい、"
@@ -772,9 +281,6 @@ VenusaurLv67Description:
 	done
 
 
-HorridPollenName:
-	textfw "いやなかふん"
-	done
 
 HorridPollenDescription:
 	textfw "このワザを受けた[相手]は、ランダム"
@@ -790,18 +296,12 @@ DarkVenusaurDescription:
 	done
 
 
-StringShotName:
-	textfw "いとをはく"
-	done
 
 MayInflictParalysisDescription:
 	textfw "コインを投げて「おもて」なら、[相手]"
 	linefw "を「マヒ」状態にする。"
 	done
 
-WormName:
-	textfw "いもむし"
-	done
 
 CaterpieDescription:
 	textfw "緑の皮膚に覆われている。"
@@ -810,9 +310,6 @@ CaterpieDescription:
 	done
 
 
-GreenShieldName:
-	textfw "グリーンシールド"
-	done
 
 GreenShieldDescription:
 	textfw "このカードが場にいる限り、自分の場の"
@@ -822,27 +319,18 @@ GreenShieldDescription:
 	linefw "」状態のとき、この力は消える。"
 	done
 
-MysteriousPowerName:
-	textfw "ふしぎなこな"
-	done
 
 MayInflictConfusionDescription:
 	textfw "コインを投げて「おもて」なら、"
 	linefw "[相手]を「こんらん」状態にする。"
 	done
 
-CocoonName:
-	textfw "さなぎ"
-	done
 
 MetapodLv20Description:
 	textfw "カラが固くなる前に、強い衝擊を"
 	linefw "受けると、中身が出てしまうので注意。"
 	done
 
-StiffenName:
-	textfw "かたまる"
-	done
 
 PreventDamageCardEffectDescription:
 	textfw "コインを投げて「おもて」なら、"
@@ -851,9 +339,6 @@ PreventDamageCardEffectDescription:
 	linefw "(ダメージ以外の効果はそのまま)"
 	done
 
-StunSporeName:
-	textfw "しびれごな"
-	done
 
 MetapodLv21Description:
 	textfw "硬いカラに包まれているが"
@@ -862,9 +347,6 @@ MetapodLv21Description:
 	done
 
 
-WhirlwindName:
-	textfw "ふきとばし"
-	done
 
 WhirlwindDescription:
 	textfw "[相手]を、控えポケモンと入れ替える。"
@@ -873,9 +355,6 @@ WhirlwindDescription:
 	linefw "おこらない)"
 	done
 
-ButterflyName:
-	textfw "ちょうちょ"
-	done
 
 ButterfreeDescription:
 	textfw "羽は水をはじくリンプンに守られている"
@@ -883,18 +362,12 @@ ButterfreeDescription:
 	done
 
 
-PoisonStingName:
-	textfw "どくばり"
-	done
 
 MayInflictPoisonDescription:
 	textfw "コインを投げて「おもて」なら、[相手]"
 	linefw "を「どく」状態にする。"
 	done
 
-HairyBugName:
-	textfw "けむし"
-	done
 
 WeedleLv12Description:
 	textfw "森や草地に多く生息する。"
@@ -902,13 +375,7 @@ WeedleLv12Description:
 	linefw "小さく鋭い毒バリをもつ。"
 	done
 
-PeckName:
-	textfw "つつく"
-	done
 
-PoisonHornName:
-	textfw "どくのつの"
-	done
 
 WeedleLv15Description:
 	textfw "葉っぱが大好物で、森の中で見つける"
@@ -917,9 +384,6 @@ WeedleLv15Description:
 	done
 
 
-PoisonFluidName:
-	textfw "どくのたいえき"
-	done
 
 PoisonFluidDescription:
 	textfw "このカードが相手のワザによってダメー"
@@ -931,9 +395,6 @@ PoisonFluidDescription:
 	linefw "なら、この力は、はたらかない。"
 	done
 
-RolloutName:
-	textfw "ころがる"
-	done
 
 KakunaLv20Description:
 	textfw "自分ではほとんど動けないが、"
@@ -947,18 +408,12 @@ KakunaLv23Description:
 	done
 
 
-TwineedleName:
-	textfw "ダブルニードル"
-	done
 
 Do30DamageNumberOfHeadsDescription:
 	textfw "コインを2枚投げ、「おもて」の数"
 	linefw "×30のダメージ。"
 	done
 
-PoisonBeeName:
-	textfw "どくばち"
-	done
 
 BeedrillDescription:
 	textfw "集団で現れることもある。"
@@ -967,17 +422,8 @@ BeedrillDescription:
 	done
 
 
-SpitPoisonName:
-	textfw "どくえき"
-	done
 
-WrapName:
-	textfw "まきつく"
-	done
 
-SnakeName:
-	textfw "へび"
-	done
 
 EkansLv10Description:
 	textfw "墓地などに棲息する。"
@@ -985,9 +431,6 @@ EkansLv10Description:
 	linefw "まわりの危険を感じ取る。"
 	done
 
-BiteName:
-	textfw "かみつく"
-	done
 
 MayInflictPoisonAltDescription:
 	textfw "コインを投げて「おもて」なら、"
@@ -1001,9 +444,6 @@ EkansLv15Description:
 	done
 
 
-TerrorStrikeName:
-	textfw "いかくこうげき"
-	done
 
 TerrorStrikeDescription:
 	textfw "コインを投げて「おもて」なら、[相手]"
@@ -1013,13 +453,7 @@ TerrorStrikeDescription:
 	linefw "おこらない)"
 	done
 
-PoisonFangName:
-	textfw "どくのきば"
-	done
 
-CobraName:
-	textfw "コブラ"
-	done
 
 ArbokLv27Description:
 	textfw "お腹の模様がこわい顏に見える。"
@@ -1032,9 +466,6 @@ MayInflictParalysisAltDescription:
 	linefw "[相手]を「マヒ」状態にする。"
 	done
 
-DeadlyPoisonName:
-	textfw "もうどく"
-	done
 
 DeadlyPoisonDescription:
 	textfw "[相手]を「どく」状態にする。"
@@ -1049,9 +480,6 @@ ArbokLv30Description:
 	done
 
 
-StareName:
-	textfw "ショックアイ"
-	done
 
 StareDescription:
 	textfw "相手の場にいるポケモンを1匹選び、"
@@ -1061,9 +489,6 @@ StareDescription:
 	linefw "できず、その力も消える。"
 	done
 
-PoisonVaporName:
-	textfw "どくのきり"
-	done
 
 PoisonVaporDescription:
 	textfw "[相手]を「どく」状態にする。"
@@ -1079,9 +504,6 @@ DarkArbokDescription:
 	done
 
 
-TailWhipName:
-	textfw "しっぽをふる"
-	done
 
 TailWhipDescription:
 	textfw "コインを投げて「おもて」なら、"
@@ -1095,18 +517,12 @@ NidoranFLv12Description:
 	linefw "注意が必要だ。メスのほうが角が小さい"
 	done
 
-FurySwipesName:
-	textfw "みだれひっかき"
-	done
 
 FurySwipes10DamageDescription:
 	textfw "コインを3枚投げ、「おもて」の数"
 	linefw "×10のダメージ。"
 	done
 
-CallForFamilyName:
-	textfw "なかまをよぶ"
-	done
 
 CallForFamilyNidoranDescription:
 	textfw "自分の山札から「ニドラン♂」または"
@@ -1123,9 +539,6 @@ NidoranFLv13Description:
 	done
 
 
-StrengthInNumbersName:
-	textfw "なかまのちから"
-	done
 
 StrengthInNumbersDescription:
 	textfw "自分のベンチにいる「ニドラン♂」「ニ"
@@ -1145,18 +558,12 @@ NidorinaLv22Description:
 	linefw "肉だん戦を好む。"
 	done
 
-SupersonicName:
-	textfw "ちょうおんぱ"
-	done
 
 MayInflictConfusionAltDescription:
 	textfw "コインを投げて「おもて」なら、[相手]"
 	linefw "を「こんらん」状態にする。"
 	done
 
-DoubleKickName:
-	textfw "にどげり"
-	done
 
 NidorinaLv24Description:
 	textfw "メスなので性格は温厚。"
@@ -1165,22 +572,13 @@ NidorinaLv24Description:
 	done
 
 
-BoyfriendsName:
-	textfw "ラブラブアタック"
-	done
 
 BoyfriendsDescription:
 	textfw "自分の場にいる「ニドキング」の数"
 	linefw "×20のダメージを追加する。"
 	done
 
-MegaPunchName:
-	textfw "メガトンパンチ"
-	done
 
-DrillName:
-	textfw "ドリル"
-	done
 
 NidoqueenDescription:
 	textfw "固くて針のようなウロコが"
@@ -1189,9 +587,6 @@ NidoqueenDescription:
 	done
 
 
-HornHazardName:
-	textfw "つのでつつく"
-	done
 
 IfTailsDoNothingDescription:
 	textfw "コインを投げて「うら」なら、このワザ"
@@ -1204,9 +599,6 @@ NidoranMLv20Description:
 	linefw "怒ると毒バリをだす。"
 	done
 
-FocusEnergyName:
-	textfw "きあいだめ"
-	done
 
 FocusEnergyHornRushDescription:
 	textfw "次の自分の番、このカードが使う"
@@ -1214,9 +606,6 @@ FocusEnergyHornRushDescription:
 	linefw "なる。"
 	done
 
-HornRushName:
-	textfw "つのでとっしん"
-	done
 
 IfTailsDoNothingAltDescription:
 	textfw "コインを投げて「うら」なら、"
@@ -1229,9 +618,6 @@ NidoranMLv22Description:
 	done
 
 
-SwiftLungeName:
-	textfw "こうそくづき"
-	done
 
 SwiftLungeDescription:
 	textfw "コインを投げて「うら」なら、[相手]に"
@@ -1245,9 +631,6 @@ NidorinoLv23Description:
 	linefw "毒素を出すしくみ。"
 	done
 
-HornDrillName:
-	textfw "つのドリル"
-	done
 
 NidorinoLv25Description:
 	textfw "怒りやすい性格。"
@@ -1256,9 +639,6 @@ NidorinoLv25Description:
 	done
 
 
-ThrashName:
-	textfw "あばれる"
-	done
 
 ThrashDescription:
 	textfw "コインを投げて「おもて」なら、"
@@ -1266,9 +646,6 @@ ThrashDescription:
 	linefw "[自分]にも10ダメージ。"
 	done
 
-ToxicName:
-	textfw "どくどく"
-	done
 
 ToxicDescription:
 	textfw "[相手]を「どく」状態にする。このワザ"
@@ -1284,13 +661,7 @@ NidokingDescription:
 	done
 
 
-RamName:
-	textfw "ぶつかる"
-	done
 
-BatName:
-	textfw "こうもり"
-	done
 
 ZubatLv9Description:
 	textfw "暗い洞窟に生息する。夜になると、"
@@ -1298,9 +669,6 @@ ZubatLv9Description:
 	linefw "ある。"
 	done
 
-LeechLifeName:
-	textfw "きゅうけつ"
-	done
 
 LeechLifeDescription:
 	textfw "[相手]にダメージを与えたら、与えたぶ"
@@ -1313,9 +681,6 @@ ZubatLv10Description:
 	linefw "口から超音波を出して暗闇を飛び回る。"
 	done
 
-SuspiciousSoundwaveName:
-	textfw "あやしいおんぱ"
-	done
 
 ZubatLv12Description:
 	textfw "暗い場所に集団で発生する。超音波を"
@@ -1329,9 +694,6 @@ LeechLifeAltDescription:
 	linefw "[自分]からとりのぞく。"
 	done
 
-NosediveName:
-	textfw "きゅうこうか"
-	done
 
 NosediveDescription:
 	textfw "コインを投げて「うら」なら、"
@@ -1344,9 +706,6 @@ GolbatLv25Description:
 	linefw "もある。"
 	done
 
-WingAttackName:
-	textfw "つばさでうつ"
-	done
 
 GolbatLv29Description:
 	textfw "鋭い牙でかみついて、"
@@ -1355,9 +714,6 @@ GolbatLv29Description:
 	done
 
 
-SneakAttackName:
-	textfw "こっそりかみつく"
-	done
 
 SneakAttackDescription:
 	textfw "この力は、このカードを手札から場に"
@@ -1367,9 +723,6 @@ SneakAttackDescription:
 	linefw "10ダメージ。"
 	done
 
-FlitterName:
-	textfw "ふらふらとぶ"
-	done
 
 FlitterDescription:
 	textfw "相手の場のポケモンを1匹選び、"
@@ -1384,9 +737,6 @@ DarkGolbatDescription:
 	done
 
 
-SproutName:
-	textfw "ふえる"
-	done
 
 SproutDescription:
 	textfw "自分の山札から「ナゾノクサ」を1枚"
@@ -1396,9 +746,6 @@ SproutDescription:
 	linefw "使えない)"
 	done
 
-WeedName:
-	textfw "ざっそう"
-	done
 
 OddishLv8Description:
 	textfw "別名アルキメンデス。"
@@ -1406,9 +753,6 @@ OddishLv8Description:
 	linefw "300メートルも歩くという。"
 	done
 
-SleepPowderName:
-	textfw "ねむりごな"
-	done
 
 InflictSleepDescription:
 	textfw "[相手]を「ねむり」状態にする。"
@@ -1421,9 +765,6 @@ OddishLv21Description:
 	done
 
 
-FoulOdorName:
-	textfw "くさいにおい"
-	done
 
 FoulOdorDescription:
 	textfw "ダメージを与えた後、[自分]と[相手]を"
@@ -1436,9 +777,6 @@ GloomDescription:
 	done
 
 
-PollenStenchName:
-	textfw "くさいかふん"
-	done
 
 PollenStenchDescription:
 	textfw "この力は、自分の番ごとに1回使える。"
@@ -1457,9 +795,6 @@ DarkGloomDescription:
 	done
 
 
-HealName:
-	textfw "ヒーリング"
-	done
 
 HealDescription:
 	textfw "この力は、自分の番ごとに1回使える。"
@@ -1470,9 +805,6 @@ HealDescription:
 	linefw "この力は使えない。"
 	done
 
-PetalDanceName:
-	textfw "はなびらのまい"
-	done
 
 PetalDanceDescription:
 	textfw "コインを3枚投げ、「おもて」の数"
@@ -1480,9 +812,6 @@ PetalDanceDescription:
 	linefw "「こんらん」状態にする。"
 	done
 
-FlowerName:
-	textfw "フラワー"
-	done
 
 VileplumeDescription:
 	textfw "世界一大きい花びらから"
@@ -1491,9 +820,6 @@ VileplumeDescription:
 	done
 
 
-HayFeverName:
-	textfw "アレルギーかふん"
-	done
 
 HayFeverDescription:
 	textfw "このカードが場にいる限り、お互いの"
@@ -1504,9 +830,6 @@ HayFeverDescription:
 	linefw "」状態のとき、この力は消える。"
 	done
 
-PetalWhirlwindName:
-	textfw "はなびらのうず"
-	done
 
 PetalWhirlwindDescription:
 	textfw "コインを3枚投げ、「おもて」の数"
@@ -1522,17 +845,8 @@ DarkVileplumeDescription:
 	done
 
 
-ScratchName:
-	textfw "ひっかく"
-	done
 
-SporeName:
-	textfw "キノコのほうし"
-	done
 
-MushroomName:
-	textfw "きのこ"
-	done
 
 ParasLv8Description:
 	textfw "虫の背中にはえているのは"
@@ -1540,9 +854,6 @@ ParasLv8Description:
 	linefw "育つとキノコも大きくなる。"
 	done
 
-ScatterSporesName:
-	textfw "ほうしをとばす"
-	done
 
 ScatterSporesDescription:
 	textfw "自分の山札から「パラス」を選び出し、"
@@ -1558,18 +869,12 @@ ParasLv15Description:
 	done
 
 
-SlashName:
-	textfw "きりさく"
-	done
 
 ParasectLv28Description:
 	textfw "キノコのカサから毒胞子を巻き散らす。"
 	linefw "しかし中国ではこの胞子を漢方薬にする"
 	done
 
-ToxicSporeName:
-	textfw "どくのほうし"
-	done
 
 ParasectLv29Description:
 	textfw "虫の身体より大きくなったキノコの"
@@ -1578,9 +883,6 @@ ParasectLv29Description:
 	done
 
 
-InsectName:
-	textfw "こんちゅう"
-	done
 
 VenonatLv12Description:
 	textfw "暗闇でも目がレーダーの役割をして、"
@@ -1588,9 +890,6 @@ VenonatLv12Description:
 	linefw "目からビームを発射する。"
 	done
 
-DisableName:
-	textfw "かなしばり"
-	done
 
 DisableDescription:
 	textfw "コインを投げて「おもて」なら、"
@@ -1599,9 +898,6 @@ DisableDescription:
 	linefw "そのワザを使えない。"
 	done
 
-PsybeamName:
-	textfw "サイケこうせん"
-	done
 
 VenonatLv15Description:
 	textfw "大きな木の下にすんでいて虫などを"
@@ -1610,9 +906,6 @@ VenonatLv15Description:
 	done
 
 
-StirUpTwisterName:
-	textfw "たつまきおこし"
-	done
 
 StirUpTwisterDescription:
 	textfw "[相手]を控えポケモンと入れ替える。"
@@ -1623,9 +916,6 @@ StirUpTwisterDescription:
 	linefw ")"
 	done
 
-RainbowPowderName:
-	textfw "レインボーパウダー"
-	done
 
 RainbowPowderDescription:
 	textfw "コインを投げて「おもて」なら、"
@@ -1633,9 +923,6 @@ RainbowPowderDescription:
 	linefw "「うら」なら「どく」状態にする。"
 	done
 
-PoisonMothName:
-	textfw "どくが"
-	done
 
 VenomothLv22Description:
 	textfw "ハネをおおっているりんぷんは、"
@@ -1643,9 +930,6 @@ VenomothLv22Description:
 	linefw "持っているらしい。"
 	done
 
-ShiftName:
-	textfw "へんしょく"
-	done
 
 ShiftDescription:
 	textfw "この力は、自分の番ごとに1回使える。"
@@ -1663,9 +947,6 @@ ShiftDescriptionCont:
 	linefw "もどる。"
 	done
 
-VenomPowderName:
-	textfw "りんぷん"
-	done
 
 VenomPowderDescription:
 	textfw "コインを投げて「おもて」なら、[相手]"
@@ -1680,9 +961,6 @@ VenomothLv28Description:
 	done
 
 
-SwayName:
-	textfw "ゆれる"
-	done
 
 BellsproutLv10Description:
 	textfw "小さい虫をとらえて食べる。"
@@ -1705,9 +983,6 @@ BellsproutLv11Description:
 	done
 
 
-RegenerationName:
-	textfw "さいせい"
-	done
 
 RegenerationDescription:
 	textfw "[自分]にのっているダメージカウンター"
@@ -1717,9 +992,6 @@ RegenerationDescription:
 	linefw "「たねポケモン」にもどる。"
 	done
 
-DissolveName:
-	textfw "ようかい"
-	done
 
 DissolveDescription:
 	textfw "コインを投げて「おもて」なら、"
@@ -1727,9 +999,6 @@ DissolveDescription:
 	linefw "」を1枚選び、トラッシュする。"
 	done
 
-FlycatcherName:
-	textfw "ハエとり"
-	done
 
 WeepinbellLv23Description:
 	textfw "まず毒の粉をはき、相手の動きを"
@@ -1744,9 +1013,6 @@ WeepinbellLv28Description:
 	done
 
 
-LureName:
-	textfw "さそうかおり"
-	done
 
 LureDescription:
 	textfw "相手の控えポケモンを1匹選び、"
@@ -1755,9 +1021,6 @@ LureDescription:
 	linefw "使えない)"
 	done
 
-AcidName:
-	textfw "ようかいえき"
-	done
 
 AcidDescription:
 	textfw "コインを投げて「おもて」なら、次の"
@@ -1772,13 +1035,7 @@ VictreebelDescription:
 	done
 
 
-PoisonGasName:
-	textfw "どくガス"
-	done
 
-StickyHandsName:
-	textfw "ねばりつく"
-	done
 
 StickyHandsDescription:
 	textfw "コインを投げて「おもて」なら、"
@@ -1786,22 +1043,13 @@ StickyHandsDescription:
 	linefw "「マヒ」状態にする。"
 	done
 
-SludgeCategoryName:
-	textfw "ヘドロ"
-	done
 
 GrimerLv10Description:
 	textfw "汚水処理場で発生し、下水道を移動して"
 	linefw "町に出没することが、最近確認された。"
 	done
 
-NastyGooName:
-	textfw "ベトベト"
-	done
 
-MinimizeName:
-	textfw "ちいさくなる"
-	done
 
 MinimizeDescription:
 	textfw "次の相手の番、このカードがワザに"
@@ -1817,9 +1065,6 @@ GrimerLv17Description:
 	done
 
 
-ToxicGasName:
-	textfw "かがくへんかガス"
-	done
 
 ToxicGasDescription:
 	textfw "このカードが場にある限り、"
@@ -1829,9 +1074,6 @@ ToxicGasDescription:
 	linefw "」状態のとき、この力は消える。"
 	done
 
-SludgeMoveName:
-	textfw "ヘドロこうげき"
-	done
 
 MukDescription:
 	textfw "普段は地面にまざっていてわからない。"
@@ -1839,9 +1081,6 @@ MukDescription:
 	done
 
 
-StickyGooName:
-	textfw "ねんちゃくえき"
-	done
 
 StickyGooDescription:
 	textfw "このカードがバトル場にいる限り、"
@@ -1852,9 +1091,6 @@ StickyGooDescription:
 	linefw "は消える。"
 	done
 
-SludgePunchName:
-	textfw "ヘドロパンチ"
-	done
 
 DarkMukDescription:
 	textfw "突然現れ、ヘドロをまき散らす。"
@@ -1863,13 +1099,7 @@ DarkMukDescription:
 	done
 
 
-HypnosisMoveName:
-	textfw "さいみんじゅつ"
-	done
 
-EggName:
-	textfw "たまご"
-	done
 
 ExeggcuteDescription:
 	textfw "何かの卵のようだが、実は植物の種に"
@@ -1877,18 +1107,12 @@ ExeggcuteDescription:
 	done
 
 
-TeleportName:
-	textfw "テレポート"
-	done
 
 TeleportDescription:
 	textfw "自分の控えポケモンを1匹選び、"
 	linefw "[自分]と入れ替える。"
 	done
 
-BigEggsplosionName:
-	textfw "たまなげMAX"
-	done
 
 BigEggsplosionDescription:
 	textfw "[自分]についているエネルギーの数だけ"
@@ -1896,9 +1120,6 @@ BigEggsplosionDescription:
 	linefw "ダメージ。"
 	done
 
-CoconutName:
-	textfw "やしのみ"
-	done
 
 ExeggutorDescription:
 	textfw "歩く熱帶雨林と呼ばれる。"
@@ -1912,9 +1133,6 @@ KoffingLv12Description:
 	linefw "近年、生息地が広まってきているらしい"
 	done
 
-FoulGasName:
-	textfw "くさいガス"
-	done
 
 FoulGasDescription:
 	textfw "コインを投げ、"
@@ -1928,9 +1146,6 @@ KoffingLv13Description:
 	linefw "ちかくに来ると臭い。"
 	done
 
-ConfusionGasName:
-	textfw "こんらんガス"
-	done
 
 KoffingLv14Description:
 	textfw "暑いところでは、体の中のガスが"
@@ -1939,9 +1154,6 @@ KoffingLv14Description:
 	done
 
 
-PoisonMistName:
-	textfw "ポイズンミスト"
-	done
 
 PoisonMistDescription:
 	textfw "この力は、自分の番ごとに1回使える。"
@@ -1958,9 +1170,6 @@ PoisonMistDescriptionCont:
 	linefw "その効果も消える。"
 	done
 
-GasExplosionName:
-	textfw "ガスばくはつ"
-	done
 
 GasExplosionDescription:
 	textfw "[自分]にも30ダメージ。"
@@ -1975,13 +1184,7 @@ WeezingLv26Description:
 	linefw "でるらしい。"
 	done
 
-SmogName:
-	textfw "スモッグ"
-	done
 
-SelfdestructName:
-	textfw "じばく"
-	done
 
 Selfdestruct60DamageDescription:
 	textfw "[自分]にも60ダメージ。"
@@ -1997,9 +1200,6 @@ WeezingLv27Description:
 	done
 
 
-MassExplosionName:
-	textfw "みんなでばくはつ"
-	done
 
 MassExplosionDescription:
 	textfw "おたがいの場にいるすべての「ドガース"
@@ -2010,9 +1210,6 @@ MassExplosionDescription:
 	linefw "ぞれ20ダメージ。"
 	done
 
-StunGasName:
-	textfw "しびれガス"
-	done
 
 StunGasDescription:
 	textfw "コインを投げて「おもて」なら、"
@@ -2026,13 +1223,7 @@ DarkWeezingDescription:
 	done
 
 
-BindName:
-	textfw "しめつける"
-	done
 
-VineName:
-	textfw "ツルじょう"
-	done
 
 TangelaLv8Description:
 	textfw "ブルーのツル植物がからみあい、"
@@ -2040,9 +1231,6 @@ TangelaLv8Description:
 	linefw "近づくものにからみついてくる。"
 	done
 
-PoisonWhipName:
-	textfw "どくのむち"
-	done
 
 TangelaLv12Description:
 	textfw "全身が海草のようなツルに覆われていて"
@@ -2050,9 +1238,6 @@ TangelaLv12Description:
 	done
 
 
-SlashingStrikeName:
-	textfw "スラッシュダウン"
-	done
 
 SlashingStrikeDescription:
 	textfw "次の自分の番、"
@@ -2060,9 +1245,6 @@ SlashingStrikeDescription:
 	linefw "使えない。"
 	done
 
-MantisName:
-	textfw "かまきり"
-	done
 
 ScytherLv23Description:
 	textfw "忍者のようなすばやさ。"
@@ -2070,9 +1252,6 @@ ScytherLv23Description:
 	linefw "見える。"
 	done
 
-SwordsDanceName:
-	textfw "つるぎのまい"
-	done
 
 SwordsDanceDescription:
 	textfw "次の自分の番、このカードが使う"
@@ -2086,18 +1265,12 @@ ScytherLv25Description:
 	done
 
 
-SlicingThrowName:
-	textfw "はさんでなげる"
-	done
 
 IfHeadsDo10DamageDescription:
 	textfw "コインを投げて「おもて」なら、"
 	linefw "10ダメージを追加する。"
 	done
 
-StagbeetleName:
-	textfw "くわがた"
-	done
 
 PinsirLv15Description:
 	textfw "ツノではさんでもちぎれない場合は"
@@ -2105,13 +1278,7 @@ PinsirLv15Description:
 	linefw "を使う。"
 	done
 
-IrongripName:
-	textfw "まんりきばさみ"
-	done
 
-GuillotineName:
-	textfw "ハサミギロチン"
-	done
 
 PinsirLv24Description:
 	textfw "2本の長い角はパワフル。"
@@ -2120,9 +1287,6 @@ PinsirLv24Description:
 	done
 
 
-GatherFireName:
-	textfw "ほのおをもらう"
-	done
 
 GatherFireDescription:
 	textfw "この力は、自分の番ごとに1回使える。"
@@ -2133,22 +1297,13 @@ GatherFireDescription:
 	linefw "この力は使えない。"
 	done
 
-FireTailName:
-	textfw "ほのおのしっぽ"
-	done
 
-LizardName:
-	textfw "とかげ"
-	done
 
 CharmanderLv9Description:
 	textfw "かわいいので、つい抱きしめようとして"
 	linefw "やけどをしてしまう人が多いらしい。"
 	done
 
-EmberName:
-	textfw "ひのこ"
-	done
 
 DiscardOneFireEnergyDescription:
 	textfw "[自分]についている「炎」エネルギーカ"
@@ -2163,8 +1318,5 @@ CharmanderLv10Description:
 	linefw "炎が消えたとき、その命はつきてしまう"
 	done
 
-GrowlName:
-	textfw "なきごえ"
-	done
 
 	ds $1b
