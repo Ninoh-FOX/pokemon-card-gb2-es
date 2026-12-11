@@ -9169,7 +9169,7 @@ MailboxActionReadText:
 	done
 
 MailboxActionDeleteText:
-	text "Baja"
+	text "Borrar"
 	done
 
 MailboxActionDeleteConfirmText:
