@@ -8782,12 +8782,12 @@ MailRonaldsScoutMorinoSubjectText:
 	done
 
 MailRonaldsScoutMorinoBody1Text:
-	text "¡Eh, <RAMNAME>! Tengo noticias"
-	line "de Morino, líder del GR Planta."
+	text "¡Eh, <RAMNAME>!"
+	line "¡He conseguido información sobre"
+	line "Morino, líder del GR Planta!"
 	line "¡En sus duelos, los Pokémon Planta"
-	line "son inmunes a estos estados!"
-	line "Envenenamiento, Parálisis,"
-	line "Sueño y Confusión."
+	line "no sufren Envenenamiento,"
+	line "Parálisis, Sueño ni Confusión!"
 	done
 
 MailRonaldsScoutMorinoBody2Text:
