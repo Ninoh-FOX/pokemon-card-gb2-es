@@ -2306,7 +2306,7 @@ ShowStartMenu:
 
 .HandleMenu:
 	farcall ClearSpriteAnimsAndSetInitialGraphicsConfiguration
-	lb de, $40, $90
+	lb de, $40, $cf ; es: was $90; half-width text needs more tiles (portrait starts at $d0)
 	call SetupText
 	call .DrawMenu
 	farcall SetFrameFuncAndFadeFromWhite
