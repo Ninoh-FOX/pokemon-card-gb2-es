@@ -28032,12 +28032,12 @@ Text128f:
 	done
 
 CombosBookText:
-	text "¡Si usas 2 cartas juntas,"
-	line "se forma un ”combo” potente!"
-	line "¡Los Poké-Power y las cartas de"
-	line "Entrenador ayudan a los combos!"
-	line "Busca combinaciones de cartas"
-	line "que creen combos."
+	text "¡Combina dos cartas"
+	line "para crear un ”combo” potente!"
+	line "Los Poké-Power y las cartas de"
+	line "Entrenador van bien para los combos."
+	line "¡Busca cartas que puedas"
+	line "combinar para crear combos!"
 	done
 
 EnergyTransBookText:
@@ -28056,99 +28056,97 @@ ToxicGasBookText:
 	line "es muy potente!"
 	line "¡Bloquea todos los Poké-Power"
 	line "de los Pokémon!"
-	line "Pero tampoco podrás usar los"
-	line "Poké-Power de tus Pokémon: ¡ojo!"
+	line "¡Ojo! También bloquea"
+	line "los Poké-Power de tus Pokémon."
 	done
 
 RainDanceBookText:
 	text "¡La Danza Lluvia de Blastoise"
 	line "es muy útil para Pokémon Agua!"
-	line "En tu turno puedes unir todas las"
-	line "Energías Agua que quieras a"
-	line "Pokémon Agua. ¡Únelas todas de"
-	line "golpe y ataca por sorpresa!"
+	line "En tu turno, une a Pokémon Agua"
+	line "tantas Energías Agua como quieras."
+	line "¡Únelas de golpe y ataca"
+	line "por sorpresa!"
 	line "Si no tienes Energía Agua en la"
-	line "mano, usa cartas de Entrenador."
-	line "Roba cartas del mazo con Profesor"
-	line "Okido y consigue Energía Agua."
+	line "mano, prueba cartas de Entrenador."
+	line "Con Profesor Okido, roba cartas"
+	line "del mazo y consigue Energía Agua."
 	done
 
 SelfdestructBookText:
-	text "¡Antes de usar Autodestrucción,"
-	line "conviene unir Defensor!"
-	line "Así, aunque uses Autodestrucción,"
-	line "tu Pokémon no queda K.O."
+	text "Si vas a usar Autodestrucción,"
+	line "¡te conviene unir Defensor!"
+	line "Así, al usar Autodestrucción,"
+	line "tu Pokémon seguirá en combate."
 	line "¡Solo el Pokémon Activo rival y"
-	line "la Banca reciben mucho daño!"
+	line "los de la Banca sufren mucho daño!"
 	done
 
 DamageSwapBookText:
-	text "Con Intercambio de Daño de"
-	line "Alakazam mueves contadores de daño."
-	line "Puedes pasar los contadores de un"
-	line "Pokémon a punto de quedar K.O.,"
-	line "o hacer un combo con Chansey"
-	line "y Recogida Pokémon."
-	line "Mueve a Chansey los contadores"
+	text "Con Intercambio de Daño, Alakazam"
+	line "puede mover contadores de daño."
+	line "Puedes mover los de un Pokémon"
+	line "que vaya a quedar Fuera de Combate."
+	line "También puedes hacer un combo"
+	line "con Chansey y Recogida Pokémon."
+	line "Pasa a Chansey los contadores"
 	line "de daño de tus Pokémon."
-	line "Devuelve a la mano a Chansey con"
-	line "Recogida Pokémon, y si vuelves a"
-	line "jugar a Chansey, ¡los contadores"
-	line "de daño desaparecen!"
+	line "Con Recogida Pokémon, devuelve"
+	line "a tu mano a Chansey con el daño."
+	line "Al volver a jugar a Chansey,"
+	line "solo desaparecen los contadores."
 	done
 
 RemoveEnergiesBookText:
 	text "¡Usa Superelim. de Energía"
-	line "o Eliminación de Energía"
-	line "para quitar la Energía"
+	line "o Eliminación de Energía!"
+	line "¡Quita así la Energía"
 	line "de los Pokémon rivales!"
-	line "Sin Energía, los Pokémon"
-	line "no pueden atacar"
-	line "ni retirarse"
-	line "del Puesto Activo."
-	line "¡El ataque Hiperrayo"
-	line "también quita Energía al rival!"
+	line "Sin Energía, los Pokémon no pueden"
+	line "atacar ni salir del Puesto Activo."
+	line "¡El ataque Hiperrayo también"
+	line "quita Energía al rival!"
 	done
 
 PrehistoricPowerBookText:
-	text "Bloquea la evolución rival con el"
+	text "Impide que el rival evolucione con"
 	line "Poder Prehistórico de Aerodactyl."
-	line "¿Tus Pokémon tampoco evolucionan?"
-	line "En ese caso..."
-	line "Con Espray de Involución, devuelve a"
-	line "Aerodactyl a Fósil Misterioso."
-	line "Así tus Pokémon podrán"
-	line "evolucionar sin parar."
-	line "Cuando tus Pokémon terminen de"
-	line "evolucionar, vuelve a Aerodactyl."
-	line "¡Así, con Poder Prehistórico, los"
-	line "Pokémon rivales no evolucionan!"
+	line "¿Tus Pokémon tampoco pueden"
+	line "evolucionar? En ese caso..."
+	line "¡Usa Espray de Involución para"
+	line "volver a Fósil Misterioso!"
+	line "Así podrás evolucionar"
+	line "a tus Pokémon sin parar."
+	line "Cuando acabes de evolucionarlos,"
+	line "evoluciona el Fósil a Aerodactyl."
+	line "¡Poder Prehistórico vuelve"
+	line "a impedir que el rival evolucione!"
 	done
 
 WeaknessResistanceBookText:
-	text "Si atacas con el color de la"
-	line "Debilidad rival, el daño se dobla."
-	line "Si un Pokémon Agua ataca"
-	line "a un Pokémon Fuego, ¡doble daño!"
-	line "Si atacas con el color de su"
-	line "Resistencia, el daño baja 30."
-	line "Con un ataque de 30 de daño,"
-	line "¡el daño desaparece!"
-	line "¡Ten cuidado con la Debilidad"
+	text "Si atacas con el tipo al que el"
+	line "rival es débil, el daño se duplica."
+	line "Un ataque de un Pokémon Agua hace"
+	line "el doble de daño a uno de Fuego."
+	line "Si atacas con un tipo al que el"
+	line "rival resiste, resta 30 al daño."
+	line "¡Un ataque de 30 puntos de daño"
+	line "se queda en nada!"
+	line "¡Fíjate en la Debilidad"
 	line "y la Resistencia!"
 	done
 
 TeamGRBookText:
-	text "El nombre real del Team GR"
-	line "es ”Team Great Rocket”."
-	line "El Team GR cree que las cartas"
-	line "valen por usarlas."
+	text "¡El verdadero nombre del Team GR"
+	line "es ”Team Great Rocket”!"
+	line "El Team GR cree que el valor"
+	line "de las cartas está en usarlas."
 	line "Dicen que luchan para salvar"
-	line "las cartas que no se usan."
-	line "Sus duelos tienen reglas especiales"
-	line "y se juegan con todo tipo de cartas."
-	line "Ellos también aman, sin duda,"
-	line "las cartas Pokémon."
+	line "las cartas que nadie usa."
+	line "Se dice que sus reglas especiales"
+	line "permiten usar cartas muy variadas."
+	line "Lo que está claro es que también"
+	line "les encantan las cartas Pokémon."
 	done
 
 GameCenterBookText:
@@ -28165,48 +28163,48 @@ SamePokemonBookText:
 	line "Pokémon con niveles distintos."
 	line "Si el nivel cambia, también"
 	line "cambian sus PS y sus ataques."
-	line "Pikachu tiene 5: <Lv>5, <Lv>12,"
+	line "¡Hay 5 Pikachu! <Lv>5, <Lv>12,"
 	line "<Lv>13, <Lv>14 y <Lv>16."
-	line "La regla dice que solo puedes"
-	line "meter 4 cartas iguales, así que"
-	line "cuando hay muchas del mismo,"
+	line "Puedes llevar hasta 4 cartas"
+	line "por Pokémon, sea del nivel que sea."
+	line "Si hay muchas versiones,"
 	line "piensa bien cuáles meter."
 	done
 
 RockGroundPokemonBookText:
-	text "Cómo son las cartas de"
-	line "Pokémon Roca y Tierra:"
-	line "Fuertes contra los"
-	line "Pokémon Rayo, débiles"
-	line "ante los Planta. Para atacar"
-	line "necesitan Energía Lucha."
+	text "Cartas de Pokémon Roca y Tierra"
+	line ""
+	line "Son fuertes contra Pokémon Rayo"
+	line "y débiles contra Pokémon Planta."
+	line "Para atacar necesitan cartas"
+	line "de Energía Lucha."
 	done
 
 FightingPokemonSurefireMethodBookText:
-	text "A las cartas de Pokémon Lucha"
-	line "les cuestan los Fase 2."
-	line "Muchos Fase 2 tienen"
-	line "Resistencia a Lucha."
-	line "El truco para ganar es derrotarlos"
-	line "pronto, antes de que evolucionen."
+	text "A los Pokémon Lucha les cuesta"
+	line "vencer a los Pokémon de Fase 2."
+	line "Muchas cartas de Fase 2"
+	line "tienen Resistencia a Lucha."
+	line "¡El truco para ganar es derrotar"
+	line "al rival antes de que evolucione!"
 	done
 
 FightingPokemonFormidableOpponentsBookText:
-	text "A los Pokémon Lucha les cuestan"
-	line "mucho los pájaros Incoloros,"
-	line "porque los pájaros tienen"
+	text "A los Pokémon Lucha les cuesta"
+	line "vencer a las aves Incoloras."
+	line "Estas aves tienen"
 	line "Resistencia a Lucha."
-	line "Conviene meter Pokémon Rayo,"
-	line "la Debilidad de los pájaros."
+	line "Mete Pokémon Rayo en el mazo"
+	line "para aprovechar su Debilidad."
 	done
 
 FightingPokemonBookText:
-	text "Cómo son las cartas de"
-	line "Pokémon de combate:"
-	line "Fuertes contra los"
-	line "Pokémon Rayo, débiles"
-	line "ante los Psíquicos. Para atacar"
-	line "necesitan Energía Lucha."
+	text "Cartas de Pokémon de combate"
+	line ""
+	line "Son fuertes contra Pokémon Rayo"
+	line "y débiles contra Pokémon Psíquicos."
+	line "Para atacar necesitan cartas"
+	line "de Energía Lucha."
 	done
 
 FightingPokemonCombosBookText:
@@ -28221,114 +28219,114 @@ FightingPokemonCombosBookText:
 FightingPokemonDeckBuildingBookText:
 	text "Los Pokémon de combate"
 	line "tienen Debilidad a Psíquico."
-	line "Conviene meter Pokémon con"
-	line "Resistencia a Psíquico, como"
-	line "Kangaskhan, Tauros o Clefairy,"
-	line "que son Pokémon Incoloros."
+	line "Mete en el mazo algún Pokémon"
+	line "con Resistencia a Psíquico."
+	line "Van bien Incoloros como"
+	line "Kangaskhan, Tauros o Clefairy."
 	done
 
 PlantlikePokemonBookText:
-	text "Cómo son las cartas de"
-	line "Pokémon vegetales:"
-	line "Fuertes contra los Pokémon"
-	line "Roca y Tierra, débiles ante"
-	line "los Fuego. A veces son fuertes"
-	line "contra los Pokémon Agua."
-	line "Para atacar"
-	line "necesitan Energía Planta."
+	text "Cartas de Pokémon vegetales"
+	line ""
+	line "Son fuertes contra Roca y Tierra,"
+	line "y débiles contra Pokémon Fuego."
+	line "Algunos también son fuertes"
+	line "contra Pokémon Agua."
+	line "Para atacar necesitan cartas"
+	line "de Energía Planta."
 	done
 
 GrassPokemonBreederBookText:
 	text "Muchos Pokémon Planta"
 	line "llegan a Fase 2."
-	line "Usa bien"
-	line "Criadora Pokémon."
-	line "Si llegas pronto a Fase 2,"
-	line "usarás pronto ataques fuertes."
-	line "¡Arrasa a los Pokémon rivales"
+	line "¡Sácale partido a"
+	line "Criadora Pokémon!"
+	line "Si evolucionan pronto a Fase 2,"
+	line "podrás usar antes ataques fuertes."
+	line "¡Derrota a los Pokémon rivales"
 	line "con Venusaur o Vileplume!"
 	done
 
 GrassPokemonDeckBuildingBookText:
 	text "Los Pokémon Planta tienen"
 	line "Debilidad a Fuego."
-	line "Conviene meter Pokémon Agua,"
-	line "la Debilidad de los Fuego."
-	line "Si el rival saca un Pokémon"
-	line "Fuego, ¡ataca con uno Agua!"
+	line "Mete Pokémon Agua en el mazo:"
+	line "son la Debilidad de los de Fuego."
+	line "Si el rival saca un Pokémon Fuego,"
+	line "¡ataca con un Pokémon Agua!"
 	done
 
 SciencePokemonBookText:
-	text "Cómo son las cartas de"
-	line "Pokémon científicos:"
-	line "Fuertes contra los Pokémon"
-	line "Roca y Tierra, débiles ante"
-	line "los Psíquicos. Muchas cartas"
-	line "envenenan, confunden o duermen."
-	line "Para atacar"
-	line "necesitan Energía Planta."
+	text "Cartas de Pokémon científicos"
+	line ""
+	line "Son fuertes contra Roca y Tierra,"
+	line "y débiles contra Pokémon Psíquicos."
+	line "Muchas cartas causan"
+	line "Envenenamiento, Confusión o Sueño."
+	line "Para atacar necesitan cartas"
+	line "de Energía Planta."
 	done
 
 SciencePokemonSurefireMethodBookText:
-	text "Los Pokémon científicos atacan"
-	line "mucho con Veneno, Sueño y"
-	line "Confusión. Por eso, mete Cura"
-	line "Total, que cura esos estados."
-	line "Así, aunque te envenenen o te"
-	line "confundan, ¡no hay problema!"
+	text "Muchos ataques de estos Pokémon"
+	line "causan Envenenamiento o Sueño."
+	line "También causan Confusión."
+	line "Mete Cura Total en el mazo."
+	line "¡Así podrás curar a tu Pokémon"
+	line "si lo envenenan o lo confunden!"
 	done
 
 SciencePokemonDeckBuildingBookText:
 	text "Los Pokémon científicos tienen"
 	line "Debilidad a Psíquico."
-	line "Conviene meter Pokémon con"
-	line "Resistencia a Psíquico."
-	line "Jigglypuff, Lickitung"
-	line "o Snorlax van bien."
+	line "Mete en el mazo algún Pokémon"
+	line "con Resistencia a Psíquico."
+	line "Jigglypuff, Lickitung y Snorlax"
+	line "son buenas opciones."
 	done
 
 WaterPokemonBookText:
-	text "Cómo son las cartas de"
-	line "Pokémon Agua:"
-	line "Fuertes contra los"
-	line "Pokémon Fuego, débiles"
-	line "ante los Rayo. Algunas son"
-	line "débiles ante los Planta."
-	line "Para atacar"
-	line "necesitan Energía Agua."
+	text "Cartas de Pokémon Agua"
+	line ""
+	line "Son fuertes contra Pokémon Fuego"
+	line "y débiles contra Pokémon Rayo."
+	line "Algunas también son débiles"
+	line "contra Pokémon Planta."
+	line "Para atacar necesitan cartas"
+	line "de Energía Agua."
 	done
 
 WaterPokemonAttacksBookText:
-	text "Pistola Agua e Hidrobomba son"
-	line "ataques cuyo poder cambia:"
-	line "cuantas más Energías Agua unes,"
-	line "¡más fuerte es el ataque!"
-	line "Se puede aumentar hasta"
-	line "2 Energías Agua de más."
+	text "El daño de Pistola Agua"
+	line "e Hidrobomba puede variar."
+	line "Cuantas más Energías Agua unas,"
+	line "¡más daño hará el ataque!"
+	line "Para aumentar el daño, cuentan"
+	line "hasta 2 Energías Agua extra."
 	done
 
 PsyduckGolduckBookText:
-	text "Psyduck y Golduck tienen"
-	line "ataques de Energía Psíquica."
-	line "Al crear el mazo, conviene"
-	line "combinarlos con Psíquicos."
-	line "También puedes meter Psyduck o"
-	line "Golduck en un mazo Psíquico."
+	text "Psyduck y Golduck tienen ataques"
+	line "que requieren Energía Psíquica."
+	line "Al hacer un mazo, puedes"
+	line "combinarlos con Pokémon Psíquicos."
+	line "También puedes añadirlos a"
+	line "un mazo de Pokémon Psíquicos."
 	done
 
 FirePokemonBookText:
-	text "Cómo son las cartas de"
-	line "Pokémon Fuego:"
-	line "Fuertes contra los"
-	line "Pokémon Planta, débiles"
-	line "ante los Agua. ¡Pero algún Planta"
-	line "no es débil ante el Fuego!"
+	text "Cartas de Pokémon Fuego"
+	line ""
+	line "Son fuertes contra Pokémon Planta"
+	line "y débiles contra Pokémon Agua."
+	line "¡Hay cartas de Pokémon Planta"
+	line "sin Debilidad a Fuego!"
 	done
 
 FirePokemonAttacksBookText:
 	text "Muchos ataques de Pokémon Fuego"
-	line "quitan Energía Fuego."
-	line "En mazos de Pokémon Fuego,"
+	line "requieren descartar Energía Fuego."
+	line "Si tu mazo es de Pokémon Fuego,"
 	line "mete mucha Energía Fuego."
 	line "También puedes meter cartas de"
 	line "Recuperación de Energía."
@@ -28337,37 +28335,37 @@ FirePokemonAttacksBookText:
 FirePokemonDeckBuildingBookText:
 	text "Los Pokémon Fuego tienen"
 	line "Debilidad a Agua."
-	line "Conviene meter Pokémon Rayo,"
-	line "la Debilidad de los Agua."
-	line "Si el rival saca un Pokémon"
-	line "Agua, ¡ataca con uno Rayo!"
+	line "Mete Pokémon Rayo en el mazo:"
+	line "son la Debilidad de los de Agua."
+	line "Si el rival saca un Pokémon Agua,"
+	line "¡ataca con un Pokémon Rayo!"
 	done
 
 LightningPokemonBookText:
-	text "Cómo son las cartas de"
-	line "Pokémon Rayo:"
-	line "Fuertes contra los"
-	line "Pokémon Agua, débiles"
-	line "ante los Lucha. Para atacar"
-	line "necesitan Energía Rayo."
+	text "Cartas de Pokémon Rayo"
+	line ""
+	line "Son fuertes contra Pokémon Agua"
+	line "y débiles contra Pokémon Lucha."
+	line "Para atacar necesitan cartas"
+	line "de Energía Rayo."
 	done
 
 LightningPokemonDeckBuildingBookText:
 	text "Los Pokémon Rayo tienen"
 	line "Debilidad a Lucha."
-	line "Conviene meter pájaros con"
-	line "Resistencia a Lucha."
-	line "Además, Pikachu Volador es un"
-	line "Pokémon Rayo con Resistencia Lucha."
-	line "Si sale un Pokémon Lucha,"
-	line "¡defiéndete con ellos!"
+	line "Mete en el mazo Pokémon pájaro"
+	line "con Resistencia a Lucha."
+	line "Pikachu Volador también resiste"
+	line "a Lucha y es un Pokémon Rayo."
+	line "Si sale un Pokémon Lucha"
+	line "al Puesto Activo, ¡plántales cara!"
 	done
 
 BirdPokemonBookText:
-	text "Cartas de Pokémon"
-	line "pájaro Incoloros:"
-	line "Resistencia a los Pokémon"
-	line "Lucha, débiles ante los Rayo."
+	text "Cartas de Pokémon pájaro Incoloros"
+	line ""
+	line "Tienen Resistencia a Lucha"
+	line "y Debilidad a Rayo."
 	line "Pueden atacar con Energía"
 	line "de cualquier color."
 	line "Como vuelan, también se"
@@ -28375,98 +28373,98 @@ BirdPokemonBookText:
 	done
 
 PsychicPokemonBookText:
-	text "Cómo son las cartas de"
-	line "Pokémon Psíquicos:"
-	line "La Debilidad de los Psíquicos"
-	line "son también los Psíquicos."
-	line "Pero algunos Pokémon Incoloros"
+	text "Cartas de Pokémon Psíquicos"
+	line ""
+	line "Los Pokémon Psíquicos tienen"
+	line "Debilidad a su propio tipo."
+	line "Algunos Pokémon Incoloros"
 	line "son fuertes contra los Psíquicos."
-	line "Para atacar"
-	line "necesitan Energía Psíquica."
+	line "Para atacar necesitan cartas"
+	line "de Energía Psíquica."
 	done
 
 PsychicPokemonPokemonPowerBookText:
-	text "Muchas cartas de Pokémon Psíquico"
-	line "tienen Poké-Power:"
-	line "Intercambio de Daño, Muro"
-	line "Misterioso, Conducta Extraña..."
-	line "Dominar estos Poké-Power es"
-	line "dominar a los Pokémon Psíquicos."
+	text "Muchas cartas de Pokémon"
+	line "Psíquicos tienen Poké-Power."
+	line "Intercambio de Daño y Maldición,"
+	line "Muro Misterioso y Conducta Extraña."
+	line "Si dominas sus Poké-Power,"
+	line "dominarás a los Pokémon Psíquicos."
 	done
 
 UsefulButtonsBookText:
-	text "Botones útiles en el duelo:"
+	text "Botones útiles durante un duelo"
 	line "¡Mantén B y pulsa la cruceta!"
-	line "¡Verás fácilmente tu lado, el del"
-	line "rival y las pilas de descartes!"
-	line "B+Abajo: tu lado"
-	line "B+Izquierda: tus descartes"
-	line "B+Arriba: lado rival"
-	line "B+Derecha: descartes rivales"
-	line "Si te lo aprendes,"
-	line "¡es muy práctico!"
+	line "Así puedes consultar los campos"
+	line "y las pilas de descartes de ambos."
+	line "B + abajo: tu campo"
+	line "B + izquierda: tus descartes"
+	line "B + arriba: campo rival"
+	line "B + derecha: descartes rivales"
+	line "¡Te vendrá muy bien"
+	line "aprenderte estos atajos!"
 	done
 
 ColorlessPokemonBookText:
 	text "Los Pokémon Incoloros son"
-	line "muy fáciles de usar:"
-	line "pueden atacar con Energía"
+	line "muy fáciles de usar."
+	line "Pueden atacar con Energía"
 	line "de cualquier color."
 	line "Por eso caben en mazos"
 	line "de cualquier color."
-	line "Hay Pokémon de todo tipo:"
-	line "mira bien sus cartas."
+	line "Los hay muy variados. ¡Estudia"
+	line "sus cartas para conocerlos bien!"
 	done
 
 CardPopBookText:
-	text "Al derrotar a un rival consigues"
-	line "sobres de ampliación, pero también"
-	line "consigues cartas si haces"
-	line "Card Pop! con un amigo."
-	line "Pero con la misma persona solo"
+	text "Al vencer a un rival consigues"
+	line "sobres de ampliación."
+	line "También consigues cartas al"
+	line "hacer Card Pop! con otra persona."
+	line "Con la misma persona solo"
 	line "consigues la misma carta."
 	line "Haz Card Pop! con mucha gente"
-	line "y reúne muchas cartas."
+	line "para reunir muchas cartas."
 	done
 
 EnergyCardColorsBookText:
-	text "La Energía tiene 6 colores:"
-	line "¡Planta, Fuego, Agua, Rayo, Lucha"
-	line "y Psíquica! Además de estas 6"
-	line "Básicas, hay Energía Especial."
-	line "De Energía Básica puedes meter"
-	line "las que quieras en el mazo,"
-	line "pero de cada Energía Especial"
-	line "solo puedes meter 4."
+	text "Hay 6 colores de Energía Básica:"
+	line "Planta, Fuego, Agua, Rayo,"
+	line "Lucha y Psíquica. También hay"
+	line "cartas de Energía Especial."
+	line "Puedes meter en el mazo todas"
+	line "las Energías Básicas que quieras."
+	line "De cada carta de Energía Especial"
+	line "solo puedes meter hasta 4."
 	done
 
 LegendaryPokemonCardsVol1BookText:
-	text "Carta Pokémon legendaria n.º 1:"
-	line "Moltres <Lv>40."
-	line "¡Con Traer Fuego, la Energía"
-	line "Fuego va a tu mano!"
+	text "Carta Pokémon legendaria Nº 1"
+	line "Moltres <Lv>40"
+	line "¡Con Traer Fuego añades"
+	line "Energía Fuego a tu mano!"
 	line "¡Ataque Celeste también"
 	line "es un ataque potente!"
-	line "¡La tiene Hiroko, la Gran"
-	line "Maestra reina del fuego!"
+	line "¡La tiene Hiroko, la reina del"
+	line "fuego de los Grandes Maestros!"
 	done
 
 LegendaryPokemonCardsVol2BookText:
-	text "Carta Pokémon legendaria n.º 2:"
-	line "Zapdos <Lv>68."
-	line "Trueno Entrante hace daño solo"
-	line "con ponerlo en juego."
+	text "Carta Pokémon legendaria Nº 2"
+	line "Zapdos <Lv>68"
+	line "Trueno Entrante hace daño"
+	line "nada más jugar a Zapdos."
 	line "Gran Trueno hace 70 de daño a"
-	line "un Pokémon cualquiera en juego."
+	line "uno de los Pokémon en juego."
 	line "¡La tiene Steve, el Gran"
 	line "Maestro del rayo!"
 	done
 
 LegendaryPokemonCardsVol3BookText:
-	text "Carta Pokémon legendaria n.º 3:"
-	line "Articuno <Lv>37."
-	line "¡Con Congelar, solo con entrar"
-	line "Paraliza a un Pokémon rival!"
+	text "Carta Pokémon legendaria Nº 3"
+	line "Articuno <Lv>37"
+	line "Al entrar en juego usa Congelar"
+	line "para Paralizar a un Pokémon rival."
 	line "¡Aliento Helado también"
 	line "es un ataque muy fuerte!"
 	line "¡La tiene Kanekouji, el Gran"
@@ -28474,42 +28472,42 @@ LegendaryPokemonCardsVol3BookText:
 	done
 
 LegendaryPokemonCardsVol4BookText:
-	text "Carta Pokémon legendaria n.º 4:"
-	line "Dragonite <Lv>41."
-	line "¡Viento Curativo cura el daño de"
-	line "los Pokémon solo con entrar!"
-	line "¡Y ataca con Atizar!"
-	line "¡Fortísimo!"
+	text "Carta Pokémon legendaria Nº 4"
+	line "Dragonite <Lv>41"
+	line "¡Al entrar en juego, Viento"
+	line "Curativo cura a los Pokémon!"
+	line "¡Ataca con Atizar!"
+	line "¡Es muy fuerte!"
 	line "¡La tiene Ryuudoo, el líder"
 	line "de los Grandes Maestros!"
 	done
 
 GrandMastersBookText:
-	text "Los 4 Grandes Maestros que"
-	line "protegen las cartas legendarias:"
-	line "Hiroko, Steve,"
+	text "Los 4 Grandes Maestros protegen"
+	line "las cartas Pokémon legendarias."
+	line "Son Hiroko, Steve,"
 	line "Kanekouji y Ryuudoo."
 	line "¡Todos juegan a las cartas"
 	line "Pokémon de maravilla!"
 	done
 
 CoinsBookText:
-	text "Hay monedas que se lanzan"
-	line "para decidir los ataques,"
-	line "y dicen que en este mundo hay"
-	line "24 monedas en total."
-	line "Se consiguen de muchas formas:"
-	line "¡esfuérzate y reúnelas todas!"
+	text "Las monedas se lanzan para"
+	line "decidir el resultado de ataques."
+	line "Dicen que en este mundo"
+	line "hay 24 monedas en total."
+	line "Se consiguen de muchas formas."
+	line "¡Intenta reunirlas todas!"
 	done
 
 PhantomCardsBookText:
-	text "Dicen que hay cartas fantasma"
-	line "que solo salen con Card Pop!."
+	text "Dicen que solo con Card Pop!"
+	line "puedes conseguir cartas fantasma."
 	line "Venusaur <Lv>64 y Mew <Lv>15"
-	line "lo eran, pero dicen que"
-	line "además hay otras 2"
-	line "cartas fantasma."
-	line "No se sabe cómo son."
+	line "eran dos de ellas."
+	line "Al parecer, hay otras 2 cartas"
+	line "fantasma además de esas."
+	line "Dicen que no se sabe cómo son."
 	line "¿Qué cartas serán?"
 	line "¡Conseguiré las cartas fantasma!"
 	line "          Mr. Ishihara"
@@ -28518,58 +28516,58 @@ PhantomCardsBookText:
 DarkPokemonBookText:
 	text "Al Team GR se le da muy bien"
 	line "usar cartas de Evolución Oscura."
-	line "Las cartas de Evolución Oscura"
-	line "tienen ataques y Poké-Power"
-	line "potentes, pero menos PS que"
-	line "los Pokémon evolucionados normales."
+	line "Estas cartas tienen ataques"
+	line "y Poké-Power potentes."
+	line "Tienen menos PS que los Pokémon"
+	line "con evoluciones normales."
 	done
 
 AugmentBasicPokemonBookText:
-	text "Quieres meter Vaporeon, Jolteon"
-	line "y Flareon en el mazo, pero"
-	line "4 Eevee no bastan."
-	line "En ese caso, ¡usa Ditto <Lv>19!"
-	line "La Transformación Continua de"
-	line "Ditto lo vuelve un Pokémon Básico."
-	line "Haz que se transforme en Eevee,"
+	text "¿Quieres meter a Vaporeon, Jolteon"
+	line "y Flareon en el mazo?"
+	line "¿No te bastan 4 Eevee?"
+	line "¡Pues usa a Ditto <Lv>19!"
+	line "Con Transformación Continua, Ditto"
+	line "se transforma en un Pokémon Básico."
+	line "Haz que se transforme en Eevee"
 	line "¡y lucha con más Eevee!"
 	done
 
 GRKingCardsBookText:
-	text "Bill Rich, el Rey del Team GR,"
+	text "Bill Rich, el rey del Team GR,"
 	line "tiene una carta especial."
-	line "Esa carta, que solo tiene el Rey,"
-	line "¡es Mewtwo del Team GR!"
+	line "¡Solo él tiene la carta"
+	line "Mewtwo del Team GR!"
 	line "Tiene el Poké-Power Onda Oscura"
 	line "y el ataque Amplificación Oscura."
-	line "No se sabe qué hacen, pero"
-	line "seguro que es una carta increíble."
+	line "No se sabe qué hacen."
+	line "¡Seguro que es una carta increíble!"
 	done
 
 SpecialEnergyBookText:
 	text "Además de las 6 Energías Básicas,"
-	line "hay 5 Energías Especiales,"
-	line "como Doble Energía Incolora"
-	line "o Energía Arcoíris."
-	line "También hay Energías con"
-	line "Poción o Cura Total."
+	line "hay 5 Energías Especiales."
+	line "Por ejemplo, Doble Energía"
+	line "Incolora y Energía Arcoíris."
+	line "También están Energía con Poción"
+	line "y Energía con Cura Total."
 	line "De cada Energía Especial solo"
 	line "puedes meter 4 en el mazo."
-	line "Piensa en el equilibrio con"
-	line "la Energía Básica al meterlas."
+	line "Procura equilibrarlas"
+	line "con las Energías Básicas."
 	done
 
 GetCoinsBookText:
 	text "Se pueden conseguir"
 	line "24 monedas en total."
 	line "Los líderes de clubes y fortalezas"
-	line "las dan de formas distintas."
-	line "También se consiguen en la Copa"
-	line "Reto y en el salón recreativo."
+	line "las dan de distintas maneras."
+	line "También se consiguen en la"
+	line "Copa Reto y el salón recreativo."
 	line "¡Algunas solo se consiguen tras"
-	line "derrotar al Rey del Team GR!"
-	line "Prueba cosas distintas"
-	line "¡y completa las monedas!"
+	line "derrotar al rey del Team GR!"
+	line "Prueba de todo y ¡completa"
+	line "la colección de monedas!"
 	done
 
 ImakuniBlackCardlessFirstCardPopText:
@@ -28577,28 +28575,28 @@ ImakuniBlackCardlessFirstCardPopText:
 	line "¿Y tú quién eres?"
 	line "¿Cómo? ¿Que quién soy yo?"
 	line "¿No me conoces?"
-	line "¡Soy la superestrella musical,"
+	line "¡Soy la superestrella musical"
 	line "Imakuni?!"
 	line "Pero ahora estoy triste..."
-	line "No tengo cartas Pokémon, ninguna."
+	line "¡No tengo cartas Pokémon! ¡Ni una!"
 	line "¡Eh, tú!"
 	line "¡Haz Card Pop! conmigo!"
 	line "¡Aunque no quieras, lo haré yo!"
-	line "¡Prepara el Card Pop!"
+	line "¡Prepárate para el Card Pop!"
 	done
 
 ImakuniBlackCardlessAfterFirstCardPopSaveText:
-	text "¡Carta conseguida!"
-	line "¡Te guardo los datos!"
+	text "¡Ya tengo carta!"
+	line "¡Te voy a guardar los datos!"
 	done
 
 ImakuniBlackCardlessAfterFirstCardPopResultText:
 	text "Mi carta es..."
 	line "¡<RAMTEXT>!"
-	line "Y tu carta es... ¡Imakuni?!"
-	line "¡Qué suerte tienes! ¡Alégrate!"
-	line "Bueno, ya hemos hecho Card Pop!,"
-	line "¡así que ya no te necesito!"
+	line "Y la tuya es... ¡Imakuni?!"
+	line "¡Qué suerte! ¡Alégrate!"
+	line "Ya hemos hecho Card Pop!"
+	line "¡Ya no me haces falta!"
 	done
 
 ImakuniBlackCardlessAfterFirstCardPopRepeatText:
@@ -28624,20 +28622,20 @@ ImakuniBlackWantsToDuelFirstEncounterText:
 	done
 
 ImakuniBlackWantsToDuelRepeatText:
-	text "¡Soy la superestrella musical,"
+	text "¡Soy la superestrella musical"
 	line "Imakuni?!"
 	line "¿Eh? ¿Qué pasa?"
 	line "¿Otra vez tú? ¡Qué pesadez!"
 	line "¿Y ahora qué? ¿Cartas?"
 	line "¿Quieres un duelo de cartas?"
-	line "Retarme a mí..."
-	line "¡vaya agallas!, ¿eh?"
+	line "¿Atreverte a retarme a mí?"
+	line "¡Vaya agallas!"
 	line "¿Te doy una lección?"
 	line "¡Venga, adelante!"
 	done
 
 ImakuniBlackDuelPromptText:
-	text "¿Duelo con Imakuni??"
+	text "¿Echamos un duelo con Imakuni??"
 	done
 
 ImakuniBlackDuelStartText:
@@ -28655,8 +28653,8 @@ ImakuniBlackDeclinedDuelText:
 ImakuniBlackPlayerLostText:
 	text "Anda..."
 	line "¡He ganado yo!"
-	line "¡Es que soy yo!"
-	line "¡Pero tú también eras fuerte!"
+	line "¡Cómo se nota que soy yo!"
+	line "¡Pero tú también juegas muy bien!"
 	done
 
 ImakuniBlackByeText:
@@ -28665,8 +28663,8 @@ ImakuniBlackByeText:
 	done
 
 ImakuniBlackPlayerWonNormalText:
-	text "Pero bueno, tú..."
-	line "Qué fuerte eres, ¿eh?"
+	text "Pero bueno..."
+	line "¡Si juegas bastante bien!"
 	line "Te doy un sobre de ampliación,"
 	line "pero no cuentes que he perdido."
 	done
@@ -28676,41 +28674,41 @@ ImakuniBlackPlayerWon3Text:
 	line "¿Te alegras? Di, ¿te alegras?"
 	done
 
+SECTION "Text ES 21", ROMX, BANK[$95]
 ImakuniBlackPlayerWon6Text:
-	text "Perder yo 6 veces..."
-	line "¡Qué rabia... en serio!"
+	text "¡Mira que perder 6 veces!"
+	line "¡Qué rabia me da, en serio!"
 	line "De la rabia que me da,"
 	line "¡te voy a dar esto!"
 	done
 
 ImakuniBlackPlayerWon9Text:
-	text "¿Cómo puede ser que yo"
-	line "pierda contigo 9 veces?"
-	line "¡Estoy decepcionado conmigo!"
-	line "¡Mecachis!"
+	text "¿Cómo puede ser que haya perdido"
+	line "9 veces contra ti?"
+	line "¡Vaya chasco que me he llevado"
+	line "conmigo mismo! ¡Mecachis!"
 	done
 
 ImakuniBlackPlayerWonManyText:
 	text "Vaya, ¿has vuelto a ganar...?"
 	line "Tienes bastante maña, ¿eh?"
-	line "Ya no me veo capaz"
-	line "de ganarte."
+	line "Empiezo a pensar que"
+	line "no voy a ganarte nunca."
 	line "Te doy esto, así que"
-	line "pierde alguna vez, ¿eh?"
+	line "¡déjate ganar alguna vez!"
 	done
 
-SECTION "Text ES 21", ROMX, BANK[$95]
 Text12d3:
-	text "¡Soy algo así como rojo:"
-	line "Imakuni? Red!"
+	text "¡Soy un poco rojo!"
+	line "¡Soy Imakuni? Red!"
 	line "Ese que va de negro en tu isla"
 	line "y dice que es Imakuni?..."
 	line "¡Es un impostor!"
 	line "¡Ten cuidado, tú!"
-	line "¡Hoy, tú y yo"
-	line "vamos a hacer Card Pop!!"
+	line "¡Eh, tú! ¡Hoy te toca"
+	line "hacer Card Pop! conmigo!"
 	line "¡Aunque no quieras, lo haré yo!"
-	line "¡Prepara el Card Pop!"
+	line "¡Prepárate para el Card Pop!"
 	done
 
 Text12d4:
@@ -28720,9 +28718,9 @@ Text12d4:
 
 Text12d5:
 	text "Oye, déjame darte las gracias."
-	line "Quería tener esta carta."
-	line "Te estoy agradecido,"
-	line "¡mi alma gemela!"
+	line "¡Quería esta carta!"
+	line "Te lo agradezco de corazón."
+	line "¡Eres mi alma gemela!"
 	done
 
 Text12d6:
@@ -28730,33 +28728,31 @@ Text12d6:
 	line "¿Y tú quién eres?"
 	line "¿Cómo? ¿Que quién soy yo?"
 	line "¿No me conoces?"
-	line "¡Soy la superestrella musical,"
-	line "soy Imakuni?!"
+	line "¡Soy la superestrella musical"
+	line "Imakuni?!"
 	line "¿Qué? ¿Que Imakuni? va de negro?"
 	line "¡No tienes ni idea!"
-	line "Yo soy rojo sin remedio:"
-	line "¡Imakuni? Red!"
-	line "¡Soy tan rojo que"
-	line "ese de negro"
+	line "¡Soy rojo sin remedio!"
+	line "¡Soy Imakuni? Red!"
+	line "¡Soy tan rojo que el de negro"
 	line "no me llega ni a la suela!"
-	line "No puedes ocultar la sorpresa, ¿eh?"
-	line "¿Qué?"
-	line "¿Quieres un duelo de cartas?"
-	line "¡Ni pedido por encargo!"
+	line "Vaya cara de sorpresa tienes."
+	line "¡No la puedes disimular!"
+	line "¿Qué? ¿Quieres un duelo"
+	line "de cartas conmigo?"
+	line "¡Eso me viene de perlas!"
 	line "¡Te voy a hacer papilla!"
 	done
 
 Text12d7:
-	text "¡Soy rojo hasta la locura:"
-	line "Imakuni? Red!"
+	text "¡Soy rojo hasta la locura!"
+	line "¡Soy Imakuni? Red!"
 	line "¿Qué pasa? ¡Anda!"
-	line "¿Has vuelto a venir"
-	line "a verme?"
-	line "¿Quieres un recuerdo de verano?"
-	line "¿Eh? ¿Que no?"
-	line "¿Quieres un duelo de cartas?"
-	line "¡Pues te voy a"
-	line "hacer papilla!"
+	line "¿Has vuelto a verme?"
+	line "¿Quieres llevarte un recuerdo"
+	line "del verano? ¿Eh? ¿Que no?"
+	line "¿Quieres un duelo conmigo?"
+	line "¡Pues te voy a hacer papilla!"
 	done
 
 Text12d8:
@@ -28765,7 +28761,7 @@ Text12d8:
 
 Text12d9:
 	text "¡6 cartas de Premio!"
-	line "¡O sea, un duelo a 6 Premios!"
+	line "¡A 6 Premios, para abreviar!"
 	done
 
 Text12da:
@@ -28778,12 +28774,12 @@ Text12da:
 	done
 
 Text12db:
-	text "¡Toma ya! ¡He ganado!"
+	text "¡Tachááán! ¡He ganado!"
 	line "N-no es que me alegre tanto..."
-	line "Gano a menudo, la verdad..."
-	line "N-no me alegro nada..."
+	line "Si ya ganaba a menudo..."
+	line "N-no me alegro ni nada..."
 	line "Bueno, ¡hasta otra!"
-	line "¡Ponte tú también rojo como yo!"
+	line "¡Pásate al rojo como yo!"
 	done
 
 Text12dc:
@@ -28796,8 +28792,8 @@ Text12dc:
 	done
 
 Text12dd:
-	text "Bueno, volveré a salir"
-	line "cada vez que me ponga rojo."
+	text "Bueno, me voy de viaje"
+	line "a teñirme de rojo."
 	done
 
 Text12de:
@@ -28805,13 +28801,15 @@ Text12de:
 	line "Pues ¿qué hago yo ahora...?"
 	line "¿Eh? ¿Qué? ¿He perdido?"
 	line "¿Otra vez? ¿Ya van 6?"
-	line "¿Cómo he perdido? ¡No lo entiendo!"
-	line "Bueno, eso es otra cosa. Toma esto."
+	line "¿Cómo he perdido?"
+	line "¡No lo entiendo!"
+	line "Bueno, a lo que iba."
+	line "¡Toma esto!"
 	done
 
 Text12df:
-	text "Bueno, volveré a salir"
-	line "cada vez que me ponga más rojo."
+	text "Bueno, me voy de viaje"
+	line "a teñirme aún más de rojo."
 	done
 
 Text12e0:
@@ -28819,18 +28817,18 @@ Text12e0:
 	line "he ganado yo?"
 	line "¿Eh? ¿Otra derrota? ¿Por qué?"
 	line "¿Que ya he perdido 9 veces?"
-	line "Primero tengo que aprender"
-	line "cómo es que se pierde..."
+	line "Primero tendré que aprender"
+	line "cuándo cuenta como derrota..."
 	done
 
 Text12e1:
-	text "Bueno, volveré a salir"
-	line "cada vez que me ponga rojísimo."
+	text "Bueno, me voy de viaje"
+	line "a teñirme de un rojo chillón."
 	done
 
 Text12e2:
 	text "Me has puesto contra las cuerdas."
-	line "Casi pierdo, de verdad."
+	line "Por poco pierdo."
 	line "¿Eh? ¿Que he perdido?"
 	line "Vaya... Pues toma esto."
 	done
@@ -28846,11 +28844,11 @@ BattleCenterWelcomeText:
 	text "¡Hola! ¡Te damos la bienvenida"
 	line "al Centro de Batalla!"
 	line "¡Gana sobres en duelos por cable!"
-	line "Si ganas, 3 sobres; si no, 1."
+	line "Si ganas, te damos 3. Si pierdes, 1."
 	done
 
 BattleCenterBeginPromptText:
-	text "¿Empezar un duelo con alguien?"
+	text "¿Empezamos un duelo por cable?"
 	done
 
 BattleCenterThankYouText:
@@ -28859,41 +28857,41 @@ BattleCenterThankYouText:
 	done
 
 BattleCenterComeAgainText:
-	text "Esperamos"
-	line "volver a verte."
+	text "Esperamos que vuelvas"
+	line "al Centro de Batalla."
 	done
 
 BattleCenterWinRewardsText:
 	text "¡Enhorabuena!"
-	line "Has ganado el duelo."
-	line "A <RAMNAME>, por ganar,"
-	line "¡le regalamos 3 sobres!"
+	line "¡Qué bien has jugado!"
+	line "<RAMNAME>, por ganar el duelo,"
+	line "¡te regalamos 3 sobres!"
 	done
 
 BattleCenterLoseRewardsText:
 	text "Qué lástima..."
 	line " "
-	line "A <RAMNAME>"
-	line "¡le regalamos 1 sobre!"
+	line "<RAMNAME>, te regalamos"
+	line "un sobre de ampliación."
 	done
 
 BattleCenter50WinsRewardsText:
-	text "¡Enhorabuena!"
-	line "¡50 victorias por cable!"
-	line "A <RAMNAME>"
-	line "¡le damos una moneda de recuerdo!"
+	text "¡Enhorabuena! Es tu victoria"
+	line "número 50 en duelos por cable."
+	line "<RAMNAME>, te regalamos"
+	line "una moneda conmemorativa."
 	done
 
 BattleCenterAppreciateContinuedSupportText:
-	text "Seguimos a tu disposición"
-	line "en el Centro de Batalla."
+	text "Esperamos que sigas viniendo"
+	line "al Centro de Batalla."
 	done
 
 BattleCenter100WinsRewardsText:
-	text "¡Enhorabuena!"
-	line "¡Nada menos que 100 victorias!"
-	line "A <RAMNAME>"
-	line "¡le damos una moneda de recuerdo!"
+	text "¡Enhorabuena! ¡Ya van 100"
+	line "victorias en duelos por cable!"
+	line "<RAMNAME>, te regalamos"
+	line "una moneda conmemorativa."
 	done
 
 GrassEnergyName:
