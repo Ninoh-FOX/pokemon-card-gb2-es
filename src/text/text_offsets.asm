@@ -6462,3 +6462,5 @@ SECTION "Text Offsets 2", ROMX
 	textpointer TheRocketsTrapDescription                             ; 0x192b
 	textpointer DeleteOptionText_ES                                   ; 0x192c
 	textpointer EndOptionText_ES                                      ; 0x192d
+	textpointer DialogCappedGirlText_ES                               ; 0x192e
+	textpointer DialogAttendantFemaleText_ES                          ; 0x192f

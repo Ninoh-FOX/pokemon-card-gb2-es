@@ -1753,7 +1753,7 @@ Script_BillsPCAttendant:
 Script_CoinFlipGameAttendant:
 	ld a, NPC_ATTENDANT_COIN_FLIP
 	ld [wScriptNPC], a
-	ldtx hl, DialogAttendantText
+	ldtx hl, DialogAttendantFemaleText_ES
 	ld a, l
 	ld [wScriptNPCName], a
 	ld a, h
@@ -1957,7 +1957,7 @@ Script_1CoinSlotAttendant:
 Script_5CoinSlotAttendant:
 	ld a, NPC_ATTENDANT_5COIN_SLOT
 	ld [wScriptNPC], a
-	ldtx hl, DialogAttendantText
+	ldtx hl, DialogAttendantFemaleText_ES
 	ld a, l
 	ld [wScriptNPCName], a
 	ld a, h
@@ -1980,7 +1980,7 @@ Script_5CoinSlotAttendant:
 Script_CardDungeonAttendantEnter:
 	ld a, NPC_ATTENDANT_CARD_DUNGEON
 	ld [wScriptNPC], a
-	ldtx hl, DialogAttendantText
+	ldtx hl, DialogAttendantFemaleText_ES
 	ld a, l
 	ld [wScriptNPCName], a
 	ld a, h
@@ -2031,7 +2031,7 @@ Script_CardDungeonAttendantEnter:
 Script_CardDungeonAttendantExit:
 	ld a, NPC_ATTENDANT_CARD_DUNGEON
 	ld [wScriptNPC], a
-	ldtx hl, DialogAttendantText
+	ldtx hl, DialogAttendantFemaleText_ES
 	ld a, l
 	ld [wScriptNPCName], a
 	ld a, h

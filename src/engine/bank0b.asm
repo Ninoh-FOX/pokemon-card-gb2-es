@@ -3733,7 +3733,7 @@ Func_2dc48:
 Func_2dc79:
 	ld a, NPC_FIGHTING_CLUB_CAPPED_LASS
 	ld [wScriptNPC], a
-	ldtx hl, DialogCappedKidText
+	ldtx hl, DialogCappedGirlText_ES
 	ld a, l
 	ld [wScriptNPCName], a
 	ld a, h

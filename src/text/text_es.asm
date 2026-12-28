@@ -4209,7 +4209,7 @@ MachineBewareTheTrapDeckName:
 	done
 
 MachineOgresKickDeckName:
-	text "Demonio de la Patada"
+	text "Demonio Pateador"
 	done
 
 MachineRockBlastDeckName:
@@ -4293,7 +4293,7 @@ MachineHeavenlyLugiaDeckName:
 	done
 
 MachineBrutalTrainersDeckName:
-	text "Entrenadores Atroces"
+	text "Entrenador Atroz"
 	done
 
 MachineDreadfulParalysisDeckName:
@@ -13587,7 +13587,7 @@ DialogGRWomanText:
 	done
 
 DialogGRKidText:
-	text "Niño GR"
+	text "Niña GR"
 	done
 
 DialogGRPersonText:
@@ -13635,7 +13635,7 @@ DialogGlassesLadText:
 	done
 
 DialogGlassesKid2Text:
-	text "Niña con gafas"
+	text "Niño con gafas"
 	done
 
 DialogPunkKidText:

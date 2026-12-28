@@ -10061,7 +10061,14 @@ UpdateDeckMachineScrollArrowsAndEntries:
 	jr .loop_print
 
 .PrintDeckEntry:
+; es: blank the row first: the titles differ in length and most have no padding,
+; so scrolling left the end of the longer one ("Mazos Aguata")
 	push af
+	push de
+	call InitTextPrinting
+	ld hl, .blank_row
+	call ProcessText
+	pop de
 	call InitTextPrinting
 	pop af
 	add a
@@ -10074,6 +10081,12 @@ UpdateDeckMachineScrollArrowsAndEntries:
 	ld l, a
 	call ProcessTextFromID
 	ret
+
+.blank_row ; as wide as the longest title
+REPT 10
+	db "<SPACE>"
+ENDR
+	done
 
 .DrawListScrollArrows:
 	ld a, [wScrollMenuScrollOffset]

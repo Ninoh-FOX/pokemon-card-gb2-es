@@ -55,3 +55,12 @@ FossilizeCheckText:
 	linefw "進化した進化カードを 手札にもどせる"
 	linefw ""
 	done
+
+; etiquetas de personaje en femenino: en japonés valen para ambos sexos (ぼうしのこ, かかりいん)
+DialogCappedGirlText_ES:
+	text "Niña con gorra"
+	done
+
+DialogAttendantFemaleText_ES:
+	text "Encargada"
+	done

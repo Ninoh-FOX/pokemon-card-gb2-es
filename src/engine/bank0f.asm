@@ -2222,7 +2222,7 @@ Func_3d127:
 Func_3d158:
 	ld a, NPC_GRASS_CLUB_CAPPED_LASS
 	ld [wScriptNPC], a
-	ldtx hl, DialogCappedKidText
+	ldtx hl, DialogCappedGirlText_ES
 	ld a, l
 	ld [wScriptNPCName], a
 	ld a, h
@@ -2736,7 +2736,7 @@ Func_3d56d:
 Func_3d588:
 	ld a, NPC_TCG_CHALLENGE_HALL_GIRL
 	ld [wScriptNPC], a
-	ldtx hl, DialogCappedKidText
+	ldtx hl, DialogCappedGirlText_ES
 	ld a, l
 	ld [wScriptNPCName], a
 	ld a, h

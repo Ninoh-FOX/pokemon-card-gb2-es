@@ -3261,6 +3261,24 @@ ReadCurAutoDeckName:
 
 	farcall SwitchToWRAM2
 	ld de, wDefaultText
+; es: half-width names are copied as they are. The kana loop below puts a TX_KATAKANA
+; before every byte: it garbled them and, at twice the length, overran
+; DECK_NAME_SIZE into the deck's card list
+	ld a, [de]
+	cp TX_HALFWIDTH
+	jr nz, .fullwidth_name
+	ld b, DECK_NAME_SIZE - 1
+.loop_copy_halfwidth
+	ld a, [de]
+	inc de
+	or a
+	jr z, .done_copy_name ; TX_END
+	ld [hli], a
+	dec b
+	jr nz, .loop_copy_halfwidth
+	xor a ; TX_END
+	jr .done_copy_name
+.fullwidth_name
 	ld b, TX_KATAKANA
 	ld c, TX_HIRAGANA
 .loop_copy_name
