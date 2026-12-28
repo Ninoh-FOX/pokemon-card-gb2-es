@@ -895,7 +895,7 @@ MachineCompleteCombustionDeckName	text2.asm	かんぜんねんしょう	Combusti
 MachineOminousSpiritFlamesDeckName	text2.asm	あやしいヒトダマ	Fuegos Fatuos	
 MachineEternalFireDeckName	text2.asm	えいえんのファイヤー	Fuego Eterno	
 MachineBewareTheTrapDeckName	text2.asm	ワナにごちゅうい!	¡Ojo a la Trampa!	
-MachineOgresKickDeckName	text2.asm	キックのオニ	Demonio de la Patada	
+MachineOgresKickDeckName	text2.asm	キックのオニ	Demonio Pateador	
 MachineRockBlastDeckName	text2.asm	ロックブラスト!	¡Pedrada!	
 MachineHeavyWorkDeckName	text2.asm	ちからわざ	Fuerza Bruta	the same as Full Strength Deck but renamed for Machine
 MachineSlowbrosFishingDeckName	text2.asm	ヤドランともづり	Pesca con Slowbro	
@@ -916,7 +916,7 @@ MachineHellsDemonDeckName	text2.asm	ちていのあくま	Demonio Subterráneo
 MachinePremiumThunderDeckName	text2.asm	プレミアムサンダー	Trueno Premium	
 MachineMysteriousMewtwoDeckName	text2.asm	なぞのミュウツー	Mewtwo Misterioso	
 MachineHeavenlyLugiaDeckName	text2.asm	てんくうのルギア	Lugia Celestial	
-MachineBrutalTrainersDeckName	text2.asm	きょうあくトレーナー	Entrenadores Atroces	
+MachineBrutalTrainersDeckName	text2.asm	きょうあくトレーナー	Entrenador Atroz	
 MachineDreadfulParalysisDeckName	text2.asm	きょうふのかなしばり	Anulación Temible	
 MachineInsectCollectionDeckDescriptionText	text2.asm	こんちゅうの ポケモンが いっぱい!\nトランセルで 炎にも つよいぞ!	¡Lleno de Pokémon insecto!\n¡Con Metapod, fuerte aun ante Fuego!	
 MachineCaveExplorationDeckDescriptionText	text2.asm	くらいどうくつに ひそむポケモンたち\nどくのこうげきで えものをとらえろ!	Pokémon al acecho en cuevas oscuras.\n¡Atrapa a tu presa con veneno!	
@@ -2618,7 +2618,7 @@ DialogGRChapText	text6.asm	GRにいさん	Joven GR
 DialogGRGalText	text6.asm	GRねーさん	Chica GR	
 DialogGRPappyText	text6.asm	GRじいさん	Abuelo GR	
 DialogGRWomanText	text6.asm	GRおばさん	Señora GR	
-DialogGRKidText	text6.asm	GR団のこ	Niño GR	
+DialogGRKidText	text6.asm	GR団のこ	Niña GR	
 DialogGRPersonText	text6.asm	GR団のひと	Miembro GR	
 DialogGRGruntText	text6.asm	GR団員	Recluta GR	
 DialogGRLightningWomanText	text6.asm	雷おばさん	Señora Rayo	
@@ -2630,7 +2630,7 @@ DialogSwimmerKidText	text6.asm	みずぎのこ	Bañista
 DialogYoungsterText	text6.asm	ふつうのこ	Chaval	
 DialogGlassesKid1Text	text6.asm	メガネのこ	Gafotas	
 DialogGlassesLadText	text6.asm	メガネくん	Chico con gafas	
-DialogGlassesKid2Text	text6.asm	めがねっこ	Niña con gafas	
+DialogGlassesKid2Text	text6.asm	めがねっこ	Niño con gafas	
 DialogPunkKidText	text6.asm	パンクのこ	Punki	
 DialogChubbyKidText	text6.asm	ふとったこ	Rechoncho	
 DialogCappedGuyText	text6.asm	ぼうしの男	Hombre con gorra	
