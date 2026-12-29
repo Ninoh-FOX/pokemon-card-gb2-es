@@ -35,7 +35,7 @@ make
 ```
 
 Al final, `make` avisa de que la suma SHA-1 no coincide: es normal (la compara con la ROM japonesa). El resultado
-es `poketcg2.gbc`, con CRC32 `1C1A733F` si no has cambiado nada.
+es `poketcg2.gbc`, con CRC32 `0AAE56FD` si no has cambiado nada.
 
 Para cambiar un texto: edita la columna `es` de `traduccion/textos_es.tsv`, ejecuta
 `scripts/textos.py insertar traduccion/textos_es.tsv`, compila y ejecuta `scripts/textos.py verificar`.

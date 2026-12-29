@@ -22,7 +22,7 @@ var parche []byte
 const (
 	titulo    = "Pokémon Card GB2 en español"
 	crcJP     = 0x6C933A14 // Pokemon Card GB 2 - GR Dan Sanjou! (Japan)
-	crcES     = 0x1C1A733F // resultado del parche
+	crcES     = 0x0AAE56FD // resultado del parche
 	nombreSal = "Pokemon Card GB2 (ES).gbc"
 	version   = "1.0.2"
 )

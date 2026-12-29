@@ -71,7 +71,7 @@ Primera vez en cada sistema:
 1. Descarga `PokemonCardGB2_ES.bps` de [**Releases**](https://github.com/Ninoh-FOX/pokemon-card-gb2-es/releases).
 2. Entra en **[Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/)**, elige tu ROM japonesa y el
    parche, y pulsa *Aplicar parche*. También sirven Flips, beat o cualquier parcheador BPS.
-3. La ROM resultante debe tener CRC32 `1C1A733F`.
+3. La ROM resultante debe tener CRC32 `0AAE56FD`.
 
 ## Jugar
 
