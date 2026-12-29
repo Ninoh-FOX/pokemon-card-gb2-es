@@ -3978,9 +3978,38 @@ TurnOnCurChipsHUD:
 	pop af
 	ret
 
-; es: also called for each page of scrollable text while the HUD is on, so that
-; long half-width dialogue doesn't recycle the text tiles used by the HUD
-PrintCurChipsHUDText::
+; es: called for each page of scrollable text while the HUD is on, so that
+; long half-width dialogue doesn't recycle the text tiles used by the HUD.
+; wda98 stays set while other screens (e.g. the Card Dungeon description) are
+; shown, so only print if the bottom corners of the HUD box are on screen
+RefreshCurChipsHUDText::
+	lb de, 0, 3
+	ld a, SYM_BOX_BTM_L
+	call .CheckTile
+	ret nz
+	lb de, 7, 3
+	ld a, SYM_BOX_BTM_R
+	call .CheckTile
+	ret nz
+	jr PrintCurChipsHUDText
+
+; returns z if tile a is at screen coordinates de
+.CheckTile:
+	call AdjustDECoordByhSC
+	ld b, d
+	ld c, e
+	ld d, a
+	push de
+	call BCCoordToBGMap0Address
+	pop de
+	di
+	call WaitForLCDOff
+	ld a, [hl]
+	ei
+	cp d
+	ret
+
+PrintCurChipsHUDText:
 	lb de, 1, 1
 	call AdjustDECoordByhSC
 	ldtx hl, ChipsText

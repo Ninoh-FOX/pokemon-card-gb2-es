@@ -257,7 +257,7 @@ DrawTextReadyLabeledOrRegularTextBox::
 	ld a, [wda98]
 	and a
 	jr z, .no_chips_hud
-	farcall PrintCurChipsHUDText
+	farcall RefreshCurChipsHUDText
 .no_chips_hud
 	lb de, 1, 14
 	call AdjustCoordinatesForBGScroll
