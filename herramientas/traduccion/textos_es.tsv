@@ -878,7 +878,7 @@ MachineGrandFireDeckDescriptionText	text2.asm	ファイヤーの 「ほのおを
 MachineLegendaryFossilDeckDescriptionText	text2.asm	プテラの チカラで 進化をふうじて\nきょうりょくな ワザで こうげき!	Impide evolucionar con Aerodactyl\n¡y lanza ataques potentes!	
 MachineWaterLegendDeckDescriptionText	text2.asm	フリーザーの 「こおりつかせる」で\nなんども あいてを 「マヒ」させる	Con el Congelar de Articuno,\n¡paraliza al rival una y otra vez!	
 MachineGreatDragonDeckDescriptionText	text2.asm	わるいハクリューの ちからで進化して\nきょうりょくポケモンで トドメだ!	Evoluciona con Dragonair Oscuro\n¡y remata con Pokémon potentes!	
-MachineInsectCollectionDeckName	text2.asm	こんちゅうさいしゅう	Colección Insectos	
+MachineInsectCollectionDeckName	text2.asm	こんちゅうさいしゅう	Colección de Insectos	
 MachineCaveExplorationDeckName	text2.asm	どうくつたんけん	Explorar Cuevas	
 MachineOminousMeadowDeckName	text2.asm	あやしいはなばたけ	Prado Sospechoso	
 MachineAtrociousWeezingDeckName	text2.asm	きょうあくマタドガス	Weezing Atroz	
@@ -895,7 +895,7 @@ MachineCompleteCombustionDeckName	text2.asm	かんぜんねんしょう	Combusti
 MachineOminousSpiritFlamesDeckName	text2.asm	あやしいヒトダマ	Fuegos Fatuos	
 MachineEternalFireDeckName	text2.asm	えいえんのファイヤー	Fuego Eterno	
 MachineBewareTheTrapDeckName	text2.asm	ワナにごちゅうい!	¡Ojo a la Trampa!	
-MachineOgresKickDeckName	text2.asm	キックのオニ	Demonio Pateador	
+MachineOgresKickDeckName	text2.asm	キックのオニ	Demonio de la Patada	
 MachineRockBlastDeckName	text2.asm	ロックブラスト!	¡Pedrada!	
 MachineHeavyWorkDeckName	text2.asm	ちからわざ	Fuerza Bruta	the same as Full Strength Deck but renamed for Machine
 MachineSlowbrosFishingDeckName	text2.asm	ヤドランともづり	Pesca con Slowbro	
@@ -911,12 +911,12 @@ MachineDarkBlastoiseDeckName	text2.asm	わるいカメックス!	¡Blastoise Osc
 MachineDarkVenusaurDeckName	text2.asm	わるいフシギバナ!	¡Venusaur Oscuro!	
 MachineDarkDragoniteDeckName	text2.asm	わるいカイリュー!	¡Dragonite Oscuro!	
 MachinePerfectHealthDeckName	text2.asm	けんこうゆうりょう	Salud de Hierro	
-MachineSuperSoakerDeckName	text2.asm	スーパーみずでっぽう	Superpistola Agua	
+MachineSuperSoakerDeckName	text2.asm	スーパーみずでっぽう	Superpistola de Agua	
 MachineHellsDemonDeckName	text2.asm	ちていのあくま	Demonio Subterráneo	
 MachinePremiumThunderDeckName	text2.asm	プレミアムサンダー	Trueno Premium	
 MachineMysteriousMewtwoDeckName	text2.asm	なぞのミュウツー	Mewtwo Misterioso	
 MachineHeavenlyLugiaDeckName	text2.asm	てんくうのルギア	Lugia Celestial	
-MachineBrutalTrainersDeckName	text2.asm	きょうあくトレーナー	Entrenador Atroz	
+MachineBrutalTrainersDeckName	text2.asm	きょうあくトレーナー	Entrenadores Atroces	
 MachineDreadfulParalysisDeckName	text2.asm	きょうふのかなしばり	Anulación Temible	
 MachineInsectCollectionDeckDescriptionText	text2.asm	こんちゅうの ポケモンが いっぱい!\nトランセルで 炎にも つよいぞ!	¡Lleno de Pokémon insecto!\n¡Con Metapod, fuerte aun ante Fuego!	
 MachineCaveExplorationDeckDescriptionText	text2.asm	くらいどうくつに ひそむポケモンたち\nどくのこうげきで えものをとらえろ!	Pokémon al acecho en cuevas oscuras.\n¡Atrapa a tu presa con veneno!	
@@ -1087,7 +1087,7 @@ SuddenGrowthDeckName	text3.asm	きゅうせいちょう	Crecimiento Rápido
 PowerfulPokemonDeckName	text3.asm	きょうりょくポケモン	Pokémon Potentes	
 MadPetalsDeckName	text3.asm	くるえるはなびら	Pétalos Locos	
 ProtohistoricDeckName	text3.asm	げんしじだい	Era Primitiva	
-InsectCollectionDeckName	text3.asm	こんちゅうさいしゅう	Colección Insectos	
+InsectCollectionDeckName	text3.asm	こんちゅうさいしゅう	Colección de Insectos	
 StarterDeckName	text3.asm	さいしょの	Inicial	
 VengefulAntiGR3DeckName	text3.asm	しかえしGR3ごう	Revancha contra GR3	
 NaturalScienceDeckName	text3.asm	しぜんかがく	Ciencia Natural	

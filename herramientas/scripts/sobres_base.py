@@ -29,7 +29,10 @@ def carga(nombre):
     n, png = SOBRES[nombre]
     ts = Image.open(png_jp(png)).convert('L')
     w = ts.width // 8
-    d = T.descomprimir(open(F + 'data/maps/tiles/tilemap%s.bin' % n, 'rb').read(), 192)
+    tm = JP + 'tilemap%s.bin' % n
+    if not os.path.exists(tm):
+        tm = F + 'data/maps/tiles/tilemap%s.bin' % n
+    d = T.descomprimir(open(tm, 'rb').read(), 192)
     idx = [[0] * 64 for _ in range(96)]
     tiles = [[0] * 8 for _ in range(12)]
     attrs = [[0] * 8 for _ in range(12)]

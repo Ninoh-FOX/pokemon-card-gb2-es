@@ -1,13 +1,14 @@
 """Traduce el texto del arte de los sobres (escenas 212-21D).
 
-Solo cambia píxeles de los tilesets: los tilemaps (banco $50, lleno) no se tocan.
-Los originales japoneses se leen de traduccion/gfx_jp/ (se copian ahí la
-primera vez), así que el script se puede volver a ejecutar.
+Los originales japoneses (tilesets y tilemaps) se leen de traduccion/gfx_jp/ (se copian
+ahí la primera vez), así que el script se puede volver a ejecutar. El sobre Rocket
+usa 72 tiles (RocketPackGfx en gfx.asm); los tilemaps de los 8 sobres se recomprimen.
 """
 import os, shutil, sys
 sys.path.insert(0, os.path.dirname(__file__))
 import sobres_base as S
 import rotulos as R
+import tilemap_comp as T
 LOGO_SOBRE = os.path.join(os.path.dirname(__file__), '..', 'traduccion', 'logo_pokemon_sobre.txt')
 
 # Fuente de 3x5 (más anchas M, N, W). Fila 0 reservada para la tilde.
@@ -129,120 +130,129 @@ def rellena(s, x0, y0, x1, y1, color):
             s['idx'][y][x] = color
 
 
-def etiqueta(s, lineas, fondo, tinta, contorno=None):
-    """Etiqueta inferior: interior x 2..61, y 82..93."""
-    rellena(s, 2, 82, 61, 93, fondo)
-    rellena(s, 2, 81, 61, 81, 0)  # quita el adorno de la etiqueta JP
-    if len(lineas) == 1 and contorno is not None:
-        # una línea: fuente del juego (8 de alto con tilde) y contorno
-        bm = R.mapa(lineas[0])
-        w = len(bm[0])
-        pinta(s, bm, 2 + (60 - w) // 2, 83 + (10 - len(bm)) // 2 + 1, tinta, contorno)
-        return
-    bms = [mapa35m(l) for l in lineas]
-    y = 82 if len(bms) == 2 else 85
-    for bm in bms:
-        w = len(bm[0])
-        pinta(s, bm, 2 + (60 - w) // 2, y, tinta)
-        y += 6
+# --- Rótulos de los 8 sobres: colores, contorno y sitio del original japonés ---
+# 10 filas: mayúsculas 0-7, minúsculas 2-7, descendente 8-9, tilde 0
+A = {
+'P':'##.|#.#|#.#|##.|#..|#..|#..|#..','L':'#..|#..|#..|#..|#..|#..|#..|###','I':'#|#|#|#|#|#|#|#',
+'F':'###|#..|#..|##.|#..|#..|#..|#..','S':'.##|#..|#..|.#.|..#|..#|..#|##.','V':'#.#|#.#|#.#|#.#|#.#|#.#|.#.|.#.',
+'A':'.#.|#.#|#.#|#.#|###|#.#|#.#|#.#','R':'##.|#.#|#.#|##.|#.#|#.#|#.#|#.#','T':'###|.#.|.#.|.#.|.#.|.#.|.#.|.#.',
+'J':'..#|..#|..#|..#|..#|..#|#.#|.#.','!':'#|#|#|#|#|.|.|#','¡':'#|.|.|#|#|#|#|#',
+'b':'#..|#..|##.|#.#|#.#|#.#|#.#|##.','d':'..#|..#|.##|#.#|#.#|#.#|#.#|.##','k':'#..|#..|#.#|#.#|##.|#.#|#.#|#.#',
+'l':'#|#|#|#|#|#|#|#','t':'.#.|.#.|###|.#.|.#.|.#.|.#.|..#','i':'#|.|#|#|#|#|#|#',
+'a':'...|...|##.|..#|.##|#.#|#.#|.##','c':'...|...|.##|#..|#..|#..|#..|.##','e':'...|...|.#.|#.#|###|#..|#..|.##',
+'é':'..#|...|.#.|#.#|###|#..|#..|.##','ó':'..#|...|.#.|#.#|#.#|#.#|#.#|.#.','o':'...|...|.#.|#.#|#.#|#.#|#.#|.#.',
+'m':'.....|.....|####.|#.#.#|#.#.#|#.#.#|#.#.#|#.#.#','n':'...|...|##.|#.#|#.#|#.#|#.#|#.#','r':'..|..|.#|#.|#.|#.|#.|#.',
+'s':'...|...|.##|#..|.#.|..#|..#|##.','u':'...|...|#.#|#.#|#.#|#.#|#.#|.##',
+'g':'...|...|.##|#.#|#.#|#.#|#.#|.##|..#|##.','p':'...|...|##.|#.#|#.#|#.#|#.#|##.|#..|#..',' ':'..|..|..|..|..|..|..|..'}
+
+def mapa(t, esp=2):
+    cols=[]
+    for i,ch in enumerate(t):
+        if ch==' ':
+            cols+=[[False]*10]*(esp-1); continue
+        g=A[ch].split('|'); g+=['.'*len(g[0])]*(10-len(g))
+        cols+=[[g[y][x]=='#' for y in range(10)] for x in range(len(g[0]))]+([] if t[i:i+2]=='Fó' else [[False]*10])
+    cols=cols[:-1]
+    return [(x,y) for x,c in enumerate(cols) for y in range(10) if c[y]], len(cols)
+
+VEC=[(a,b) for a in(-1,0,1) for b in(-1,0,1)]
+d2=lambda a,b:sum((p-q)**2 for p,q in zip(a,b))
+# nombre, tinta, contorno, fondo (los del rótulo japonés); tinta de «Juego de cartas»
+B={'beginning':('Primeros Pokémon',0,2,1),'legendary':('Poder Legendario',0,1,2),'fossil':('Isla de los Fósiles',0,2,1),
+'psychic':('Superbatalla',1,3,2),'flying':('Pokémon Volador',0,2,1),'rocket':('¡Somos Rocket!',1,3,2),
+'ambition':('Ambición Rocket',0,2,1),'present':('Sobre Regalo',1,3,2)}
+
+def franja(s,t,ink,out,bg):
+    for y in range(82,94):
+        for x in range(2,62): s['idx'][y][x]=bg
+    px,w=min((mapa(t,e) for e in (4,3,2)),key=lambda m:(m[1]>58,-m[1] if m[1]<=58 else m[1]))
+    x0=2+(61-w)//2; P={(x0+x,83+y) for x,y in px}
+    for x,y in P:
+        for dx,dy in VEC:
+            if 2<=x+dx<=61 and 82<=y+dy<=93: s['idx'][y+dy][x+dx]=out
+    for x,y in P: s['idx'][y][x]=ink
+
+def cabecera(s,rgb,rwh,y0=20):
+    idx=s['idx']; C=lambda x,y:S.color(s,x,y,idx[y][x])
+    # 1) quitar el rótulo japonés (tinta + 1 px de contorno) y rellenar con el dibujo vecino
+    ink={(x,y) for y in range(17,29) for x in range(18,62) if C(x,y)==rgb}
+    # solo componentes que tocan el contorno por varios lados
+    M={(x+dx,y+dy) for x,y in ink for dx,dy in VEC if 17<=y+dy<=29 and 17<=x+dx<=61 and ((x+dx,y+dy) in ink or C(x+dx,y+dy)==rwh)}
+    osc=lambda v: sum(v)<=10
+    for _ in range(3):
+        M|={(x+dx,y+dy) for x,y in M for dx,dy in VEC if 17<=y+dy<=20 and 17<=x+dx<=61 and osc(C(x+dx,y+dy))}
+    col={(x,y):C(x,y) for y in range(8,40) for x in range(2,62) if (x,y) not in M}
+    # paleta de la cabecera para la columna 1 (x 8-15), si el dibujo no pierde color
+    pal=s['attrs'][2][4]; info=[]
+    for r in (2,3):
+        for c in (1,):
+            if min(d2(S.color(s,c*8,r*8,i),rgb) for i in range(4))==0: continue
+            viejo=[[S.color(s,c*8+x,r*8+y,idx[r*8+y][c*8+x]) for x in range(8)] for y in range(8)]
+            s['attrs'][r][c]=pal; e=0
+            for y in range(8):
+                for x in range(8):
+                    i=S.indice_cercano(s,c*8+x,r*8+y,viejo[y][x]); idx[r*8+y][c*8+x]=i; e+=d2(S.color(s,c*8+x,r*8+y,i),viejo[y][x])
+            info.append((r,c,round(e/64)))
+    pend=set(M)
+    for x,y in sorted(M):          # arriba: seguir la trama del fondo (periodo 4)
+        if y<=20 and (x,y-4) in col and (x,y-4) not in M: col[(x,y)]=col[(x,y-4)]; pend.discard((x,y))
+    while pend:
+        cap={}
+        for x,y in pend:
+            v=[col[q] for q in ((x,y+1),(x-1,y),(x+1,y),(x,y-1)) if q in col]
+            if v: cap[(x,y)]=v[0]
+        if not cap: break
+        col.update(cap); pend-=set(cap)
+    for x,y in M: idx[y][x]=S.indice_cercano(s,x,y,col.get((x,y),rwh))
+    # 2) rótulo nuevo, sin placa: tinta y contorno originales
+    px,w=mapa('Juego de cartas',3); x0=62-w; P={(x0+x,y0+y) for x,y in px}
+    peor=0
+    for x,y in P:
+        for dx,dy in VEC:
+            if (x+dx,y+dy) not in P and x+dx<=61: idx[y+dy][x+dx]=S.indice_cercano(s,x+dx,y+dy,rwh)
+    for x,y in P:
+        i=S.indice_cercano(s,x,y,rgb); idx[y][x]=i; peor=max(peor,d2(S.color(s,x,y,i),rgb))
+    return x0,info,peor
+
+def vista(s):
+    from PIL import Image
+    im=Image.new('RGB',(64,96))
+    for y in range(96):
+        for x in range(64): im.putpixel((x,y),tuple(v*8 for v in S.color(s,x,y,s['idx'][y][x])))
+    return im
+TINTA={'beginning':(25,5,22),'legendary':(4,12,0),'fossil':(29,10,0),'psychic':(24,0,10),'flying':(0,0,8),'rocket':(20,0,0),'ambition':(5,6,6),'present':(0,13,31)}
+
+def guarda_sobre(s):
+    """Escribe el tileset y, si hace falta, tiles nuevos y el tilemap."""
+    from PIL import Image
+    w=s['w']; n=w*(s['ts'].height//8); pix={}; nuevo=0
+    usados={t for f in s['tiles'] for t in f}; libres=[t for t in range(n) if t not in usados]
+    for r in range(12):
+        for c in range(8):
+            t=s['tiles'][r][c]; b=tuple(s['idx'][r*8+y][c*8+x] for y in range(8) for x in range(8))
+            if t in pix and pix[t]!=b:
+                y=[k for k,v in pix.items() if v==b]
+                if y: t=y[0]
+                elif libres: t=libres.pop()
+                else: t=n+nuevo; nuevo+=1
+                s['tiles'][r][c]=t
+            pix[t]=b
+    filas=(n+nuevo+w-1)//w; im=Image.new('L',(w*8,filas*8),255); im.paste(s['ts'],(0,0))
+    for t,b in pix.items():
+        for k,v in enumerate(b): im.putpixel(((t%w)*8+k%8,(t//w)*8+k//8),(3-v)*85)
+    im.save(S.F+'gfx/'+s['png']+'.png')
+    m=S.F+'data/maps/tiles/tilemap%s.bin'%S.SOBRES[s['nombre']][0]; ant=open(m,'rb').read()
+    d=bytes(v for r in range(12) for v in s['tiles'][r]+s['attrs'][r]); assert len(d)==192
+    if d!=T.descomprimir(ant,192):
+        z=T.comprimir(d); assert T.descomprimir(z,192)==d; open(m,'wb').write(z); print('   tilemap',len(ant),'->',len(z))
+    return nuevo,w*filas
 
 
-ETIQUETAS = {
-    'beginning': (['Primeros', 'Pokémon'], 1, 2),
-    'legendary': (['Poder', 'Legendario'], 1, 0),
-    'fossil':    (['Isla de los', 'Fósiles'], 1, 0),
-    'psychic':   (['Superbatalla'], 2, 1, 3),
-    'flying':    (['Pokémon', 'Voladores'], 1, 2),
-    'rocket':    (['¡Somos el', 'Team Rocket!'], 2, 1),
-    'ambition':  (['Ambición', 'Team Rocket'], 1, 0),
-    'present':   (['Sobre Regalo'], 2, 1, 3),
-}
-
-
-def mapa_juego(texto, hueco=3):
-    """Fuente del juego (7 filas) con espacios estrechos."""
-    bms = [R.mapa(w) for w in texto.split(' ')]
-    h = max(len(b) for b in bms)
-    bms = [[[False] * len(b[0])] * (h - len(b)) + b for b in bms]
-    out = [[] for _ in range(h)]
-    for i, b in enumerate(bms):
-        for y in range(h):
-            out[y] += b[y] + ([False] * hueco if i < len(bms) - 1 else [])
-    return out
-
-
-def dist(a, b):
-    return sum((x - y) ** 2 for x, y in zip(a, b))
-
-
-def placa(s, lineas, x0, x1, y0, y1, ref=(44, 22), juego=True):
-    """Placa blanca redondeada con el texto; color JP si todas las paletas lo tienen."""
-    rgb_tinta = S.color(s, ref[0], ref[1], 1)
-    rgb_placa = S.color(s, ref[0], ref[1], 0)
-    orig = [r[:] for r in s['idx']]
-    bms = [mapa_juego(l) if juego else mapa35m(l) for l in lineas]
-    alto = sum(len(b) for b in bms) + len(bms) - 1
-    y = y0 + (y1 - y0 + 1 - alto) // 2
-    pix = []
-    for bm in bms:
-        w = len(bm[0])
-        bx = x0 + (x1 - x0 + 1 - w) // 2
-        pix += [(bx + xx, y + yy) for yy in range(len(bm)) for xx in range(w) if bm[yy][xx]]
-        y += len(bm) + 1
-    exacto = all(dist(S.color(s, x, yy, S.indice_cercano(s, x, yy, rgb_tinta)), rgb_tinta) < 30
-                 for x, yy in pix)
-    if not exacto:
-        rgb_tinta = S.color(s, ref[0], ref[1], 3)
-    for y in range(y0, y1 + 1):
-        for x in range(x0, x1 + 1):
-            s['idx'][y][x] = S.indice_cercano(s, x, y, rgb_placa)
-    for x, y in ((x0, y0), (x0, y1), (x1, y0), (x1, y1)):
-        s['idx'][y][x] = orig[y][x]
-    for x, y in pix:
-        s['idx'][y][x] = S.indice_cercano(s, x, y, rgb_tinta)
-    return exacto
-
-
-CABECERA = {k: (['Juego de cartas'], 3, 61, 20, 28) for k in ETIQUETAS}  # bajo el logo del TCG1 (19 px)
-CABECERA['rocket'] = (['Juego de', 'cartas'], 17, 61, 20, 32, (44, 22), False)
-
-
-# Logo «POKéMON» dibujado a mano: trazo de 2 px, 11 de alto.
-LOGO = {
- 'P': ['#####.', '##..##', '##..##', '##..##', '#####.', '##....', '##....', '##....', '##....', '##....', '##....'],
- 'O': ['.#####.', '##...##', '##...##', '##...##', '##...##', '##...##', '##...##', '##...##', '##...##', '##...##', '.#####.'],
- 'K': ['##..##', '##..##', '##.##.', '##.##.', '####..', '###...', '####..', '##.##.', '##.##.', '##..##', '##..##'],
- 'é': ['......', '...##.', '..##..', '......', '.####.', '##..##', '######', '##....', '##....', '##..##', '.####.'],
- 'M': ['##....##', '###..###', '########', '##.##.##', '##.##.##', '##....##', '##....##', '##....##', '##....##', '##....##', '##....##'],
- 'N': ['##...##', '###..##', '###..##', '####.##', '##.#.##', '##.#.##', '##.####', '##..###', '##..###', '##...##', '##...##'],
-}
-
-
-def mapa_logo(texto='POKéMON'):
-    cols = []
-    for i, ch in enumerate(texto):
-        g = LOGO[ch]
-        for x in range(len(g[0])):
-            cols.append([g[y][x] == '#' for y in range(11)])
-        if i < len(texto) - 1:
-            cols.append([False] * 11)
-    return [[c[y] for c in cols] for y in range(11)]
-
-
-def logo(s, rects, cx, y0, relleno=2, contorno=3, fondo=0):
-    """Borra el logo JP (rects en blanco) y dibuja POKéMON centrado en cx."""
-    for x0, y0r, x1, y1 in rects:
-        rellena(s, x0, y0r, x1, y1, fondo)
-    bm = mapa_logo()
-    w = len(bm[0])
-    pinta(s, bm, cx - w // 2, y0 + 1, relleno, contorno)
-
-
+# --- Sobres de la intro y logo ---
 INTRO_LOGO = {
     'intro_base':   ([(1, 4, 60, 19)], 31, 2),
     'intro_jungle': ([(4, 3, 56, 6), (1, 7, 62, 18)], 31, 2),
     'intro_fossil': ([(3, 3, 56, 6), (1, 7, 57, 18)], 30, 2),
-    'intro_rocket': ([(0, 74, 63, 95)], 32, 75),
 }
 
 
@@ -274,9 +284,25 @@ def logo_tcg1_fondo(s, rects, cx, y0, *_):
             s['idx'][y][x] = S.indice_cercano(s, x, y, rgb[ch])
 
 
+def panel_rocket(s):
+    """Panel inferior blanco del sobre Team Rocket, como el japonés: logo rojo con contorno
+    oscuro (16 filas, y 74-89) y «JUEGO DE CARTAS» en rojo debajo. Índices de su paleta:
+    0 blanco, 2 rojo, 3 oscuro."""
+    rellena(s, 0, 74, 63, 95, 0)
+    filas = open(LOGO_SOBRE).read().split()
+    filas = [f for i, f in enumerate(filas) if i not in (2, 11, 18)]  # 19 -> 16 filas
+    for y, f in enumerate(filas):
+        for x, ch in enumerate(f):
+            if ch != '.':
+                s['idx'][74 + y][4 + x] = {'Y': 2, 'B': 3}[ch]
+    bm = mapa35m('JUEGO DE CARTAS')[:5]
+    pinta(s, bm, 32 - len(bm[0]) // 2, 91, 2)
+
+
 def intro(k):
     s = S.carga(k)
-    logo_tcg1_fondo(s, *INTRO_LOGO[k])
+    if k in INTRO_LOGO:
+        logo_tcg1_fondo(s, *INTRO_LOGO[k])
     if k == 'intro_fossil':
         # 化石の秘密 -> FÓSIL (nombre de la ampliación en España), anchura doble
         rellena(s, 12, 39, 54, 43, 2)
@@ -289,9 +315,7 @@ def intro(k):
         rellena(s, 2, 19, 59, 28, 3)
         bm = R.mapa('Team Rocket')
         pinta(s, bm, 31 - len(bm[0]) // 2, 21, 0)
-        # カードゲーム -> JUEGO DE CARTAS bajo el logo
-        bm = mapa35m('JUEGO DE CARTAS')
-        pinta(s, bm, 32 - len(bm[0]) // 2, 89, 2)
+        panel_rocket(s)
     return s
 
 
@@ -328,20 +352,21 @@ def logo_oam():
 
 def asegura_originales():
     for n, png in S.SOBRES.values():
-        dst = S.JP + os.path.basename(png) + '.png'
-        if not os.path.exists(dst):
-            shutil.copy(S.F + 'gfx/' + png + '.png', dst)
+        for org, dst in ((S.F + 'gfx/' + png + '.png', S.JP + os.path.basename(png) + '.png'),
+                         (S.F + 'data/maps/tiles/tilemap%s.bin' % n, S.JP + 'tilemap%s.bin' % n)):
+            if not os.path.exists(dst):
+                shutil.copy(org, dst)
 
 
 if __name__ == '__main__':
     asegura_originales()
-    for k, v in ETIQUETAS.items():
+    for k in B:
         s = S.carga(k)
-        etiqueta(s, v[0], *v[1:])
-        print(k, 'color JP' if placa(s, *CABECERA[k]) else 'tinta oscura')
-        S.guarda(s)
+        cabecera(s, TINTA[k], S.color(s, 44, 22, 0))
+        franja(s, *B[k])
+        nuevos, total = guarda_sobre(s)
+        print(k, 'ok, tiles nuevos:', nuevos, 'total:', total)
     logo_oam()
-    for k in INTRO_LOGO:
-        s = intro(k)
-        S.guarda(s)
+    for k in ('intro_base', 'intro_jungle', 'intro_fossil', 'intro_rocket'):
+        S.guarda(intro(k))
         print(k, 'ok')
