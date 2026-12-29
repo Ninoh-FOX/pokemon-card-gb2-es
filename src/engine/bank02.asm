@@ -3399,7 +3399,7 @@ PrintDeckName:
 	scf
 	ret
 
-; es: copia el nombre de mazo de hl a de, como mucho DECK_NAME_SIZE_WO_SUFFIX bytes,
+; es: copia el nombre de mazo de hl a de, como mucho DECK_NAME_SIZE - 1 bytes,
 ; cortando entre caracteres completos ($01-$05 + dato = 2 bytes), y lo termina con
 ; TX_END. Devuelve de apuntando al TX_END. La SRAM la habilita el llamador si hace falta.
 CopyDeckNameBounded_ES:
@@ -3415,7 +3415,7 @@ CopyDeckNameBounded_ES:
 .got_size
 	ld a, c
 	add b
-	cp DECK_NAME_SIZE_WO_SUFFIX + 1
+	cp DECK_NAME_SIZE ; up to DECK_NAME_SIZE - 1 bytes, plus TX_END
 	jr nc, .done
 	ld c, a
 .copy

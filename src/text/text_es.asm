@@ -4140,7 +4140,7 @@ MachineGreatDragonDeckDescriptionText:
 	done
 
 MachineInsectCollectionDeckName:
-	text "Colección Insectos"
+	text "Colección de Insectos"
 	done
 
 MachineCaveExplorationDeckName:
@@ -4209,7 +4209,7 @@ MachineBewareTheTrapDeckName:
 	done
 
 MachineOgresKickDeckName:
-	text "Demonio Pateador"
+	text "Demonio de la Patada"
 	done
 
 MachineRockBlastDeckName:
@@ -4273,7 +4273,7 @@ MachinePerfectHealthDeckName:
 	done
 
 MachineSuperSoakerDeckName:
-	text "Superpistola Agua"
+	text "Superpistola de Agua"
 	done
 
 MachineHellsDemonDeckName:
@@ -4293,7 +4293,7 @@ MachineHeavenlyLugiaDeckName:
 	done
 
 MachineBrutalTrainersDeckName:
-	text "Entrenador Atroz"
+	text "Entrenadores Atroces"
 	done
 
 MachineDreadfulParalysisDeckName:
@@ -5343,7 +5343,7 @@ ProtohistoricDeckName:
 	done
 
 InsectCollectionDeckName:
-	text "Colección Insectos"
+	text "Colección de Insectos"
 	done
 
 StarterDeckName:

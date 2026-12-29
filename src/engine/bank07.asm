@@ -3628,6 +3628,8 @@ CoinMenu:
 	ret
 
 .ShowScreen:
+	lb de, $40, $ff ; es: was $40-$7f; half-width text needs more tiles
+	call SetupText
 	lb de,  0, 0
 	lb bc, 20, 8
 	call DrawRegularTextBoxVRAM0
@@ -7371,6 +7373,8 @@ _SelectGrandMasterCupPrizes:
 	ret
 
 .DrawSelectionMenuTitle:
+	lb de, $40, $ff ; es: was $40-$7f; half-width text needs more tiles
+	call SetupText
 	lb de, 0, 0
 	lb bc, 20, 3
 	call DrawRegularTextBoxVRAM0
@@ -7699,6 +7703,10 @@ ShowCardDungeonDescriptionScreen:
 .DrawDescriptionScreen:
 	farcall ZeroObjectPositionsAndEnableOBPFading
 	farcall SetInitialGraphicsConfiguration
+	; the default range ($40-$7f, 64 tiles) is too small for half-width text:
+	; the dialogue below would overwrite tiles still used by the description
+	lb de, $40, $ff
+	call SetupText
 	call .PrintDescription
 	call StartFadeFromWhite
 	call WaitPalFading_Bank07

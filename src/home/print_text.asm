@@ -253,6 +253,12 @@ DrawTextReadyLabeledOrRegularTextBox::
 	ld l, a
 	call DrawLabeledTextBox
 .init_text
+	; es: keep the tiles of the chips HUD text in use
+	ld a, [wda98]
+	and a
+	jr z, .no_chips_hud
+	farcall PrintCurChipsHUDText
+.no_chips_hud
 	lb de, 1, 14
 	call AdjustCoordinatesForBGScroll
 	ld a, 19

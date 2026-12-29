@@ -272,6 +272,7 @@ ROMX $75
 ROMX $76
 	"OW Animations"
 	"OW Tile Frames 2"
+	"Tilesets ES"
 ROMX $77
 	"Audio 1"
 ROMX $78

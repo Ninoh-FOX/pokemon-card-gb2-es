@@ -4826,10 +4826,6 @@ FlyingPackGfx::
 	dw 96 ; length
 	INCBIN "gfx/booster_packs/flying_pack.2bpp"
 
-RocketPackGfx::
-	dw 68 ; length
-	INCBIN "gfx/booster_packs/rocket_pack.2bpp"
-
 BlackBoxCardGfx::
 	dw 6 ; length
 	INCBIN "gfx/black_box/black_box_card.2bpp"
@@ -5138,3 +5134,9 @@ SECTION "Half Width Font", ROMX
 
 HalfWidthFont::
 INCBIN "gfx/fonts/half_width.1bpp"
+
+SECTION "Tilesets ES", ROMX
+
+RocketPackGfx::
+	dw 72 ; length
+	INCBIN "gfx/booster_packs/rocket_pack.2bpp"

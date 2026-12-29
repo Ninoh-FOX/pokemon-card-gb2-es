@@ -3717,8 +3717,8 @@ PrintAttackOrPkmnPowerInformation:
 	pop bc
 	ret
 .print_pokemon_power
-	; print "PKMN PWR" at 2,e
-	ld d, 2
+	; print "PKMN PWR" at 1,e
+	ld d, 1 ; es: was 2; "Poké-Power" is 5 tiles wide and touched the name at x=7
 	ldtx hl, PokemonPowerKanjiText
 	call InitTextPrinting_ProcessTextFromID
 	pop bc

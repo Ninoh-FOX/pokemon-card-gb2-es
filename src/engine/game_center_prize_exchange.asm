@@ -54,6 +54,8 @@ DrawAndHandleGameCenterPrizeExchangeMenu:
 	ret
 
 DrawGameCenterPrizeExchangeMenu:
+	lb de, $40, $ff ; es: was $40-$7f; half-width text needs more tiles
+	call SetupText
 	call LoadGameCenterPrizeExchangeItems
 	lb de, 0, 0
 	ld b, BANK(.menu_params)

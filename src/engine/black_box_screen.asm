@@ -121,6 +121,8 @@ BlackBox:
 	ret
 
 .DrawProcedureScreen:
+	lb de, $40, $ff ; es: was $40-$7f; half-width text needs more tiles
+	call SetupText
 	lb de, 0, 12
 	lb bc, 20, 6
 	call DrawRegularTextBoxVRAM0

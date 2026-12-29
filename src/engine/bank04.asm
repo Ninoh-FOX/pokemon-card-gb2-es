@@ -3966,14 +3966,7 @@ TurnOnCurChipsHUD:
 	lb bc, 8, 4
 	call AdjustDECoordByhSC
 	call DrawRegularTextBoxVRAM0
-	lb de, 1, 1
-	call AdjustDECoordByhSC
-	ldtx hl, ChipsText
-	call InitTextPrinting_ProcessTextFromIDVRAM0
-	lb de, 6, 2
-	call AdjustDECoordByhSC
-	ldtx hl, CardsAndChipsUnitText
-	call InitTextPrinting_ProcessTextFromIDVRAM0
+	call PrintCurChipsHUDText
 	call PrintNumberOfChips
 
 .fill
@@ -3983,6 +3976,19 @@ TurnOnCurChipsHUD:
 	pop de
 	pop bc
 	pop af
+	ret
+
+; es: also called for each page of scrollable text while the HUD is on, so that
+; long half-width dialogue doesn't recycle the text tiles used by the HUD
+PrintCurChipsHUDText::
+	lb de, 1, 1
+	call AdjustDECoordByhSC
+	ldtx hl, ChipsText
+	call InitTextPrinting_ProcessTextFromIDVRAM0
+	lb de, 6, 2
+	call AdjustDECoordByhSC
+	ldtx hl, CardsAndChipsUnitText
+	call InitTextPrinting_ProcessTextFromIDVRAM0
 	ret
 
 TurnOffCurChipsHUD:
